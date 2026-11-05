@@ -370,6 +370,39 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 0; }
     de Salas et al. 2019 (baryon model B2); Coccato et al. 2013, A&amp;A 549, A3.</p>
   </details>
 </section>
+<section>
+  <div class="eyebrow">Appendix · Exploratory, not pre-registered</div>
+  <h2>Trying to build the missing piece</h2>
+  <div class="prose" style="display:grid;gap:10px">
+  <p>After the main tests, I tried up to three versions of my own for the piece H-01W is missing. These were designed <i>after</i> seeing the results,
+  so they are leads, not evidence. The protocol was strict all the same. Universal constants were fitted on SPARC only, with the same held-out-galaxy
+  cross-validation. Both Gaia Milky Way curves were then <b>predicted with no refitting</b> (B2 baryons).</p>
+  </div>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Version</th><th>Idea</th><th class=num>SPARC held-out χ²/pt</th><th class=num>Inner boost error [km/s]</th><th class=num>Milky Way χ²ν (Ou / Jiao)</th><th class=num>MW outer slope (data -3.1)</th></tr></thead>
+    <tbody><tr><td>H-01W + Tully–Fisher</td><td class=muted>Baseline from Step 2</td><td class=num>138</td><td class=num>-65</td><td class=num>9.3 / 19.3</td><td class=num>-2.0</td></tr><tr><td>MOND</td><td class=muted>Benchmark</td><td class=num>60</td><td class=num>-0</td><td class=num>5.7 / 10.8</td><td class=num>-0.7</td></tr><tr><td><b>Attempt 1 · Local source</b></td><td>v₀(r) = (G·M<sub>enc</sub>(r)·a₀)<sup>¼</sup>: the field grows with the baryonic mass enclosed so far</td><td class=num>91</td><td class=num>-40</td><td class=num>4.5 / 8.4</td><td class=num>-2.0</td></tr><tr><td><b>Attempt 2 · Coherence switch-off</b></td><td>v₀ multiplied by 1/(1 + g<sub>b</sub>/g†): the effect fades where baryonic gravity is strong</td><td class=num>105</td><td class=num>-6</td><td class=num>7.3 / 14.5</td><td class=num>-1.3</td></tr><tr><td><b>Attempt 3 · Switch-off + coherence radius</b></td><td>Also multiplied by 1/(1 + (r/R<sub>c</sub>)²), with R<sub>c</sub> = k·√(G·M<sub>b</sub>/a₀)</td><td class=num>105</td><td class=num>-6</td><td class=num>7.3 / 14.5</td><td class=num>-1.3</td></tr></tbody></table></div>
+  <div class="grid2">
+    <div class="panel prose" style="display:grid;gap:8px">
+      <h3>What each attempt showed</h3>
+      <ol class="steps">
+        <li><b>Local source</b> (a₀ = 2.77×10<sup>-11</sup> m/s²) is the best Milky Way predictor here, better than MOND, with no extra constant.
+        It fits the idea that each galaxy generates its own field. It still over-boosts inner regions by 40 km/s and does worse than MOND across SPARC.</li>
+        <li><b>Coherence switch-off</b> (g† = 1.87×10<sup>-10</sup> m/s², about 1.6 a₀) removes the inner-boost failure. The Milky Way outer curve then comes out too flat and too low.</li>
+        <li><b>Coherence radius:</b> SPARC pushed R<sub>c</sub> to infinity, so this collapsed back into attempt 2. A universal, mass-scaled outer cutoff is ruled out,
+        because many SPARC galaxies stay flat well beyond where the Milky Way starts to fall.</li>
+      </ol>
+    </div>
+    <div class="panel prose answer" style="display:grid;gap:8px">
+      <h3>Where the gap is</h3>
+      <p>The H-01W force is proportional to the star's speed (the v × B form), so it is strongest where stars move fastest: inner and middle regions.
+      To avoid overshooting there, every fit drags a₀ down 3–7× below the value that makes flat speeds right. That leaves the outskirts, including the Milky Way's, under-boosted.</p>
+      <p>The data want an extra pull that weakens as baryonic gravity strengthens. That pattern is the radial acceleration relation. A force that does this cannot be
+      purely velocity-proportional. That costs the built-in left/right handedness and the co-/counter-rotation prediction, a trade-off HFT would have to address.</p>
+    </div>
+  </div>
+  <p class="muted prose" style="font-size:0.88rem">The Milky Way's steep outer decline may be partly specific to our galaxy. The source papers report growing systematics beyond about 22 kpc.
+  Code and output are in <code>explore/missing_piece.py</code> and <code>explore/missing_piece_results.json</code>.</p>
+</section>
 </main>
 
 <script>/* Minimal SVG chart helpers for the Phase 9 report. Colors come from CSS custom properties. */

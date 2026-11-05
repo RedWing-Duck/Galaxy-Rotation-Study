@@ -6,6 +6,7 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 R = json.load(open(os.path.join(HERE, "results", "results.json")))
+XP = json.load(open(os.path.join(HERE, "explore", "missing_piece_results.json")))
 V = json.load(open(os.path.join(HERE, "results", "validation.json")))
 JS = open(os.path.join(HERE, "report", "charts.js")).read()
 A0 = R["meta"]["a0_std"]
@@ -94,6 +95,28 @@ for m, nm in (("M2", "H-01W universal v₀"), ("M3", "H-01W + Tully–Fisher a�
     u = "km/s" if m == "M2" else "(km/s)²/kpc"
     val_rows += (f"<tr><td>{nm}</td><td class=num>{inj[m]:.1f} {u}</td><td class=num>{vrec[m]:.1f} {u}</td>"
                  f"<td class=num>{100 * (vrec[m] / inj[m] - 1):+.2f}%</td></tr>")
+
+def xp_row(key, label, idea):
+    x = XP[key]
+    return (f"<tr><td><b>{label}</b></td><td>{idea}</td><td class=num>{x['heldout_chi2_pt']:.0f}</td>"
+            f"<td class=num>{x['inner_resid_median']:+.0f}</td>"
+            f"<td class=num>{x['mw']['ou_B2']['chi2_nu']:.1f} / {x['mw']['jiao_B2']['chi2_nu']:.1f}</td>"
+            f"<td class=num>{x['mw']['ou_B2']['outer_slope']:+.1f}</td></tr>")
+
+
+xp_rows = (
+    f"<tr><td>H-01W + Tully–Fisher</td><td class=muted>Baseline from Step 2</td><td class=num>{A['M3']['chi2_per_point']:.0f}</td>"
+    f"<td class=num>{T2['M3']['resid_median']:+.0f}</td><td class=num>{mw['M3_sparc']['chi2_nu']:.1f} / {mwj['M3_sparc']['chi2_nu']:.1f}</td>"
+    f"<td class=num>{mw['M3_sparc']['outer_slope']:+.1f}</td></tr>"
+    f"<tr><td>MOND</td><td class=muted>Benchmark</td><td class=num>{A['M5']['chi2_per_point']:.0f}</td>"
+    f"<td class=num>{T2['M5']['resid_median']:+.0f}</td><td class=num>{mw['M5_sparc']['chi2_nu']:.1f} / {mwj['M5_sparc']['chi2_nu']:.1f}</td>"
+    f"<td class=num>{mw['M5_sparc']['outer_slope']:+.1f}</td></tr>"
+    + xp_row("A1", "Attempt 1 · Local source", "v₀(r) = (G·M<sub>enc</sub>(r)·a₀)<sup>¼</sup>: the field grows with the baryonic mass enclosed so far")
+    + xp_row("A2", "Attempt 2 · Coherence switch-off", "v₀ multiplied by 1/(1 + g<sub>b</sub>/g†): the effect fades where baryonic gravity is strong")
+    + xp_row("A3", "Attempt 3 · Switch-off + coherence radius", "Also multiplied by 1/(1 + (r/R<sub>c</sub>)²), with R<sub>c</sub> = k·√(G·M<sub>b</sub>/a₀)")
+)
+xa1, xa2 = XP["A1"]["params"], XP["A2"]["params"]
+
 
 HTML = f"""<title>H-01 Phase 9 Results</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -466,6 +489,39 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
     <p class="muted" style="margin-top:10px">Data: SPARC (Lelli, McGaugh &amp; Schombert 2016); Ou et al. 2024, MNRAS 528, 693; Jiao et al. 2023, A&amp;A 678, A208;
     de Salas et al. 2019 (baryon model B2); Coccato et al. 2013, A&amp;A 549, A3.</p>
   </details>
+</section>
+<section>
+  <div class="eyebrow">Appendix · Exploratory, not pre-registered</div>
+  <h2>Trying to build the missing piece</h2>
+  <div class="prose" style="display:grid;gap:10px">
+  <p>After the main tests, I tried up to three versions of my own for the piece H-01W is missing. These were designed <i>after</i> seeing the results,
+  so they are leads, not evidence. The protocol was strict all the same. Universal constants were fitted on SPARC only, with the same held-out-galaxy
+  cross-validation. Both Gaia Milky Way curves were then <b>predicted with no refitting</b> (B2 baryons).</p>
+  </div>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Version</th><th>Idea</th><th class=num>SPARC held-out χ²/pt</th><th class=num>Inner boost error [km/s]</th><th class=num>Milky Way χ²ν (Ou / Jiao)</th><th class=num>MW outer slope (data {T5["ou_B2"]["data"]["outer_slope"]:.1f})</th></tr></thead>
+    <tbody>{xp_rows}</tbody></table></div>
+  <div class="grid2">
+    <div class="panel prose" style="display:grid;gap:8px">
+      <h3>What each attempt showed</h3>
+      <ol class="steps">
+        <li><b>Local source</b> (a₀ = {sci(si(xa1[0]))} m/s²) is the best Milky Way predictor here, better than MOND, with no extra constant.
+        It fits the idea that each galaxy generates its own field. It still over-boosts inner regions by {abs(XP["A1"]["inner_resid_median"]):.0f} km/s and does worse than MOND across SPARC.</li>
+        <li><b>Coherence switch-off</b> (g† = {sci(si(xa2[1]))} m/s², about {xa2[1] / A0:.1f} a₀) removes the inner-boost failure. The Milky Way outer curve then comes out too flat and too low.</li>
+        <li><b>Coherence radius:</b> SPARC pushed R<sub>c</sub> to infinity, so this collapsed back into attempt 2. A universal, mass-scaled outer cutoff is ruled out,
+        because many SPARC galaxies stay flat well beyond where the Milky Way starts to fall.</li>
+      </ol>
+    </div>
+    <div class="panel prose answer" style="display:grid;gap:8px">
+      <h3>Where the gap is</h3>
+      <p>The H-01W force is proportional to the star's speed (the v × B form), so it is strongest where stars move fastest: inner and middle regions.
+      To avoid overshooting there, every fit drags a₀ down 3–7× below the value that makes flat speeds right. That leaves the outskirts, including the Milky Way's, under-boosted.</p>
+      <p>The data want an extra pull that weakens as baryonic gravity strengthens. That pattern is the radial acceleration relation. A force that does this cannot be
+      purely velocity-proportional. That costs the built-in left/right handedness and the co-/counter-rotation prediction, a trade-off HFT would have to address.</p>
+    </div>
+  </div>
+  <p class="muted prose" style="font-size:0.88rem">The Milky Way's steep outer decline may be partly specific to our galaxy. The source papers report growing systematics beyond about 22 kpc.
+  Code and output are in <code>explore/missing_piece.py</code> and <code>explore/missing_piece_results.json</code>.</p>
 </section>
 </main>
 
