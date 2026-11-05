@@ -10,6 +10,7 @@ XP = json.load(open(os.path.join(HERE, "explore", "missing_piece_results.json"))
 ESC = json.load(open(os.path.join(HERE, "explore", "escape_point_results.json")))
 BT = json.load(open(os.path.join(HERE, "explore", "by_type_results.json")))
 M22 = json.load(open(os.path.join(HERE, "explore", "mw_inner22_results.json")))
+MOG = json.load(open(os.path.join(HERE, "explore", "mog_results.json")))
 V = json.load(open(os.path.join(HERE, "results", "validation.json")))
 JS = open(os.path.join(HERE, "report", "charts.js")).read()
 A0 = R["meta"]["a0_std"]
@@ -142,6 +143,30 @@ m22_rows = "".join(
     for a in ("Ou 2024", "Jiao 2023") for b in ("B2", "CM"))
 
 
+def z0(x):
+    return "0" if round(x) == 0 else f"{x:+.0f}"
+
+
+def mog_row(label, chi, med, inner, inner_se, win, mwo, mwj, slope):
+    return (f"<tr><td>{label}</td><td class=num>{chi:.0f}</td><td class=num>{med:.1f}</td><td class=num>{z0(inner)} ± {inner_se:.0f}</td>"
+            f"<td class=num>{100 * win:.0f}%</td><td class=num>{mwo:.1f} / {mwj:.1f}</td><td class=num>{slope:+.1f}</td></tr>")
+
+
+mog_rows = (
+    mog_row("MOG, published constants (α = 8.89, μ = 0.042/kpc)", MOG["published"]["chi2_pt"], MOG["published"]["median_chi2nu"],
+            MOG["published"]["inner_resid"], MOG["published"]["inner_se"], MOG["published"]["frac_windows"],
+            MOG["published"]["mw"]["ou_B2"]["chi2_nu"], MOG["published"]["mw"]["jiao_B2"]["chi2_nu"], MOG["published"]["mw"]["ou_B2"]["outer_slope"])
+    + mog_row(f"MOG, refitted on SPARC (α = {MOG['refit']['params'][0]:.2f}, μ = {MOG['refit']['params'][1]:.3f}/kpc)", MOG["refit"]["chi2_pt"],
+              MOG["refit"]["median_chi2nu"], MOG["refit"]["inner_resid"], MOG["refit"]["inner_se"], MOG["refit"]["frac_windows"],
+              MOG["refit"]["mw"]["ou_B2"]["chi2_nu"], MOG["refit"]["mw"]["jiao_B2"]["chi2_nu"], MOG["refit"]["mw"]["ou_B2"]["outer_slope"])
+    + mog_row("H-01W + Tully–Fisher (pre-registered)", A["M3"]["chi2_per_point"], A["M3"]["median_chi2nu"], T2["M3"]["resid_median"],
+              T2["M3"]["resid_se"], T4["M3"]["frac_persistent"], mw["M3_sparc"]["chi2_nu"], mwj["M3_sparc"]["chi2_nu"], mw["M3_sparc"]["outer_slope"])
+    + mog_row("MOND (pre-registered)", A["M5"]["chi2_per_point"], A["M5"]["median_chi2nu"], T2["M5"]["resid_median"], T2["M5"]["resid_se"],
+              T4["M5"]["frac_persistent"], mw["M5_sparc"]["chi2_nu"], mwj["M5_sparc"]["chi2_nu"], mw["M5_sparc"]["outer_slope"])
+)
+mogr = MOG["refit"]
+
+
 HTML = f"""<title>H-01 Phase 9 Results</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -185,7 +210,7 @@ p {{ margin: 0; }}
 .meta {{ display: flex; flex-wrap: wrap; gap: 6px 18px; font: 0.85rem var(--mono); color: var(--ink-3); }}
 code, .mono {{ font-family: var(--mono); font-size: 0.9em; }}
 .eq {{ font-family: var(--mono); background: var(--sheet); border: 1px solid var(--rule); border-radius: 6px; padding: 10px 14px; overflow-x: auto; }}
-.panel {{ background: var(--sheet); border: 1px solid var(--rule); border-radius: 10px; padding: 20px; min-width: 0; }}
+.panel {{ align-content: start; background: var(--sheet); border: 1px solid var(--rule); border-radius: 10px; padding: 20px; min-width: 0; }}
 .answer {{ border-left: 4px solid var(--accent); }}
 .answer p + p {{ margin-top: 10px; }}
 .tablewrap {{ overflow-x: auto; background: var(--sheet); border: 1px solid var(--rule); border-radius: 10px; }}
@@ -507,6 +532,21 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
     <p>A concrete teleparallel action with its constants fixed would give a rotation law. That law can be added as a seventh model and run through the
     same held-out, inner-boost and Milky Way tests used here.</p>
   </div>
+  <div class="panel prose" style="display:grid;gap:10px">
+    <h3>Follow-up from Clinton: a nonsymmetric basic tensor</h3>
+    <p>Clinton added that HFT needs a <b>nonsymmetric basic tensor</b>; otherwise the theory reduces to General Relativity plus a scalar field. General Relativity is built on a
+    symmetric metric (g<sub>μν</sub> = g<sub>νμ</sub>). A nonsymmetric one adds an antisymmetric part g<sub>[μν]</sub> with six components. This was Einstein's final project:
+    from about 1945 until his death in 1955 he worked on a unified field theory built on a nonsymmetric metric and connection.</p>
+    <ul class="plain">
+      <li><b>It could supply the H-01W force.</b> The antisymmetric part has the same six-component structure as an electromagnetic field, so it can produce a velocity-dependent,
+      magnetic-style force: the v × B form H-01W needs. A nonsymmetric connection also has torsion built in. This addresses the "physical bridge" more directly than teleparallel gravity.</li>
+      <li><b>Two requirements remain.</b> HFT must say how ordinary matter couples to the antisymmetric part, which Einstein never settled. It also still needs the strong-gravity switch-off,
+      because the inner-boost test rejects an always-on boost whatever the geometry underneath.</li>
+      <li><b>Prior work to learn from.</b> John Moffat's Nonsymmetric Gravitational Theory (NGT, from 1979) applied Einstein's idea to gravity. Damour, Deser and McCarthy (1993) showed early
+      versions were unstable: the antisymmetric part produced unphysical modes, so an HFT version must show it avoids this. Moffat's later theory, MOG (scalar–tensor–vector gravity), has
+      published fits to about 100 rotation curves. MOG is tested here as a seventh model, in the last appendix.</li>
+    </ul>
+  </div>
   <div class="panel prose" style="display:grid;gap:8px">
     <h3>What this tells the theory</h3>
     <ol class="steps">
@@ -649,6 +689,46 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
       switch-off and be fitted under the same pre-registered rules as the main analysis.</li>
     </ol>
     <p class="muted" style="font-size:0.88rem">Code and output: <code>explore/escape_point.py</code>, <code>explore/by_type.py</code>, <code>explore/mw_inner22.py</code> and their <code>*_results.json</code> files.</p>
+  </div>
+</section>
+<section>
+  <div class="eyebrow">Appendix C · Seventh model, added after pre-registration</div>
+  <h2>MOG: the nonsymmetric family's best-developed theory</h2>
+  <div class="prose" style="display:grid;gap:10px">
+  <p>MOG (scalar–tensor–vector gravity) grew out of Moffat's Nonsymmetric Gravitational Theory, which descends from Einstein's nonsymmetric field theory. It is the closest existing relative of what HFT aims for.
+  In the weak-field limit, a point mass M pulls with</p>
+  <div class="eq">a(r) = G·M/r² × [1 + α − α·e<sup>−μr</sup>·(1 + μr)]</div>
+  <p>Near the mass (μr ≪ 1), the bracket is 1 and gravity is Newtonian. Far away it approaches 1 + α, so gravity is stronger, but it still falls off with distance. 1/μ sets the radius where the switch happens.
+  Moffat and Rahvar (2013) published universal constants α = 8.89 and μ = 0.042 per kpc. Here the bracket multiplies each galaxy's visible-matter rotation curve, a simplification of their full disk calculation.
+  Everything else is identical to the main analysis: fixed mass-to-light ratios (0.5 disk, 0.7 bulge), held-out galaxies, the inner-boost test, residual windows, and the Milky Way predicted with no refitting.</p>
+  </div>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Model</th><th class=num>SPARC held-out χ²/pt</th><th class=num>Median χ²ν</th><th class=num>Inner boost: observed − predicted [km/s]</th><th class=num>Galaxies with persistent misses</th><th class=num>Milky Way χ²ν (Ou / Jiao)</th><th class=num>MW outer slope [km/s/kpc] (data {T5["ou_B2"]["data"]["outer_slope"]:.1f})</th></tr></thead>
+    <tbody>{mog_rows}</tbody></table></div>
+  <div class="grid2">
+    <div class="panel prose" style="display:grid;gap:8px">
+      <h3>What MOG gets right</h3>
+      <ul class="plain">
+        <li><b>It passes the inner-boost test.</b> Its extra pull switches off at small radius, so baryon-dominated centres come out right ({z0(mogr["inner_resid"])} ± {mogr["inner_se"]:.0f} km/s). This is the test H-01W failed.</li>
+        <li><b>It predicts the Milky Way's decline from SPARC alone.</b> With constants refitted on SPARC and nothing fitted to the Milky Way, it reaches χ²ν = {mogr["mw"]["ou_B2"]["chi2_nu"]:.1f} (Ou) and {mogr["mw"]["jiao_B2"]["chi2_nu"]:.1f} (Jiao),
+        and an outer slope of {mogr["mw"]["ou_B2"]["outer_slope"]:.1f} km/s per kpc against the measured {T5["ou_B2"]["data"]["outer_slope"]:.1f}. That is the best SPARC-calibrated Milky Way prediction in this report.</li>
+        <li><b>It is consistent with the counter-rotating disks.</b> MOG has no handedness, so it predicts no speed gap between the two disks. The observed gaps ({n4550["gap"]:.0f} ± {n4550["gap_err"]:.0f} km/s in NGC 4550, {n3593["gap"]:.0f} ± {n3593["gap_err"]:.0f} in NGC 3593) are both within about 1.5σ of zero.</li>
+      </ul>
+    </div>
+    <div class="panel prose" style="display:grid;gap:8px">
+      <h3>What it gets wrong</h3>
+      <ul class="plain">
+        <li><b>It fits SPARC poorly as a whole.</b> Held-out χ²/pt is {mogr["chi2_pt"]:.0f}, worse than MOND ({A["M5"]["chi2_per_point"]:.0f}) and H-01W + Tully–Fisher ({A["M3"]["chi2_per_point"]:.0f}). A single switch radius 1/μ ≈ {1 / mogr["params"][1]:.1f} kpc cannot suit both dwarf galaxies a few kpc across and giants extending 50 kpc or more.</li>
+        <li><b>The published constants do worse here than refitted ones.</b> Moffat and Rahvar fitted each galaxy's mass-to-light ratio, while this test fixes them for all models. Moffat's later papers also make α and μ depend on each galaxy's mass, which this test does not include.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="panel prose answer" style="display:grid;gap:8px">
+    <h3>Lesson for HFT</h3>
+    <p>MOG and H-01W fail in opposite places. H-01W gets the Tully–Fisher scaling but over-boosts galaxy centres. MOG gets centres and the Milky Way's decline right but cannot scale across galaxy sizes.
+    In a nonsymmetric theory, the antisymmetric field naturally carries a mass, and that mass is what produces MOG's range 1/μ. An HFT version built on a nonsymmetric tensor would therefore need both pieces:
+    a switch-off at small radius or strong gravity, as in MOG, and a strength that scales with each galaxy's baryonic mass, as in H-01W's v₀ = (G·M<sub>b</sub>·a₀)<sup>¼</sup>. It would also need to keep the handedness that distinguishes it from MOG.</p>
+    <p class="muted" style="font-size:0.88rem">Code and output: <code>explore/mog.py</code> and <code>explore/mog_results.json</code>. Not pre-registered; treat it as a benchmark, not a verdict.</p>
   </div>
 </section>
 </main>
