@@ -14,6 +14,8 @@ MOG = json.load(open(os.path.join(HERE, "explore", "mog_results.json")))
 DW = json.load(open(os.path.join(HERE, "explore", "dwarfs_results.json")))
 BR = json.load(open(os.path.join(HERE, "explore", "bridge_results.json")))
 SW = json.load(open(os.path.join(HERE, "explore", "switched_results.json")))
+GT = json.load(open(os.path.join(HERE, "explore", "gas_test_results.json")))
+GF = json.load(open(os.path.join(HERE, "explore", "gas_test_followup.json")))
 V = json.load(open(os.path.join(HERE, "results", "validation.json")))
 JS = open(os.path.join(HERE, "report", "charts.js")).read()
 A0 = R["meta"]["a0_std"]
@@ -211,6 +213,13 @@ sw_ml_rows = "".join(
     for k, v in SW["ml_sensitivity"].items())
 sw_c = {c["name"]: c for c in SW["counter"]}
 swr = SW["rules"]
+
+
+gtp, gts = GT["primary"], GT["secondary"]
+gf_rows = "".join(
+    f"<tr><td class=num>{b['lo']}–{b['hi']}°</td><td class=num>{b['n']:,}</td><td class=num>{b['median_resid']:+.2f} ± {b['se']:.2f}</td>"
+    f"<td class=num>{b['handed_pred_at_eps0p9']:+.2f}</td><td class=num>{b['median_gas_sigma']:.0f}</td><td class=num>{b['median_n']:.1f}</td></tr>"
+    for b in GF["bins"])
 
 
 HTML = f"""<title>H-01 Phase 9 Results</title>
@@ -902,6 +911,32 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
     <p><b>What this means.</b> This is the first HFT-derived model to pass every SPARC test, the dwarfs and the Solar System. But its success comes from the parts it shares with MOND: the 1/r scalar with a₀ and a switch-off. Without the handed term it is a relativistic MOND-type theory with a particular switch-off. Whether HFT is a <i>distinct</i> theory therefore rests entirely on ε<sub>h</sub>, and current data cannot pin it down.</p>
     <p><b>What would settle it.</b> Better counter-rotating galaxies: deprojected speeds of both disks with real errors, corrected for the lag of hot stellar disks. Twenty or so systems would measure ε<sub>h</sub> directly, independent of any mass-to-light assumption. The cosmic-axis version could be tested by cross-matching galaxy spin directions with rotation curves.</p>
     <p class="muted" style="font-size:0.88rem">Code and output: <code>explore/switched.py</code>, <code>explore/switched_results.json</code>, <code>explore/switched.log</code>. The sensitivity table was added after the pre-registered run and does not change the verdict.</p>
+  </div>
+</section>
+<section>
+  <div class="eyebrow">Appendix G · Handedness gas test on 5,621 MaNGA galaxies, pre-registered</div>
+  <h2>Does counter-rotating gas feel a weaker field?</h2>
+  <div class="prose" style="display:grid;gap:10px">
+  <p>The switched bridge (Appendix F) predicts that matter rotating against a galaxy's field feels (1 − ε<sub>h</sub>) of the scalar pull, and matter rotating with it feels (1 + ε<sub>h</sub>). Gas is cold, so its rotation traces gravity directly, without the large lag that hot stellar disks show. In some galaxies the gas rotates against the stars. If ε<sub>h</sub> &gt; 0, that gas should rotate <b>slower</b> than gas in similar galaxies where it rotates with the stars.</p>
+  <p><b>Data and method.</b> MaNGA (SDSS DR17) observed about 10,000 nearby galaxies with integral-field spectroscopy, which maps velocities across each galaxy. For all 8,904 unique galaxies passing quality cuts, I downloaded the star and gas (Hα) velocity maps. For each one I measured the angle between the stellar and gas rotation directions, and the gas rotation speed at 0.8–1.5 effective radii, corrected for inclination. 5,621 galaxies gave usable measurements, and 3,781 passed all pre-registered cuts. The detector was checked beforehand on four counter-rotators confirmed by Beom et al. (2022): all four gave 167–178°.</p>
+  <p>A Tully–Fisher baseline was fitted on the 3,417 normal galaxies (gas–star angle below 30°): gas speed as a function of stellar mass, colour, Sérsic index and size. The scatter is {gtp["tf_scatter_dex"]:.3f} dex. The {gtp["n_cr"]} counter-rotators (angle above 150°) were then compared with that baseline, and ε<sub>h</sub> was fitted from their offsets. Model, cuts and rules were committed before the full survey was run (<code>explore/GAS_TEST_PREREGISTRATION.md</code>).</p>
+  </div>
+  <div class="panel prose" style="display:grid;gap:8px">
+    <h3>Pre-registered result</h3>
+    <p>Counter-rotating gas rotates slower than the baseline by a median {gtp["median_resid_cr"]:+.3f} dex (mean {gtp["mean_resid_cr"]:+.3f} ± {gtp["se_resid_cr"]:.3f}), about {100 * (1 - 10 ** gtp["median_resid_cr"]):.0f}% slower. The fitted ε<sub>h</sub> hits the upper bound of the allowed range, {gtp["eps_h"]:+.1f} (95% interval {gtp["ci95"][0]:+.2f} to {gtp["ci95"][1]:+.2f}). The null check, which treats random normal galaxies as counter-rotators, gives a spread of only {gtp["null_sd"]:.3f}. By the letter of the pre-registered rule this counts as a {chip(True, "detection")}, and the secondary analysis (calmer gas, {gts["n_cr"]} counter-rotators) agrees.</p>
+    <p>Two warning signs were visible straight away. First, the fit sits at its bound: even ε<sub>h</sub> = 0.9 lets the model produce a deficit of only {GF["pred_cr_eps0p9_median"]:+.3f} dex at these radii, because the switch-off suppresses the field in the dense inner parts of these galaxies. The observed deficit is larger than HFT can produce. Second, the pre-registration named this exact systematic in advance: counter-rotating gas is usually recently captured and may not yet have settled into a disk.</p>
+  </div>
+  <div class="panel prose" style="display:grid;gap:10px">
+    <h3>The deciding check: does the deficit follow the angle? (post-hoc)</h3>
+    <p>A true handedness effect scales with how much of the gas's spin points against the field, which is the cosine of the gas–star angle. Measured against normal co-rotating gas, the handed deficit should therefore grow steadily with the angle: zero when aligned, about half its maximum at 90°, and largest at 180°. Unsettled captured gas would instead be slow at <b>any</b> misalignment, most of all where it is furthest from settling. So I measured the same offset for every angle range:</p>
+    <div class="tablewrap"><table><thead><tr><th class=num>Gas–star angle</th><th class=num>Galaxies</th><th class=num>Gas speed vs baseline [dex]</th><th class=num>Largest handed effect allowed [dex]</th><th class=num>Gas turbulence σ [km/s]</th><th class=num>Sérsic n</th></tr></thead><tbody>{gf_rows}</tbody></table></div>
+    <p><b>The deficit is largest for perpendicular gas</b> (60–120°: about −0.28 dex, or 48% slower). That is four times the counter-rotating deficit, where handedness predicts half of it, and more than ten times the largest handed effect the model allows at that angle (−0.02 dex). It tracks the gas turbulence, rising from 80 km/s in normal galaxies to 120 km/s in perpendicular ones. That is the signature of captured gas that has not settled into ordered rotation, partly supported by random motions. It is not a handed force.</p>
+  </div>
+  <div class="panel prose answer" style="display:grid;gap:10px">
+    <h3>Outcome</h3>
+    <p><b>No evidence for handedness.</b> The pre-registered rule flagged a detection, but the deficit is too large for HFT's switched model, and it peaks near 90° instead of growing steadily toward 180°. Both point to unsettled captured gas, the systematic named in advance, not to a handed field.</p>
+    <p><b>What it means for ε<sub>h</sub>.</b> In this sample the settling effect is several times larger than any handed signal the model allows, so gas speeds alone cannot measure ε<sub>h</sub>. A usable version would compare counter-rotating and co-rotating gas only where the gas is demonstrably settled: low turbulence (gas rotation well above its dispersion), regular velocity fields, and radii beyond the switch-off where the predicted effect is largest. A cold-gas tracer such as HI or CO would help. The stellar route (Appendix F, step 2), splitting two counter-rotating stellar disks and correcting each for its own dispersion, remains the most direct measurement.</p>
+    <p class="muted" style="font-size:0.88rem">Code and output: <code>explore/manga_measure.py</code>, <code>explore/manga_run.py</code>, <code>explore/gas_test.py</code>, <code>explore/gas_test_followup.py</code>, <code>data/manga/kinematics.csv</code>, <code>explore/gas_test_results.json</code>. The angle check was designed after seeing the pre-registered result.</p>
   </div>
 </section>
 </main>
