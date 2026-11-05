@@ -93,10 +93,22 @@ Full report: `report/phase9_report.html`. "Pre-reg" = rules committed before fit
 | Switched bridge (instant field) | ❌ Mass follows gas; clusters short ~2.5× |
 | With "undertow" memory | ⚠️ Could fix position, not amount; memory test above finds no supporting wake |
 
+## Pitch as a field property (exploratory)
+
+| Pitch law | Result | Note |
+|---|---|---|
+| Constant pitch angle | ❌ Fail | χ²/pt 497 |
+| Pitch set by local gravity | ❌ Fail | χ²/pt 335 |
+| **Pitch set by enclosed mass + switch-off** | ✅ Pass | χ²/pt 64 vs MOND 60; MW better than MOND |
+| Data-required pitch | — | Small (median 3.5°), grows as √(enclosed mass) |
+| Recovers a₀ | ✅ | Implied 1.05×10⁻¹⁰ m/s² (standard 1.2×10⁻¹⁰) |
+| Handedness | — | None in this version (force no longer velocity-dependent) |
+
 ## Bottom line
 
 - ❌ H-01 / H-01W as written: **fail**.
 - ✅ A switched, nonlinear-scalar version **passes nearly everything** — but behaves like MOND.
 - ❓ HFT's distinguishing feature (handedness, ε_h): **not detected**; |ε_h| ≲ 0.4.
 - ❌ Field memory (wakes from mergers/neighbours): **not detected** in galaxies.
+- ✅ Pitch as a field property works if pitch angle ∝ √(enclosed mass) — reproduces a₀, but is MOND-equivalent in rotation curves.
 - ➡️ Next: separate the two stellar disks in MaNGA counter-rotators, or use settled cold gas (HI/CO).

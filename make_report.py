@@ -17,6 +17,7 @@ SW = json.load(open(os.path.join(HERE, "explore", "switched_results.json")))
 GT = json.load(open(os.path.join(HERE, "explore", "gas_test_results.json")))
 GF = json.load(open(os.path.join(HERE, "explore", "gas_test_followup.json")))
 MEM = json.load(open(os.path.join(HERE, "explore", "memory_results.json")))
+PF = json.load(open(os.path.join(HERE, "explore", "pitch_field_results.json")))
 V = json.load(open(os.path.join(HERE, "results", "validation.json")))
 JS = open(os.path.join(HERE, "report", "charts.js")).read()
 A0 = R["meta"]["a0_std"]
@@ -230,6 +231,20 @@ mem_rows = "".join(
     f"<tr><td>{_mem_names[k]}</td><td class=num>{v['n']}</td><td class=num>{v['rho']:+.3f}</td><td class=num>{v['p']:.2f}</td>"
     f"<td class=num>{v['top_minus_bottom_dex']:+.3f} ± {v['se']:.3f}</td><td class=num>≤ +{100 * (10 ** v['upper95_dex'] - 1):.0f}%</td></tr>"
     for k, v in MEM["primary"].items())
+
+
+_pfn = {"L1": "L1 · Constant pitch angle (universal)", "L2": "L2 · Pitch set by local gravity, η = (g<sub>x</sub>/g<sub>N</sub>)<sup>k</sup>",
+        "L3": "L3 · Pitch set by enclosed mass, with switch-off"}
+pf_rows = "".join(
+    f"<tr><td>{_pfn[k]}</td><td class=num>{PF[k]['chi2_pt']:.0f}</td><td class=num>{PF[k]['median_chi2nu']:.1f}</td>"
+    f"<td class=num>{z0(PF[k]['inner_resid'])} ± {PF[k]['inner_se']:.0f}</td><td class=num>{100 * PF[k]['frac_windows']:.0f}%</td>"
+    f"<td class=num>{PF[k]['mw']['ou']['chi2_nu']:.1f} / {PF[k]['mw']['jiao']['chi2_nu']:.1f}</td><td class=num>{PF[k]['mw']['ou']['outer_slope']:+.1f}</td></tr>"
+    for k in ("L1", "L2", "L3")) + (
+    f"<tr><td>MOND (pre-registered)</td><td class=num>{A['M5']['chi2_per_point']:.0f}</td><td class=num>{A['M5']['median_chi2nu']:.1f}</td>"
+    f"<td class=num>{z0(T2['M5']['resid_median'])} ± {T2['M5']['resid_se']:.0f}</td><td class=num>{100 * T4['M5']['frac_persistent']:.0f}%</td>"
+    f"<td class=num>{mw['M5_sparc']['chi2_nu']:.1f} / {mwj['M5_sparc']['chi2_nu']:.1f}</td><td class=num>{mw['M5_sparc']['outer_slope']:+.1f}</td></tr>")
+pfi = PF["inversion"]
+pf_fit = {k[4:-1]: v for k, v in pfi.items() if k.startswith("fit[")}
 
 
 HTML = f"""<title>H-01 Phase 9 Results</title>
@@ -966,6 +981,39 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
     <p>Galaxies with recent mergers, strong tidal neighbours, or massive group and cluster halos rotate no faster than quiet ones. All three correlations are slightly negative and none is significant. The same holds when gas turbulence is added to the baseline. At 95% confidence, any extra speed from inherited wakes is below about 1–2%, which means below about 2–5% of the gravitational pull.</p>
     <p><b>What it means.</b> A field that remembers mergers for long enough to explain the Bullet Cluster (τ of at least about 150 million years) should leave recently merged galaxies spinning faster, and it does not. If the field has memory, its wakes are either very weak inside galaxies or fade much faster than the Bullet Cluster requires. So the idea does not, on this evidence, rescue the cluster-scale missing mass. The remaining caveat: the settled-gas cut keeps mostly mild disturbances, because violent mergers rarely have settled gas, so the strongest wakes may be under-sampled.</p>
     <p class="muted" style="font-size:0.88rem">Code and output: <code>explore/memory_test.py</code>, <code>explore/memory_results.json</code>. Catalogues: GEMA-VAC 2.0.2 and Galaxy Zoo MaNGA v2.0.1 (SDSS DR17).</p>
+  </div>
+</section>
+<section>
+  <div class="eyebrow">Appendix I · Exploratory, not pre-registered</div>
+  <h2>Pitch as a property of the field</h2>
+  <div class="prose" style="display:grid;gap:10px">
+  <p>Clinton clarified that the helix pitch is a <b>field property</b>: it can vary from place to place, but it is not set by each star's orbit. That removes the framework's Phase 7 step (a = c/ω) and with it the velocity-dependent law v² = v<sub>b</sub>² + v₀·v. The force returns to the original H-01 form, now with the pitch supplied by the field:</p>
+  <div class="eq">g<sub>H</sub> = Γ·τ,   τ = a / (r² + a²),   a = η·r   ⇒   v² = v<sub>b</sub>² + Γ·η / (1 + η²)</div>
+  <p>Here η = a/r is the tangent of the local pitch angle. Two consequences follow before any fitting. The extra squared speed can never exceed Γ/2. And because the force no longer depends on the star's velocity, <b>this version has no left/right handedness</b>, which agrees with the null handedness results in Appendices F and G.</p>
+  </div>
+  <div class="panel prose" style="display:grid;gap:10px">
+    <h3>Step 1 · What pitch do the data require?</h3>
+    <p>I inverted every reliable SPARC point ({pfi["n"]:,} points) for the pitch angle the field must have, using the smallest universal coupling that keeps all of them solvable, Γ = {pfi["gamma"]:.2g} (km/s)². The required pitch angles are small: median {pfi["pitch_angle_deg_percentiles"][2]:.1f}°, middle half {pfi["pitch_angle_deg_percentiles"][1]:.1f}–{pfi["pitch_angle_deg_percentiles"][3]:.1f}°, 95% below {pfi["pitch_angle_deg_percentiles"][4]:.0f}°. η and 1/η give the same torsion, so a mirror-image solution with very steep pitch also exists.</p>
+    <p>Which local quantity does the required pitch follow? Fitting log η against each in turn:</p>
+    <div class="tablewrap"><table><thead><tr><th>Pitch follows</th><th class=num>Power law</th><th class=num>Scatter [dex]</th></tr></thead><tbody>
+      <tr><td>Local gravity g<sub>N</sub></td><td class=num>η ∝ g<sub>N</sub><sup>{pf_fit["g_N only"]["coef"][1]:.2f}</sup></td><td class=num>{pf_fit["g_N only"]["scatter_dex"]:.2f}</td></tr>
+      <tr><td>Radius r</td><td class=num>η ∝ r<sup>{pf_fit["r only"]["coef"][1]:.2f}</sup></td><td class=num>{pf_fit["r only"]["scatter_dex"]:.2f}</td></tr>
+      <tr><td><b>Enclosed visible mass M<sub>enc</sub></b></td><td class=num><b>η ∝ M<sub>enc</sub><sup>{pf_fit["M_enc only"]["coef"][1]:.2f}</sup></b></td><td class=num><b>{pf_fit["M_enc only"]["scatter_dex"]:.2f}</b></td></tr>
+      <tr><td>Enclosed mass + local gravity</td><td class=num>η ∝ M<sub>enc</sub><sup>{pf_fit["g_N + M_enc"]["coef"][2]:.2f}</sup> g<sub>N</sub><sup>{pf_fit["g_N + M_enc"]["coef"][1]:+.2f}</sup></td><td class=num>{pf_fit["g_N + M_enc"]["scatter_dex"]:.2f}</td></tr>
+    </tbody></table></div>
+    <p>The pitch follows the <b>enclosed visible mass, as its square root</b>. Local gravity adds nothing once enclosed mass is known.</p>
+  </div>
+  <div class="panel prose" style="display:grid;gap:10px">
+    <h3>Step 2 · Testing pitch laws</h3>
+    <p>Three candidate laws for the field's pitch, each with universal constants, run through the main pipeline: held-out SPARC galaxies, inner boost, persistent misses, and the Milky Way predicted with no refitting. L3 sets η/(1 + η²) = W·(M<sub>enc</sub>/M<sub>x</sub>)<sup>β</sup>, with W = 1/(1 + (g<sub>N</sub>/g<sub>c</sub>)²) as the strong-gravity switch-off.</p>
+    <div class="tablewrap"><table><thead><tr><th>Pitch law</th><th class=num>SPARC held-out χ²/pt</th><th class=num>Median χ²ν</th><th class=num>Inner boost [km/s]</th><th class=num>Persistent misses</th><th class=num>Milky Way χ²ν (Ou / Jiao)</th><th class=num>MW outer slope (data {T5["ou_B2"]["data"]["outer_slope"]:.1f})</th></tr></thead><tbody>{pf_rows}</tbody></table></div>
+  </div>
+  <div class="panel prose answer" style="display:grid;gap:10px">
+    <h3>Reading</h3>
+    <p><b>A pitch set by enclosed mass works.</b> L3 is within 10% of MOND on held-out galaxies ({PF["L3"]["chi2_pt"]:.0f} vs {A["M5"]["chi2_per_point"]:.0f}), passes the inner-boost test, matches MOND's persistent-miss rate, and predicts the Milky Way better than MOND. Its fitted exponent came out as <b>β = {PF["L3"]["params"][1]:.2f}</b>, essentially ½, without being imposed. Its constants combine into an effective acceleration scale Γ²/(G·M<sub>x</sub>) = {sci(PF["L3"]["implied_a0_SI"])} m/s², close to the standard a₀ = 1.2×10⁻¹⁰ m/s². The switch-off threshold is g<sub>c</sub> = {sci(PF["L3"]["g_c_SI"])} m/s². So the field-pitch picture independently recovers the Tully–Fisher scaling and the MOND acceleration scale.</p>
+    <p><b>Constant pitch and gravity-set pitch fail.</b> A pitch that depends only on local gravity can make the Milky Way fall steeply (slope {PF["L2"]["mw"]["ou"]["outer_slope"]:+.1f}), but it cannot fit SPARC.</p>
+    <p><b>What HFT would need to say.</b> In this picture the field's local pitch angle obeys tan ψ ≈ √(G·M<sub>enc</sub>·a₀)/Γ: a few degrees in most galaxies, growing with the mass inside each radius and closing to zero in strong gravity. That is a definite, testable statement HFT could try to derive from its field equation. Without handedness, though, rotation curves cannot tell it apart from MOND. Any distinguishing prediction would have to come from elsewhere, for example if HFT could link the field's pitch angle to something observable in its own right.</p>
+    <p class="muted" style="font-size:0.88rem">Code and output: <code>explore/pitch_field.py</code>, <code>explore/pitch_field_results.json</code>. Exploratory; designed after the earlier results were known.</p>
   </div>
 </section>
 </main>

@@ -734,6 +734,39 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 0; }
     <p class="muted" style="font-size:0.88rem">Code and output: <code>explore/memory_test.py</code>, <code>explore/memory_results.json</code>. Catalogues: GEMA-VAC 2.0.2 and Galaxy Zoo MaNGA v2.0.1 (SDSS DR17).</p>
   </div>
 </section>
+<section>
+  <div class="eyebrow">Appendix I · Exploratory, not pre-registered</div>
+  <h2>Pitch as a property of the field</h2>
+  <div class="prose" style="display:grid;gap:10px">
+  <p>Clinton clarified that the helix pitch is a <b>field property</b>: it can vary from place to place, but it is not set by each star's orbit. That removes the framework's Phase 7 step (a = c/ω) and with it the velocity-dependent law v² = v<sub>b</sub>² + v₀·v. The force returns to the original H-01 form, now with the pitch supplied by the field:</p>
+  <div class="eq">g<sub>H</sub> = Γ·τ,   τ = a / (r² + a²),   a = η·r   ⇒   v² = v<sub>b</sub>² + Γ·η / (1 + η²)</div>
+  <p>Here η = a/r is the tangent of the local pitch angle. Two consequences follow before any fitting. The extra squared speed can never exceed Γ/2. And because the force no longer depends on the star's velocity, <b>this version has no left/right handedness</b>, which agrees with the null handedness results in Appendices F and G.</p>
+  </div>
+  <div class="panel prose" style="display:grid;gap:10px">
+    <h3>Step 1 · What pitch do the data require?</h3>
+    <p>I inverted every reliable SPARC point (2,640 points) for the pitch angle the field must have, using the smallest universal coupling that keeps all of them solvable, Γ = 1.6e+05 (km/s)². The required pitch angles are small: median 3.5°, middle half 1.4–8.3°, 95% below 21°. η and 1/η give the same torsion, so a mirror-image solution with very steep pitch also exists.</p>
+    <p>Which local quantity does the required pitch follow? Fitting log η against each in turn:</p>
+    <div class="tablewrap"><table><thead><tr><th>Pitch follows</th><th class=num>Power law</th><th class=num>Scatter [dex]</th></tr></thead><tbody>
+      <tr><td>Local gravity g<sub>N</sub></td><td class=num>η ∝ g<sub>N</sub><sup>0.34</sup></td><td class=num>0.52</td></tr>
+      <tr><td>Radius r</td><td class=num>η ∝ r<sup>0.90</sup></td><td class=num>0.38</td></tr>
+      <tr><td><b>Enclosed visible mass M<sub>enc</sub></b></td><td class=num><b>η ∝ M<sub>enc</sub><sup>0.49</sup></b></td><td class=num><b>0.24</b></td></tr>
+      <tr><td>Enclosed mass + local gravity</td><td class=num>η ∝ M<sub>enc</sub><sup>0.50</sup> g<sub>N</sub><sup>-0.04</sup></td><td class=num>0.23</td></tr>
+    </tbody></table></div>
+    <p>The pitch follows the <b>enclosed visible mass, as its square root</b>. Local gravity adds nothing once enclosed mass is known.</p>
+  </div>
+  <div class="panel prose" style="display:grid;gap:10px">
+    <h3>Step 2 · Testing pitch laws</h3>
+    <p>Three candidate laws for the field's pitch, each with universal constants, run through the main pipeline: held-out SPARC galaxies, inner boost, persistent misses, and the Milky Way predicted with no refitting. L3 sets η/(1 + η²) = W·(M<sub>enc</sub>/M<sub>x</sub>)<sup>β</sup>, with W = 1/(1 + (g<sub>N</sub>/g<sub>c</sub>)²) as the strong-gravity switch-off.</p>
+    <div class="tablewrap"><table><thead><tr><th>Pitch law</th><th class=num>SPARC held-out χ²/pt</th><th class=num>Median χ²ν</th><th class=num>Inner boost [km/s]</th><th class=num>Persistent misses</th><th class=num>Milky Way χ²ν (Ou / Jiao)</th><th class=num>MW outer slope (data -3.1)</th></tr></thead><tbody><tr><td>L1 · Constant pitch angle (universal)</td><td class=num>496</td><td class=num>69.6</td><td class=num>-6 ± 5</td><td class=num>96%</td><td class=num>95.9 / 235.0</td><td class=num>-1.9</td></tr><tr><td>L2 · Pitch set by local gravity, η = (g<sub>x</sub>/g<sub>N</sub>)<sup>k</sup></td><td class=num>335</td><td class=num>78.8</td><td class=num>0 ± 6</td><td class=num>93%</td><td class=num>39.8 / 90.3</td><td class=num>-3.8</td></tr><tr><td>L3 · Pitch set by enclosed mass, with switch-off</td><td class=num>64</td><td class=num>10.5</td><td class=num>+1 ± 6</td><td class=num>71%</td><td class=num>3.1 / 4.9</td><td class=num>-1.2</td></tr><tr><td>MOND (pre-registered)</td><td class=num>60</td><td class=num>10.3</td><td class=num>0 ± 6</td><td class=num>71%</td><td class=num>5.7 / 10.8</td><td class=num>-0.7</td></tr></tbody></table></div>
+  </div>
+  <div class="panel prose answer" style="display:grid;gap:10px">
+    <h3>Reading</h3>
+    <p><b>A pitch set by enclosed mass works.</b> L3 is within 10% of MOND on held-out galaxies (64 vs 60), passes the inner-boost test, matches MOND's persistent-miss rate, and predicts the Milky Way better than MOND. Its fitted exponent came out as <b>β = 0.51</b>, essentially ½, without being imposed. Its constants combine into an effective acceleration scale Γ²/(G·M<sub>x</sub>) = 1.05×10<sup>-10</sup> m/s², close to the standard a₀ = 1.2×10⁻¹⁰ m/s². The switch-off threshold is g<sub>c</sub> = 2.23×10<sup>-10</sup> m/s². So the field-pitch picture independently recovers the Tully–Fisher scaling and the MOND acceleration scale.</p>
+    <p><b>Constant pitch and gravity-set pitch fail.</b> A pitch that depends only on local gravity can make the Milky Way fall steeply (slope -3.8), but it cannot fit SPARC.</p>
+    <p><b>What HFT would need to say.</b> In this picture the field's local pitch angle obeys tan ψ ≈ √(G·M<sub>enc</sub>·a₀)/Γ: a few degrees in most galaxies, growing with the mass inside each radius and closing to zero in strong gravity. That is a definite, testable statement HFT could try to derive from its field equation. Without handedness, though, rotation curves cannot tell it apart from MOND. Any distinguishing prediction would have to come from elsewhere, for example if HFT could link the field's pitch angle to something observable in its own right.</p>
+    <p class="muted" style="font-size:0.88rem">Code and output: <code>explore/pitch_field.py</code>, <code>explore/pitch_field_results.json</code>. Exploratory; designed after the earlier results were known.</p>
+  </div>
+</section>
 </main>
 
 <script>/* Minimal SVG chart helpers for the Phase 9 report. Colors come from CSS custom properties. */
