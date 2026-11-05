@@ -1,0 +1,12 @@
+SPARC: 153 galaxies, 3168 points after cuts
+Run A (fixed M/L)
+  M0 Baryons only             chi2/pt= 616.241 
+  M1 H-01 constant pitch      chi2/pt=   7.212 
+  M2 H-01W universal v0       chi2/pt= 327.537 57.688675672377826
+  M3 H-01W + Tully-Fisher     chi2/pt= 138.358 532.2889568168684
+  M4 NFW halo                 chi2/pt=   6.104 
+  M5 MOND (RAR)               chi2/pt=  59.600 3721.2794132798463
+Run B (shared prior on M/L)
+  M0 Baryons only             chi2/pt= 119.006 
+  M1 H-01 constant pitch      chi2/pt=   3.183 
+  M2 H-01W universal v0       chi2/pt=  98.843 35.98594856609686
