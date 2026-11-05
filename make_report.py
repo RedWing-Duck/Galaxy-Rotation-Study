@@ -108,7 +108,7 @@ def xp_row(key, label, idea):
 
 
 xp_rows = (
-    f"<tr><td>H-01W + Tully–Fisher</td><td class=muted>Baseline from Step 2</td><td class=num>{A['M3']['chi2_per_point']:.0f}</td>"
+    f"<tr><td>H-01W + Tully–Fisher</td><td class=muted>Pre-registered model, for comparison</td><td class=num>{A['M3']['chi2_per_point']:.0f}</td>"
     f"<td class=num>{T2['M3']['resid_median']:+.0f}</td><td class=num>{mw['M3_sparc']['chi2_nu']:.1f} / {mwj['M3_sparc']['chi2_nu']:.1f}</td>"
     f"<td class=num>{mw['M3_sparc']['outer_slope']:+.1f}</td></tr>"
     f"<tr><td>MOND</td><td class=muted>Benchmark</td><td class=num>{A['M5']['chi2_per_point']:.0f}</td>"
@@ -259,10 +259,10 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
     <p><b>Most of the scaling Clinton needs is right.</b> If v₀ = (G·M<sub>b</sub>·a₀)<sup>¼</sup> uses the standard
     a₀ = 1.2×10⁻¹⁰ m/s², it predicts each galaxy's flat speed to {T3["rms_dex"]["M3_at_a0_std"]:.3f} dex (about 17%).
     The failure is the inner boost alone. HFT would need a mechanism that switches the effect off in strong gravity,
-    as the framework's open question 4 already anticipated.</p>
+    as the H-01 framework already anticipated in its open question "Why does it switch off near stars and in bright galaxy centers?"</p>
     <p><b>H-01 constant pitch fits well, but proves nothing on its own, and its own signature is missing.</b> Galaxy by galaxy
-    it matches an NFW halo (median χ²<sub>ν</sub> {A["M1"]["median_chi2nu"]:.2f} vs {A["M4"]["median_chi2nu"]:.2f}), as Phase 5 predicted.
-    The predicted shape is a single peak in the excess E(r), then a decline. It appears in none of the {R["n_gal"]} galaxies.
+    it matches an NFW halo (median χ²<sub>ν</sub> {A["M1"]["median_chi2nu"]:.2f} vs {A["M4"]["median_chi2nu"]:.2f}). That is expected: with its two constants free for each galaxy, this model is mathematically the same as a dark-matter halo, so a good fit cannot tell them apart.
+    Its own distinctive shape is a single peak in the excess E(r) = v<sub>obs</sub>² − v<sub>b</sub>² (observed speed squared minus the visible-matter speed squared), then a decline. It appears in none of the {R["n_gal"]} galaxies.
     In {100 * np.mean(slopes > 0):.0f}% of them, E(r) is still rising at the last measured point.</p>
     <p><b>Milky Way: the one place where constant pitch stands out.</b> On both Gaia DR3 curves it gives the best fit of all models.
     Its peak falls at a = {mw["M1"]["p"]["a"]:.1f} kpc, close to the ~15 kpc that Clinton's article points to.
@@ -272,15 +272,24 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
 </section>
 
 <section>
-  <h2>Phase 10 verdict</h2>
+  <h2>Verdict against the framework's decision rules</h2>
+  <div class="prose" style="display:grid;gap:8px">
+  <p>The H-01 framework calls a model an <b>observational candidate</b> if universal constants fixed on some galaxies predict other galaxies, the Tully–Fisher relation and inner rotation curves within uncertainties. It calls it a <b>failed candidate</b> if misfits persist beyond uncertainties, the inner v₀/2 boost is absent, or the constants must be retuned for each galaxy. The pre-registered thresholds behind each column below are:</p>
+  <ul class="plain">
+    <li><b>Held-out fit:</b> average misfit on galaxies the model never saw (χ² per point) no more than 20% worse than MOND's.</li>
+    <li><b>Inner boost:</b> where visible matter dominates (baryonic acceleration above 10 × 1.2×10⁻¹⁰ m/s²), the observed speed must not fall short of the predicted boost by more than 3 standard errors.</li>
+    <li><b>Tully–Fisher slope:</b> baryonic mass should scale as rotation speed to the power 4, within 2 standard errors.</li>
+    <li><b>Residual windows:</b> the share of galaxies with a stretch of 2 or more neighbouring points missed by more than 3σ must not exceed MOND's share by more than 10 percentage points.</li>
+  </ul>
+  </div>
   <div class="tablewrap"><table class="verdict">
-    <thead><tr><th>Model</th><th>Held-out fit within 20% of MOND</th><th>Inner v₀/2 boost (T2)</th><th>Tully–Fisher slope = 4 (T3)</th><th>Residual windows (T4)</th><th>Outcome</th></tr></thead>
+    <thead><tr><th>Model</th><th>Held-out fit within 20% of MOND</th><th>Inner v₀/2 boost present</th><th>Tully–Fisher slope = 4</th><th>Residual windows</th><th>Outcome</th></tr></thead>
     <tbody>
     <tr><td>H-01W universal v₀</td><td>{chip(False, f'{A["M2"]["chi2_per_point"]:.0f} vs {A["M5"]["chi2_per_point"]:.0f}')}</td><td>{chip(False, f'{abs(T2["M2"]["resid_median"]) / T2["M2"]["resid_se"]:.1f}σ short')}</td><td>{chip(False, "No relation")}</td><td>{chip(False, f'{100 * T4["M2"]["frac_persistent"]:.0f}% of galaxies')}</td><td>{chip(False, "Failed candidate")}</td></tr>
     <tr><td>H-01W + Tully–Fisher</td><td>{chip(False, f'{A["M3"]["chi2_per_point"]:.0f} vs {A["M5"]["chi2_per_point"]:.0f}')}</td><td>{chip(False, f'{abs(T2["M3"]["resid_median"]) / T2["M3"]["resid_se"]:.0f}σ short')}</td><td>{chip(False, f'{T3["slope"]:.2f} ± {T3["slope_se"]:.2f}')}</td><td>{chip(False, f'{100 * T4["M3"]["frac_persistent"]:.0f}% of galaxies')}</td><td>{chip(False, "Failed candidate")}</td></tr>
-    <tr><td>H-01 constant pitch</td><td class="muted">Per-galaxy fit (no held-out test possible)</td><td>{chip(True, "No boost predicted")}</td><td class="muted">Not applicable</td><td>{chip(True, f'{100 * T4["M1"]["frac_persistent"]:.0f}% (NFW {100 * T4["M4"]["frac_persistent"]:.0f}%)')}</td><td>{chip(False, "Signature absent (T1)")}</td></tr>
+    <tr><td>H-01 constant pitch</td><td class="muted">Per-galaxy fit (no held-out test possible)</td><td>{chip(True, "No boost predicted")}</td><td class="muted">Not applicable</td><td>{chip(True, f'{100 * T4["M1"]["frac_persistent"]:.0f}% (NFW {100 * T4["M4"]["frac_persistent"]:.0f}%)')}</td><td>{chip(False, "Peak-then-decline shape absent")}</td></tr>
     </tbody></table></div>
-  <p class="muted prose" style="font-size:0.88rem">Rules as pre-registered in <code>PREREGISTRATION.md</code>. Same verdict under the shared-prior mass-to-light run (run B), except that the
+  <p class="muted prose" style="font-size:0.88rem">Rules as pre-registered in <code>PREREGISTRATION.md</code>. Same verdict when each galaxy's mass-to-light ratio may vary around 0.5 (disk) and 0.7 (bulge) with a shared 0.1-dex spread, instead of being fixed, except that the
   universal-v₀ inner-boost test drops to {abs(R["T2_runB"]["M2"]["resid_median"]) / R["T2_runB"]["M2"]["resid_se"]:.1f}σ. That model escapes there only because its fitted v₀
   shrinks to {B["M2"]["param"]:.0f} km/s, which is too small to make outer curves flat.</p>
 </section>
@@ -288,10 +297,11 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
 <section>
   <h2>What was tested</h2>
   <div class="prose" style="display:grid;gap:12px">
-  <p>Every model uses the same SPARC data, error bars and baryonic mass models. Baryons are
-  <code>v_b² = Υ_d·v_disk² + Υ_b·v_bul² + v_gas²</code>. Run A fixes Υ<sub>d</sub> = 0.5 and Υ<sub>b</sub> = 0.7 at 3.6 μm.
+  <p><b>H-01</b> is the framework's original model: a helix of constant pitch a whose torsion adds an inward pull Γ·τ. <b>H-01W</b> ("worldline") identifies the helix with each star's path through spacetime. That fixes the pitch and adds an extra inward acceleration v₀·v/r, where v₀ is the field's flow speed, the speed every outer rotation curve should approach. a₀ is an acceleration scale; the standard value from MOND fits is 1.2×10⁻¹⁰ m/s².</p>
+  <p>Every model uses the same SPARC data (175 disk galaxies with rotation curves and Spitzer 3.6 μm photometry), error bars and baryonic (visible-matter) mass models. Baryons are
+  <code>v_b² = Υ_d·v_disk² + Υ_b·v_bul² + v_gas²</code>, where v<sub>disk</sub>, v<sub>bul</sub> and v<sub>gas</sub> are the speeds the stellar disk, bulge and gas alone would produce, and Υ is the mass-to-light ratio (solar masses of stars per solar luminosity). Run A fixes Υ<sub>d</sub> = 0.5 and Υ<sub>b</sub> = 0.7 at 3.6 μm.
   Run B lets each galaxy's Υ float under one shared 0.1-dex prior. Models with a universal constant are cross-validated by galaxy:
-  the constant is fitted on four-fifths of the sample, then predicts the remaining fifth without refitting.</p>
+  the constant is fitted on four-fifths of the sample, then predicts the remaining fifth without refitting. NFW is the standard dark-matter halo profile (Navarro–Frenk–White), with V₂₀₀ its characteristic speed and c its concentration. In the MOND row, g<sub>b</sub> = v<sub>b</sub>²/r is the acceleration from visible matter alone.</p>
   </div>
   <div class="tablewrap"><table>
     <thead><tr><th>Model</th><th>Rotation speed</th><th>Free parameters</th></tr></thead>
@@ -310,10 +320,9 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
   <div class="grid2">
     <div class="panel prose" style="display:grid;gap:10px">
       <h3>Proposition H-01, numerically</h3>
-      <p>Unit tests confirm the Frenet curvature κ = r/(r²+a²) and torsion τ = a/(r²+a²), including the sign flip of τ with handedness.
-      They also confirm, for 50 random (a, Γ): a single peak of E at r = a with height Γ/2, exactly one window at every threshold,
-      r₋r₊ = a², the symmetry E(r) = E(a²/r), and the Γa/r tail. For H-01W they confirm v² = v_b² + v₀v and a co- minus counter-rotating gap of exactly v₀.</p>
-      <p>{chip(True, "Mathematical pilot met")} <span class="muted">— the Phase 10 item marked "needs numerical check"</span></p>
+      <p>The framework's Proposition H-01 makes four claims about the constant-pitch excess E(r) = Γ·a·r/(r²+a²): (1) one maximum, at r = a, of height Γ/2; (2) for any threshold below the peak, E exceeds it on exactly one interval (r₋, r₊); (3) r₋·r₊ = a²; (4) E ≈ Γa/r far out.
+      Unit tests confirm all four for 50 random (a, Γ), plus the symmetry E(r) = E(a²/r). They also confirm the helix formulas: curvature κ = r/(r²+a²) and torsion τ = a/(r²+a²), with τ changing sign when the helix's handedness flips. For H-01W they confirm v² = v_b² + v₀v and a co- minus counter-rotating gap of exactly v₀.</p>
+      <p>{chip(True, "Mathematical pilot met")} <span class="muted">— the framework's first decision criterion (derivations consistent, Proposition H-01 proved, numerics reproduce it) is fully met</span></p>
     </div>
     <div class="panel prose" style="display:grid;gap:10px">
       <h3>Can the pipeline find a known answer?</h3>
@@ -324,16 +333,16 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
   </div>
   <div class="panel prose" style="display:grid;gap:10px">
     <h3>The Lorentzian derivation agrees</h3>
-    <p>Phase 7 used the Euclidean Frenet formulas on a spacetime curve. Redone properly in Minkowski space,
+    <p>The framework's key step treats a star's orbit as a helix in spacetime (angle ωt, height ct), which fixes the pitch at a = c/ω. That step used the ordinary (Euclidean) Frenet formulas on a spacetime curve. Redone properly in Minkowski spacetime,
     the worldline X(t) = (ct, r cos ωt, r sin ωt) has these values, with β = v/c and γ = 1/√(1−β²):</p>
-    <div class="tablewrap"><table><thead><tr><th></th><th>Euclidean (Phase 7)</th><th>Lorentzian</th><th>Leading order</th></tr></thead><tbody>
+    <div class="tablewrap"><table><thead><tr><th></th><th>Euclidean (framework)</th><th>Lorentzian</th><th>Leading order</th></tr></thead><tbody>
       <tr><td>Curvature κ</td><td class="mono">rω² / (c² + v²)</td><td class="mono">γ² v² / (r c²)</td><td class="mono">v² / (r c²)</td></tr>
       <tr><td>Torsion τ</td><td class="mono">cω / (c² + v²)</td><td class="mono">γ² ω / c</td><td class="mono">v / (r c)</td></tr>
     </tbody></table></div>
     <p>Both ratios are γ²(1 + β²) ≈ 1 + 2β². At 220 km/s that is a 1.1×10⁻⁶ correction, so v₀ = Γ/c, the law v² = v_b² + v₀v and the inner
     v₀/2 boost are unchanged. The H-01W failures above come from the data, not from the approximation. One new feature: the Lorentzian binormal has a
-    time component of size γβ. A covariant force law, such as the v × B Lagrangian of Phase 7, is needed to fix the direction of the torsion force.</p>
-    <p>{chip(True, "Phase 7 caveat closed")} <span class="muted">— checked numerically in <code>tests/test_lorentzian.py</code> for β from 0.001 to 0.99</span></p>
+    time component of size γβ. A covariant force law, such as the framework's magnetic-style Lagrangian L = (m/2)(ṙ² + r²φ̇²) − m·Φ<sub>b</sub> − h·m·v₀·r·φ̇, is needed to fix the direction of the torsion force.</p>
+    <p>{chip(True, "Euclidean-formula caveat closed")} <span class="muted">— checked numerically in <code>tests/test_lorentzian.py</code> for β from 0.001 to 0.99</span></p>
   </div>
   <div class="panel prose" style="display:grid;gap:8px">
     <h3>A fingerprint worth noting</h3>
@@ -349,8 +358,8 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
     <thead><tr><th rowspan="2">Model</th><th rowspan="2">Fitted constant (run A)</th><th colspan="3" style="text-align:center">Run A · fixed Υ</th><th colspan="3" style="text-align:center">Run B · shared prior</th></tr>
     <tr><th class=num>χ²/point</th><th class=num>median χ²ν</th><th class=num>BIC wins</th><th class=num>χ²/point</th><th class=num>median χ²ν</th><th class=num>BIC wins</th></tr></thead>
     <tbody>{fit_rows}</tbody></table></div>
-  <p class="muted prose" style="font-size:0.88rem">For universal models, χ² comes from held-out predictions. "BIC wins" counts galaxies where the model has the lowest
-  BIC (χ² + k·ln N, with k = per-galaxy parameters). In run A, the fitted H-01W + Tully–Fisher constant is a₀ = {sci(si(A["M3"]["param"]))} m/s²,
+  <p class="muted prose" style="font-size:0.88rem">χ²/point is the average squared miss in units of each point's error bar (about 1 is a good fit). Median χ²ν is the same per galaxy, adjusted for free parameters, then the median across galaxies. For universal models, χ² comes from held-out predictions. "BIC wins" counts galaxies where the model has the lowest
+  BIC (Bayesian information criterion, χ² + k·ln N with k = per-galaxy parameters; it penalizes extra parameters, and lower is better). Run A fixes the mass-to-light ratios; run B lets them vary under the shared prior. In run A, the fitted H-01W + Tully–Fisher constant is a₀ = {sci(si(A["M3"]["param"]))} m/s²,
   about 7 times smaller than the value that makes flat speeds right. The fit pushes it down to shrink the inner boost.</p>
   <div class="grid3" id="curves"></div>
   <div id="curves-legend"></div>
@@ -359,12 +368,20 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
 
 <section>
   <h2>Step 3 · The four signature tests</h2>
+  <div class="prose">
+  <ol class="steps">
+    <li><b>T1 · Peak shape (constant pitch):</b> does the excess E(r) peak once and then decline, with r₋·r₊ the same at every threshold?</li>
+    <li><b>T2 · Inner boost (H-01W):</b> where visible matter dominates, is the observed speed boosted by about v₀/2 above the visible-matter speed?</li>
+    <li><b>T3 · Tully–Fisher:</b> does baryonic mass scale as rotation speed to the 4th power, as v₀ = (G·M<sub>b</sub>·a₀)<sup>¼</sup> requires?</li>
+    <li><b>T4 · Residual windows (all models):</b> how many galaxies have a stretch of neighbouring points missed by more than 3σ, a structural failure rather than noise?</li>
+  </ol>
+  </div>
 
   <div class="grid2">
   <figure class="panel">
     <h3>T2 · Is the inner v₀/2 boost there?</h3>
     <div id="t2"></div>
-    <figcaption><b>No.</b> {T2["n_points"]} points in {T2["n_gal"]} galaxies have baryonic acceleration above 10 a₀, where baryons should dominate.
+    <figcaption><b>No.</b> {T2["n_points"]} points in {T2["n_gal"]} galaxies have baryonic acceleration above 10 a₀ (10 × 1.2×10⁻¹⁰ m/s²), where visible matter should dominate.
     Bars show the median of (observed − model) speed there, with bootstrap ±1σ by galaxy. Zero means the model is right.
     Both H-01W models over-predict. MOND and baryons alone sit at zero.</figcaption>
   </figure>
@@ -383,7 +400,7 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
     <p>I gave H-01W a free v₀ for each galaxy and fitted it only to the outer, non-baryon-dominated points. The {len(EX)} galaxies with both
     regions need a median v₀ = {ex_v0:.0f} km/s to make their outer curves flat. With that v₀, the model then over-predicts the inner curve by
     a median {ex_over:.0f} km/s, in all {len(EX)} of {len(EX)} galaxies. No single value of v₀ fits both regions of the same galaxy.
-    <span class="muted">(Not pre-registered; shown because it explains the T2 failure directly.)</span></p>
+    <span class="muted">(Not pre-registered; shown because it explains the inner-boost failure directly.)</span></p>
   </div>
 
   <div class="grid2">
@@ -399,7 +416,7 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
     <h3>T4 · Persistent residual windows</h3>
     <div id="t4"></div>
     <figcaption>This shows the share of galaxies with at least one run of two or more adjacent points missed by more than 3σ.
-    Such a structural failure survives the whole ε sweep from Phase 4. Run A is shown, with run B in the hover.</figcaption>
+    A miss like that persists at every threshold from 1σ to 3σ, so it marks a real structural failure rather than one noisy point. Fixed mass-to-light ratios (run A) are shown; the hover also gives the shared-prior run (run B).</figcaption>
   </figure>
   </div>
 </section>
@@ -408,8 +425,10 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
   <h2>Step 4 · The Milky Way</h2>
   <div class="prose" style="display:grid;gap:10px">
   <p>Two independent Gaia DR3 curves both show the outer decline Clinton's article describes. Ou et al. (2024) cover 6–27 kpc with Gaia + APOGEE red giants;
-  their error bars here include an added 3% systematic. Jiao et al. (2023) cover 9.5–26.5 kpc. Baryons follow model B2
-  (M<sub>b</sub> = {sci(T5["ou_B2"]["baryons"]["Mb"])} M☉), with a thin+thick-disk alternative "CM" as a systematic check. H-01W is run two ways:
+  their error bars here include an added 3% systematic. Jiao et al. (2023) cover 9.5–26.5 kpc. Visible matter follows model B2 (de Salas et al. 2019):
+  a stellar disk of 3.65×10¹⁰ M☉ (scale length 2.35 kpc), a bulge of 1.55×10¹⁰ M☉, atomic and molecular gas of 8.2×10⁹ and 1.3×10⁹ M☉, and dust,
+  totalling M<sub>b</sub> = {sci(T5["ou_B2"]["baryons"]["Mb"])} M☉. As a systematic check, model "CM" replaces the single disk with a thin disk (3.11×10¹⁰ M☉, 2.75 kpc)
+  plus a thick disk (0.82×10¹⁰ M☉, 4.1 kpc), keeping the same bulge and gas. H-01W is run two ways:
   with the constant carried over from SPARC (a true prediction), and refitted to the Milky Way alone.</p>
   </div>
   <figure class="panel">
@@ -419,16 +438,17 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
     (Jiao: {T5["jiao_B2"]["data"]["outer_slope"]:.1f}). Constant pitch follows it, at {mw["M1"]["outer_slope"]:.1f}. H-01W refit gives {mw["M2_refit"]["outer_slope"]:.1f}, NFW {mw["M4"]["outer_slope"]:.1f}, and MOND {mw["M5_refit"]["outer_slope"]:.1f}.</figcaption>
   </figure>
   <div class="tablewrap"><table>
-    <thead><tr><th>Reduced χ²</th><th class=num>Const. pitch</th><th class=num>H-01W v₀ (SPARC)</th><th class=num>H-01W v₀ refit</th><th class=num>H-01W TF (SPARC a₀)</th><th class=num>H-01W TF refit</th><th class=num>NFW</th><th class=num>MOND (SPARC a₀)</th><th class=num>MOND refit</th></tr></thead>
+    <thead><tr><th>Reduced χ²</th><th class=num>Const. pitch</th><th class=num>H-01W v₀ (SPARC)</th><th class=num>H-01W v₀ refit</th><th class=num>H-01W Tully–Fisher (SPARC a₀)</th><th class=num>H-01W Tully–Fisher refit</th><th class=num>NFW</th><th class=num>MOND (SPARC a₀)</th><th class=num>MOND refit</th></tr></thead>
     <tbody>{mw_row("ou_B2", "Ou 2024 · B2")}{mw_row("ou_CM", "Ou 2024 · CM")}{mw_row("jiao_B2", "Jiao 2023 · B2")}{mw_row("jiao_CM", "Jiao 2023 · CM")}</tbody></table></div>
+  <p class="muted prose" style="font-size:0.88rem">Reduced χ² near 1 means a good fit. "SPARC" columns use the constant carried over from the SPARC fit, a true prediction; "refit" columns refit that constant to the Milky Way alone. Constant pitch and NFW are always fitted to the Milky Way, with 2 free parameters.</p>
   <div class="panel prose answer" style="display:grid;gap:10px">
     <p><b>Constant pitch wins on the Milky Way.</b> Its BIC beats NFW by {abs(mw["M1"]["bic"] - mw["M4"]["bic"]):.0f} (Ou) and {abs(mwj["M1"]["bic"] - mwj["M4"]["bic"]):.0f} (Jiao),
     and beats refitted MOND by {abs(mw["M1"]["bic"] - mw["M5_refit"]["bic"]):.0f}. The peak of E sits at a = {mw["M1"]["p"]["a"]:.1f} kpc (range
     {min(T5[k]["fits"]["M1"]["p"]["a"] for k in T5):.1f}–{max(T5[k]["fits"]["M1"]["p"]["a"] for k in T5):.1f} kpc across the four data/baryon combinations).
     That is close to the ~15 kpc "loss of coherence" radius in Clinton's article.</p>
-    <p>There are two cautions. By Phase 5, this curve is the same as a dark halo of finite total mass Γa/G = {mhalo / 1e11:.1f}×10¹¹ M☉, in line with
+    <p>There are two cautions. With a and Γ free, the constant-pitch excess is mathematically identical to the pull of a dark halo of finite total mass Γa/G = {mhalo / 1e11:.1f}×10¹¹ M☉, in line with
     the published Gaia mass estimates (Jiao et al.: 2.06×10¹¹ M☉). The Milky Way also behaves unlike most SPARC galaxies here: the same model's peak-then-decline shape
-    is absent across SPARC (T1). Cored halos (Einasto) fit the same decline in the original papers.</p>
+    is absent across SPARC: in no SPARC galaxy does the excess peak once and then fall. Cored halos (Einasto) fit the same decline in the original papers.</p>
     <p><b>H-01W fails here too.</b> Carrying over v₀ from SPARC gives χ²<sub>ν</sub> ≈ {mw["M2_sparc"]["chi2_nu"]:.0f}. Refitted, it needs v₀ ≈ {mw["M2_refit"]["p"]["v0"]:.0f} km/s and still
     misses (χ²<sub>ν</sub> {mw["M2_refit"]["chi2_nu"]:.1f}), because it cannot be flat at 6–15 kpc and fall at 20–27 kpc at the same time. MOND with the SPARC a₀ also struggles
     with the decline (χ²<sub>ν</sub> {mw["M5_sparc"]["chi2_nu"]:.1f}). That is a known open problem for MOND, separate from HFT.</p>
@@ -436,8 +456,9 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
 </section>
 
 <section>
-  <h2>Step 5 · Counter-rotating disks (Phase 8, local case)</h2>
+  <h2>Step 5 · Counter-rotating disks (local handedness case)</h2>
   <div class="prose" style="display:grid;gap:10px">
+  <p>The framework offers two cases for what sets a galaxy's handedness. In the <b>local</b> case, each galaxy's own field is aligned with its spin, so the main disk co-rotates with the field (v² = v<sub>b</sub>² + v₀v) and a counter-rotating disk is pushed outward (v² = v<sub>b</sub>² − v₀v). In the <b>cosmic</b> case, one universe-wide axis sets it. Only the local case can be tested with galaxies that host two counter-rotating disks.</p>
   <p>In the local case, H-01W makes an unusually clean prediction: at any radius, the co-rotating disk outruns the counter-rotating one by exactly
   v₀, whatever the baryons are. Speeds come from Coccato et al. (2013), deprojected with i = 67°. The ±15 km/s per-disk uncertainty is my
   assumption, since the paper quotes approximate values.</p>
@@ -448,9 +469,9 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
     <tr><td>NGC 4550</td><td class=num>{n4550["v_main"]:.0f}</td><td class=num>{n4550["v_sec"]:.0f}</td><td class=num>{n4550["gap"]:.0f} ± {n4550["gap_err"]:.0f}</td><td class=num>{n4550["pred_gap_M2"]:.0f}</td><td class=num>≥ {n4550["pred_gap_M3_min"]:.0f}</td><td class=num>≥ {n4550["pred_gap_M3_std_a0_min"]:.0f}</td><td>{chip(None, "1–2.5σ low")}</td></tr>
     <tr><td>NGC 3593</td><td class=num>{n3593["v_main"]:.0f}</td><td class=num>{n3593["v_sec"]:.0f}</td><td class=num>{n3593["gap"]:.0f} ± {n3593["gap_err"]:.0f}</td><td class=num>{n3593["pred_gap_M2"]:.0f}</td><td class=num>≥ {n3593["pred_gap_M3_min"]:.0f}</td><td class=num>≥ {n3593["pred_gap_M3_std_a0_min"]:.0f}</td><td>{chip(False, "Wrong sign")}</td></tr>
     </tbody></table></div>
-  <p class="muted prose" style="font-size:0.88rem">All speeds are in km/s. TF bounds use a baryonic mass of at least half the dynamical mass inside the measured radius.
+  <p class="muted prose" style="font-size:0.88rem">All speeds are in km/s. Tully–Fisher (TF) bounds use a baryonic mass of at least half the dynamical mass inside the measured radius.
   In NGC 3593 the counter-rotating disk is the faster one, the opposite of the local-case prediction. Stellar disks also lag their circular speed
-  (asymmetric drift), which these numbers do not correct for. Treat this as a qualitative check, as pre-registered. The cosmic-axis case was not tested.</p>
+  (asymmetric drift), which these numbers do not correct for. Treat this as a qualitative check, as pre-registered. The cosmic case was not tested; it would need a catalogue of galaxy spin directions cross-matched with rotation curves.</p>
 </section>
 
 <section>
@@ -464,13 +485,13 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
     <tr><td class="mono">−¼ Z(φ) F<sub>μν</sub>F<sup>μν</sup></td><td>The v × B force of H-01W (a gauge field with A<sub>φ</sub> = h·v₀)</td><td>A matter coupling proportional to mass. A vector field sourced by mass also brings its own static force, which would need checking.</td></tr>
     <tr><td class="mono">(λ/M<sub>Pl</sub>) φ R R̃</td><td>Parity-odd (handed) gravity: Chern–Simons modified gravity</td><td>A value for λ. The 1/M<sub>Pl</sub> factor makes it negligible at galactic scales unless λ is enormous.</td></tr>
     <tr><td class="mono">½ T<sub>μ</sub>T<sup>μ</sup>, (Θ₈/32π²) ε T T</td><td>Torsion dynamics, topological charge</td><td>In Einstein–Cartan-type theories, torsion couples to intrinsic spin, which stars and gas do not carry in aggregate. So these terms do not act on orbits.</td></tr>
-    <tr><td class="mono">λ W(x) φ T<sub>μ</sub>T<sup>μ</sup></td><td><b>The strong-gravity switch-off that T2 shows is required</b></td><td>W(x) defined in terms of something measurable (acceleration or density), with a threshold near 10⁻¹⁰ m/s².</td></tr>
+    <tr><td class="mono">λ W(x) φ T<sub>μ</sub>T<sup>μ</sup></td><td><b>The strong-gravity switch-off that the inner-boost test shows is required</b></td><td>W(x) defined in terms of something measurable (acceleration or density), with a threshold near 10⁻¹⁰ m/s².</td></tr>
     <tr><td class="mono">V₈(φ)</td><td>Particle-sector structure</td><td>No role in rotation curves. The Λ<sub>k</sub> terms break the 8-fold periodicity, and Bott periodicity is KO(X) ≅ KO(S⁸∧X), not KO(X×S⁸).</td></tr>
     </tbody></table></div>
   <div class="panel prose" style="display:grid;gap:10px">
     <h3>Follow-up from Clinton: teleparallel gravity</h3>
     <p>Clinton clarified that R R̃ is parity-odd and that torsion carries a sign, so a helix is either left- or right-handed. Both points match how
-    this analysis treats them: τ flips sign with handedness (Phase 1, confirmed again in the Lorentzian test). He also said HFT's torsion is that of
+    this analysis treats them: the helix torsion τ = a/(r²+a²) changes sign with the pitch a, so it flips with handedness, and the Lorentzian test confirms this. He also said HFT's torsion is that of
     <i>teleparallel gravity</i>, where spacetime has zero curvature and all of gravity is carried by torsion. None of the results above change,
     because they test the rotation laws directly against data. But the teleparallel picture brings three requirements:</p>
     <ol class="steps">
@@ -478,10 +499,10 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
       Newtonian rotation curves, which still need dark matter, and no H-01W boost. HFT needs a modification of it, such as an f(T) theory or a scalar
       coupled to torsion, with its own rotation law.</li>
       <li><b>It is a different torsion.</b> Teleparallel torsion belongs to the spacetime connection. H-01 uses the Frenet torsion of each star's
-      worldline. A derivation has to show how one produces the other. That is the Phase 10 physical bridge.</li>
+      worldline. A derivation has to show how one produces the other. That is the framework's open "physical bridge" requirement: an HFT field equation that produces the v × B force, sets v₀ (or a₀), and switches off in strong gravity.</li>
       <li><b>The Lagrangian needs one clarification.</b> If curvature is exactly zero, the φ R R̃ term vanishes, so HFT should say which connection R
       belongs to. Zero curvature does help elsewhere: the T T̃ term then becomes purely topological, and a scalar coupled to it gives a known
-      family of parity-violating teleparallel models. That family is relevant to the predicted LIGO handedness.</li>
+      family of parity-violating teleparallel models. That family is relevant to Clinton's predicted handedness in gravitational-wave signals seen by LIGO.</li>
     </ol>
     <p>A concrete teleparallel action with its constants fixed would give a rotation law. That law can be added as a seventh model and run through the
     same held-out, inner-boost and Milky Way tests used here.</p>
@@ -503,9 +524,9 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
     <li><b>Order of work.</b> I committed the pre-registration first. One real-data fit then ran as a speed test before the mock check had finished. No rule, cut or model was changed afterwards.</li>
     <li><b>Sample.</b> SPARC quality flag 3 and inclinations below 30° are excluded, leaving {R["n_gal"]} of 175 galaxies. Distances and inclinations are fixed at catalogue values.</li>
     <li><b>Error bars.</b> SPARC error bars are used as published. The large χ²/point of the universal models is driven by a minority of galaxies with tiny errors, so medians are reported alongside.</li>
-    <li><b>T2 sample size.</b> T2 uses only {T2["n_points"]} high-acceleration points in {T2["n_gal"]} galaxies. Under run B the universal-v₀ model escapes the 3σ line, but only by shrinking v₀ to {B["M2"]["param"]:.0f} km/s. Under run B the Tully–Fisher model still fails at {abs(R["T2_runB"]["M3"]["resid_median"]) / R["T2_runB"]["M3"]["resid_se"]:.0f}σ.</li>
+    <li><b>Inner-boost sample size.</b> The inner-boost test uses only {T2["n_points"]} high-acceleration points in {T2["n_gal"]} galaxies. When mass-to-light ratios may vary (run B), the universal-v₀ model escapes the 3σ line, but only by shrinking v₀ to {B["M2"]["param"]:.0f} km/s. In that run the Tully–Fisher model still fails at {abs(R["T2_runB"]["M3"]["resid_median"]) / R["T2_runB"]["M3"]["resid_se"]:.0f}σ.</li>
     <li><b>Milky Way.</b> Both rotation curves come from Jeans-equation modelling and have growing systematics beyond about 22 kpc. Only two baryon models were tried.</li>
-    <li><b>Derivation.</b> The Phase 7 caveat is closed. The Lorentzian Frenet–Serret derivation agrees with the Euclidean one at leading order, with corrections near 10⁻⁶ (see Step 1). Curved-spacetime corrections along real orbits were not computed. They should also be of order (v/c)².</li>
+    <li><b>Derivation.</b> The framework's caveat about using Euclidean formulas on a spacetime curve is closed. The Lorentzian Frenet–Serret derivation agrees with the Euclidean one at leading order, with corrections near 10⁻⁶. Curved-spacetime corrections along real orbits were not computed. They should also be of order (v/c)².</li>
   </ul>
   <details>
     <summary>Reproduce this report</summary>
@@ -520,7 +541,7 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
   <div class="prose" style="display:grid;gap:10px">
   <p>After the main tests, I tried up to three versions of my own for the piece H-01W is missing. These were designed <i>after</i> seeing the results,
   so they are leads, not evidence. The protocol was strict all the same. Universal constants were fitted on SPARC only, with the same held-out-galaxy
-  cross-validation. Both Gaia Milky Way curves were then <b>predicted with no refitting</b> (B2 baryons).</p>
+  cross-validation. Both Gaia Milky Way curves were then <b>predicted with no refitting</b>, using the B2 visible-matter model (disk, bulge, gas and dust totalling 6.2×10¹⁰ M☉).</p>
   </div>
   <div class="tablewrap"><table>
     <thead><tr><th>Version</th><th>Idea</th><th class=num>SPARC held-out χ²/pt</th><th class=num>Inner boost error [km/s]</th><th class=num>Milky Way χ²ν (Ou / Jiao)</th><th class=num>MW outer slope (data {T5["ou_B2"]["data"]["outer_slope"]:.1f})</th></tr></thead>
@@ -532,7 +553,7 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
         <li><b>Local source</b> (a₀ = {sci(si(xa1[0]))} m/s²) is the best Milky Way predictor here, better than MOND, with no extra constant.
         It fits the idea that each galaxy generates its own field. It still over-boosts inner regions by {abs(XP["A1"]["inner_resid_median"]):.0f} km/s and does worse than MOND across SPARC.</li>
         <li><b>Coherence switch-off</b> (g† = {sci(si(xa2[1]))} m/s², about {xa2[1] / A0:.1f} a₀) removes the inner-boost failure. The Milky Way outer curve then comes out too flat and too low.</li>
-        <li><b>Coherence radius:</b> SPARC pushed R<sub>c</sub> to infinity, so this collapsed back into attempt 2. A universal, mass-scaled outer cutoff is ruled out,
+        <li><b>Coherence radius:</b> SPARC pushed R<sub>c</sub> to infinity, so this collapsed back into the coherence switch-off version. A universal, mass-scaled outer cutoff is ruled out,
         because many SPARC galaxies stay flat well beyond where the Milky Way starts to fall.</li>
       </ol>
     </div>
@@ -560,7 +581,7 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
     <p>One natural HFT radius is where the baryons' escape speed falls to the field speed v₀. With v₀ = (G·M<sub>b</sub>·a₀)<sup>¼</sup> this is
     r* = 2·√(G·M<sub>b</sub>/a₀). For the Milky Way that gives <b>r* = {ESC["mw_rstar"]:.1f} kpc</b>, right where the Gaia curve starts falling, with no fitting.
     But {ESC["n_beyond"]} of {ESC["n_total"]} SPARC galaxies have data beyond their own r* (median {ESC["median_rmax_over_rstar"]:.1f}× further out), and most stay flat there.
-    I placed a gradual dropoff at r* (the Appendix A, attempt 3 form), with constants from SPARC:</p>
+    I placed a gradual dropoff at r*, on top of the strong-gravity switch-off: the field speed is multiplied by 1/(1 + (r/R<sub>c</sub>)²), with the dropoff radius R<sub>c</sub> set to r*. Constants come from SPARC:</p>
     <div class="tablewrap"><table><thead><tr><th>Dropoff placed at</th><th class=num>SPARC χ²/pt</th><th class=num>Milky Way χ²ν (Ou / Jiao)</th></tr></thead>
     <tbody>{esc_rows}</tbody></table></div>
     <p>{chip(False, "Not universal")} <span class="muted">— the right radius for the Milky Way, but SPARC rejects it as a general rule.</span></p>
@@ -568,11 +589,19 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
 
   <div class="panel prose" style="display:grid;gap:10px">
     <h3>B2 · Classification by galaxy type</h3>
-    <p>For each of the {BT["n"]} SPARC galaxies with at least 3 points beyond r*, I compared how steeply the observed curve falls there
+    <p>For each of the {BT["n"]} SPARC galaxies with at least 3 points beyond its own escape-point radius r* = 2·√(G·M<sub>b</sub>/a₀), I compared how steeply the observed curve falls there
     (d ln v / d ln r) with how steeply its own visible matter says it should fall. The visible-matter prediction uses the radial acceleration
     relation, MOND's formula, as a neutral baseline. The difference is the <b>extra drop</b>. Negative means the galaxy falls faster than its baryons
     explain. Massive early-type spirals often decline simply because of their bulges, so this comparison removes that effect.</p>
-    <p><b>Milky Way: {BT["milky_way"]["extra"]:+.2f}</b> (Ou 2024, B2 baryons, r* = {BT["milky_way"]["rstar"]:.1f} kpc).</p>
+    <p><b>Milky Way: {BT["milky_way"]["extra"]:+.2f}</b> (Ou et al. 2024 Gaia curve with the B2 visible-matter model; r* = {BT["milky_way"]["rstar"]:.1f} kpc).</p>
+    <p>Galaxies are grouped by Hubble type T, a number SPARC assigns from each galaxy's appearance. The five groups are:</p>
+    <ul class="plain">
+      <li><b>S0–Sab (T 0–2):</b> lens-shaped galaxies without spiral arms (S0) and early spirals with large central bulges and tightly wound arms.</li>
+      <li><b>Sb–Sbc (T 3–4):</b> intermediate spirals with medium bulges. The Milky Way is a barred Sbc.</li>
+      <li><b>Sc–Scd (T 5–6):</b> later spirals with small bulges and open, loose arms.</li>
+      <li><b>Sd–Sm (T 7–9):</b> nearly bulgeless, diffuse disks; Sm are "Magellanic" spirals with one dominant arm.</li>
+      <li><b>Irregular/BCD (T 10–11):</b> irregular dwarf galaxies (Im) and blue compact dwarfs (BCD).</li>
+    </ul>
     <div class="tablewrap"><table><thead><tr><th>Hubble type</th><th class=num>Galaxies</th><th class=num>Median extra drop</th><th class=num>Middle 50%</th><th class=num>Share with extra drop &lt; −0.1</th></tr></thead>
     <tbody>{bt_rows}</tbody></table></div>
     <div class="grid2">
@@ -581,7 +610,7 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
       <div class="tablewrap"><table><thead><tr><th>Milky-Way-like (Sb–Sc, 180–260 km/s)</th><th class=num>T</th><th class=num>V<sub>flat</sub></th><th class=num>Extra drop</th></tr></thead>
       <tbody>{mwlike_rows}</tbody></table></div>
     </div>
-    <p><b>Reading.</b> Type matters only weakly (p = {BT["kruskal"]["p"]:.3f} across groups, with five relations tested), and in the opposite direction from the Milky Way.
+    <p><b>Reading.</b> Spearman rho is a rank correlation from −1 to +1, and p is the chance of a relation that strong arising by luck. The Kruskal–Wallis test asks whether the five groups differ at all. Type matters only weakly: p = {BT["kruskal"]["p"]:.3f} across groups, but five relations were tested (Hubble type, rotation speed V<sub>flat</sub>, baryonic mass, bulge fraction and the group comparison), so one p near 0.01 is weak evidence. It also points in the opposite direction from the Milky Way.
     Extra drops are more common in small late-type disks (Sc–Sm). Faster-rotating galaxies drop <i>less</i>. None of the Milky Way's 11 closest
     counterparts comes near −0.31. The steepest SPARC galaxies are {steep_txt}. Six of those seven are late-type or irregular galaxies, whose outer curves carry larger systematic uncertainties.</p>
   </div>
@@ -589,7 +618,7 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
   <div class="panel prose" style="display:grid;gap:10px">
     <h3>B3 · Does the Milky Way's drop survive with only the cleanest data?</h3>
     <p>The Gaia papers report systematics that grow beyond about 22 kpc. Repeating the measurement with R ≤ 22 kpc only:</p>
-    <div class="tablewrap"><table><thead><tr><th>Curve</th><th>Baryons</th><th class=num>Extra drop, all radii</th><th class=num>Extra drop, R ≤ 22 kpc</th><th class=num>SPARC percentile (≤ 22 kpc)</th></tr></thead>
+    <div class="tablewrap"><table><thead><tr><th>Curve</th><th>Baryons</th><th class=num>Extra drop, all radii</th><th class=num>Extra drop, R ≤ 22 kpc</th><th class=num>Share of SPARC with an equal or steeper drop</th></tr></thead>
     <tbody>{m22_rows}</tbody></table></div>
     <p><b>It survives.</b> The 17–22 kpc stretch alone shows the extra drop in both independent Gaia analyses. That places the Milky Way in the steepest 1–9% of SPARC,
     about 2.5σ below the typical Milky-Way-like spiral. Errors are statistical. A coherent 3% systematic tilt across 17–22 kpc, the size the source papers quote,
@@ -611,12 +640,12 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
     <ol class="steps">
       <li><b>Direction split (the decisive test).</b> If the LMC is stirring the outer disk, the rotation curve should differ between the side facing the LMC and the opposite side.
       Rebuild the Milky Way curve from individual Gaia DR3 stars in separate azimuth wedges, then compare the extra drop in each. Needs: the Gaia DR3 catalogue (ESA archive,
-      network access to be confirmed) and a Jeans-equation rebuild of the curve. Estimate: about a day.</li>
+      network access to be confirmed) and a rebuild of the curve with the Jeans equation, the standard method that turns measured star motions into a circular speed. Estimate: about a day.</li>
       <li><b>Environment cross-match.</b> Tag SPARC galaxies by nearby massive satellites and recent mergers, then test whether "disturbed" galaxies show more extra drop.
       Needs an environment catalogue matched to SPARC names.</li>
       <li><b>Give the fluid picture numbers.</b> The scalar sector of Clinton's Lagrangian (kinetic term plus V₈ restoring force) can describe waves and wakes. It needs a propagation speed
       and a damping time, to say how far and how long a disturbance like the LMC's wake would affect rotation.</li>
-      <li><b>Fix the force law first.</b> Appendix A shows that a purely velocity-proportional force over-boosts inner regions. Any version tested next should include a strong-gravity
+      <li><b>Fix the force law first.</b> The three attempts in the first appendix show that a purely velocity-proportional force over-boosts inner regions. Any version tested next should include a strong-gravity
       switch-off and be fitted under the same pre-registered rules as the main analysis.</li>
     </ol>
     <p class="muted" style="font-size:0.88rem">Code and output: <code>explore/escape_point.py</code>, <code>explore/by_type.py</code>, <code>explore/mw_inner22.py</code> and their <code>*_results.json</code> files.</p>
