@@ -420,6 +420,25 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
     <tr><td class="mono">λ W(x) φ T<sub>μ</sub>T<sup>μ</sup></td><td><b>The strong-gravity switch-off that T2 shows is required</b></td><td>W(x) defined in terms of something measurable (acceleration or density), with a threshold near 10⁻¹⁰ m/s².</td></tr>
     <tr><td class="mono">V₈(φ)</td><td>Particle-sector structure</td><td>No role in rotation curves. The Λ<sub>k</sub> terms break the 8-fold periodicity, and Bott periodicity is KO(X) ≅ KO(S⁸∧X), not KO(X×S⁸).</td></tr>
     </tbody></table></div>
+  <div class="panel prose" style="display:grid;gap:10px">
+    <h3>Follow-up from Clinton: teleparallel gravity</h3>
+    <p>Clinton clarified that R R̃ is parity-odd and that torsion carries a sign, so a helix is either left- or right-handed. Both points match how
+    this analysis treats them: τ flips sign with handedness (Phase 1, confirmed again in the Lorentzian test). He also said HFT's torsion is that of
+    <i>teleparallel gravity</i>, where spacetime has zero curvature and all of gravity is carried by torsion. None of the results above change,
+    because they test the rotation laws directly against data. But the teleparallel picture brings three requirements:</p>
+    <ol class="steps">
+      <li><b>Plain teleparallel gravity predicts what General Relativity predicts.</b> Its standard form is equivalent to GR, so on its own it gives
+      Newtonian rotation curves, which still need dark matter, and no H-01W boost. HFT needs a modification of it, such as an f(T) theory or a scalar
+      coupled to torsion, with its own rotation law.</li>
+      <li><b>It is a different torsion.</b> Teleparallel torsion belongs to the spacetime connection. H-01 uses the Frenet torsion of each star's
+      worldline. A derivation has to show how one produces the other. That is the Phase 10 physical bridge.</li>
+      <li><b>The Lagrangian needs one clarification.</b> If curvature is exactly zero, the φ R R̃ term vanishes, so HFT should say which connection R
+      belongs to. Zero curvature does help elsewhere: the T T̃ term then becomes purely topological, and a scalar coupled to it gives a known
+      family of parity-violating teleparallel models. That family is relevant to the predicted LIGO handedness.</li>
+    </ol>
+    <p>A concrete teleparallel action with its constants fixed would give a rotation law. That law can be added as a seventh model and run through the
+    same held-out, inner-boost and Milky Way tests used here.</p>
+  </div>
   <div class="panel prose" style="display:grid;gap:8px">
     <h3>What this tells the theory</h3>
     <ol class="steps">
