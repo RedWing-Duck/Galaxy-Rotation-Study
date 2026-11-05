@@ -403,6 +403,81 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 0; }
   <p class="muted prose" style="font-size:0.88rem">The Milky Way's steep outer decline may be partly specific to our galaxy. The source papers report growing systematics beyond about 22 kpc.
   Code and output are in <code>explore/missing_piece.py</code> and <code>explore/missing_piece_results.json</code>.</p>
 </section>
+<section>
+  <div class="eyebrow">Appendix B · Exploratory, not pre-registered</div>
+  <h2>Is the Milky Way's dropoff universal or local?</h2>
+  <div class="prose" style="display:grid;gap:10px">
+  <p>These follow-up checks came out of discussion after the main analysis. They ask whether the Milky Way's outer decline reflects a general
+  "dropoff zone" or something particular to our galaxy.</p>
+  </div>
+
+  <div class="panel prose" style="display:grid;gap:10px">
+    <h3>B1 · A dropoff at the escape point</h3>
+    <p>One natural HFT radius is where the baryons' escape speed falls to the field speed v₀. With v₀ = (G·M<sub>b</sub>·a₀)<sup>¼</sup> this is
+    r* = 2·√(G·M<sub>b</sub>/a₀). For the Milky Way that gives <b>r* = 16.9 kpc</b>, right where the Gaia curve starts falling, with no fitting.
+    But 144 of 153 SPARC galaxies have data beyond their own r* (median 2.4× further out), and most stay flat there.
+    I placed a gradual dropoff at r* (the Appendix A, attempt 3 form), with constants from SPARC:</p>
+    <div class="tablewrap"><table><thead><tr><th>Dropoff placed at</th><th class=num>SPARC χ²/pt</th><th class=num>Milky Way χ²ν (Ou / Jiao)</th></tr></thead>
+    <tbody><tr><td>r* = 2·√(G·M<sub>b</sub>/a₀)</td><td class=num>249</td><td class=num>26.7 / 60.9</td></tr><tr><td>5·√(G·M<sub>b</sub>/a₀)</td><td class=num>119</td><td class=num>10.2 / 21.3</td></tr><tr><td>No dropoff</td><td class=num>87</td><td class=num>7.3 / 14.5</td></tr></tbody></table></div>
+    <p><span class="chip fail"><b aria-hidden="true">✕</b>Not universal</span> <span class="muted">— the right radius for the Milky Way, but SPARC rejects it as a general rule.</span></p>
+  </div>
+
+  <div class="panel prose" style="display:grid;gap:10px">
+    <h3>B2 · Classification by galaxy type</h3>
+    <p>For each of the 138 SPARC galaxies with at least 3 points beyond r*, I compared how steeply the observed curve falls there
+    (d ln v / d ln r) with how steeply its own visible matter says it should fall. The visible-matter prediction uses the radial acceleration
+    relation, MOND's formula, as a neutral baseline. The difference is the <b>extra drop</b>. Negative means the galaxy falls faster than its baryons
+    explain. Massive early-type spirals often decline simply because of their bulges, so this comparison removes that effect.</p>
+    <p><b>Milky Way: -0.31</b> (Ou 2024, B2 baryons, r* = 16.9 kpc).</p>
+    <div class="tablewrap"><table><thead><tr><th>Hubble type</th><th class=num>Galaxies</th><th class=num>Median extra drop</th><th class=num>Middle 50%</th><th class=num>Share with extra drop &lt; −0.1</th></tr></thead>
+    <tbody><tr><td>S0–Sab (T 0–2)</td><td class=num>14</td><td class=num>+0.02</td><td class=num>[-0.05, +0.09]</td><td class=num>14%</td></tr><tr><td>Sb–Sbc (T 3–4)</td><td class=num>20</td><td class=num>-0.02</td><td class=num>[-0.05, +0.16]</td><td class=num>15%</td></tr><tr><td>Sc–Scd (T 5–6)</td><td class=num>27</td><td class=num>-0.07</td><td class=num>[-0.13, +0.05]</td><td class=num>37%</td></tr><tr><td>Sd–Sm (T 7–9)</td><td class=num>47</td><td class=num>-0.09</td><td class=num>[-0.20, -0.01]</td><td class=num>43%</td></tr><tr><td>Irregular/BCD (T 10–11)</td><td class=num>30</td><td class=num>+0.02</td><td class=num>[-0.15, +0.09]</td><td class=num>40%</td></tr></tbody></table></div>
+    <div class="grid2">
+      <div class="tablewrap"><table><thead><tr><th>Extra drop vs</th><th class=num>Spearman rho</th><th class=num>p</th><th class=num>n</th></tr></thead>
+      <tbody><tr><td>Hubble type T</td><td class=num>-0.14</td><td class=num>0.092</td><td class=num>138</td></tr><tr><td>V_flat</td><td class=num>+0.20</td><td class=num>0.032</td><td class=num>111</td></tr><tr><td>log M_b</td><td class=num>+0.04</td><td class=num>0.677</td><td class=num>138</td></tr><tr><td>bulge fraction</td><td class=num>+0.16</td><td class=num>0.063</td><td class=num>138</td></tr><tr><td>Type groups (Kruskal–Wallis)</td><td class=num>H = 13.0</td><td class=num>0.011</td><td class=num>138</td></tr></tbody></table></div>
+      <div class="tablewrap"><table><thead><tr><th>Milky-Way-like (Sb–Sc, 180–260 km/s)</th><th class=num>T</th><th class=num>V<sub>flat</sub></th><th class=num>Extra drop</th></tr></thead>
+      <tbody><tr><td>NGC5033</td><td class=num>5</td><td class=num>194</td><td class=num>-0.14</td></tr><tr><td>NGC2998</td><td class=num>5</td><td class=num>210</td><td class=num>-0.09</td></tr><tr><td>NGC3992</td><td class=num>4</td><td class=num>241</td><td class=num>-0.08</td></tr><tr><td>NGC5907</td><td class=num>5</td><td class=num>215</td><td class=num>-0.07</td></tr><tr><td>NGC2903</td><td class=num>4</td><td class=num>185</td><td class=num>-0.03</td></tr><tr><td>NGC0801</td><td class=num>5</td><td class=num>220</td><td class=num>-0.02</td></tr><tr><td>NGC6674</td><td class=num>3</td><td class=num>241</td><td class=num>-0.02</td></tr><tr><td>NGC7331</td><td class=num>3</td><td class=num>239</td><td class=num>+0.13</td></tr><tr><td>NGC5371</td><td class=num>4</td><td class=num>210</td><td class=num>+0.16</td></tr><tr><td>NGC4157</td><td class=num>3</td><td class=num>185</td><td class=num>+0.16</td></tr><tr><td>IC4202</td><td class=num>4</td><td class=num>243</td><td class=num>+0.18</td></tr></tbody></table></div>
+    </div>
+    <p><b>Reading.</b> Type matters only weakly (p = 0.011 across groups, with five relations tested), and in the opposite direction from the Milky Way.
+    Extra drops are more common in small late-type disks (Sc–Sm). Faster-rotating galaxies drop <i>less</i>. None of the Milky Way's 11 closest
+    counterparts comes near −0.31. The steepest SPARC galaxies are NGC7793 (T7, -0.42), UGC00731 (T10, -0.42), UGC02916 (T2, -0.33), F583-1 (T9, -0.32), UGC12632 (T9, -0.32), F568-V1 (T7, -0.31), UGC10310 (T9, -0.31). Six of those seven are late-type or irregular galaxies, whose outer curves carry larger systematic uncertainties.</p>
+  </div>
+
+  <div class="panel prose" style="display:grid;gap:10px">
+    <h3>B3 · Does the Milky Way's drop survive with only the cleanest data?</h3>
+    <p>The Gaia papers report systematics that grow beyond about 22 kpc. Repeating the measurement with R ≤ 22 kpc only:</p>
+    <div class="tablewrap"><table><thead><tr><th>Curve</th><th>Baryons</th><th class=num>Extra drop, all radii</th><th class=num>Extra drop, R ≤ 22 kpc</th><th class=num>SPARC percentile (≤ 22 kpc)</th></tr></thead>
+    <tbody><tr><td>Ou 2024</td><td>B2</td><td class=num>-0.31 ± 0.09</td><td class=num>-0.35 ± 0.13</td><td class=num>1%</td></tr><tr><td>Ou 2024</td><td>CM</td><td class=num>-0.29 ± 0.10</td><td class=num>-0.34 ± 0.17</td><td class=num>1%</td></tr><tr><td>Jiao 2023</td><td>B2</td><td class=num>-0.27 ± 0.09</td><td class=num>-0.25 ± 0.15</td><td class=num>9%</td></tr><tr><td>Jiao 2023</td><td>CM</td><td class=num>-0.26 ± 0.09</td><td class=num>-0.26 ± 0.15</td><td class=num>9%</td></tr></tbody></table></div>
+    <p><b>It survives.</b> The 17–22 kpc stretch alone shows the extra drop in both independent Gaia analyses. That places the Milky Way in the steepest 1–9% of SPARC,
+    about 2.5σ below the typical Milky-Way-like spiral. Errors are statistical. A coherent 3% systematic tilt across 17–22 kpc, the size the source papers quote,
+    would shift the slope by about 0.12. That could account for up to about a third of the effect, but probably not all of it.</p>
+  </div>
+
+  <div class="panel prose answer" style="display:grid;gap:10px">
+    <h3>Where this leaves the dropoff</h3>
+    <ul class="plain">
+      <li><b>A universal edge</b> at the escape point or a mass-scaled radius is <b>ruled out</b> by SPARC.</li>
+      <li><b>Pure measurement error</b> is <b>unlikely to explain all of it</b>. The drop is present in clean data from two analyses.</li>
+      <li><b>A Milky-Way-specific cause is the leading explanation.</b> In fluid terms this is a "storm" rather than a calm-lake edge, for example disturbance from the
+      Large Magellanic Cloud, whose gravitational wake in the Milky Way's halo has been detected (Conroy et al. 2021), or the Milky Way's unusually quiet merger history.</li>
+    </ul>
+  </div>
+
+  <div class="panel prose" style="display:grid;gap:10px">
+    <h3>Next steps</h3>
+    <ol class="steps">
+      <li><b>Direction split (the decisive test).</b> If the LMC is stirring the outer disk, the rotation curve should differ between the side facing the LMC and the opposite side.
+      Rebuild the Milky Way curve from individual Gaia DR3 stars in separate azimuth wedges, then compare the extra drop in each. Needs: the Gaia DR3 catalogue (ESA archive,
+      network access to be confirmed) and a Jeans-equation rebuild of the curve. Estimate: about a day.</li>
+      <li><b>Environment cross-match.</b> Tag SPARC galaxies by nearby massive satellites and recent mergers, then test whether "disturbed" galaxies show more extra drop.
+      Needs an environment catalogue matched to SPARC names.</li>
+      <li><b>Give the fluid picture numbers.</b> The scalar sector of Clinton's Lagrangian (kinetic term plus V₈ restoring force) can describe waves and wakes. It needs a propagation speed
+      and a damping time, to say how far and how long a disturbance like the LMC's wake would affect rotation.</li>
+      <li><b>Fix the force law first.</b> Appendix A shows that a purely velocity-proportional force over-boosts inner regions. Any version tested next should include a strong-gravity
+      switch-off and be fitted under the same pre-registered rules as the main analysis.</li>
+    </ol>
+    <p class="muted" style="font-size:0.88rem">Code and output: <code>explore/escape_point.py</code>, <code>explore/by_type.py</code>, <code>explore/mw_inner22.py</code> and their <code>*_results.json</code> files.</p>
+  </div>
+</section>
 </main>
 
 <script>/* Minimal SVG chart helpers for the Phase 9 report. Colors come from CSS custom properties. */

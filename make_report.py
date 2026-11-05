@@ -7,6 +7,9 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 R = json.load(open(os.path.join(HERE, "results", "results.json")))
 XP = json.load(open(os.path.join(HERE, "explore", "missing_piece_results.json")))
+ESC = json.load(open(os.path.join(HERE, "explore", "escape_point_results.json")))
+BT = json.load(open(os.path.join(HERE, "explore", "by_type_results.json")))
+M22 = json.load(open(os.path.join(HERE, "explore", "mw_inner22_results.json")))
 V = json.load(open(os.path.join(HERE, "results", "validation.json")))
 JS = open(os.path.join(HERE, "report", "charts.js")).read()
 A0 = R["meta"]["a0_std"]
@@ -116,6 +119,27 @@ xp_rows = (
     + xp_row("A3", "Attempt 3 · Switch-off + coherence radius", "Also multiplied by 1/(1 + (r/R<sub>c</sub>)²), with R<sub>c</sub> = k·√(G·M<sub>b</sub>/a₀)")
 )
 xa1, xa2 = XP["A1"]["params"], XP["A2"]["params"]
+
+
+esc_rows = "".join(
+    f"<tr><td>{'r* = 2·√(G·M<sub>b</sub>/a₀)' if r['k'] == 2 else ('5·√(G·M<sub>b</sub>/a₀)' if r['k'] == 5 else 'No dropoff')}</td>"
+    f"<td class=num>{r['sparc_chi2_pt']:.0f}</td><td class=num>{r['mw']['ou']:.1f} / {r['mw']['jiao']:.1f}</td></tr>" for r in ESC["rows"])
+bt_rows = "".join(
+    f"<tr><td>{g['group']}</td><td class=num>{g['n']}</td><td class=num>{g['median_extra']:+.2f}</td>"
+    f"<td class=num>[{g['iqr'][0]:+.2f}, {g['iqr'][1]:+.2f}]</td><td class=num>{100 * g['frac_drop']:.0f}%</td></tr>" for g in BT["groups"])
+bt_corr = "".join(
+    f"<tr><td>{k}</td><td class=num>{v['rho']:+.2f}</td><td class=num>{v['p']:.3f}</td><td class=num>{v['n']}</td></tr>" for k, v in BT["spearman"].items())
+_rows_by_name = {r["name"]: r for r in BT["rows"]}
+mwlike_rows = "".join(
+    f"<tr><td>{n}</td><td class=num>{_rows_by_name[n]['T']}</td><td class=num>{_rows_by_name[n]['Vflat']:.0f}</td><td class=num>{e:+.2f}</td></tr>"
+    for n, e in sorted(zip(BT["mw_like"]["names"], BT["mw_like"]["extra"]), key=lambda t: t[1]))
+steep = sorted(BT["rows"], key=lambda r: r["extra"])[:7]
+steep_txt = ", ".join(f"{r['name']} (T{r['T']}, {r['extra']:+.2f})" for r in steep)
+m22_rows = "".join(
+    f"<tr><td>{a}</td><td>{b}</td><td class=num>{M22[f'{a} {b} R<=all']['extra']:+.2f} ± {M22[f'{a} {b} R<=all']['extra_err']:.2f}</td>"
+    f"<td class=num>{M22[f'{a} {b} R<=22']['extra']:+.2f} ± {M22[f'{a} {b} R<=22']['extra_err']:.2f}</td>"
+    f"<td class=num>{M22[f'{a} {b} R<=22']['sparc_pct']:.0f}%</td></tr>"
+    for a in ("Ou 2024", "Jiao 2023") for b in ("B2", "CM"))
 
 
 HTML = f"""<title>H-01 Phase 9 Results</title>
@@ -522,6 +546,81 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
   </div>
   <p class="muted prose" style="font-size:0.88rem">The Milky Way's steep outer decline may be partly specific to our galaxy. The source papers report growing systematics beyond about 22 kpc.
   Code and output are in <code>explore/missing_piece.py</code> and <code>explore/missing_piece_results.json</code>.</p>
+</section>
+<section>
+  <div class="eyebrow">Appendix B · Exploratory, not pre-registered</div>
+  <h2>Is the Milky Way's dropoff universal or local?</h2>
+  <div class="prose" style="display:grid;gap:10px">
+  <p>These follow-up checks came out of discussion after the main analysis. They ask whether the Milky Way's outer decline reflects a general
+  "dropoff zone" or something particular to our galaxy.</p>
+  </div>
+
+  <div class="panel prose" style="display:grid;gap:10px">
+    <h3>B1 · A dropoff at the escape point</h3>
+    <p>One natural HFT radius is where the baryons' escape speed falls to the field speed v₀. With v₀ = (G·M<sub>b</sub>·a₀)<sup>¼</sup> this is
+    r* = 2·√(G·M<sub>b</sub>/a₀). For the Milky Way that gives <b>r* = {ESC["mw_rstar"]:.1f} kpc</b>, right where the Gaia curve starts falling, with no fitting.
+    But {ESC["n_beyond"]} of {ESC["n_total"]} SPARC galaxies have data beyond their own r* (median {ESC["median_rmax_over_rstar"]:.1f}× further out), and most stay flat there.
+    I placed a gradual dropoff at r* (the Appendix A, attempt 3 form), with constants from SPARC:</p>
+    <div class="tablewrap"><table><thead><tr><th>Dropoff placed at</th><th class=num>SPARC χ²/pt</th><th class=num>Milky Way χ²ν (Ou / Jiao)</th></tr></thead>
+    <tbody>{esc_rows}</tbody></table></div>
+    <p>{chip(False, "Not universal")} <span class="muted">— the right radius for the Milky Way, but SPARC rejects it as a general rule.</span></p>
+  </div>
+
+  <div class="panel prose" style="display:grid;gap:10px">
+    <h3>B2 · Classification by galaxy type</h3>
+    <p>For each of the {BT["n"]} SPARC galaxies with at least 3 points beyond r*, I compared how steeply the observed curve falls there
+    (d ln v / d ln r) with how steeply its own visible matter says it should fall. The visible-matter prediction uses the radial acceleration
+    relation, MOND's formula, as a neutral baseline. The difference is the <b>extra drop</b>. Negative means the galaxy falls faster than its baryons
+    explain. Massive early-type spirals often decline simply because of their bulges, so this comparison removes that effect.</p>
+    <p><b>Milky Way: {BT["milky_way"]["extra"]:+.2f}</b> (Ou 2024, B2 baryons, r* = {BT["milky_way"]["rstar"]:.1f} kpc).</p>
+    <div class="tablewrap"><table><thead><tr><th>Hubble type</th><th class=num>Galaxies</th><th class=num>Median extra drop</th><th class=num>Middle 50%</th><th class=num>Share with extra drop &lt; −0.1</th></tr></thead>
+    <tbody>{bt_rows}</tbody></table></div>
+    <div class="grid2">
+      <div class="tablewrap"><table><thead><tr><th>Extra drop vs</th><th class=num>Spearman rho</th><th class=num>p</th><th class=num>n</th></tr></thead>
+      <tbody>{bt_corr}<tr><td>Type groups (Kruskal–Wallis)</td><td class=num>H = {BT["kruskal"]["H"]:.1f}</td><td class=num>{BT["kruskal"]["p"]:.3f}</td><td class=num>{BT["n"]}</td></tr></tbody></table></div>
+      <div class="tablewrap"><table><thead><tr><th>Milky-Way-like (Sb–Sc, 180–260 km/s)</th><th class=num>T</th><th class=num>V<sub>flat</sub></th><th class=num>Extra drop</th></tr></thead>
+      <tbody>{mwlike_rows}</tbody></table></div>
+    </div>
+    <p><b>Reading.</b> Type matters only weakly (p = {BT["kruskal"]["p"]:.3f} across groups, with five relations tested), and in the opposite direction from the Milky Way.
+    Extra drops are more common in small late-type disks (Sc–Sm). Faster-rotating galaxies drop <i>less</i>. None of the Milky Way's 11 closest
+    counterparts comes near −0.31. The steepest SPARC galaxies are {steep_txt}. Six of those seven are late-type or irregular galaxies, whose outer curves carry larger systematic uncertainties.</p>
+  </div>
+
+  <div class="panel prose" style="display:grid;gap:10px">
+    <h3>B3 · Does the Milky Way's drop survive with only the cleanest data?</h3>
+    <p>The Gaia papers report systematics that grow beyond about 22 kpc. Repeating the measurement with R ≤ 22 kpc only:</p>
+    <div class="tablewrap"><table><thead><tr><th>Curve</th><th>Baryons</th><th class=num>Extra drop, all radii</th><th class=num>Extra drop, R ≤ 22 kpc</th><th class=num>SPARC percentile (≤ 22 kpc)</th></tr></thead>
+    <tbody>{m22_rows}</tbody></table></div>
+    <p><b>It survives.</b> The 17–22 kpc stretch alone shows the extra drop in both independent Gaia analyses. That places the Milky Way in the steepest 1–9% of SPARC,
+    about 2.5σ below the typical Milky-Way-like spiral. Errors are statistical. A coherent 3% systematic tilt across 17–22 kpc, the size the source papers quote,
+    would shift the slope by about 0.12. That could account for up to about a third of the effect, but probably not all of it.</p>
+  </div>
+
+  <div class="panel prose answer" style="display:grid;gap:10px">
+    <h3>Where this leaves the dropoff</h3>
+    <ul class="plain">
+      <li><b>A universal edge</b> at the escape point or a mass-scaled radius is <b>ruled out</b> by SPARC.</li>
+      <li><b>Pure measurement error</b> is <b>unlikely to explain all of it</b>. The drop is present in clean data from two analyses.</li>
+      <li><b>A Milky-Way-specific cause is the leading explanation.</b> In fluid terms this is a "storm" rather than a calm-lake edge, for example disturbance from the
+      Large Magellanic Cloud, whose gravitational wake in the Milky Way's halo has been detected (Conroy et al. 2021), or the Milky Way's unusually quiet merger history.</li>
+    </ul>
+  </div>
+
+  <div class="panel prose" style="display:grid;gap:10px">
+    <h3>Next steps</h3>
+    <ol class="steps">
+      <li><b>Direction split (the decisive test).</b> If the LMC is stirring the outer disk, the rotation curve should differ between the side facing the LMC and the opposite side.
+      Rebuild the Milky Way curve from individual Gaia DR3 stars in separate azimuth wedges, then compare the extra drop in each. Needs: the Gaia DR3 catalogue (ESA archive,
+      network access to be confirmed) and a Jeans-equation rebuild of the curve. Estimate: about a day.</li>
+      <li><b>Environment cross-match.</b> Tag SPARC galaxies by nearby massive satellites and recent mergers, then test whether "disturbed" galaxies show more extra drop.
+      Needs an environment catalogue matched to SPARC names.</li>
+      <li><b>Give the fluid picture numbers.</b> The scalar sector of Clinton's Lagrangian (kinetic term plus V₈ restoring force) can describe waves and wakes. It needs a propagation speed
+      and a damping time, to say how far and how long a disturbance like the LMC's wake would affect rotation.</li>
+      <li><b>Fix the force law first.</b> Appendix A shows that a purely velocity-proportional force over-boosts inner regions. Any version tested next should include a strong-gravity
+      switch-off and be fitted under the same pre-registered rules as the main analysis.</li>
+    </ol>
+    <p class="muted" style="font-size:0.88rem">Code and output: <code>explore/escape_point.py</code>, <code>explore/by_type.py</code>, <code>explore/mw_inner22.py</code> and their <code>*_results.json</code> files.</p>
+  </div>
 </section>
 </main>
 
