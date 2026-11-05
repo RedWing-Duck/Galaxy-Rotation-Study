@@ -646,6 +646,49 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 0; }
     <p class="muted" style="font-size:0.88rem">Code and output: <code>explore/bridge.py</code>, <code>explore/bridge_results.json</code>, <code>explore/bridge.log</code>. Rules: <code>explore/BRIDGE_PREREGISTRATION.md</code>. The optimizer's starting values were changed after that file was committed, because the coupling's natural scale (about 10⁻⁹) was far from the first guesses. No rule or model was changed.</p>
   </div>
 </section>
+<section>
+  <div class="eyebrow">Appendix F · The switched bridge, pre-registered test</div>
+  <h2>The completed bridge: nonlinear scalar, witness switch-off, handed term</h2>
+  <div class="prose" style="display:grid;gap:10px">
+  <p>Appendix E concluded that HFT needs three pieces: a scalar whose kinetic term is nonlinear, so its pull falls off as 1/r with strength √(G·M<sub>b</sub>·a₀); the witness W(x) as a strong-gravity switch-off; and a φ-coupled topological term for handedness. Put together, the acceleration of a star is</p>
+  <div class="eq">g = g<sub>N</sub> + (1 + h·ε<sub>h</sub>) · W · √(g<sub>N</sub>·a₀),   W = 1 / (1 + (g<sub>N</sub>/g<sub>c</sub>)²)</div>
+  <p>Here g<sub>N</sub> is the Newtonian pull of the visible matter, h = +1 for matter rotating with the field and −1 against it, and ε<sub>h</sub> is the strength of the handed part. Its key feature is that handedness becomes measurable. Rotating disks feel a strength a₀·(1 + ε<sub>h</sub>)². Non-rotating dwarfs feel a₀ alone, because the handed part averages out over random orbits. So fitting the disks and the dwarfs separately measures ε<sub>h</sub>, and the counter-rotating disks then give an independent check of it.</p>
+  <p>The model, procedure and pass/fail rules were committed before any fitting (<code>explore/SWITCHED_PREREGISTRATION.md</code>). Everything else matches the main analysis: fixed mass-to-light ratios, held-out galaxies, the Milky Way predicted with no refitting.</p>
+  </div>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Model</th><th class=num>SPARC held-out χ²/pt</th><th class=num>Median χ²ν</th><th class=num>Inner boost: observed − predicted [km/s]</th><th class=num>Galaxies with persistent misses</th><th class=num>Milky Way χ²ν (Ou / Jiao)</th><th class=num>MW outer slope (data -3.1)</th></tr></thead>
+    <tbody><tr><td><b>Switched bridge</b></td><td class=num>60</td><td class=num>10.7</td><td class=num>+1 ± 6</td><td class=num>68%</td><td class=num>3.4 / 5.5</td><td class=num>-1.2</td></tr><tr><td>MOND (pre-registered)</td><td class=num>60</td><td class=num>10.3</td><td class=num>0 ± 6</td><td class=num>71%</td><td class=num>5.7 / 10.8</td><td class=num>-0.7</td></tr><tr><td>H-01W + Tully–Fisher (pre-registered)</td><td class=num>138</td><td class=num>25.3</td><td class=num>-65 ± 5</td><td class=num>92%</td><td class=num>9.3 / 19.3</td><td class=num>-2.0</td></tr></tbody></table></div>
+  <div class="grid2">
+    <div class="panel prose" style="display:grid;gap:8px">
+      <h3>What it gets right</h3>
+      <ul class="plain">
+        <li><b>SPARC as well as MOND.</b> Held-out χ²/pt 60.1 against MOND's 59.6, with fewer galaxies showing persistent misses (68% vs 71%). Fitted constants: disk strength 8.35×10<sup>-11</sup> m/s² and switch-off threshold g<sub>c</sub> = 2.30×10<sup>-10</sup> m/s², stable across the five folds.</li>
+        <li><b>Inner curves right.</b> The switch-off removes the always-on boost that sank H-01W (+1 ± 6 km/s).</li>
+        <li><b>Dwarfs consistent.</b> After fixing ε<sub>h</sub> on the 19 brighter dwarfs, all 34 dwarfs sit at a median 1.38× the prediction.</li>
+        <li><b>Solar System safe.</b> The predicted extra acceleration at Saturn is 9.15×10<sup>-19</sup> m/s², far below what planetary orbits could detect.</li>
+        <li><b>Milky Way better than MOND</b> (χ²ν 3.4 vs 5.7 on Ou), though the outer decline is still too shallow (-1.2 vs -3.1 km/s per kpc).</li>
+      </ul>
+    </div>
+    <div class="panel prose" style="display:grid;gap:8px">
+      <h3>Where it fails: handedness</h3>
+      <p>Disks want a strength of 8.35×10<sup>-11</sup> m/s². The brighter dwarfs want a₀ = 2.54×10<sup>-10</sup> m/s², stronger than the disks. That gives <b>ε<sub>h</sub> = -0.43</b> (-0.48 to -0.31). A negative value means rotating with the field <i>weakens</i> it, so a counter-rotating disk should be the faster one.</p>
+      <p>NGC 3593 agrees: its counter-rotating disk is faster (predicted gap -12, observed -22 ± 23 km/s). NGC 4550 does not: predicted -26, observed +33 ± 23 km/s, which is 2.6σ off. That fails the pre-registered 2σ rule.</p>
+    </div>
+  </div>
+  <div class="panel prose" style="display:grid;gap:10px">
+    <h3>How robust is the handedness result? (sensitivity check, not part of the verdict)</h3>
+    <p>The value of ε<sub>h</sub> comes from comparing dwarfs with disks, so it depends on the dwarfs' assumed mass-to-light ratio. The catalogue assumes 1 in the V band, while old stellar populations like those in dwarf spheroidals typically have 1.5–3. Repeating the dwarf step with those values:</p>
+    <div class="tablewrap"><table><thead><tr><th class=num>Dwarf mass-to-light ratio (V band)</th><th class=num>ε<sub>h</sub></th><th class=num>Predicted NGC 4550 gap [km/s]</th><th class=num>Distance from observed gap</th></tr></thead><tbody><tr><td class=num>1.0</td><td class=num>-0.43</td><td class=num>-26</td><td class=num>2.6σ</td></tr><tr><td class=num>1.5</td><td class=num>-0.29</td><td class=num>-14</td><td class=num>2.0σ</td></tr><tr><td class=num>2.0</td><td class=num>-0.16</td><td class=num>-7</td><td class=num>1.7σ</td></tr><tr><td class=num>3.0</td><td class=num>+0.06</td><td class=num>+2</td><td class=num>1.3σ</td></tr></tbody></table></div>
+    <p>With realistic mass-to-light ratios, ε<sub>h</sub> moves to near zero, and NGC 4550 comes within 2σ. So the data do not detect handedness. They are consistent with no handed part, and they limit it to roughly |ε<sub>h</sub>| ≲ 0.4.</p>
+  </div>
+  <div class="panel prose answer" style="display:grid;gap:10px">
+    <h3>Outcome</h3>
+    <p>Held-out fit <span class="chip pass"><b aria-hidden="true">✓</b>Pass</span> · Inner boost <span class="chip pass"><b aria-hidden="true">✓</b>Pass</span> · Residual windows <span class="chip pass"><b aria-hidden="true">✓</b>Pass</span> · Dwarfs <span class="chip pass"><b aria-hidden="true">✓</b>Pass</span> · Counter-rotating disks <span class="chip fail"><b aria-hidden="true">✕</b>Fail</span> · Solar System <span class="chip pass"><b aria-hidden="true">✓</b>Pass</span> → <b>not viable by the pre-registered rules, failing one rule</b> (NGC 4550 at 2.6σ), and that failure disappears under realistic dwarf mass-to-light ratios.</p>
+    <p><b>What this means.</b> This is the first HFT-derived model to pass every SPARC test, the dwarfs and the Solar System. But its success comes from the parts it shares with MOND: the 1/r scalar with a₀ and a switch-off. Without the handed term it is a relativistic MOND-type theory with a particular switch-off. Whether HFT is a <i>distinct</i> theory therefore rests entirely on ε<sub>h</sub>, and current data cannot pin it down.</p>
+    <p><b>What would settle it.</b> Better counter-rotating galaxies: deprojected speeds of both disks with real errors, corrected for the lag of hot stellar disks. Twenty or so systems would measure ε<sub>h</sub> directly, independent of any mass-to-light assumption. The cosmic-axis version could be tested by cross-matching galaxy spin directions with rotation curves.</p>
+    <p class="muted" style="font-size:0.88rem">Code and output: <code>explore/switched.py</code>, <code>explore/switched_results.json</code>, <code>explore/switched.log</code>. The sensitivity table was added after the pre-registered run and does not change the verdict.</p>
+  </div>
+</section>
 </main>
 
 <script>/* Minimal SVG chart helpers for the Phase 9 report. Colors come from CSS custom properties. */

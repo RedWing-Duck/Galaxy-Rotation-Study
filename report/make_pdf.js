@@ -17,6 +17,10 @@ const { chromium } = require('playwright');
     .grid3 { grid-template-columns: 1fr 1fr 1fr !important; }
     .tablewrap.long { break-inside: auto !important; }
     thead { display: table-header-group; }
+    section, div.prose { display: block !important; }
+    .panel.answer { break-inside: auto !important; display: block !important; }
+    .panel.answer > * + * { margin-top: 10px; }
+    section > * + *, div.prose > * + * { margin-top: 12px !important; }
     table { font-size: 10.5px !important; }
     th, td { padding: 6px 6px !important; }
     th { font-size: 9px !important; }
