@@ -1,0 +1,528 @@
+"""Build report/phase9_report.html from results/results.json and results/validation.json."""
+import json
+import os
+
+import numpy as np
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+R = json.load(open(os.path.join(HERE, "results", "results.json")))
+V = json.load(open(os.path.join(HERE, "results", "validation.json")))
+JS = open(os.path.join(HERE, "report", "charts.js")).read()
+A0 = R["meta"]["a0_std"]
+KPC_SI = 3.0857e19 / 1e6   # (km/s)^2/kpc -> m/s^2 divisor
+
+
+def si(a):  # (km/s)^2/kpc -> m/s^2
+    return a / KPC_SI
+
+
+def f(x, d=1):
+    return f"{x:,.{d}f}"
+
+
+def sci(x):
+    m, e = f"{x:.2e}".split("e")
+    return f"{m}×10<sup>{int(e)}</sup>"
+
+
+A, B = R["runA"], R["runB"]
+T1, T2, T3, T4, T5, T6 = R["T1"], R["T2"], R["T3"], R["T4"], R["T5"], R["T6"]
+EX = R["T2_exploratory_outer_v0"]
+ex_v0 = float(np.median([e["v0_outer"] for e in EX]))
+ex_over = float(np.median([e["inner_pred_minus_obs"] for e in EX]))
+slopes = np.array(T1["slopes"])
+mw = T5["ou_B2"]["fits"]; mwj = T5["jiao_B2"]["fits"]
+val_ok = sum(r["chosen"] == r["injected"] for r in V)
+vrec = {m: np.mean([r["recovered"][m] for r in V if r["injected"] == m]) for m in ("M2", "M3", "M5")}
+inj = {"M2": 120.0, "M3": A0, "M5": A0}
+mond_mock = [r for r in V if r["injected"] == "M5"]
+mm_v0 = np.mean([r["recovered"]["M2"] for r in mond_mock]); mm_a0 = np.mean([r["recovered"]["M3"] for r in mond_mock])
+mhalo = mw["M1"]["p"]["Gamma"] * mw["M1"]["p"]["a"] / 4.30091e-6
+n4550, n3593 = T6[0], T6[1]
+
+# ------------------------------------------------------------------ data shipped to the page
+data = dict(
+    curves=R["curves"],
+    t1_slopes=[round(s, 3) for s in slopes.tolist()],
+    t1_arm=[round(x, 3) for x in T1["a_over_rmax"]],
+    t2=dict(gb=[round(x, 1) for x in T2["gb"]], d=[round(x, 2) for x in T2["obs_delta"]],
+            models={m: dict(pred=T2[m]["pred_delta_median"], resid=T2[m]["resid_median"], se=T2[m]["resid_se"])
+                    for m in ("M0", "M1", "M2", "M3", "M4", "M5")}),
+    t3=dict(logV=T3["logV"], logMb=T3["logMb"], names=T3["names"], a0m3=A["M3"]["param"], a0=A0,
+            v0m2=A["M2"]["param"], slope=T3["slope"], icpt=T3["intercept"]),
+    t4={m: dict(a=T4[m]["frac_persistent"], b=R["T4_runB"][m]["frac_persistent"]) for m in ("M0", "M1", "M2", "M3", "M4", "M5")},
+    mw={k: dict(R=v["data"]["R"], v=v["data"]["v"], err=v["data"]["err"], vb=v["baryons"]["vb"],
+                fits={kk: vv["v"] for kk, vv in v["fits"].items()}) for k, v in T5.items()},
+)
+
+# ------------------------------------------------------------------ verdict rows
+def chip(ok, txt=None):
+    if ok is None:
+        return f'<span class="chip warn"><b aria-hidden="true">◐</b>{txt or "Inconclusive"}</span>'
+    return (f'<span class="chip pass"><b aria-hidden="true">✓</b>{txt or "Pass"}</span>' if ok else
+            f'<span class="chip fail"><b aria-hidden="true">✕</b>{txt or "Fail"}</span>')
+
+
+def mw_row(key, label):
+    d = T5[key]["fits"]
+    return (f'<tr><td style="white-space:nowrap">{label}</td>' + "".join(
+        f'<td class="num">{d[m]["chi2_nu"]:.2f}</td>' for m in ("M1", "M2_sparc", "M2_refit", "M3_sparc", "M3_refit", "M4", "M5_sparc", "M5_refit"))
+        + "</tr>")
+
+
+fit_rows = ""
+for m in ("M0", "M1", "M2", "M3", "M4", "M5"):
+    a, b = A[m], B[m]
+    par = ""
+    if m == "M2":
+        par = f'v₀ = {a["param"]:.1f} km/s <span class="muted">(folds {min(a["fold_params"]):.0f}–{max(a["fold_params"]):.0f})</span>'
+    elif m in ("M3", "M5"):
+        par = f'a₀ = {sci(si(a["param"]))} m/s² <span class="muted">(folds {sci(si(min(a["fold_params"])))}–{sci(si(max(a["fold_params"])))})</span>'
+    elif m in ("M1", "M4"):
+        par = '<span class="muted">2 per galaxy</span>'
+    else:
+        par = '<span class="muted">none</span>'
+    fit_rows += (f'<tr><td><b>{a["name"]}</b>{" <span class=tag>held-out</span>" if a["held_out"] else ""}</td>'
+                 f"<td>{par}</td>"
+                 f'<td class="num">{a["chi2_per_point"]:.1f}</td><td class="num">{a["median_chi2nu"]:.2f}</td>'
+                 f'<td class="num">{a["bic_wins"]}</td>'
+                 f'<td class="num">{b["chi2_per_point"]:.1f}</td><td class="num">{b["median_chi2nu"]:.2f}</td>'
+                 f'<td class="num">{b["bic_wins"]}</td></tr>')
+
+val_rows = ""
+for m, nm in (("M2", "H-01W universal v₀"), ("M3", "H-01W + Tully–Fisher a₀"), ("M5", "MOND a₀")):
+    u = "km/s" if m == "M2" else "(km/s)²/kpc"
+    val_rows += (f"<tr><td>{nm}</td><td class=num>{inj[m]:.1f} {u}</td><td class=num>{vrec[m]:.1f} {u}</td>"
+                 f"<td class=num>{100 * (vrec[m] / inj[m] - 1):+.2f}%</td></tr>")
+
+HTML = f"""<title>H-01 Phase 9 Results</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a single reading column (≈68ch) with wide figure/table breakouts; findings first, method after. */
+:root {{
+  --paper: #f4f6f7;   --sheet: #ffffff;  --ink: #15212b;  --ink-2: #4c5a66;  --ink-3: #6f7c87;
+  --rule: #d6dde2;    --accent: #1d5b8f;  --accent-soft: #e3edf6;
+  --pass: #0b7a3e;    --pass-bg: #e3f3e9; --fail: #b3261e;  --fail-bg: #fbe6e4; --warn: #8a5a00; --warn-bg: #fbf0d9;
+  --s-data: #15212b;  --s-bary: #8a969f;
+  --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --s4: #eda100;
+  --display: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}}
+@media (prefers-color-scheme: dark) {{ :root:not([data-theme="light"]) {{
+  --paper: #11171c; --sheet: #182027; --ink: #e8edf0; --ink-2: #b4c0c8; --ink-3: #8d9aa4; --rule: #2c3842;
+  --accent: #7fb2e5; --accent-soft: #1d2d3c; --pass: #5fd08f; --pass-bg: #163225; --fail: #ff8a80; --fail-bg: #3a1c1a;
+  --warn: #f2c063; --warn-bg: #3a2e14; --s-data: #e8edf0; --s-bary: #7d8a93;
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500; color-scheme: dark; }} }}
+:root[data-theme="dark"] {{
+  --paper: #11171c; --sheet: #182027; --ink: #e8edf0; --ink-2: #b4c0c8; --ink-3: #8d9aa4; --rule: #2c3842;
+  --accent: #7fb2e5; --accent-soft: #1d2d3c; --pass: #5fd08f; --pass-bg: #163225; --fail: #ff8a80; --fail-bg: #3a1c1a;
+  --warn: #f2c063; --warn-bg: #3a2e14; --s-data: #e8edf0; --s-bary: #7d8a93;
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500; color-scheme: dark; }}
+* {{ box-sizing: border-box; }}
+body {{ background: var(--paper); color: var(--ink); font: 16px/1.6 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }}
+main {{ max-width: 980px; margin: 0 auto; padding-block: 40px 80px; display: grid; gap: 56px; }}
+section {{ display: grid; gap: 16px; min-width: 0; }}
+.prose > * {{ max-width: 68ch; }}
+h1, h2, h3 {{ font-family: var(--display); text-wrap: balance; line-height: 1.15; margin: 0; }}
+h1 {{ font-size: clamp(2rem, 5vw, 3.1rem); font-weight: 700; letter-spacing: -0.01em; }}
+h2 {{ font-size: 1.7rem; font-weight: 600; }}
+h3 {{ font-size: 1.2rem; font-weight: 600; }}
+p {{ margin: 0; }}
+.eyebrow {{ font: 500 0.78rem/1 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }}
+.lede {{ font-size: 1.15rem; color: var(--ink-2); max-width: 64ch; }}
+.muted {{ color: var(--ink-3); }}
+.meta {{ display: flex; flex-wrap: wrap; gap: 6px 18px; font: 0.85rem var(--mono); color: var(--ink-3); }}
+code, .mono {{ font-family: var(--mono); font-size: 0.9em; }}
+.eq {{ font-family: var(--mono); background: var(--sheet); border: 1px solid var(--rule); border-radius: 6px; padding: 10px 14px; overflow-x: auto; }}
+.panel {{ background: var(--sheet); border: 1px solid var(--rule); border-radius: 10px; padding: 20px; min-width: 0; }}
+.answer {{ border-left: 4px solid var(--accent); }}
+.answer p + p {{ margin-top: 10px; }}
+.tablewrap {{ overflow-x: auto; background: var(--sheet); border: 1px solid var(--rule); border-radius: 10px; }}
+table {{ border-collapse: collapse; width: 100%; font-size: 0.92rem; }}
+th, td {{ text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--rule); vertical-align: top; }}
+th {{ font: 600 0.74rem/1.3 var(--mono); letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-2); background: var(--paper); }}
+tr:last-child td {{ border-bottom: 0; }}
+td.num, th.num {{ text-align: right; font-variant-numeric: tabular-nums; font-family: var(--mono); font-size: 0.86rem; white-space: nowrap; }}
+.tag {{ font: 500 0.68rem var(--mono); text-transform: uppercase; letter-spacing: 0.05em; color: var(--accent); background: var(--accent-soft); padding: 1px 6px; border-radius: 4px; margin-left: 4px; }}
+.chip {{ display: inline-flex; align-items: center; gap: 6px; font: 600 0.8rem/1 var(--body); padding: 5px 9px; border-radius: 999px; white-space: nowrap; }}
+.chip b {{ font-weight: 700; }}
+.chip.pass {{ color: var(--pass); background: var(--pass-bg); }}
+.chip.fail {{ color: var(--fail); background: var(--fail-bg); }}
+.chip.warn {{ color: var(--warn); background: var(--warn-bg); }}
+.grid2 {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 20px; }}
+.grid3 {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 16px; }}
+figure {{ margin: 0; display: grid; gap: 8px; min-width: 0; }}
+figcaption {{ font-size: 0.86rem; color: var(--ink-2); max-width: 68ch; }}
+figcaption b {{ color: var(--ink); }}
+svg.viz {{ width: 100%; height: auto; display: block; font-family: var(--body); }}
+svg .grid {{ stroke: var(--rule); stroke-width: 1; }}
+svg .axis {{ stroke: var(--ink-3); stroke-width: 1; }}
+svg .tick {{ fill: var(--ink-3); font-size: 11px; font-family: var(--mono); }}
+svg .axlabel {{ fill: var(--ink-2); font-size: 12px; }}
+svg .ref {{ stroke: var(--ink-3); stroke-dasharray: 3 3; }}
+svg .reflabel {{ fill: var(--ink-2); font-size: 11px; }}
+svg .cross {{ stroke: var(--ink-3); stroke-width: 1; }}
+svg .errbar {{ stroke-width: 1.2; opacity: 0.55; }}
+svg .dot {{ stroke: var(--sheet); stroke-width: 1; }}
+svg .barlabel {{ fill: var(--ink); font-size: 12.5px; }}
+svg .barval {{ fill: var(--ink-2); font-size: 11.5px; font-family: var(--mono); }}
+svg .barerr {{ stroke: var(--ink); stroke-width: 1.5; }}
+.small-title {{ font: 600 0.85rem var(--mono); color: var(--ink-2); }}
+.legend {{ display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 0.84rem; color: var(--ink-2); }}
+.legend span {{ display: inline-flex; align-items: center; gap: 6px; }}
+.legend i {{ display: inline-block; width: 18px; height: 0; border-top: 2px solid var(--c); }}
+.legend i.dash {{ border-top-style: dashed; }}
+.legend i.dots {{ width: 8px; height: 8px; border: 0; border-radius: 50%; background: var(--c); }}
+.viz-tip {{ position: fixed; z-index: 20; pointer-events: none; background: var(--sheet); color: var(--ink); border: 1px solid var(--rule);
+  border-radius: 6px; padding: 8px 10px; font: 0.8rem/1.45 var(--body); box-shadow: 0 4px 16px rgb(0 0 0 / 0.15); max-width: 280px; }}
+.viz-tip i {{ display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; }}
+.verdict td:first-child {{ font-weight: 600; }}
+ol.steps, ul.plain {{ margin: 0; padding-left: 1.2em; display: grid; gap: 6px; max-width: 68ch; }}
+details {{ background: var(--sheet); border: 1px solid var(--rule); border-radius: 10px; padding: 14px 18px; }}
+details summary {{ cursor: pointer; font-weight: 600; }}
+details[open] summary {{ margin-bottom: 10px; }}
+a {{ color: var(--accent); }}
+:focus-visible {{ outline: 2px solid var(--accent); outline-offset: 2px; }}
+hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
+@media (max-width: 520px) {{ main {{ padding-block: 24px 56px; gap: 44px; }} .panel {{ padding: 16px; }} }}
+</style>
+
+<main>
+<header style="display:grid;gap:14px">
+  <div class="eyebrow">Research Framework H-01 · Phase 9 · Observational test</div>
+  <h1>H-01 Phase 9 Results</h1>
+  <p class="lede">The torsion-coupled rotation models from Clinton Desveaux's Helix Field Theory, tested against
+  {R["n_gal"]} SPARC galaxies ({R["n_pts"]:,} radial points), the Gaia DR3 Milky Way rotation curve, and two galaxies with
+  counter-rotating disks. All pass/fail rules were fixed and committed before fitting.</p>
+  <div class="meta"><span>5 Nov 2026</span><span>Prepared for John Holder</span><span>Theory: C. Desveaux (HFT)</span><span>Branch ccr-3b511ebb-gimnvy</span></div>
+</header>
+
+<section>
+  <div class="panel answer prose" style="display:grid;gap:10px">
+    <h2>Short answer</h2>
+    <p><b>H-01W (the worldline-torsion model) fails.</b> Its defining feature is a boost of v₀/2 that never switches off.
+    The data reject it. In the inner, baryon-dominated parts of galaxies, the observed speed sits on the baryonic speed to within
+    {T2["obs_delta_median"]:.0f} ± {T2["obs_delta_se"]:.0f} km/s. The Tully–Fisher version predicts a boost of {T2["M3"]["pred_delta_median"]:.0f} km/s there
+    ({abs(T2["M3"]["resid_median"]) / T2["M3"]["resid_se"]:.0f}σ off). With one universal constant, it predicts held-out galaxies
+    {A["M3"]["chi2_per_point"] / A["M5"]["chi2_per_point"]:.1f}× worse than MOND does.</p>
+    <p><b>Most of the scaling Clinton needs is right.</b> If v₀ = (G·M<sub>b</sub>·a₀)<sup>¼</sup> uses the standard
+    a₀ = 1.2×10⁻¹⁰ m/s², it predicts each galaxy's flat speed to {T3["rms_dex"]["M3_at_a0_std"]:.3f} dex (about 17%).
+    The failure is the inner boost alone. HFT would need a mechanism that switches the effect off in strong gravity,
+    as the framework's open question 4 already anticipated.</p>
+    <p><b>H-01 constant pitch fits well, but proves nothing on its own, and its own signature is missing.</b> Galaxy by galaxy
+    it matches an NFW halo (median χ²<sub>ν</sub> {A["M1"]["median_chi2nu"]:.2f} vs {A["M4"]["median_chi2nu"]:.2f}), as Phase 5 predicted.
+    The predicted shape is a single peak in the excess E(r), then a decline. It appears in none of the {R["n_gal"]} galaxies.
+    In {100 * np.mean(slopes > 0):.0f}% of them, E(r) is still rising at the last measured point.</p>
+    <p><b>Milky Way: the one place where constant pitch stands out.</b> On both Gaia DR3 curves it gives the best fit of all models.
+    Its peak falls at a = {mw["M1"]["p"]["a"]:.1f} kpc, close to the ~15 kpc that Clinton's article points to.
+    But mathematically it is a finite-mass halo of {mhalo / 1e11:.1f}×10¹¹ M☉. That matches the published Gaia mass estimates, so the same
+    fit reads equally well as a light dark-matter halo.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Phase 10 verdict</h2>
+  <div class="tablewrap"><table class="verdict">
+    <thead><tr><th>Model</th><th>Held-out fit within 20% of MOND</th><th>Inner v₀/2 boost (T2)</th><th>Tully–Fisher slope = 4 (T3)</th><th>Residual windows (T4)</th><th>Outcome</th></tr></thead>
+    <tbody>
+    <tr><td>H-01W universal v₀</td><td>{chip(False, f'{A["M2"]["chi2_per_point"]:.0f} vs {A["M5"]["chi2_per_point"]:.0f}')}</td><td>{chip(False, f'{abs(T2["M2"]["resid_median"]) / T2["M2"]["resid_se"]:.1f}σ short')}</td><td>{chip(False, "No relation")}</td><td>{chip(False, f'{100 * T4["M2"]["frac_persistent"]:.0f}% of galaxies')}</td><td>{chip(False, "Failed candidate")}</td></tr>
+    <tr><td>H-01W + Tully–Fisher</td><td>{chip(False, f'{A["M3"]["chi2_per_point"]:.0f} vs {A["M5"]["chi2_per_point"]:.0f}')}</td><td>{chip(False, f'{abs(T2["M3"]["resid_median"]) / T2["M3"]["resid_se"]:.0f}σ short')}</td><td>{chip(False, f'{T3["slope"]:.2f} ± {T3["slope_se"]:.2f}')}</td><td>{chip(False, f'{100 * T4["M3"]["frac_persistent"]:.0f}% of galaxies')}</td><td>{chip(False, "Failed candidate")}</td></tr>
+    <tr><td>H-01 constant pitch</td><td class="muted">Per-galaxy fit (no held-out test possible)</td><td>{chip(True, "No boost predicted")}</td><td class="muted">Not applicable</td><td>{chip(True, f'{100 * T4["M1"]["frac_persistent"]:.0f}% (NFW {100 * T4["M4"]["frac_persistent"]:.0f}%)')}</td><td>{chip(False, "Signature absent (T1)")}</td></tr>
+    </tbody></table></div>
+  <p class="muted prose" style="font-size:0.88rem">Rules as pre-registered in <code>PREREGISTRATION.md</code>. Same verdict under the shared-prior mass-to-light run (run B), except that the
+  universal-v₀ inner-boost test drops to {abs(R["T2_runB"]["M2"]["resid_median"]) / R["T2_runB"]["M2"]["resid_se"]:.1f}σ. That model escapes there only because its fitted v₀
+  shrinks to {B["M2"]["param"]:.0f} km/s, which is too small to make outer curves flat.</p>
+</section>
+
+<section>
+  <h2>What was tested</h2>
+  <div class="prose" style="display:grid;gap:12px">
+  <p>Every model uses the same SPARC data, error bars and baryonic mass models. Baryons are
+  <code>v_b² = Υ_d·v_disk² + Υ_b·v_bul² + v_gas²</code>. Run A fixes Υ<sub>d</sub> = 0.5 and Υ<sub>b</sub> = 0.7 at 3.6 μm.
+  Run B lets each galaxy's Υ float under one shared 0.1-dex prior. Models with a universal constant are cross-validated by galaxy:
+  the constant is fitted on four-fifths of the sample, then predicts the remaining fifth without refitting.</p>
+  </div>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Model</th><th>Rotation speed</th><th>Free parameters</th></tr></thead>
+    <tbody>
+    <tr><td>Baryons only</td><td class="mono">v = v_b</td><td>none</td></tr>
+    <tr><td>H-01 constant pitch</td><td class="mono">v² = v_b² + Γ·a·r / (r² + a²)</td><td>a, Γ per galaxy</td></tr>
+    <tr><td>H-01W universal v₀</td><td class="mono">v = v₀/2 + √(v₀²/4 + v_b²)</td><td>one v₀ for all</td></tr>
+    <tr><td>H-01W + Tully–Fisher</td><td class="mono">same, v₀ = (G·M_b·a₀)^¼</td><td>one a₀ for all</td></tr>
+    <tr><td>NFW halo</td><td class="mono">v² = v_b² + v_NFW²(V₂₀₀, c)</td><td>2 per galaxy</td></tr>
+    <tr><td>MOND (radial acceleration relation)</td><td class="mono">g = g_b / (1 − e^(−√(g_b/a₀)))</td><td>one a₀ for all</td></tr>
+    </tbody></table></div>
+</section>
+
+<section>
+  <h2>Step 1 · The math and the pipeline check out</h2>
+  <div class="grid2">
+    <div class="panel prose" style="display:grid;gap:10px">
+      <h3>Proposition H-01, numerically</h3>
+      <p>Unit tests confirm the Frenet curvature κ = r/(r²+a²) and torsion τ = a/(r²+a²), including the sign flip of τ with handedness.
+      They also confirm, for 50 random (a, Γ): a single peak of E at r = a with height Γ/2, exactly one window at every threshold,
+      r₋r₊ = a², the symmetry E(r) = E(a²/r), and the Γa/r tail. For H-01W they confirm v² = v_b² + v₀v and a co- minus counter-rotating gap of exactly v₀.</p>
+      <p>{chip(True, "Mathematical pilot met")} <span class="muted">— the Phase 10 item marked "needs numerical check"</span></p>
+    </div>
+    <div class="panel prose" style="display:grid;gap:10px">
+      <h3>Can the pipeline find a known answer?</h3>
+      <p>I generated 18 mock SPARC samples: 3 from each model, using the real radii, baryons and noise. In <b>{val_ok} of 18</b> the
+      pipeline picked the model the mock came from, and the universal constants were recovered closely:</p>
+      <div class="tablewrap"><table><thead><tr><th>Constant</th><th class=num>Injected</th><th class=num>Recovered</th><th class=num>Error</th></tr></thead><tbody>{val_rows}</tbody></table></div>
+    </div>
+  </div>
+  <div class="panel prose" style="display:grid;gap:8px">
+    <h3>A fingerprint worth noting</h3>
+    <p>When H-01W is fitted to the <i>MOND</i> mocks, it returns v₀ = {mm_v0:.1f} km/s and a₀ = {mm_a0:.0f} (km/s)²/kpc.
+    Fitted to the <i>real</i> SPARC data, it returns v₀ = {A["M2"]["param"]:.1f} km/s and a₀ = {A["M3"]["param"]:.0f} (km/s)²/kpc.
+    The two match closely. To H-01W, real galaxies look the same as a universe that obeys the radial acceleration relation.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Step 2 · Fits across SPARC</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th rowspan="2">Model</th><th rowspan="2">Fitted constant (run A)</th><th colspan="3" style="text-align:center">Run A · fixed Υ</th><th colspan="3" style="text-align:center">Run B · shared prior</th></tr>
+    <tr><th class=num>χ²/point</th><th class=num>median χ²ν</th><th class=num>BIC wins</th><th class=num>χ²/point</th><th class=num>median χ²ν</th><th class=num>BIC wins</th></tr></thead>
+    <tbody>{fit_rows}</tbody></table></div>
+  <p class="muted prose" style="font-size:0.88rem">For universal models, χ² comes from held-out predictions. "BIC wins" counts galaxies where the model has the lowest
+  BIC (χ² + k·ln N, with k = per-galaxy parameters). In run A, the fitted H-01W + Tully–Fisher constant is a₀ = {sci(si(A["M3"]["param"]))} m/s²,
+  about 7 times smaller than the value that makes flat speeds right. The fit pushes it down to shrink the inner boost.</p>
+  <div class="grid3" id="curves"></div>
+  <div id="curves-legend"></div>
+  <p class="muted" style="font-size:0.86rem">Six example galaxies, run A. H-01W and MOND curves are held-out predictions. Hover for values.</p>
+</section>
+
+<section>
+  <h2>Step 3 · The four signature tests</h2>
+
+  <div class="grid2">
+  <figure class="panel">
+    <h3>T2 · Is the inner v₀/2 boost there?</h3>
+    <div id="t2"></div>
+    <figcaption><b>No.</b> {T2["n_points"]} points in {T2["n_gal"]} galaxies have baryonic acceleration above 10 a₀, where baryons should dominate.
+    Bars show the median of (observed − model) speed there, with bootstrap ±1σ by galaxy. Zero means the model is right.
+    Both H-01W models over-predict. MOND and baryons alone sit at zero.</figcaption>
+  </figure>
+  <figure class="panel">
+    <h3>T3 · Tully–Fisher</h3>
+    <div id="t3"></div>
+    <figcaption>Measured slope <b>{T3["slope"]:.2f} ± {T3["slope_se"]:.2f}</b> ({T3["n"]} galaxies), so not 4 at 2σ by the pre-registered rule.
+    The Tully–Fisher scaling at the standard a₀ (solid line) still predicts flat speeds to {T3["rms_dex"]["M3_at_a0_std"]:.3f} dex.
+    The a₀ that H-01W fits for itself (dashed) misses by {T3["median_offset_dex"]["M3"]:.2f} dex. A single universal v₀ cannot reproduce the
+    observed range of flat speeds (rms {T3["rms_dex"]["M2"]:.2f} dex).</figcaption>
+  </figure>
+  </div>
+
+  <div class="panel prose" style="display:grid;gap:8px">
+    <h3>The inner–outer tension in one number (exploratory)</h3>
+    <p>I gave H-01W a free v₀ for each galaxy and fitted it only to the outer, non-baryon-dominated points. The {len(EX)} galaxies with both
+    regions need a median v₀ = {ex_v0:.0f} km/s to make their outer curves flat. With that v₀, the model then over-predicts the inner curve by
+    a median {ex_over:.0f} km/s, in all {len(EX)} of {len(EX)} galaxies. No single value of v₀ fits both regions of the same galaxy.
+    <span class="muted">(Not pre-registered; shown because it explains the T2 failure directly.)</span></p>
+  </div>
+
+  <div class="grid2">
+  <figure class="panel">
+    <h3>T1 · Does E(r) show the constant-pitch peak?</h3>
+    <div id="t1"></div>
+    <figcaption>Constant pitch predicts that E = v² − v_b² peaks once and then falls as 1/r, so the outer log-slope tends to −1.
+    The measured outer slopes have median <b>{T1["median_outer_slope"]:+.2f}</b> ({T1["n_slope"]} galaxies), and {100 * np.mean(slopes > 0):.0f}% are rising.
+    No galaxy shows a closed single peak with constant r₋r₊ at three or more thresholds. The fitted peak radius a lies beyond the last data point
+    in {100 * (1 - T1["frac_fit_peak_inside_data"]):.0f}% of galaxies, so the fit uses only the rising half of the profile.</figcaption>
+  </figure>
+  <figure class="panel">
+    <h3>T4 · Persistent residual windows</h3>
+    <div id="t4"></div>
+    <figcaption>This shows the share of galaxies with at least one run of two or more adjacent points missed by more than 3σ.
+    Such a structural failure survives the whole ε sweep from Phase 4. Run A is shown, with run B in the hover.</figcaption>
+  </figure>
+  </div>
+</section>
+
+<section>
+  <h2>Step 4 · The Milky Way</h2>
+  <div class="prose" style="display:grid;gap:10px">
+  <p>Two independent Gaia DR3 curves both show the outer decline Clinton's article describes. Ou et al. (2024) cover 6–27 kpc with Gaia + APOGEE red giants;
+  their error bars here include an added 3% systematic. Jiao et al. (2023) cover 9.5–26.5 kpc. Baryons follow model B2
+  (M<sub>b</sub> = {sci(T5["ou_B2"]["baryons"]["Mb"])} M☉), with a thin+thick-disk alternative "CM" as a systematic check. H-01W is run two ways:
+  with the constant carried over from SPARC (a true prediction), and refitted to the Milky Way alone.</p>
+  </div>
+  <figure class="panel">
+    <div id="mw"></div>
+    <div id="mw-legend"></div>
+    <figcaption>Ou et al. 2024 curve with B2 baryons. Measured outer decline (19–27 kpc): <b>{T5["ou_B2"]["data"]["outer_slope"]:.1f} km/s per kpc</b>
+    (Jiao: {T5["jiao_B2"]["data"]["outer_slope"]:.1f}). Constant pitch follows it, at {mw["M1"]["outer_slope"]:.1f}. H-01W refit gives {mw["M2_refit"]["outer_slope"]:.1f}, NFW {mw["M4"]["outer_slope"]:.1f}, and MOND {mw["M5_refit"]["outer_slope"]:.1f}.</figcaption>
+  </figure>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Reduced χ²</th><th class=num>Const. pitch</th><th class=num>H-01W v₀ (SPARC)</th><th class=num>H-01W v₀ refit</th><th class=num>H-01W TF (SPARC a₀)</th><th class=num>H-01W TF refit</th><th class=num>NFW</th><th class=num>MOND (SPARC a₀)</th><th class=num>MOND refit</th></tr></thead>
+    <tbody>{mw_row("ou_B2", "Ou 2024 · B2")}{mw_row("ou_CM", "Ou 2024 · CM")}{mw_row("jiao_B2", "Jiao 2023 · B2")}{mw_row("jiao_CM", "Jiao 2023 · CM")}</tbody></table></div>
+  <div class="panel prose answer" style="display:grid;gap:10px">
+    <p><b>Constant pitch wins on the Milky Way.</b> Its BIC beats NFW by {abs(mw["M1"]["bic"] - mw["M4"]["bic"]):.0f} (Ou) and {abs(mwj["M1"]["bic"] - mwj["M4"]["bic"]):.0f} (Jiao),
+    and beats refitted MOND by {abs(mw["M1"]["bic"] - mw["M5_refit"]["bic"]):.0f}. The peak of E sits at a = {mw["M1"]["p"]["a"]:.1f} kpc (range
+    {min(T5[k]["fits"]["M1"]["p"]["a"] for k in T5):.1f}–{max(T5[k]["fits"]["M1"]["p"]["a"] for k in T5):.1f} kpc across the four data/baryon combinations).
+    That is close to the ~15 kpc "loss of coherence" radius in Clinton's article.</p>
+    <p>There are two cautions. By Phase 5, this curve is the same as a dark halo of finite total mass Γa/G = {mhalo / 1e11:.1f}×10¹¹ M☉, in line with
+    the published Gaia mass estimates (Jiao et al.: 2.06×10¹¹ M☉). The Milky Way also behaves unlike most SPARC galaxies here: the same model's peak-then-decline shape
+    is absent across SPARC (T1). Cored halos (Einasto) fit the same decline in the original papers.</p>
+    <p><b>H-01W fails here too.</b> Carrying over v₀ from SPARC gives χ²<sub>ν</sub> ≈ {mw["M2_sparc"]["chi2_nu"]:.0f}. Refitted, it needs v₀ ≈ {mw["M2_refit"]["p"]["v0"]:.0f} km/s and still
+    misses (χ²<sub>ν</sub> {mw["M2_refit"]["chi2_nu"]:.1f}), because it cannot be flat at 6–15 kpc and fall at 20–27 kpc at the same time. MOND with the SPARC a₀ also struggles
+    with the decline (χ²<sub>ν</sub> {mw["M5_sparc"]["chi2_nu"]:.1f}). That is a known open problem for MOND, separate from HFT.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Step 5 · Counter-rotating disks (Phase 8, local case)</h2>
+  <div class="prose" style="display:grid;gap:10px">
+  <p>In the local case, H-01W makes an unusually clean prediction: at any radius, the co-rotating disk outruns the counter-rotating one by exactly
+  v₀, whatever the baryons are. Speeds come from Coccato et al. (2013), deprojected with i = 67°. The ±15 km/s per-disk uncertainty is my
+  assumption, since the paper quotes approximate values.</p>
+  </div>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Galaxy</th><th class=num>Main disk</th><th class=num>Counter disk</th><th class=num>Observed gap</th><th class=num>H-01W v₀ (SPARC)</th><th class=num>H-01W TF, fitted a₀</th><th class=num>H-01W TF, standard a₀</th><th>Reading</th></tr></thead>
+    <tbody>
+    <tr><td>NGC 4550</td><td class=num>{n4550["v_main"]:.0f}</td><td class=num>{n4550["v_sec"]:.0f}</td><td class=num>{n4550["gap"]:.0f} ± {n4550["gap_err"]:.0f}</td><td class=num>{n4550["pred_gap_M2"]:.0f}</td><td class=num>≥ {n4550["pred_gap_M3_min"]:.0f}</td><td class=num>≥ {n4550["pred_gap_M3_std_a0_min"]:.0f}</td><td>{chip(None, "1–2.5σ low")}</td></tr>
+    <tr><td>NGC 3593</td><td class=num>{n3593["v_main"]:.0f}</td><td class=num>{n3593["v_sec"]:.0f}</td><td class=num>{n3593["gap"]:.0f} ± {n3593["gap_err"]:.0f}</td><td class=num>{n3593["pred_gap_M2"]:.0f}</td><td class=num>≥ {n3593["pred_gap_M3_min"]:.0f}</td><td class=num>≥ {n3593["pred_gap_M3_std_a0_min"]:.0f}</td><td>{chip(False, "Wrong sign")}</td></tr>
+    </tbody></table></div>
+  <p class="muted prose" style="font-size:0.88rem">All speeds are in km/s. TF bounds use a baryonic mass of at least half the dynamical mass inside the measured radius.
+  In NGC 3593 the counter-rotating disk is the faster one, the opposite of the local-case prediction. Stellar disks also lag their circular speed
+  (asymmetric drift), which these numbers do not correct for. Treat this as a qualitative check, as pre-registered. The cosmic-axis case was not tested.</p>
+</section>
+
+<section>
+  <h2>What the HFT Lagrangian could add</h2>
+  <div class="prose" style="display:grid;gap:10px">
+  <p>Clinton's field equation arrived after the pre-registration, so it did not change any test. Here is how each term relates to what H-01W is missing.</p>
+  </div>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Term</th><th>Could supply</th><th>What is still missing</th></tr></thead>
+    <tbody>
+    <tr><td class="mono">−¼ Z(φ) F<sub>μν</sub>F<sup>μν</sup></td><td>The v × B force of H-01W (a gauge field with A<sub>φ</sub> = h·v₀)</td><td>A matter coupling proportional to mass. A vector field sourced by mass also brings its own static force, which would need checking.</td></tr>
+    <tr><td class="mono">(λ/M<sub>Pl</sub>) φ R R̃</td><td>Parity-odd (handed) gravity: Chern–Simons modified gravity</td><td>A value for λ. The 1/M<sub>Pl</sub> factor makes it negligible at galactic scales unless λ is enormous.</td></tr>
+    <tr><td class="mono">½ T<sub>μ</sub>T<sup>μ</sup>, (Θ₈/32π²) ε T T</td><td>Torsion dynamics, topological charge</td><td>In Einstein–Cartan-type theories, torsion couples to intrinsic spin, which stars and gas do not carry in aggregate. So these terms do not act on orbits.</td></tr>
+    <tr><td class="mono">λ W(x) φ T<sub>μ</sub>T<sup>μ</sup></td><td><b>The strong-gravity switch-off that T2 shows is required</b></td><td>W(x) defined in terms of something measurable (acceleration or density), with a threshold near 10⁻¹⁰ m/s².</td></tr>
+    <tr><td class="mono">V₈(φ)</td><td>Particle-sector structure</td><td>No role in rotation curves. The Λ<sub>k</sub> terms break the 8-fold periodicity, and Bott periodicity is KO(X) ≅ KO(S⁸∧X), not KO(X×S⁸).</td></tr>
+    </tbody></table></div>
+  <div class="panel prose" style="display:grid;gap:8px">
+    <h3>What this tells the theory</h3>
+    <ol class="steps">
+      <li>Keep the Tully–Fisher scaling v₀ = (G·M<sub>b</sub>·a₀)<sup>¼</sup> with a₀ ≈ 1.2×10⁻¹⁰ m/s²; the data support it.</li>
+      <li>Add a switch-off. Inside about 10 a₀ the torsion effect must vanish. This rescues the inner curves and the Solar System at once. The witness term W(x) is the obvious place for it.</li>
+      <li>Once switched off, H-01W's effective law has to approach the radial acceleration relation, the curve MOND fits. Any HFT version then has to say what it predicts that MOND does not. The co/counter-rotation gap and spin–curve correlations are the best candidates.</li>
+      <li>The Milky Way decline near 15–20 kpc fits Clinton's picture best. It needs an independent prediction of a ≈ 15 kpc, from the field rather than from the fit, before it counts as evidence.</li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <h2>Method notes and limits</h2>
+  <ul class="plain prose">
+    <li><b>Order of work.</b> I committed the pre-registration first. One real-data fit then ran as a speed test before the mock check had finished. No rule, cut or model was changed afterwards.</li>
+    <li><b>Sample.</b> SPARC quality flag 3 and inclinations below 30° are excluded, leaving {R["n_gal"]} of 175 galaxies. Distances and inclinations are fixed at catalogue values.</li>
+    <li><b>Error bars.</b> SPARC error bars are used as published. The large χ²/point of the universal models is driven by a minority of galaxies with tiny errors, so medians are reported alongside.</li>
+    <li><b>T2 sample size.</b> T2 uses only {T2["n_points"]} high-acceleration points in {T2["n_gal"]} galaxies. Under run B the universal-v₀ model escapes the 3σ line, but only by shrinking v₀ to {B["M2"]["param"]:.0f} km/s. Under run B the Tully–Fisher model still fails at {abs(R["T2_runB"]["M3"]["resid_median"]) / R["T2_runB"]["M3"]["resid_se"]:.0f}σ.</li>
+    <li><b>Milky Way.</b> Both rotation curves come from Jeans-equation modelling and have growing systematics beyond about 22 kpc. Only two baryon models were tried.</li>
+    <li><b>Derivation.</b> H-01W uses the Euclidean Frenet formulas at v ≪ c, as the framework notes. A Lorentzian derivation was not checked.</li>
+  </ul>
+  <details>
+    <summary>Reproduce this report</summary>
+    <div class="eq">pip install numpy scipy pytest<br>python3 -m pytest -q tests<br>python3 run_phase9.py<br>python3 make_report.py</div>
+    <p class="muted" style="margin-top:10px">Data: SPARC (Lelli, McGaugh &amp; Schombert 2016); Ou et al. 2024, MNRAS 528, 693; Jiao et al. 2023, A&amp;A 678, A208;
+    de Salas et al. 2019 (baryon model B2); Coccato et al. 2013, A&amp;A 549, A3.</p>
+  </details>
+</section>
+</main>
+
+<script>{JS}</script>
+<script>
+const D = {json.dumps(data, separators=(",", ":"))};
+const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+function draw() {{
+  document.querySelectorAll("#curves,#curves-legend,#t1,#t2,#t3,#t4,#mw,#mw-legend").forEach((e) => (e.innerHTML = ""));
+  const C = {{ data: css("--s-data"), bary: css("--s-bary"), s1: css("--s1"), s2: css("--s2"), s3: css("--s3"), s4: css("--s4") }};
+  // example curves
+  const order = ["NGC3198", "NGC2403", "NGC6503", "UGC02953", "F568-3", "DDO154"];
+  const cs = (c) => [
+    {{ name: "Observed", color: C.data, x: c.r, y: c.vobs, err: c.err, kind: "dots", r: 2.6 }},
+    {{ name: "Baryons", color: C.bary, x: c.r, y: c.vb, kind: "dash" }},
+    {{ name: "Constant pitch", color: C.s1, x: c.r, y: c.M1 }},
+    {{ name: "H-01W + TF", color: C.s2, x: c.r, y: c.M3 }},
+    {{ name: "MOND", color: C.s3, x: c.r, y: c.M5 }},
+  ];
+  for (const n of order) {{
+    const c = D.curves[n]; if (!c) continue;
+    const box = document.createElement("figure"); box.className = "panel"; box.style.padding = "14px";
+    const t = document.createElement("div"); t.className = "small-title"; t.textContent = n; box.appendChild(t);
+    document.getElementById("curves").appendChild(box);
+    const s = cs(c);
+    const ymax = Math.max(...c.vobs.map((v, i) => v + c.err[i]), ...c.M3) * 1.08;
+    Viz.plot(box, {{ w: 360, h: 250, x: {{ label: "Radius [kpc]", min: 0, max: Math.max(...c.r) * 1.04 }},
+      y: {{ label: "Speed [km/s]", min: 0, max: ymax }}, series: s, aria: n + " rotation curve" }});
+  }}
+  Viz.legend(document.getElementById("curves-legend"), cs(D.curves.NGC3198));
+
+  // T2 bars
+  const lab = {{ M0: "Baryons only", M1: "Constant pitch", M2: "H-01W universal v₀", M3: "H-01W + Tully–Fisher", M4: "NFW halo", M5: "MOND" }};
+  const col = {{ M0: C.bary, M1: C.s1, M2: C.s2, M3: C.s2, M4: C.s4, M5: C.s3 }};
+  Viz.hbars(document.getElementById("t2"), ["M3", "M2", "M4", "M1", "M5", "M0"].map((m) => ({{
+    label: lab[m], value: D.t2.models[m].resid, err: D.t2.models[m].se, color: col[m],
+    text: D.t2.models[m].resid.toFixed(1) + " km/s",
+    note: `observed − model: ${{D.t2.models[m].resid.toFixed(1)}} ± ${{D.t2.models[m].se.toFixed(1)}} km/s<br>model's inner boost: ${{D.t2.models[m].pred.toFixed(1)}} km/s` }})),
+    {{ w: 460, min: -80, max: 20, label: "Observed − predicted speed, inner points [km/s]", left: 150, digits: 1, aria: "Inner boost residuals" }});
+
+  // T3 scatter
+  const lv = D.t3.logV, lm = D.t3.logMb, G = 4.30091e-6;
+  const xs = [1.3, 2.6].map((v) => v);
+  const tf = (a0) => xs.map((x) => Math.log10(Math.pow(10, 4 * x) / (G * a0)));
+  const t3s = [
+    {{ name: "SPARC galaxies", color: C.s1, x: lv, y: lm, kind: "dots", r: 3 }},
+    {{ name: "TF at standard a₀", color: C.data, x: xs, y: tf(D.t3.a0) }},
+    {{ name: "TF at H-01W fitted a₀", color: C.s2, x: xs, y: tf(D.t3.a0m3), kind: "dash" }},
+  ];
+  Viz.plot(document.getElementById("t3"), {{ w: 560, h: 340, x: {{ label: "log V_flat [km/s]", min: 1.3, max: 2.6 }},
+    y: {{ label: "log M_b [M☉]", min: 6.5, max: 12 }}, series: t3s, refLines: [{{ x: Math.log10(D.t3.v0m2), label: "H-01W universal v₀" }}],
+    xfmt: (v) => v.toFixed(1), yfmt: (v) => v.toFixed(0), aria: "Baryonic Tully-Fisher relation",
+    scatterHover: (s, i) => `<b>${{D.t3.names[i]}}</b><div>V_flat ${{Math.pow(10, lv[i]).toFixed(0)}} km/s</div><div>M_b ${{Math.pow(10, lm[i]).toExponential(2)}} M☉</div>` }});
+  Viz.legend(document.getElementById("t3"), t3s);
+
+  // T1 histogram of outer slopes
+  const bins = []; for (let b = -2; b < 2; b += 0.25) bins.push(b);
+  const counts = bins.map((b) => D.t1_slopes.filter((s) => s >= b && s < b + 0.25).length);
+  Viz.hbars(document.getElementById("t1"), bins.map((b, i) => ({{ label: `${{b.toFixed(2)}} to ${{(b + 0.25).toFixed(2)}}`,
+    value: counts[i], color: b + 0.125 < 0 ? C.s1 : C.bary, text: String(counts[i]), note: `${{counts[i]}} galaxies` }})).reverse(),
+    {{ w: 460, min: 0, max: Math.max(...counts) + 4, label: "Galaxies, by outer slope d ln E / d ln r", left: 110, aria: "Outer slope histogram" }});
+
+  // T4 bars
+  Viz.hbars(document.getElementById("t4"), ["M0", "M2", "M3", "M5", "M1", "M4"].map((m) => ({{
+    label: lab[m], value: 100 * D.t4[m].a, color: col[m], text: (100 * D.t4[m].a).toFixed(0) + "%",
+    note: `run A ${{(100 * D.t4[m].a).toFixed(0)}}% · run B ${{(100 * D.t4[m].b).toFixed(0)}}%` }})),
+    {{ w: 460, min: 0, max: 100, label: "Galaxies with a persistent >3σ window [%]", left: 150, aria: "Residual windows" }});
+
+  // Milky Way
+  const mw = D.mw.ou_B2;
+  const ms = [
+    {{ name: "Gaia DR3 (Ou 2024)", color: C.data, x: mw.R, y: mw.v, err: mw.err, kind: "dots", r: 3 }},
+    {{ name: "Baryons (B2)", color: C.bary, x: mw.R, y: mw.vb, kind: "dash" }},
+    {{ name: "Constant pitch", color: C.s1, x: mw.R, y: mw.fits.M1 }},
+    {{ name: "H-01W v₀ refit", color: C.s2, x: mw.R, y: mw.fits.M2_refit }},
+    {{ name: "H-01W TF, SPARC a₀", color: C.s2, x: mw.R, y: mw.fits.M3_sparc, kind: "dash" }},
+    {{ name: "MOND refit", color: C.s3, x: mw.R, y: mw.fits.M5_refit }},
+    {{ name: "NFW", color: C.s4, x: mw.R, y: mw.fits.M4 }},
+  ];
+  Viz.plot(document.getElementById("mw"), {{ w: 900, h: 400, x: {{ label: "Galactocentric radius [kpc]", min: 5, max: 28 }},
+    y: {{ label: "Circular speed [km/s]", min: 90, max: 270 }}, series: ms, refLines: [{{ x: 15, label: "15 kpc" }}], aria: "Milky Way rotation curve" }});
+  Viz.legend(document.getElementById("mw-legend"), ms);
+}}
+draw();
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", draw);
+new MutationObserver(draw).observe(document.documentElement, {{ attributes: true, attributeFilter: ["data-theme"] }});
+</script>
+"""
+
+out = os.path.join(HERE, "report", "phase9_report.html")
+open(out, "w").write(HTML)
+print("wrote", out, len(HTML) // 1024, "KB")

@@ -10,3 +10,33 @@ Run B (shared prior on M/L)
   M0 Baryons only             chi2/pt= 119.006 
   M1 H-01 constant pitch      chi2/pt=   3.183 
   M2 H-01W universal v0       chi2/pt=  98.843 35.98594856609686
+  M3 H-01W + Tully-Fisher     chi2/pt=  59.237 677.9207677412367
+  M4 NFW halo                 chi2/pt=   3.158 
+  M5 MOND (RAR)               chi2/pt=   8.596 2783.83159184765
+T1 constant-pitch signature
+T2 inner boost
+T3 Tully-Fisher
+T4 residual windows
+T5 Milky Way
+  ou/B2: M0=142.21, M1=0.27, M2_sparc=55.57, M2_refit=3.16, M3_sparc=9.30, M3_refit=3.16, M4=0.58, M5_sparc=5.69, M5_refit=0.78
+  ou/CM: M0=135.60, M1=0.20, M2_sparc=50.95, M2_refit=1.54, M3_sparc=6.24, M3_refit=1.54, M4=0.36, M5_sparc=5.08, M5_refit=1.28
+  jiao/B2: M0=351.80, M1=0.83, M2_sparc=134.00, M2_refit=5.44, M3_sparc=19.27, M3_refit=5.44, M4=1.48, M5_sparc=10.79, M5_refit=1.77
+  jiao/CM: M0=329.58, M1=0.54, M2_sparc=120.12, M2_refit=3.55, M3_sparc=12.68, M3_refit=3.55, M4=1.07, M5_sparc=7.84, M5_refit=1.95
+T6 counter-rotating disks
+{
+ "M2": {
+  "heldout_within_20pct_of_MOND": false,
+  "inner_boost_ok": false,
+  "tf_slope_ok": false,
+  "windows_ok": false,
+  "candidate": false
+ },
+ "M3": {
+  "heldout_within_20pct_of_MOND": false,
+  "inner_boost_ok": false,
+  "tf_slope_ok": false,
+  "windows_ok": false,
+  "candidate": false
+ }
+}
+done in 1821s
