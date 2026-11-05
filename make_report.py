@@ -275,6 +275,19 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
       <div class="tablewrap"><table><thead><tr><th>Constant</th><th class=num>Injected</th><th class=num>Recovered</th><th class=num>Error</th></tr></thead><tbody>{val_rows}</tbody></table></div>
     </div>
   </div>
+  <div class="panel prose" style="display:grid;gap:10px">
+    <h3>The Lorentzian derivation agrees</h3>
+    <p>Phase 7 used the Euclidean Frenet formulas on a spacetime curve. Redone properly in Minkowski space,
+    the worldline X(t) = (ct, r cos ωt, r sin ωt) has these values, with β = v/c and γ = 1/√(1−β²):</p>
+    <div class="tablewrap"><table><thead><tr><th></th><th>Euclidean (Phase 7)</th><th>Lorentzian</th><th>Leading order</th></tr></thead><tbody>
+      <tr><td>Curvature κ</td><td class="mono">rω² / (c² + v²)</td><td class="mono">γ² v² / (r c²)</td><td class="mono">v² / (r c²)</td></tr>
+      <tr><td>Torsion τ</td><td class="mono">cω / (c² + v²)</td><td class="mono">γ² ω / c</td><td class="mono">v / (r c)</td></tr>
+    </tbody></table></div>
+    <p>Both ratios are γ²(1 + β²) ≈ 1 + 2β². At 220 km/s that is a 1.1×10⁻⁶ correction, so v₀ = Γ/c, the law v² = v_b² + v₀v and the inner
+    v₀/2 boost are unchanged. The H-01W failures above come from the data, not from the approximation. One new feature: the Lorentzian binormal has a
+    time component of size γβ. A covariant force law, such as the v × B Lagrangian of Phase 7, is needed to fix the direction of the torsion force.</p>
+    <p>{chip(True, "Phase 7 caveat closed")} <span class="muted">— checked numerically in <code>tests/test_lorentzian.py</code> for β from 0.001 to 0.99</span></p>
+  </div>
   <div class="panel prose" style="display:grid;gap:8px">
     <h3>A fingerprint worth noting</h3>
     <p>When H-01W is fitted to the <i>MOND</i> mocks, it returns v₀ = {mm_v0:.1f} km/s and a₀ = {mm_a0:.0f} (km/s)²/kpc.
@@ -426,7 +439,7 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
     <li><b>Error bars.</b> SPARC error bars are used as published. The large χ²/point of the universal models is driven by a minority of galaxies with tiny errors, so medians are reported alongside.</li>
     <li><b>T2 sample size.</b> T2 uses only {T2["n_points"]} high-acceleration points in {T2["n_gal"]} galaxies. Under run B the universal-v₀ model escapes the 3σ line, but only by shrinking v₀ to {B["M2"]["param"]:.0f} km/s. Under run B the Tully–Fisher model still fails at {abs(R["T2_runB"]["M3"]["resid_median"]) / R["T2_runB"]["M3"]["resid_se"]:.0f}σ.</li>
     <li><b>Milky Way.</b> Both rotation curves come from Jeans-equation modelling and have growing systematics beyond about 22 kpc. Only two baryon models were tried.</li>
-    <li><b>Derivation.</b> H-01W uses the Euclidean Frenet formulas at v ≪ c, as the framework notes. A Lorentzian derivation was not checked.</li>
+    <li><b>Derivation.</b> The Phase 7 caveat is closed. The Lorentzian Frenet–Serret derivation agrees with the Euclidean one at leading order, with corrections near 10⁻⁶ (see Step 1). Curved-spacetime corrections along real orbits were not computed. They should also be of order (v/c)².</li>
   </ul>
   <details>
     <summary>Reproduce this report</summary>

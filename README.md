@@ -18,6 +18,7 @@ rotation curve, and two counter-rotating galaxies.
 | `hft9/milkyway.py` | Gaia DR3 curves, Milky Way baryon models, test T5 |
 | `hft9/validate.py` | Mock injection–recovery check |
 | `tests/test_math.py` | Numerical proof checks: Frenet κ, τ; Proposition H-01; H-01W solution |
+| `tests/test_lorentzian.py` | Lorentzian Frenet–Serret check of the Phase 7 worldline helix |
 | `run_phase9.py` | Runs everything and writes `results/results.json` |
 | `make_report.py` | Builds the HTML report from the JSON |
 
