@@ -77,9 +77,26 @@ Full report: `report/phase9_report.html`. "Pre-reg" = rules committed before fit
 | Deficit follows angle as handedness predicts | ❌ Fail | Peaks at 90°, tracks gas turbulence |
 | **Verdict** | ❌ **No evidence for handedness** | Unsettled captured gas, not a handed force |
 
+## Field memory / wakes, MaNGA (pre-reg)
+
+| Indicator | Result | Limit on extra rotation speed |
+|---|---|---|
+| Recent merger / disturbed | ❌ No effect | ≤ 2% |
+| Tidal neighbour | ❌ No effect | ≤ 1% |
+| Group / cluster halo | ❌ No effect | ≤ 2% |
+| **Verdict** | ❌ **No detectable memory** | Wakes too weak or too short-lived to explain the Bullet Cluster or cluster mass |
+
+## Bullet Cluster (preliminary, not pre-reg)
+
+| Model | Result |
+|---|---|
+| Switched bridge (instant field) | ❌ Mass follows gas; clusters short ~2.5× |
+| With "undertow" memory | ⚠️ Could fix position, not amount; memory test above finds no supporting wake |
+
 ## Bottom line
 
 - ❌ H-01 / H-01W as written: **fail**.
 - ✅ A switched, nonlinear-scalar version **passes nearly everything** — but behaves like MOND.
 - ❓ HFT's distinguishing feature (handedness, ε_h): **not detected**; |ε_h| ≲ 0.4.
+- ❌ Field memory (wakes from mergers/neighbours): **not detected** in galaxies.
 - ➡️ Next: separate the two stellar disks in MaNGA counter-rotators, or use settled cold gas (HI/CO).

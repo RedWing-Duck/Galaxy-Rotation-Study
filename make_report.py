@@ -16,6 +16,7 @@ BR = json.load(open(os.path.join(HERE, "explore", "bridge_results.json")))
 SW = json.load(open(os.path.join(HERE, "explore", "switched_results.json")))
 GT = json.load(open(os.path.join(HERE, "explore", "gas_test_results.json")))
 GF = json.load(open(os.path.join(HERE, "explore", "gas_test_followup.json")))
+MEM = json.load(open(os.path.join(HERE, "explore", "memory_results.json")))
 V = json.load(open(os.path.join(HERE, "results", "validation.json")))
 JS = open(os.path.join(HERE, "report", "charts.js")).read()
 A0 = R["meta"]["a0_std"]
@@ -220,6 +221,15 @@ gf_rows = "".join(
     f"<tr><td class=num>{b['lo']}–{b['hi']}°</td><td class=num>{b['n']:,}</td><td class=num>{b['median_resid']:+.2f} ± {b['se']:.2f}</td>"
     f"<td class=num>{b['handed_pred_at_eps0p9']:+.2f}</td><td class=num>{b['median_gas_sigma']:.0f}</td><td class=num>{b['median_n']:.1f}</td></tr>"
     for b in GF["bins"])
+
+
+_mem_names = {"disturbed_or_merger": "Recent merger or disturbance (Galaxy Zoo votes)",
+              "tidal_Q_nn": "Current tidal pull from the nearest neighbour (GEMA)",
+              "halo_logMh": "Group or cluster halo mass (GEMA)"}
+mem_rows = "".join(
+    f"<tr><td>{_mem_names[k]}</td><td class=num>{v['n']}</td><td class=num>{v['rho']:+.3f}</td><td class=num>{v['p']:.2f}</td>"
+    f"<td class=num>{v['top_minus_bottom_dex']:+.3f} ± {v['se']:.3f}</td><td class=num>≤ +{100 * (10 ** v['upper95_dex'] - 1):.0f}%</td></tr>"
+    for k, v in MEM["primary"].items())
 
 
 HTML = f"""<title>H-01 Phase 9 Results</title>
@@ -937,6 +947,25 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
     <p><b>No evidence for handedness.</b> The pre-registered rule flagged a detection, but the deficit is too large for HFT's switched model, and it peaks near 90° instead of growing steadily toward 180°. Both point to unsettled captured gas, the systematic named in advance, not to a handed field.</p>
     <p><b>What it means for ε<sub>h</sub>.</b> In this sample the settling effect is several times larger than any handed signal the model allows, so gas speeds alone cannot measure ε<sub>h</sub>. A usable version would compare counter-rotating and co-rotating gas only where the gas is demonstrably settled: low turbulence (gas rotation well above its dispersion), regular velocity fields, and radii beyond the switch-off where the predicted effect is largest. A cold-gas tracer such as HI or CO would help. The stellar route (Appendix F, step 2), splitting two counter-rotating stellar disks and correcting each for its own dispersion, remains the most direct measurement.</p>
     <p class="muted" style="font-size:0.88rem">Code and output: <code>explore/manga_measure.py</code>, <code>explore/manga_run.py</code>, <code>explore/gas_test.py</code>, <code>explore/gas_test_followup.py</code>, <code>data/manga/kinematics.csv</code>, <code>explore/gas_test_results.json</code>. The angle check was designed after seeing the pre-registered result.</p>
+  </div>
+</section>
+<section>
+  <div class="eyebrow">Appendix H · Field-memory ("wake") test on MaNGA, pre-registered</div>
+  <h2>Does the field remember past mergers and passing neighbours?</h2>
+  <div class="prose" style="display:grid;gap:10px">
+  <p>Every model so far has an instantaneous field, set only by where the visible matter is right now. The idea tested here is that the field also carries its <b>history</b>: wakes from past mergers, wakes from passing neighbours and clusters, and a tiny cosmic residual. In its simplest form the field relaxes toward the switched-bridge field of today's matter with a memory time τ:</p>
+  <div class="eq">∂φ/∂t = −(φ − φ<sub>eq</sub>) / τ</div>
+  <p>A galaxy that has been quiet for much longer than τ is unchanged, so the SPARC results stand. If memory exists, a galaxy with a recent merger, a close neighbour, or a crowded group around it carries <b>extra</b> field and should rotate <b>faster</b> than quiet galaxies of the same mass. The idea would also explain the Milky Way's steep outer drop (its unusually quiet history), clusters' missing mass (many mergers), and the Bullet Cluster offset (a pre-collision wake moving on with the galaxies). A perfectly even cosmic residual exerts no force, so it is not tested.</p>
+  <p><b>Method.</b> I used the MaNGA gas rotation speeds from Appendix G, keeping only gas that rotates with the stars and is clearly settled: low turbulence, with rotation more than 1.5× the dispersion. That left {MEM["n_settled"]} galaxies. Unsettled gas rotates slower, the opposite of the predicted effect, so it was removed rather than modelled. The Tully–Fisher baseline of these galaxies has a scatter of only {MEM["tf_scatter"]:.3f} dex. Each galaxy's offset from it was compared with three history indicators from SDSS catalogues. Rules were committed first (<code>explore/MEMORY_PREREGISTRATION.md</code>).</p>
+  </div>
+  <div class="tablewrap"><table>
+    <thead><tr><th>History indicator</th><th class=num>Galaxies</th><th class=num>Spearman rho</th><th class=num>p</th><th class=num>Top − bottom quartile [dex]</th><th class=num>95% limit on extra speed</th></tr></thead>
+    <tbody>{mem_rows}</tbody></table></div>
+  <div class="panel prose answer" style="display:grid;gap:10px">
+    <h3>Outcome: {chip(False, "No detectable memory")}</h3>
+    <p>Galaxies with recent mergers, strong tidal neighbours, or massive group and cluster halos rotate no faster than quiet ones. All three correlations are slightly negative and none is significant. The same holds when gas turbulence is added to the baseline. At 95% confidence, any extra speed from inherited wakes is below about 1–2%, which means below about 2–5% of the gravitational pull.</p>
+    <p><b>What it means.</b> A field that remembers mergers for long enough to explain the Bullet Cluster (τ of at least about 150 million years) should leave recently merged galaxies spinning faster, and it does not. If the field has memory, its wakes are either very weak inside galaxies or fade much faster than the Bullet Cluster requires. So the idea does not, on this evidence, rescue the cluster-scale missing mass. The remaining caveat: the settled-gas cut keeps mostly mild disturbances, because violent mergers rarely have settled gas, so the strongest wakes may be under-sampled.</p>
+    <p class="muted" style="font-size:0.88rem">Code and output: <code>explore/memory_test.py</code>, <code>explore/memory_results.json</code>. Catalogues: GEMA-VAC 2.0.2 and Galaxy Zoo MaNGA v2.0.1 (SDSS DR17).</p>
   </div>
 </section>
 </main>
