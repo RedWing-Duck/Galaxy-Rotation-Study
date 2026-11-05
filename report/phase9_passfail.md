@@ -1,0 +1,85 @@
+# H-01 Phase 9 — Pass/Fail Summary
+
+Helix Field Theory (C. Desveaux) rotation models vs SPARC (153 galaxies), Gaia DR3 Milky Way, dwarf galaxies, MaNGA (5,621 galaxies).
+Full report: `report/phase9_report.html`. "Pre-reg" = rules committed before fitting.
+
+## Math and pipeline
+
+| Test | Result | Note |
+|---|---|---|
+| Proposition H-01 (single peak, r₋r₊ = a²) | ✅ Pass | Verified numerically |
+| Lorentzian vs Euclidean derivation | ✅ Pass | Differ by ~10⁻⁶ at galaxy speeds |
+| Pipeline recovers known answers (18 mocks) | ✅ Pass | 18/18, constants within 0.3% |
+
+## Main models (pre-reg)
+
+| Model | Held-out fit | Inner boost | Tully–Fisher | Misfit windows | Verdict |
+|---|---|---|---|---|---|
+| H-01W universal v₀ | ❌ | ❌ | ❌ | ❌ | **Fail** |
+| H-01W + Tully–Fisher | ❌ | ❌ (14σ) | ❌ (slope 3.6) | ❌ | **Fail** |
+| H-01 constant pitch | n/a | ✅ | n/a | ✅ | **Fail** — own peak shape absent in all 153 galaxies |
+
+## Milky Way (Gaia DR3)
+
+| Model | Result | Note |
+|---|---|---|
+| Constant pitch | ✅ Best fit | Peak at ~15.7 kpc; but equals a light dark-matter halo |
+| H-01W (SPARC constants) | ❌ Fail | χ²ν ≈ 56 |
+| Dropoff is real (≤ 22 kpc data only) | ✅ Holds | Steepest 1–9% vs SPARC |
+| Dropoff is universal (escape-point radius) | ❌ Fail | SPARC galaxies don't show it |
+| Dropoff tied to galaxy type | ❌ Fail | Milky-Way-like spirals don't show it |
+
+## Counter-rotating disks (local handedness, H-01W)
+
+| Galaxy | Result |
+|---|---|
+| NGC 4550 | ⚠️ Inconclusive (1–2.5σ low) |
+| NGC 3593 | ❌ Fail (wrong sign) |
+
+## Exploratory fixes and benchmarks (not pre-reg)
+
+| Test | Result | Note |
+|---|---|---|
+| Local-source v₀ | ❌ Fail | Best MW prediction of the three attempts, still over-boosts centres |
+| Coherence switch-off | ⚠️ Partial | Fixes inner boost; SPARC still poor |
+| Coherence radius | ❌ Fail | SPARC rejects any outer cutoff |
+| MOG (Moffat) benchmark | ⚠️ Partial | Passes inner boost + MW decline; fails SPARC overall |
+| Non-rotating dwarfs: rotation-only field | ❌ Fail | Observed mass 77× prediction |
+| Non-rotating dwarfs: time-sourced field | ✅ Mostly | Bright dwarfs fit; faintest under-predicted |
+
+## Scalar–torsion bridge proposal (pre-reg)
+
+| Check | Result |
+|---|---|
+| Field equations / force law derived | ❌ Not provided |
+| W(x) switch-off idea | ✅ Right idea |
+| Bott periodicity statement | ❌ Incorrect |
+| Constant Θ₈ topological term | ❌ Inactive (total derivative) |
+| Simulated as written (witness coupling) | ❌ Fail — effect inert (0.1%) |
+
+## Switched bridge: nonlinear scalar + switch-off + handed term (pre-reg)
+
+| Test | Result |
+|---|---|
+| SPARC held-out fit (60 vs MOND 60) | ✅ Pass |
+| Inner boost | ✅ Pass |
+| Misfit windows | ✅ Pass |
+| Dwarfs | ✅ Pass |
+| Solar System | ✅ Pass |
+| Counter-rotating disks | ❌ Fail (NGC 4550, 2.6σ) — passes with realistic dwarf mass-to-light |
+| **Verdict** | ⚠️ **Fails 1 rule**; works, but as a MOND-type theory — handedness not detected |
+
+## Handedness gas test, MaNGA (pre-reg)
+
+| Test | Result | Note |
+|---|---|---|
+| Pre-registered rule | ⚠️ Formal "detection" | Counter-rotating gas 16% slower |
+| Deficit follows angle as handedness predicts | ❌ Fail | Peaks at 90°, tracks gas turbulence |
+| **Verdict** | ❌ **No evidence for handedness** | Unsettled captured gas, not a handed force |
+
+## Bottom line
+
+- ❌ H-01 / H-01W as written: **fail**.
+- ✅ A switched, nonlinear-scalar version **passes nearly everything** — but behaves like MOND.
+- ❓ HFT's distinguishing feature (handedness, ε_h): **not detected**; |ε_h| ≲ 0.4.
+- ➡️ Next: separate the two stellar disks in MaNGA counter-rotators, or use settled cold gas (HI/CO).
