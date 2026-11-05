@@ -591,6 +591,61 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 0; }
     <p class="muted" style="font-size:0.88rem">Code and output: <code>explore/dwarfs.py</code> and <code>explore/dwarfs_results.json</code>; catalogue source in <code>data/dwarfs/</code>.</p>
   </div>
 </section>
+<section>
+  <div class="eyebrow">Appendix E · Review and test of the scalar–torsion "bridge" proposal</div>
+  <h2>Does coupling φ to torsion supply the physical bridge?</h2>
+  <div class="prose" style="display:grid;gap:10px">
+  <p>A proposal shared on 5 November 2026 suggested three ways to attach the scalar field φ to torsion in HFT. (1) A <b>witness coupling</b> λ·W(x)·φ·T<sub>μ</sub>T<sup>μ</sup>, where W(x) switches the effect off in dense regions. (2) A <b>non-minimal f(T, φ)</b> teleparallel function. (3) A <b>topological term</b> Θ₈·ε·T·T with Θ₈ = 8πn. It concluded that this "satisfies the physical bridge requirement". The framework defines that requirement as an HFT field equation that produces the v × B force, sets v₀ or a₀, and switches off in strong gravity. This appendix reviews the proposal, then derives and tests its weak-field consequences.</p>
+  </div>
+
+  <div class="tablewrap"><table>
+    <thead><tr><th>Claim in the proposal</th><th>Assessment</th></tr></thead>
+    <tbody>
+    <tr><td>W(x) switches torsion off in dense regions near a₀</td><td><span class="chip pass"><b aria-hidden="true">✓</b>Right idea</span> The inner-boost test showed this is needed, and a switch-off fixes the inner curves. But W(x) is described, not defined. A prediction needs an explicit function of a measurable, frame-independent quantity, with a threshold and a steepness.</td></tr>
+    <tr><td>φ·T<sub>μ</sub>T<sup>μ</sup> gives HFT its torsion force</td><td><span class="chip fail"><b aria-hidden="true">✕</b>Not shown</span> No field equations or force law are derived. T<sub>μ</sub>T<sup>μ</sup> is also mirror-symmetric (parity-even), so this term cannot produce left/right handedness, HFT's distinguishing feature.</td></tr>
+    <tr><td>f(T, φ) lets the vacuum alter the orbital pitch a = c/ω</td><td><span class="chip fail"><b aria-hidden="true">✕</b>Circular</span> f(T, φ) theories are a real, published class, but the pitch is set by the orbit's own angular speed ω. A field can change it only by changing the orbital speed, which is what the theory must predict. f(T) theories also have known Lorentz-symmetry and extra-mode issues, and need Solar System checks.</td></tr>
+    <tr><td>V₈ encodes Bott periodicity, KO(X) ≅ KO(X×S⁸)</td><td><span class="chip fail"><b aria-hidden="true">✕</b>Incorrect</span> The correct statement uses the suspension: KO(X) ≅ KO(S⁸∧X). The Λ<sub>k</sub>(φ/φ₀)<sup>2k</sup> terms also break the 8-fold periodicity.</td></tr>
+    <tr><td>Θ₈·ε·T·T with constant Θ₈ = 8πn protects soliton cores</td><td><span class="chip fail"><b aria-hidden="true">✕</b>Inactive</span> With zero curvature, ε·T·T is a total derivative. With a constant coefficient it does not change the field equations at all. It only acts if multiplied by φ, and that φ-coupled version is the natural source of handedness.</td></tr>
+    <tr><td>De-braiding beyond 15 kpc from the Large Magellanic Cloud</td><td><span class="chip fail"><b aria-hidden="true">✕</b>Unsupported</span> The LMC is about 50 kpc away. Destabilizing proton- and electron-scale solitons in the outer Milky Way would make ordinary matter there unstable, which is not observed.</td></tr>
+    <tr><td>"Satisfies the physical bridge"</td><td><span class="chip fail"><b aria-hidden="true">✕</b>Not yet</span> None of the three requirements is shown. No field equations, a₀ inserted by hand, switch-off described but not defined.</td></tr>
+    </tbody></table></div>
+
+  <div class="panel prose" style="display:grid;gap:10px">
+    <h3>Turning the proposal into a prediction</h3>
+    <p>To test it anyway, I took the minimal reading of the witness coupling and derived its weak-field limit. The assumptions were committed before any fitting, in <code>explore/BRIDGE_PREREGISTRATION.md</code>:</p>
+    <ol class="steps">
+      <li>In a weak, static teleparallel field, the torsion vector follows the gradient of the Newtonian potential, so T<sub>μ</sub>T<sup>μ</sup> ∝ g², the local gravitational acceleration squared.</li>
+      <li>Varying the action with respect to φ, with V₈ flat on galactic scales, gives ∇²φ = −σ·W·g². The scalar is sourced by the switched-on gravitational field energy.</li>
+      <li>Varying with respect to the tetrad, the λ·W·φ·T² term rescales the strength of gravity: g = g<sub>N</sub> / (1 − K·W·φ), solved self-consistently.</li>
+      <li>The switch-off: W = 1 / (1 + (g<sub>N</sub>/g<sub>c</sub>)²). Universal constants K and g<sub>c</sub> are fitted on SPARC with held-out galaxies.</li>
+      <li>The handed part, from a φ-coupled topological term, is added as h·ε<sub>h</sub>·W·v₀·v, with v₀ = (G·M<sub>b</sub>·a₀)<sup>¼</sup>. Its strength ε<sub>h</sub> is fitted separately.</li>
+    </ol>
+  </div>
+
+  <div class="tablewrap"><table>
+    <thead><tr><th>Version</th><th class=num>SPARC χ²/pt</th><th class=num>Median χ²ν</th><th class=num>Inner boost: observed − predicted [km/s]</th><th class=num>Galaxies with persistent misses</th><th class=num>Milky Way χ²ν, Ou</th><th class=num>Milky Way χ²ν, Jiao</th></tr></thead>
+    <tbody><tr><td>Witness coupling only (held-out)</td><td class=num>776</td><td class=num>113</td><td class=num>+1 ± 6</td><td class=num>97%</td><td class=num>136</td><td class=num>343</td></tr><tr><td>Witness + handed part (ε<sub>h</sub> = 0.61, fitted on all SPARC, so not held-out)</td><td class=num>122</td><td class=num>25</td><td class=num>-7 ± 6</td><td class=num>90%</td><td class=num>8.6</td><td class=num>18.3</td></tr><tr><td>MOND (pre-registered, for comparison)</td><td class=num>60</td><td class=num>10</td><td class=num>0 ± 6</td><td class=num>71%</td><td class=num>5.7</td><td class=num>10.8</td></tr></tbody></table></div>
+
+  <div class="grid2">
+    <div class="panel prose" style="display:grid;gap:8px">
+      <h3>The witness coupling is inert</h3>
+      <p>The best fit sets the coupling so weak that it boosts outer speeds by only 0.1%. Its fit is no better than visible matter alone. The reason is structural. A scalar sourced by gravitational field energy falls off as 1/r outside a galaxy, so it cannot give flat rotation curves. And the feedback g = g<sub>N</sub>/(1 − K·W·φ) runs away once the coupling is strong enough to matter: stronger gravity sources more field, which strengthens gravity further. So the fit can only choose "almost nothing" or "runaway".</p>
+      <p>The dwarf galaxies confirm it: observed mass is 77× the prediction, the same as having no extra field at all.</p>
+    </div>
+    <div class="panel prose" style="display:grid;gap:8px">
+      <h3>The handed part does all the work</h3>
+      <p>Fitted on SPARC, the handed term comes out strong, ε<sub>h</sub> = 0.61. With the switch-off it passes the inner-boost test (-7 ± 6 km/s). But it is H-01W's velocity-proportional force again, and it fits SPARC at χ²/pt = 122, twice MOND's.</p>
+      <p>Counter-rotating disks: it predicts gaps of 53 km/s for NGC 4550 (observed 33 ± 23, within 1σ) and 32 km/s for NGC 3593 (observed -22 ± 23, 2.3σ off and of opposite sign). It does nothing for the non-rotating dwarfs, where the handed part averages out.</p>
+    </div>
+  </div>
+
+  <div class="panel prose answer" style="display:grid;gap:10px">
+    <h3>Outcome against the pre-registered rules</h3>
+    <p>Held-out fit within 20% of MOND <span class="chip fail"><b aria-hidden="true">✕</b>Fail</span> · Inner boost <span class="chip pass"><b aria-hidden="true">✓</b>Pass</span> · Residual windows <span class="chip fail"><b aria-hidden="true">✕</b>Fail</span> · Dwarfs consistent <span class="chip fail"><b aria-hidden="true">✕</b>Fail</span> → <b>not viable as specified</b>.</p>
+    <p><b>What the derivation teaches.</b> The time-sourced, every-mass part of the field is required by the dwarfs, and must reproduce the radial acceleration relation for disks. To do that, the scalar's pull must fall off only as 1/r far from a galaxy, with strength set by √(G·M<sub>b</sub>·a₀). A scalar sourced by field energy, with an ordinary kinetic term, cannot do this. The known way is a <b>nonlinear kinetic term</b> for φ, a function of (∂φ)²/a₀² in place of ½(∂φ)². That is how a₀ would enter the theory as a constant of the field rather than being inserted by hand. With that piece, the witness W(x) as the switch-off, and a φ-coupled topological term for handedness, HFT would have a complete, testable bridge. The handed part's strength could then be measured from counter-rotating disks and galaxy spin statistics.</p>
+    <p class="muted" style="font-size:0.88rem">Code and output: <code>explore/bridge.py</code>, <code>explore/bridge_results.json</code>, <code>explore/bridge.log</code>. Rules: <code>explore/BRIDGE_PREREGISTRATION.md</code>. The optimizer's starting values were changed after that file was committed, because the coupling's natural scale (about 10⁻⁹) was far from the first guesses. No rule or model was changed.</p>
+  </div>
+</section>
 </main>
 
 <script>/* Minimal SVG chart helpers for the Phase 9 report. Colors come from CSS custom properties. */
