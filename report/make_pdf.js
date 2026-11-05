@@ -14,6 +14,9 @@ const { chromium } = require('playwright');
     details > *:not(summary) { display: block; }
     .tablewrap { overflow: visible !important; }
     .grid2 { grid-template-columns: 1fr 1fr !important; }
+    .grid3 { grid-template-columns: 1fr 1fr 1fr !important; }
+    .tablewrap.long { break-inside: auto !important; }
+    thead { display: table-header-group; }
     table { font-size: 10.5px !important; }
     th, td { padding: 6px 6px !important; }
     th { font-size: 9px !important; }

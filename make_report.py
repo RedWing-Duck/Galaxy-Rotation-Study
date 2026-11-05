@@ -11,6 +11,7 @@ ESC = json.load(open(os.path.join(HERE, "explore", "escape_point_results.json"))
 BT = json.load(open(os.path.join(HERE, "explore", "by_type_results.json")))
 M22 = json.load(open(os.path.join(HERE, "explore", "mw_inner22_results.json")))
 MOG = json.load(open(os.path.join(HERE, "explore", "mog_results.json")))
+DW = json.load(open(os.path.join(HERE, "explore", "dwarfs_results.json")))
 V = json.load(open(os.path.join(HERE, "results", "validation.json")))
 JS = open(os.path.join(HERE, "report", "charts.js")).read()
 A0 = R["meta"]["a0_std"]
@@ -165,6 +166,14 @@ mog_rows = (
               T4["M5"]["frac_persistent"], mw["M5_sparc"]["chi2_nu"], mwj["M5_sparc"]["chi2_nu"], mw["M5_sparc"]["outer_slope"])
 )
 mogr = MOG["refit"]
+
+
+dw_rows = "".join(
+    f"<tr><td>{x['name']}</td><td class=num>{x['M_star']:.2g}</td><td class=num>{x['sigma']:.1f}</td><td class=num>{x['M_dyn']:.2g}</td>"
+    f"<td class=num>{x['M_dyn'] / x['pred_A']:.0f}×</td><td class=num>{x['sigma_B']:.1f}</td><td class=num>{x['obs_over_B']:.1f}×</td></tr>"
+    for x in sorted(DW["rows"], key=lambda x: x["M_star"], reverse=True))
+dw_bright = [x for x in DW["rows"] if x["M_star"] >= 1e6]
+dw_faint = [x for x in DW["rows"] if x["M_star"] < 1e4]
 
 
 HTML = f"""<title>H-01 Phase 9 Results</title>
@@ -553,6 +562,7 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
       <li>Keep the Tully–Fisher scaling v₀ = (G·M<sub>b</sub>·a₀)<sup>¼</sup> with a₀ ≈ 1.2×10⁻¹⁰ m/s²; the data support it.</li>
       <li>Add a switch-off. Inside about 10 a₀ the torsion effect must vanish. This rescues the inner curves and the Solar System at once. The witness term W(x) is the obvious place for it.</li>
       <li>Once switched off, H-01W's effective law has to approach the radial acceleration relation, the curve MOND fits. Any HFT version then has to say what it predicts that MOND does not. The co/counter-rotation gap and spin–curve correlations are the best candidates.</li>
+      <li>Say what sources the field. Non-rotating dwarf galaxies show a large mass excess (last appendix), so the field cannot come from rotation alone. The reading that fits is Clinton's combined one: every mass sources it through its motion through time, and rotation adds a smaller left/right part that shows up only in spinning disks.</li>
       <li>The Milky Way decline near 15–20 kpc fits Clinton's picture best. It needs an independent prediction of a ≈ 15 kpc, from the field rather than from the fit, before it counts as evidence.</li>
     </ol>
   </div>
@@ -729,6 +739,34 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
     In a nonsymmetric theory, the antisymmetric field naturally carries a mass, and that mass is what produces MOG's range 1/μ. An HFT version built on a nonsymmetric tensor would therefore need both pieces:
     a switch-off at small radius or strong gravity, as in MOG, and a strength that scales with each galaxy's baryonic mass, as in H-01W's v₀ = (G·M<sub>b</sub>·a₀)<sup>¼</sup>. It would also need to keep the handedness that distinguishes it from MOG.</p>
     <p class="muted" style="font-size:0.88rem">Code and output: <code>explore/mog.py</code> and <code>explore/mog_results.json</code>. Not pre-registered; treat it as a benchmark, not a verdict.</p>
+  </div>
+</section>
+<section>
+  <div class="eyebrow">Appendix D · Exploratory, not pre-registered</div>
+  <h2>Non-rotating systems: is the vortex made by rotation, by time, or both?</h2>
+  <div class="prose" style="display:grid;gap:10px">
+  <p>In H-01W the helix is a star's orbit drawn with time as the third axis. A star moving only through time traces a straight line, with no twist. A star that orbits traces a spring, whose twist (torsion) is about v/(r·c). So the effect needs motion through time <i>and</i> orbital motion. That raises the question of what happens in systems with no overall rotation, where stars orbit in random directions. Three readings of HFT give different answers:</p>
+  <ul class="plain">
+    <li><b>A · Rotation only.</b> The field comes from orderly spin. With random orbits, the co-rotating pull and counter-rotating push cancel, so a non-rotating system should show <b>no</b> mass excess: dynamical mass ≈ visible mass.</li>
+    <li><b>B · Time only.</b> Every mass sources the field through its motion through time, with no handedness. Its strength must then follow the radial acceleration relation found in the main analysis, so it is predicted here with the isolated MOND estimator σ⁴ = (4/81)·G·M<sub>★</sub>·a₀.</li>
+    <li><b>A + B · Both at once (Clinton's reading).</b> Every mass sources the field through time, and rotation adds a handed part. In a system with no net rotation the handed part averages out, so A + B predicts the same as B here. The handed part would show up only in rotating disks, for example as the speed gap between counter-rotating disks.</li>
+  </ul>
+  <p>The test uses <b>dwarf spheroidal galaxies</b>, small satellites of the Milky Way and Andromeda held up by random star motions rather than rotation. Data are from McConnachie (2012): stellar mass M<sub>★</sub> (mass-to-light ratio 1 in V band), star velocity dispersion σ, and dynamical mass inside the half-light radius, M<sub>dyn</sub> = 580·r<sub>h</sub>·σ² (M☉, with r<sub>h</sub> in pc and σ in km/s). The {DW["n"]} dwarfs with no measured rotation are used. Sagittarius (being torn apart), Canis Major, and the rotating Magellanic Clouds are excluded.</p>
+  </div>
+  <div class="grid3">
+    <div class="panel prose"><h3>A · Rotation only</h3><p>{chip(False, "Rejected")}</p><p>Observed mass is <b>{DW["median_obs_over_A"]:.0f}×</b> the prediction (median), ranging from {DW["range_obs_over_A"][0]:.0f}× to {DW["range_obs_over_A"][1]:,.0f}×. Non-rotating dwarfs are among the most mass-dominated objects known.</p></div>
+    <div class="panel prose"><h3>B · Time only</h3><p>{chip(None, "Partly")}</p><p>Median observed/predicted is <b>{DW["median_obs_over_B"]:.1f}×</b>, with half the dwarfs within a factor of 3. It works well for the brighter dwarfs (Fornax {next(x["obs_over_B"] for x in DW["rows"] if x["name"] == "Fornax"):.1f}×, Leo I {next(x["obs_over_B"] for x in DW["rows"] if x["name"] == "Leo I"):.1f}×) and under-predicts the faintest ones by 10–100×.</p></div>
+    <div class="panel prose"><h3>A + B · Both</h3><p>{chip(None, "Same as B here")}</p><p>With no net rotation, the handed part averages to zero, so this reading inherits B's result. It stays viable, and its handed part has to be tested in rotating disks instead.</p></div>
+  </div>
+  <div class="tablewrap long"><table>
+    <thead><tr><th>Dwarf galaxy</th><th class=num>M<sub>★</sub> [M☉]</th><th class=num>Observed dispersion [km/s]</th><th class=num>M<sub>dyn</sub>(≤ r<sub>h</sub>) [M☉]</th><th class=num>Observed ÷ A</th><th class=num>Dispersion predicted by B [km/s]</th><th class=num>Observed ÷ B</th></tr></thead>
+    <tbody>{dw_rows}</tbody></table></div>
+  <div class="panel prose answer" style="display:grid;gap:8px">
+    <h3>Reading</h3>
+    <p><b>The field cannot come from rotation alone.</b> Systems with no overall spin show the largest mass excesses of all. A field sourced by every mass, through its motion through time, is required. That supports Clinton's "both at once" reading over a rotation-only one.</p>
+    <p><b>The time-sourced part behaves like the radial acceleration relation</b> for the brighter dwarfs. The faintest "ultra-faint" dwarfs (stellar masses below about 10⁴ M☉) are under-predicted by 10–100×. That is a known problem for MOND-like laws too. Those galaxies may be disturbed by the Milky Way's tides, and their dispersions may be inflated by binary stars. This estimate also ignores the Milky Way's own field on its satellites (the "external field effect"), which would lower B's predictions further.</p>
+    <p><b>What it means for handedness.</b> If HFT keeps both parts, its distinctive, testable signature is the handed part alone. That points to the counter-rotating disks and to galaxy spin-direction statistics as the tests that could tell HFT apart from MOND and MOG.</p>
+    <p class="muted" style="font-size:0.88rem">Code and output: <code>explore/dwarfs.py</code> and <code>explore/dwarfs_results.json</code>; catalogue source in <code>data/dwarfs/</code>.</p>
   </div>
 </section>
 </main>
