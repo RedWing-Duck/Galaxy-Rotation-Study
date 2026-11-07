@@ -1,0 +1,33 @@
+{
+ "sync_top10": {
+  "utc": "2026-11-07T20:14:47+00:00",
+  "query": "SELECT TOP 10 source_id, ra, dec, parallax FROM gaiadr3.gaia_source",
+  "rows": 10,
+  "seconds": 7.42,
+  "status": "CONFIRMED"
+ },
+ "async_patch": {
+  "utc": "2026-11-07T20:14:51+00:00",
+  "query": "SELECT source_id, ra, dec, l, b, parallax, parallax_error, pmra, pmdec, radial_velocity,\n       radial_velocity_error, phot_g_mean_mag, bp_rp, ruwe\nFROM gaiadr3.gaia_source\nWHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 86.40498, 28.93617, 1.0))\n  AND radial_velocity IS NOT NULL\n  AND parallax IS NOT NULL\n  AND ruwe < 1.4\n  AND bp_rp > 1.0\n  AND phot_g_mean_mag < 16",
+  "job_id": "e19b81a8-dae7-11f1-b71e-bc97e148b76b-O",
+  "status": "COMPLETED",
+  "rows": 2396,
+  "seconds": 3.42,
+  "sky_area_deg2": 3.142
+ },
+ "fullsky_count": {
+  "utc": "2026-11-07T20:15:01+00:00",
+  "query": "SELECT COUNT(*) AS n FROM gaiadr3.gaia_source\nWHERE radial_velocity IS NOT NULL AND parallax IS NOT NULL AND ruwe < 1.4 AND bp_rp > 1.0 AND phot_g_mean_mag < 16",
+  "job_id": "e3dc22de-dae7-11f1-b71e-bc97e148b76b-O",
+  "n_rows": 21268182,
+  "seconds": 10.28
+ },
+ "upload_join": {
+  "query": "SELECT g.source_id, g.ruwe, g.pmra_pmdec_corr, g.parallax_pmra_corr, g.parallax_pmdec_corr\nFROM gaiadr3.gaia_source AS g JOIN tap_upload.ids AS u ON g.source_id = u.source_id",
+  "job_id": "447685bb-dae8-11f1-b71e-bc97e148b76b-O",
+  "status": "COMPLETED",
+  "n_uploaded": 2396,
+  "rows": 2396,
+  "seconds": 3.06
+ }
+}

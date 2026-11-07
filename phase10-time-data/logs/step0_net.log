@@ -1,0 +1,67 @@
+== CDN listing
+HTTP 301 0.846380s
+first: 
+HTTP/1.1 200 Connection Established
+HTTP/2 301 
+content-length: 0
+location: https://cdn.gea.esac.esa.int/?prefix=Gaia/gdr3/gaia_source/
+0
+== APOGEE DR17 allStar
+HTTP/1.1 200 Connection Established
+HTTP/2 200 
+content-length: 3970621440
+== speed test (first 200 MB of allStar)
+209715200 bytes in 12.894027s = 16264523 B/s
+== Conroy
+abs HTTP 200
+HTTP 200
+<!DOCTYPE html>
+<html>
+  <head>
+    <title id="page-title">File Browser</title>
+    <style>
+      body {
+        font-family: monospace;
+      }
+      #file-list {
+        white-space: pre;
+      }
+      a {
+        text-decoration: none;
+      }
+    </style>
+    <meta name="author" content="Martin Morc with ♡ @ cdn77.com">
+  </head>
+  <body>
+    <h2 id="page-heading"></h2>
+    <hr />
+    <div id="file-list">Loading...</div>
+    <hr />
+    <script>
+      const urlParams = new URLSearchParams(window.location.search);
+      const prefix = urlParams.get('prefix') || '';
+      
+      const fetch
+HTTP 200
+keys listed: 1000 | first: ['Gaia/gdr3/gaia_source/GaiaSource_000000-003111.csv.gz', 'Gaia/gdr3/gaia_source/GaiaSource_003112-005263.csv.gz', 'Gaia/gdr3/gaia_source/GaiaSource_005264-006601.csv.gz'] | sizes MB: [233.6, 229.8, 226.8] | truncated: ['true']
+HTTP/2 200 
+content-length: 233642769
+datamodel HTTP 200
+GAIAEDR3_PARALLAX
+GAIAEDR3_PARALLAX_ERROR
+GAIAEDR3_PHOT_BP_MEAN_MAG
+GAIAEDR3_PHOT_G_MEAN_MAG
+GAIAEDR3_PHOT_RP_MEAN_MAG
+GAIAEDR3_PMDEC
+GAIAEDR3_PMDEC_ERROR
+GAIAEDR3_PMRA
+GAIAEDR3_PMRA_ERROR
+GAIAEDR3_RADIAL_VELOCITY
+GAIAEDR3_RADIAL_VELOCITY_ERROR
+GAIAEDR3_R_HI_GEO
+GAIAEDR3_R_HI_PHOTOGEO
+GAIAEDR3_R_LO_GEO
+GAIAEDR3_R_LO_PHOTOGEO
+GAIAEDR3_R_MED_GEO
+GAIAEDR3_R_MED_PHOTOGEO
+GAIAEDR3_SOURCE_ID
