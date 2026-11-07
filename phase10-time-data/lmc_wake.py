@@ -245,6 +245,7 @@ def main():
     ap.add_argument("--dist", choices=["ou", "astronn"], required=True)
     ap.add_argument("--ou-file")
     ap.add_argument("--allow-substitute", action="store_true", help="run A2-A4 on a non-Ou distance source (needs John's approval)")
+    ap.add_argument("--ignore-gate", action="store_true", help="run A2-A4 even if the A1 gate fails (results labelled as such; approved by John 2026-11-07 for the rebuild)")
     a = ap.parse_args()
     s = load_apogee()
     if a.dist == "ou":
@@ -265,7 +266,8 @@ def main():
     out["A1_vs_ou"] = compare_with_ou(curve)
     tag = "precheck" if a.dist != "ou" and not a.allow_substitute else "full"
     print(json.dumps({k: v for k, v in out.items() if k not in ("A1_curve",)}, indent=1, default=float)[:4000])
-    if tag == "full" and out["A1_vs_ou"]["gate_passed"]:
+    out["gate_ignored"] = bool(a.ignore_gate and not out["A1_vs_ou"]["gate_passed"])
+    if tag == "full" and (out["A1_vs_ou"]["gate_passed"] or a.ignore_gate):
         out["A2_wedges"] = {}
         for name, (lo, hi) in wedges(phi_lmc).items():
             for model in ("B2", "CM"):
@@ -278,7 +280,7 @@ def main():
         out["stopped"] = "A1 gate failed: rebuilt curve does not match Ou Table 1 within errors; wedges not run."
     else:
         out["stopped"] = "Pre-check of a substitute distance source: A2-A4 not run (awaiting Ou distances or approval)."
-    fn = os.path.join(HERE, "lmc_wake_results.json" if tag == "full" else f"lmc_wake_precheck_{a.dist}.json")
+    fn = os.path.join(HERE, ("lmc_wake_results.json" if a.dist == "ou" else f"lmc_wake_substitute_{a.dist}.json") if tag == "full" else f"lmc_wake_precheck_{a.dist}.json")
     json.dump(out, open(fn, "w"), indent=1, default=float)
     print("wrote", fn, "|", out.get("stopped", "A2-A4 complete"))
 
