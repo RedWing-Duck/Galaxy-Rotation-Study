@@ -114,6 +114,8 @@ Full report: `report/phase9_report.html`. "Pre-reg" = rules committed before fit
 | Gaia giants disc wedges | ❌ Not supported | Coverage ~80°; distance systematics |
 | Conroy K giants (60–100 kpc) | ✅ Wake reproduced; ❌ no corkscrew, no helical flow | Asymmetry −0.15 ± 0.06 (~2.3σ) — watch item |
 | Gaia Cepheids, disc by azimuth (6–20 kpc) | ❌ No LMC-tied asymmetry | Same ~30 km/s offset at 6–10 kpc; no winding |
+| Rebuild: APOGEE wedges on substitute distances | ❌ No direction effect | Gate failed (63%); LMC-facing/opposite stop at ~15 kpc; Sun-side extra drop −0.41 ± 0.10 beyond r* |
+| Environment: SPARC vs Kourkchi & Tully groups | ❌ No dependence | SPARC→MaNGA only 4 matches (too sparse); 113 galaxies via group catalogue, difference ≈ 0 ± 0.04 |
 | Track B: timed signal | ⛔ Blocked | Needs a value for f and where it applies; GW170817 bound ~10⁻¹⁵ |
 | Steps 1–4 (audit, simulation, Rubin, LIGO/Fermi) | ⛔ Stopped at missing inputs | No closed-form action or wake law |
 
