@@ -1,0 +1,32 @@
+{
+ "n_sparc": 175,
+ "n_resolved": 175,
+ "unresolved": [],
+ "match_radius_arcsec": 10,
+ "matches": {
+  "F561-1": {
+   "plateifu": "9495-12704",
+   "mangaid": "1-298347",
+   "sep_arcsec": 0.37363009050043355,
+   "nsa_z": 0.0160528
+  },
+  "NGC2998": {
+   "plateifu": "8458-12705",
+   "mangaid": "1-166892",
+   "sep_arcsec": 0.31061027653845613,
+   "nsa_z": 0.0159101
+  },
+  "NGC6195": {
+   "plateifu": "8550-12705",
+   "mangaid": "1-135468",
+   "sep_arcsec": 0.22236557765951773,
+   "nsa_z": 0.029986
+  },
+  "UGC07524": {
+   "plateifu": "12483-9102",
+   "mangaid": "1-405438",
+   "sep_arcsec": 1.2424709570998815,
+   "nsa_z": 0.0010636672
+  }
+ }
+}
