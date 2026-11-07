@@ -271,9 +271,626 @@
   "max_range_rows": 43108
  },
  "fetch_opt3_disc_giants": {
-  "query": "SELECT g.source_id, g.ra, g.dec, g.l, g.b, g.pmra, g.pmdec, g.radial_velocity, g.bp_rp, g.phot_g_mean_mag,\n       d.r_med_photogeo, d.r_lo_photogeo, d.r_hi_photogeo\nFROM gaiadr3.gaia_source AS g JOIN external.gaiaedr3_distance AS d ON g.source_id = d.source_id\nWHERE g.radial_velocity IS NOT NULL AND g.bp_rp > 1.0 AND g.ruwe < 1.4 AND d.r_med_photogeo IS NOT NULL\n  AND ABS((d.r_med_photogeo/1000.0*SIN(RADIANS(g.b)) + 0.0208)) < 1.5 AND SQRT((d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*COS(RADIANS(g.l)) - 8.178)*(d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*COS(RADIANS(g.l)) - 8.178) + (d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*SIN(RADIANS(g.l)))*(d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*SIN(RADIANS(g.l)))) > 10 AND SQRT((d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*COS(RADIANS(g.l)) - 8.178)*(d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*COS(RADIANS(g.l)) - 8.178) + (d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*SIN(RADIANS(g.l)))*(d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*SIN(RADIANS(g.l)))) < 24",
-  "job_id": "faa74936-daea-11f1-b71e-bc97e148b76b-O",
-  "rows": 50000,
-  "seconds": 8.9
+  "query": "SELECT g.source_id, g.ra, g.dec, g.l, g.b, g.pmra, g.pmdec, g.radial_velocity, g.bp_rp, g.phot_g_mean_mag,\n       d.r_med_photogeo, d.r_lo_photogeo, d.r_hi_photogeo\nFROM gaiadr3.gaia_source AS g JOIN external.gaiaedr3_distance AS d ON g.source_id = d.source_id\nWHERE g.radial_velocity IS NOT NULL AND g.bp_rp > 1.0 AND g.ruwe < 1.4 AND d.r_med_photogeo IS NOT NULL\n  AND ABS((d.r_med_photogeo/1000.0*SIN(RADIANS(g.b)) + 0.0208)) < 1.5 AND SQRT((d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*COS(RADIANS(g.l)) - 8.178)*(d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*COS(RADIANS(g.l)) - 8.178) + (d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*SIN(RADIANS(g.l)))*(d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*SIN(RADIANS(g.l)))) > 10 AND SQRT((d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*COS(RADIANS(g.l)) - 8.178)*(d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*COS(RADIANS(g.l)) - 8.178) + (d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*SIN(RADIANS(g.l)))*(d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*SIN(RADIANS(g.l)))) < 24 AND g.source_id in ranges",
+  "ranges": [
+   {
+    "source_id": [
+     0,
+     108086381930086400
+    ],
+    "job_id": "a79ebef9-daed-11f1-b71e-bc97e148b76b-O",
+    "rows": 3919
+   },
+   {
+    "source_id": [
+     108086381930086400,
+     162129572895129600
+    ],
+    "job_id": "aed86abd-daed-11f1-b71e-bc97e148b76b-O",
+    "rows": 19652
+   },
+   {
+    "source_id": [
+     162129572895129600,
+     189151168377651200
+    ],
+    "job_id": "b649a144-daed-11f1-b71e-bc97e148b76b-O",
+    "rows": 36978
+   },
+   {
+    "source_id": [
+     189151168377651200,
+     202661966118912000
+    ],
+    "job_id": "bea055d2-daed-11f1-b71e-bc97e148b76b-O",
+    "rows": 34369
+   },
+   {
+    "source_id": [
+     202661966118912000,
+     216172763860172800
+    ],
+    "job_id": "c1f1a3c7-daed-11f1-b71e-bc97e148b76b-O",
+    "rows": 31959
+   },
+   {
+    "source_id": [
+     216172763860172800,
+     243194359342694400
+    ],
+    "job_id": "d31af398-daed-11f1-b71e-bc97e148b76b-O",
+    "rows": 27529
+   },
+   {
+    "source_id": [
+     243194359342694400,
+     270215954825216000
+    ],
+    "job_id": "d60df4e6-daed-11f1-b71e-bc97e148b76b-O",
+    "rows": 49836
+   },
+   {
+    "source_id": [
+     270215954825216000,
+     324259145790259200
+    ],
+    "job_id": "dab5ab12-daed-11f1-b71e-bc97e148b76b-O",
+    "rows": 28658
+   },
+   {
+    "source_id": [
+     324259145790259200,
+     378302336755302400
+    ],
+    "job_id": "e313646a-daed-11f1-b71e-bc97e148b76b-O",
+    "rows": 15758
+   },
+   {
+    "source_id": [
+     378302336755302400,
+     405323932237824000
+    ],
+    "job_id": "eab3c140-daed-11f1-b71e-bc97e148b76b-O",
+    "rows": 9688
+   },
+   {
+    "source_id": [
+     405323932237824000,
+     418834729979084800
+    ],
+    "job_id": "f1deee17-daed-11f1-b71e-bc97e148b76b-O",
+    "rows": 19795
+   },
+   {
+    "source_id": [
+     418834729979084800,
+     432345527720345600
+    ],
+    "job_id": "f5122cb0-daed-11f1-b71e-bc97e148b76b-O",
+    "rows": 31896
+   },
+   {
+    "source_id": [
+     432345527720345600,
+     459367123202867200
+    ],
+    "job_id": "0671a7b3-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 45998
+   },
+   {
+    "source_id": [
+     459367123202867200,
+     486388718685388800
+    ],
+    "job_id": "0ad3a262-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 43743
+   },
+   {
+    "source_id": [
+     486388718685388800,
+     513410314167910400
+    ],
+    "job_id": "13845dcd-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 42290
+   },
+   {
+    "source_id": [
+     513410314167910400,
+     526921111909171200
+    ],
+    "job_id": "1d6b4f50-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 31864
+   },
+   {
+    "source_id": [
+     526921111909171200,
+     540431909650432000
+    ],
+    "job_id": "20cb916d-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 20309
+   },
+   {
+    "source_id": [
+     540431909650432000,
+     648518291580518400
+    ],
+    "job_id": "23a42cff-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 14379
+   },
+   {
+    "source_id": [
+     648518291580518400,
+     864691055440691200
+    ],
+    "job_id": "261a844d-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 3062
+   },
+   {
+    "source_id": [
+     864691055440691200,
+     1080863819300864000
+    ],
+    "job_id": "27bee591-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 46050
+   },
+   {
+    "source_id": [
+     1080863819300864000,
+     1297036583161036800
+    ],
+    "job_id": "2c7d7f31-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 2135
+   },
+   {
+    "source_id": [
+     1297036583161036800,
+     1513209347021209600
+    ],
+    "job_id": "2e62b9ff-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 0
+   },
+   {
+    "source_id": [
+     1513209347021209600,
+     1729382110881382400
+    ],
+    "job_id": "2fd9a297-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 0
+   },
+   {
+    "source_id": [
+     1729382110881382400,
+     1945554874741555200
+    ],
+    "job_id": "314bf750-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 9662
+   },
+   {
+    "source_id": [
+     1945554874741555200,
+     1999598065706598400
+    ],
+    "job_id": "3e97bedb-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 42477
+   },
+   {
+    "source_id": [
+     1999598065706598400,
+     2053641256671641600
+    ],
+    "job_id": "43207b72-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 43602
+   },
+   {
+    "source_id": [
+     2053641256671641600,
+     2161727638601728000
+    ],
+    "job_id": "476acf8b-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 9286
+   },
+   {
+    "source_id": [
+     2161727638601728000,
+     2215770829566771200
+    ],
+    "job_id": "5385df47-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 42810
+   },
+   {
+    "source_id": [
+     2215770829566771200,
+     2269814020531814400
+    ],
+    "job_id": "57f67fe6-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 16044
+   },
+   {
+    "source_id": [
+     2269814020531814400,
+     2377900402461900800
+    ],
+    "job_id": "5a8233dd-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 2623
+   },
+   {
+    "source_id": [
+     2377900402461900800,
+     2594073166322073600
+    ],
+    "job_id": "5c6599e3-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 0
+   },
+   {
+    "source_id": [
+     2594073166322073600,
+     2810245930182246400
+    ],
+    "job_id": "5dda117b-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 0
+   },
+   {
+    "source_id": [
+     2810245930182246400,
+     2918332312112332800
+    ],
+    "job_id": "642872d4-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 3640
+   },
+   {
+    "source_id": [
+     2918332312112332800,
+     2945353907594854400
+    ],
+    "job_id": "6f7d2530-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 40437
+   },
+   {
+    "source_id": [
+     2945353907594854400,
+     2972375503077376000
+    ],
+    "job_id": "733bdaf5-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 18573
+   },
+   {
+    "source_id": [
+     2972375503077376000,
+     3026418694042419200
+    ],
+    "job_id": "761316e4-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 23523
+   },
+   {
+    "source_id": [
+     3026418694042419200,
+     3039929491783680000
+    ],
+    "job_id": "8b90a5b9-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 30901
+   },
+   {
+    "source_id": [
+     3039929491783680000,
+     3053440289524940800
+    ],
+    "job_id": "8ec0d719-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 30113
+   },
+   {
+    "source_id": [
+     3053440289524940800,
+     3080461885007462400
+    ],
+    "job_id": "91e45e4a-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 23562
+   },
+   {
+    "source_id": [
+     3080461885007462400,
+     3107483480489984000
+    ],
+    "job_id": "99899d20-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 30129
+   },
+   {
+    "source_id": [
+     3107483480489984000,
+     3120994278231244800
+    ],
+    "job_id": "a187f87b-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 34184
+   },
+   {
+    "source_id": [
+     3120994278231244800,
+     3134505075972505600
+    ],
+    "job_id": "a517d618-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 30953
+   },
+   {
+    "source_id": [
+     3134505075972505600,
+     3242591457902592000
+    ],
+    "job_id": "a86a0e6c-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 47059
+   },
+   {
+    "source_id": [
+     3242591457902592000,
+     3296634648867635200
+    ],
+    "job_id": "b647407e-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 3338
+   },
+   {
+    "source_id": [
+     3296634648867635200,
+     3323656244350156800
+    ],
+    "job_id": "bd2add07-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 15313
+   },
+   {
+    "source_id": [
+     3323656244350156800,
+     3337167042091417600
+    ],
+    "job_id": "c4a5fe9b-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 29778
+   },
+   {
+    "source_id": [
+     3337167042091417600,
+     3350677839832678400
+    ],
+    "job_id": "c7e4d5fa-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 23843
+   },
+   {
+    "source_id": [
+     3350677839832678400,
+     3364188637573939200
+    ],
+    "job_id": "d8ea9865-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 26155
+   },
+   {
+    "source_id": [
+     3364188637573939200,
+     3377699435315200000
+    ],
+    "job_id": "dbd0c87d-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 25959
+   },
+   {
+    "source_id": [
+     3377699435315200000,
+     3404721030797721600
+    ],
+    "job_id": "ded974b1-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 38276
+   },
+   {
+    "source_id": [
+     3404721030797721600,
+     3431742626280243200
+    ],
+    "job_id": "e6a32b8d-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 39757
+   },
+   {
+    "source_id": [
+     3431742626280243200,
+     3445253424021504000
+    ],
+    "job_id": "ef27cdef-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 27668
+   },
+   {
+    "source_id": [
+     3445253424021504000,
+     3458764221762764800
+    ],
+    "job_id": "f250d368-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 30029
+   },
+   {
+    "source_id": [
+     3458764221762764800,
+     3674936985622937600
+    ],
+    "job_id": "f5808f9f-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 1
+   },
+   {
+    "source_id": [
+     3674936985622937600,
+     3891109749483110400
+    ],
+    "job_id": "f6f57c69-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 0
+   },
+   {
+    "source_id": [
+     3891109749483110400,
+     4107282513343283200
+    ],
+    "job_id": "f868bb81-daee-11f1-b71e-bc97e148b76b-O",
+    "rows": 0
+   },
+   {
+    "source_id": [
+     4107282513343283200,
+     4323455277203456000
+    ],
+    "job_id": "1902aec4-daef-11f1-b71e-bc97e148b76b-O",
+    "rows": 34
+   },
+   {
+    "source_id": [
+     4323455277203456000,
+     4539628041063628800
+    ],
+    "job_id": "320b876d-daef-11f1-b71e-bc97e148b76b-O",
+    "rows": 204
+   },
+   {
+    "source_id": [
+     4539628041063628800,
+     4755800804923801600
+    ],
+    "job_id": "34b17a2c-daef-11f1-b71e-bc97e148b76b-O",
+    "rows": 0
+   },
+   {
+    "source_id": [
+     4755800804923801600,
+     4971973568783974400
+    ],
+    "job_id": "36b6c01c-daef-11f1-b71e-bc97e148b76b-O",
+    "rows": 0
+   },
+   {
+    "source_id": [
+     4971973568783974400,
+     5188146332644147200
+    ],
+    "job_id": "38293be5-daef-11f1-b71e-bc97e148b76b-O",
+    "rows": 0
+   },
+   {
+    "source_id": [
+     5188146332644147200,
+     5404319096504320000
+    ],
+    "job_id": "399cc922-daef-11f1-b71e-bc97e148b76b-O",
+    "rows": 45168
+   },
+   {
+    "source_id": [
+     5404319096504320000,
+     5512405478434406400
+    ],
+    "job_id": "442e2b82-daef-11f1-b71e-bc97e148b76b-O",
+    "rows": 14161
+   },
+   {
+    "source_id": [
+     5512405478434406400,
+     5539427073916928000
+    ],
+    "job_id": "501ab128-daef-11f1-b71e-bc97e148b76b-O",
+    "rows": 30106
+   },
+   {
+    "source_id": [
+     5539427073916928000,
+     5566448669399449600
+    ],
+    "job_id": "534e6502-daef-11f1-b71e-bc97e148b76b-O",
+    "rows": 23167
+   },
+   {
+    "source_id": [
+     5566448669399449600,
+     5593470264881971200
+    ],
+    "job_id": "5b34f29b-daef-11f1-b71e-bc97e148b76b-O",
+    "rows": 17972
+   },
+   {
+    "source_id": [
+     5593470264881971200,
+     5606981062623232000
+    ],
+    "job_id": "62517977-daef-11f1-b71e-bc97e148b76b-O",
+    "rows": 36027
+   },
+   {
+    "source_id": [
+     5606981062623232000,
+     5620491860364492800
+    ],
+    "job_id": "65c1e833-daef-11f1-b71e-bc97e148b76b-O",
+    "rows": 34266
+   },
+   {
+    "source_id": [
+     5620491860364492800,
+     5674535051329536000
+    ],
+    "job_id": "7293ebcb-daef-11f1-b71e-bc97e148b76b-O",
+    "rows": 28575
+   },
+   {
+    "source_id": [
+     5674535051329536000,
+     5701556646812057600
+    ],
+    "job_id": "7a77e155-daef-11f1-b71e-bc97e148b76b-O",
+    "rows": 21910
+   },
+   {
+    "source_id": [
+     5701556646812057600,
+     5728578242294579200
+    ],
+    "job_id": "7d63b6b5-daef-11f1-b71e-bc97e148b76b-O",
+    "rows": 37378
+   },
+   {
+    "source_id": [
+     5728578242294579200,
+     5836664624224665600
+    ],
+    "job_id": "811944b9-daef-11f1-b71e-bc97e148b76b-O",
+    "rows": 2370
+   },
+   {
+    "source_id": [
+     5836664624224665600,
+     6052837388084838400
+    ],
+    "job_id": "8380a7d6-daef-11f1-b71e-bc97e148b76b-O",
+    "rows": 4544
+   },
+   {
+    "source_id": [
+     6052837388084838400,
+     6269010151945011200
+    ],
+    "job_id": "9c3a2820-daef-11f1-b71e-bc97e148b76b-O",
+    "rows": 633
+   },
+   {
+    "source_id": [
+     6269010151945011200,
+     6485182915805184000
+    ],
+    "job_id": "9f80a0bd-daef-11f1-b71e-bc97e148b76b-O",
+    "rows": 0
+   },
+   {
+    "source_id": [
+     6485182915805184000,
+     6701355679665356800
+    ],
+    "job_id": "a0f51866-daef-11f1-b71e-bc97e148b76b-O",
+    "rows": 0
+   },
+   {
+    "source_id": [
+     6701355679665356800,
+     6917528443525529600
+    ],
+    "job_id": "a2fc5a36-daef-11f1-b71e-bc97e148b76b-O",
+    "rows": 0
+   }
+  ],
+  "rows": 1596077,
+  "max_range_rows": 49836
  }
 }
