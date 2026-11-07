@@ -1,0 +1,70 @@
+The current archive release 3.15 contains two breaking changes. Please see https://www.cosmos.esa.int/web/gaia/news#GACSrelease315 for details. In case of questions or feedback, please consult the Gaia helpdesk at https://www.cosmos.esa.int/web/gaia/gaia-helpdesk.
+INFO: Query finished. [astroquery.utils.tap.core]
+opt2_rrlyrae 1 997
+INFO: Query finished. [astroquery.utils.tap.core]
+opt2_rrlyrae 2 2073
+INFO: Query finished. [astroquery.utils.tap.core]
+opt2_rrlyrae 3 2559
+INFO: Query finished. [astroquery.utils.tap.core]
+opt2_rrlyrae 4 4030
+INFO: Query finished. [astroquery.utils.tap.core]
+opt2_rrlyrae 5 2146
+INFO: Query finished. [astroquery.utils.tap.core]
+opt2_rrlyrae 6 2211
+INFO: Query finished. [astroquery.utils.tap.core]
+opt2_rrlyrae 7 2852
+INFO: Query finished. [astroquery.utils.tap.core]
+opt2_rrlyrae 8 731
+INFO: Query finished. [astroquery.utils.tap.core]
+opt2_rrlyrae 9 6199
+INFO: Query finished. [astroquery.utils.tap.core]
+opt2_rrlyrae 10 2153
+INFO: Query finished. [astroquery.utils.tap.core]
+opt2_rrlyrae 11 43108
+INFO: Query finished. [astroquery.utils.tap.core]
+opt2_rrlyrae 12 4675
+INFO: Query finished. [astroquery.utils.tap.core]
+opt2_rrlyrae 13 5909
+INFO: Query finished. [astroquery.utils.tap.core]
+opt2_rrlyrae 14 1006
+INFO: Query finished. [astroquery.utils.tap.core]
+opt2_rrlyrae 15 8265
+INFO: Query finished. [astroquery.utils.tap.core]
+opt2_rrlyrae 16 10149
+WARNING: The unit 'dex' could not be saved in native FITS format and cannot be recovered in reading. It can roundtrip within astropy by using QTable both to write and read back, though one has to enable the unit before reading. [astropy.io.fits.convenience]
+DONE opt2_rrlyrae 99063
+INFO: Query finished. [astroquery.utils.tap.core]
+INFO: Query finished. [astroquery.utils.tap.core]
+opt3_disc_giants 1 3919
+INFO: Query finished. [astroquery.utils.tap.core]
+INFO: Query finished. [astroquery.utils.tap.core]
+opt3_disc_giants 2 19652
+INFO: Query finished. [astroquery.utils.tap.core]
+INFO: Query finished. [astroquery.utils.tap.core]
+opt3_disc_giants 3 36978
+INFO: Query finished. [astroquery.utils.tap.core]
+INFO: Query finished. [astroquery.utils.tap.core]
+opt3_disc_giants 4 34369
+INFO: Query finished. [astroquery.utils.tap.core]
+opt3_disc_giants 5 31959
+INFO: Query finished. [astroquery.utils.tap.core]
+INFO: Query finished. [astroquery.utils.tap.core]
+INFO: Query finished. [astroquery.utils.tap.core]
+INFO: Query finished. [astroquery.utils.tap.core]
+opt3_disc_giants 6 27529
+INFO: Query finished. [astroquery.utils.tap.core]
+opt3_disc_giants 7 49836
+INFO: Query finished. [astroquery.utils.tap.core]
+opt3_disc_giants 8 28658
+INFO: Query finished. [astroquery.utils.tap.core]
+INFO: Query finished. [astroquery.utils.tap.core]
+opt3_disc_giants 9 15758
+INFO: Query finished. [astroquery.utils.tap.core]
+INFO: Query finished. [astroquery.utils.tap.core]
+opt3_disc_giants 10 9688
+INFO: Query finished. [astroquery.utils.tap.core]
+INFO: Query finished. [astroquery.utils.tap.core]
+opt3_disc_giants 11 19795
+INFO: Query finished. [astroquery.utils.tap.core]
+opt3_disc_giants 12 31896
+INFO: Query finished. [astroquery.utils.tap.core]
