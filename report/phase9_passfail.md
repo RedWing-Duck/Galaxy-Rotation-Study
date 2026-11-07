@@ -104,6 +104,19 @@ Full report: `report/phase9_report.html`. "Pre-reg" = rules committed before fit
 | Recovers a₀ | ✅ | Implied 1.05×10⁻¹⁰ m/s² (standard 1.2×10⁻¹⁰) |
 | Handedness | — | None in this version (force no longer velocity-dependent) |
 
+## Phase 10 — wake / time-data tests (pre-reg)
+
+| Test | Result | Note |
+|---|---|---|
+| Track A: APOGEE disc wedges | ⚠️ Not possible | Too few stars beyond 19 kpc away from the Sun's side; Ou distances pending |
+| Substitute distances (astroNN) vs Ou | ❌ Gate failed | 63% of points within 2σ; stops at 19 kpc |
+| RR Lyrae halo wake (50–90 kpc) | ❌ Nothing supported | Wake not beyond control; no winding; asymmetry ~2σ |
+| Gaia giants disc wedges | ❌ Not supported | Coverage ~80°; distance systematics |
+| Conroy K giants (60–100 kpc) | ✅ Wake reproduced; ❌ no corkscrew, no helical flow | Asymmetry −0.15 ± 0.06 (~2.3σ) — watch item |
+| Gaia Cepheids, disc by azimuth (6–20 kpc) | ❌ No LMC-tied asymmetry | Same ~30 km/s offset at 6–10 kpc; no winding |
+| Track B: timed signal | ⛔ Blocked | Needs a value for f and where it applies; GW170817 bound ~10⁻¹⁵ |
+| Steps 1–4 (audit, simulation, Rubin, LIGO/Fermi) | ⛔ Stopped at missing inputs | No closed-form action or wake law |
+
 ## Bottom line
 
 - ❌ H-01 / H-01W as written: **fail**.
@@ -111,6 +124,7 @@ Full report: `report/phase9_report.html`. "Pre-reg" = rules committed before fit
 - ❓ HFT's distinguishing feature (handedness, ε_h): **not detected**; |ε_h| ≲ 0.4.
 - ❌ Field memory (wakes from mergers/neighbours): **not detected** in galaxies.
 - ✅ Pitch as a field property works if pitch angle ∝ √(enclosed mass) — reproduces a₀, but is MOND-equivalent in rotation curves.
+- ❌ Corkscrew / handed LMC wake: **not detected** (one ~2σ asymmetry to watch).
 - ➡️ Next: separate the two stellar disks in MaNGA counter-rotators, or use settled cold gas (HI/CO).
 
 ## External results (not verified here)

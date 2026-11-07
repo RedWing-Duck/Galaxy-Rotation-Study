@@ -18,6 +18,9 @@ GT = json.load(open(os.path.join(HERE, "explore", "gas_test_results.json")))
 GF = json.load(open(os.path.join(HERE, "explore", "gas_test_followup.json")))
 MEM = json.load(open(os.path.join(HERE, "explore", "memory_results.json")))
 PF = json.load(open(os.path.join(HERE, "explore", "pitch_field_results.json")))
+P10 = {k: json.load(open(os.path.join(HERE, "phase10-time-data", f))) for k, f in (
+    ("pre", "lmc_wake_precheck_astronn.json"), ("o2", "option2_results.json"), ("o3", "option3_results.json"),
+    ("n1", "next1_results.json"), ("n2", "next2_results.json"))}
 V = json.load(open(os.path.join(HERE, "results", "validation.json")))
 JS = open(os.path.join(HERE, "report", "charts.js")).read()
 A0 = R["meta"]["a0_std"]
@@ -245,6 +248,23 @@ pf_rows = "".join(
     f"<td class=num>{mw['M5_sparc']['chi2_nu']:.1f} / {mwj['M5_sparc']['chi2_nu']:.1f}</td><td class=num>{mw['M5_sparc']['outer_slope']:+.1f}</td></tr>")
 pfi = PF["inversion"]
 pf_fit = {k[4:-1]: v for k, v in pfi.items() if k.startswith("fit[")}
+
+
+_p = P10
+_cov = _p["pre"]["coverage"]
+p10_cov = "".join(f"<tr><td>{k}</td>" + "".join(f"<td class=num>{v[b]:,}</td>" for b in ("6-15", "15-19", "19-23", "23-27.5")) + "</tr>" for k, v in _cov.items())
+_n1, _n2, _o2, _o3 = _p["n1"], _p["n2"], _p["o2"], _p["o3"]
+def _ck(x):
+    return chip(False, "Not supported") if not x else chip(True, "Supported")
+p10_rows = (
+    f"<tr><td>Track A · APOGEE disc wedges (Ou method)</td><td>Azimuth coverage beyond 19 kpc: LMC-facing {_cov['LMC-facing']['19-23'] + _cov['LMC-facing']['23-27.5']} stars, opposite {_cov['opposite']['19-23'] + _cov['opposite']['23-27.5']}</td><td>{chip(None, 'Not possible')}</td></tr>"
+    f"<tr><td>Track A · substitute distances (astroNN) vs Ou</td><td>{100 * _p['pre']['A1_vs_ou']['frac_within_2sigma']:.0f}% of points within 2σ; curve stops near 19 kpc</td><td>{chip(False, 'Gate failed')}</td></tr>"
+    f"<tr><td>Option 2 · halo wake, Gaia RR Lyrae (50–90 kpc)</td><td>Wake δ = {_o2['shells']['50-70']['local_wake']['delta']:+.2f} ± {_o2['shells']['50-70']['local_wake']['err']:.2f} vs shuffled control {_o2['shells']['50-70']['local_wake']['shuffled_mean']:+.2f}; winding {_o2['winding_deg_per_10kpc']:+.1f} ± {_o2['winding_err']:.1f}°/10 kpc; asymmetry {_o2['A_mean']:+.2f} ± {_o2['A_err']:.2f}</td><td>{chip(False, 'Nothing supported')}</td></tr>"
+    f"<tr><td>Option 3 · disc wedges, Gaia giants (10–20 kpc)</td><td>Only about 80° of azimuth covered beyond 13 kpc; non-solar wedges distorted by distance errors; winding inside shuffled spread ({_o3['twist']['shuffled_sd']:.0f}°/kpc)</td><td>{chip(False, 'Not supported')}</td></tr>"
+    f"<tr><td>Next 1 · Conroy's own K giants (60–100 kpc)</td><td>Wake reproduced (δ = {_n1['sanity']['local_wake']['delta']:+.2f} ± {_n1['sanity']['local_wake']['err']:.2f}); winding {_n1['winding_deg_per_10kpc']:+.1f} ± {_n1['winding_err']:.1f}°/10 kpc; helical flow {_n1['helical']['H_kms']:+.0f} ± {_n1['helical']['err']:.0f} km/s; asymmetry {_n1['A_mean']:+.2f} ± {_n1['A_err']:.2f}</td><td>{chip(None, 'Asymmetry ~2.3σ: watch item')}</td></tr>"
+    f"<tr><td>Next 2 · Gaia classical Cepheids, disc by azimuth (6–20 kpc)</td><td>LMC-facing − opposite {_n2['primary_rv']['lmc_minus_opposite']['mean_12_20']:+.0f} ± {_n2['primary_rv']['lmc_minus_opposite']['err_12_20']:.0f} km/s at 12–20 kpc, but {_n2['primary_rv']['lmc_minus_opposite']['floor_6_10']:+.0f} ± {_n2['primary_rv']['lmc_minus_opposite']['floor_err']:.0f} already at 6–10 kpc; winding inside shuffled spread</td><td>{chip(False, 'Not LMC-tied')}</td></tr>"
+    f"<tr><td>Track B · timed signal</td><td>Calculator built. GW170817: (v<sub>GW</sub> − v<sub>EM</sub>)/c between −3×10⁻¹⁵ and +7×10⁻¹⁶</td><td>{chip(None, 'Blocked: no value for f')}</td></tr>"
+    f"<tr><td>Steps 1–4 · audit, simulation, Rubin, LIGO/Fermi</td><td>Action not written in closed form; no HFT wake law; about one usable GW + gamma-ray event behind the wake per 18–100 years</td><td>{chip(None, 'Stopped at missing inputs')}</td></tr>")
 
 
 HTML = f"""<title>H-01 Phase 9 Results</title>
@@ -1014,6 +1034,24 @@ hr {{ border: 0; border-top: 1px solid var(--rule); margin: 0; }}
     <p><b>Constant pitch and gravity-set pitch fail.</b> A pitch that depends only on local gravity can make the Milky Way fall steeply (slope {PF["L2"]["mw"]["ou"]["outer_slope"]:+.1f}), but it cannot fit SPARC.</p>
     <p><b>What HFT would need to say.</b> In this picture the field's local pitch angle obeys tan ψ ≈ √(G·M<sub>enc</sub>·a₀)/Γ: a few degrees in most galaxies, growing with the mass inside each radius and closing to zero in strong gravity. That is a definite, testable statement HFT could try to derive from its field equation. Without handedness, though, rotation curves cannot tell it apart from MOND. Any distinguishing prediction would have to come from elsewhere, for example if HFT could link the field's pitch angle to something observable in its own right.</p>
     <p class="muted" style="font-size:0.88rem">Code and output: <code>explore/pitch_field.py</code>, <code>explore/pitch_field_results.json</code>. Exploratory; designed after the earlier results were known.</p>
+  </div>
+</section>
+<section>
+  <div class="eyebrow">Appendix J · Phase 10: time-data plan and spatial wake tests</div>
+  <h2>Does the LMC's wake twist like a corkscrew?</h2>
+  <div class="prose" style="display:grid;gap:10px">
+  <p>Phase 10 added time-related data. The direct timed-signal test (Track B) is blocked, because no value for the flattening factor f and no place where it applies have been given. The runnable track is spatial: the Large Magellanic Cloud is moving through the Milky Way now, and the shape of the wake it leaves records that motion. A wake that twists like a corkscrew, or differs left from right, would be an HFT signature that rotation curves cannot see. Every test below had its predictions and pass/fail rules committed before the analysis (<code>phase10-time-data/</code>). None of them measures time or travel time directly.</p>
+  <p><b>Planned first test, blocked by coverage.</b> The plan was to rebuild Ou et al.'s Milky Way rotation curve from individual APOGEE stars, then split it into azimuth wedges facing toward and away from the LMC. Two problems stopped it. Ou's own distances are only in a journal supplement this environment cannot download; John is trying to obtain them. More decisively, APOGEE barely observed the disc away from the Sun's side beyond 19 kpc:</p>
+  </div>
+  <div class="tablewrap"><table><thead><tr><th>Wedge (APOGEE disc giants, astroNN distances)</th><th class=num>6–15 kpc</th><th class=num>15–19</th><th class=num>19–23</th><th class=num>23–27.5</th></tr></thead><tbody>{p10_cov}</tbody></table></div>
+  <div class="prose"><p>So four other routes were run instead: two in the halo, where Conroy et al. (2021) detected the wake at 60–100 kpc, and two in the disc.</p></div>
+  <div class="tablewrap"><table><thead><tr><th>Test</th><th>Key numbers</th><th>Outcome</th></tr></thead><tbody>{p10_rows}</tbody></table></div>
+  <div class="panel prose answer" style="display:grid;gap:10px">
+    <h3>Reading</h3>
+    <p><b>The wake is real; no corkscrew is seen.</b> Conroy et al.'s own K giants reproduce their wake detection. None of the new handedness tests finds a twist that winds with distance, or a helical flow around the wake. In the disc, Gaia's classical Cepheids map rotation in all directions out to about 20 kpc. The LMC-facing side rotates faster, but by the same amount at 6–10 kpc, where the LMC cannot matter, so the difference is not tied to the LMC.</p>
+    <p><b>One watch item.</b> Two independent halo samples, RR Lyrae and K giants, both show the wake's stars slightly lopsided across the LMC's orbital plane (A = {_o2["A_mean"]:+.2f} ± {_o2["A_err"]:.2f} and {_n1["A_mean"]:+.2f} ± {_n1["A_err"]:.2f}). Each is about 2σ, below the 3σ rule. Even if confirmed, ordinary gravity could produce it. Only a standard-gravity simulation, compared with an HFT prediction, could say which.</p>
+    <p><b>Still open.</b> Ou's distances (for the reproduction check); a written HFT action and wake law (for the simulation, the Rubin plan and the LIGO/Fermi plan); and a value for f, with where it applies (for any timed-signal test). Some literature inputs in the halo tests are quoted from memory and marked [UNVERIFIED] in the Phase 10 reports.</p>
+    <p class="muted" style="font-size:0.88rem">Reports: <code>phase10-time-data/SCOPE-AND-PLAN.md</code>, <code>PHASE10A-LMC-WAKE-REPORT.md</code>, <code>PHASE10-OPTIONS-2-3-REPORT.md</code>, <code>PHASE10-NEXT-1-2-REPORT.md</code>, <code>PHASE10B-TIMED-SIGNAL-REPORT.md</code>, <code>PHASE10-STEP1…4</code>. Gaia job IDs are in <code>queries/</code>.</p>
   </div>
 </section>
 </main>
