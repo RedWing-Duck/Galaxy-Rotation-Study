@@ -1,0 +1,124 @@
+{
+ "total_bytes": 1603409890,
+ "cubes": [
+  {
+   "mangaid": "1-115097",
+   "plateifu": "7977-3701",
+   "ifu_fibers": 37,
+   "logcube_bytes": 66888126,
+   "url": "https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/7977/stack/manga-7977-3701-LOGCUBE.fits.gz"
+  },
+  {
+   "mangaid": "1-135244",
+   "plateifu": "9029-3703",
+   "ifu_fibers": 37,
+   "logcube_bytes": 66717907,
+   "url": "https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/9029/stack/manga-9029-3703-LOGCUBE.fits.gz"
+  },
+  {
+   "mangaid": "1-136248",
+   "plateifu": "8606-3702",
+   "ifu_fibers": 37,
+   "logcube_bytes": 67136540,
+   "url": "https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/8606/stack/manga-8606-3702-LOGCUBE.fits.gz"
+  },
+  {
+   "mangaid": "1-174947",
+   "plateifu": "8989-9101",
+   "ifu_fibers": 91,
+   "logcube_bytes": 149177962,
+   "url": "https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/8989/stack/manga-8989-9101-LOGCUBE.fits.gz"
+  },
+  {
+   "mangaid": "1-188177",
+   "plateifu": "8991-6103",
+   "ifu_fibers": 61,
+   "logcube_bytes": 105772202,
+   "url": "https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/8991/stack/manga-8991-6103-LOGCUBE.fits.gz"
+  },
+  {
+   "mangaid": "1-248869",
+   "plateifu": "8604-6103",
+   "ifu_fibers": 61,
+   "logcube_bytes": 107759120,
+   "url": "https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/8604/stack/manga-8604-6103-LOGCUBE.fits.gz"
+  },
+  {
+   "mangaid": "1-269227",
+   "plateifu": "9028-1901",
+   "ifu_fibers": 19,
+   "logcube_bytes": 39454287,
+   "url": "https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/9028/stack/manga-9028-1901-LOGCUBE.fits.gz"
+  },
+  {
+   "mangaid": "1-339061",
+   "plateifu": "8138-6102",
+   "ifu_fibers": 61,
+   "logcube_bytes": 104024643,
+   "url": "https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/8138/stack/manga-8138-6102-LOGCUBE.fits.gz"
+  },
+  {
+   "mangaid": "1-38543",
+   "plateifu": "8155-3702",
+   "ifu_fibers": 37,
+   "logcube_bytes": 67460882,
+   "url": "https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/8155/stack/manga-8155-3702-LOGCUBE.fits.gz"
+  },
+  {
+   "mangaid": "1-419257",
+   "plateifu": "8444-3701",
+   "ifu_fibers": 37,
+   "logcube_bytes": 66672186,
+   "url": "https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/8444/stack/manga-8444-3701-LOGCUBE.fits.gz"
+  },
+  {
+   "mangaid": "1-44047",
+   "plateifu": "8143-1902",
+   "ifu_fibers": 19,
+   "logcube_bytes": 39426435,
+   "url": "https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/8143/stack/manga-8143-1902-LOGCUBE.fits.gz"
+  },
+  {
+   "mangaid": "1-44483",
+   "plateifu": "8143-3702",
+   "ifu_fibers": 37,
+   "logcube_bytes": 70472055,
+   "url": "https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/8143/stack/manga-8143-3702-LOGCUBE.fits.gz"
+  },
+  {
+   "mangaid": "1-47248",
+   "plateifu": "8243-6104",
+   "ifu_fibers": 61,
+   "logcube_bytes": 107574527,
+   "url": "https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/8243/stack/manga-8243-6104-LOGCUBE.fits.gz"
+  },
+  {
+   "mangaid": "1-549076",
+   "plateifu": "9043-12705",
+   "ifu_fibers": 127,
+   "logcube_bytes": 208030839,
+   "url": "https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/9043/stack/manga-9043-12705-LOGCUBE.fits.gz"
+  },
+  {
+   "mangaid": "1-593328",
+   "plateifu": "9868-12704",
+   "ifu_fibers": 127,
+   "logcube_bytes": 202552157,
+   "url": "https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/9868/stack/manga-9868-12704-LOGCUBE.fits.gz"
+  },
+  {
+   "mangaid": "1-635590",
+   "plateifu": "8615-3702",
+   "ifu_fibers": 37,
+   "logcube_bytes": 68004385,
+   "url": "https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/8615/stack/manga-8615-3702-LOGCUBE.fits.gz"
+  },
+  {
+   "mangaid": "1-94690",
+   "plateifu": "9026-3704",
+   "ifu_fibers": 37,
+   "logcube_bytes": 66285637,
+   "url": "https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/9026/stack/manga-9026-3704-LOGCUBE.fits.gz"
+  }
+ ]
+}

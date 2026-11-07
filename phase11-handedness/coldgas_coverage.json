@@ -1,0 +1,22 @@
+{
+ "Bevacqua separable (17)": {
+  "n": 17,
+  "alfalfa_within_1arcmin": 0,
+  "xcoldgass_within_10arcsec": 0
+ },
+ "stellar CRD union (170)": {
+  "n": 170,
+  "alfalfa_within_1arcmin": 10,
+  "xcoldgass_within_10arcsec": 0
+ },
+ "gas CR dPA>150 (109)": {
+  "n": 109,
+  "alfalfa_within_1arcmin": 3,
+  "xcoldgass_within_10arcsec": 1
+ },
+ "gas CR settled (4)": {
+  "n": 4,
+  "alfalfa_within_1arcmin": 0,
+  "xcoldgass_within_10arcsec": 0
+ }
+}
