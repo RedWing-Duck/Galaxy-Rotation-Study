@@ -134,5 +134,146 @@
     "n": 32925
    }
   ]
+ },
+ "fetch_opt2_rrlyrae": {
+  "query": "SELECT v.source_id, g.ra, g.dec, g.l, g.b, g.pmra, g.pmdec, g.pmra_error, g.pmdec_error, g.ruwe,\n       v.int_average_g, v.metallicity, v.best_classification, v.pf\nFROM gaiadr3.vari_rrlyrae AS v JOIN gaiadr3.gaia_source AS g ON v.source_id = g.source_id\nWHERE ABS(g.b) > 20 AND v.int_average_g IS NOT NULL AND v.source_id in ranges",
+  "ranges": [
+   {
+    "source_id": [
+     0,
+     432345527720345600
+    ],
+    "job_id": "6f63c0f5-daed-11f1-b71e-bc97e148b76b-O",
+    "rows": 997
+   },
+   {
+    "source_id": [
+     432345527720345600,
+     864691055440691200
+    ],
+    "job_id": "719cc10a-daed-11f1-b71e-bc97e148b76b-O",
+    "rows": 2073
+   },
+   {
+    "source_id": [
+     864691055440691200,
+     1297036583161036800
+    ],
+    "job_id": "738704e0-daed-11f1-b71e-bc97e148b76b-O",
+    "rows": 2559
+   },
+   {
+    "source_id": [
+     1297036583161036800,
+     1729382110881382400
+    ],
+    "job_id": "76010597-daed-11f1-b71e-bc97e148b76b-O",
+    "rows": 4030
+   },
+   {
+    "source_id": [
+     1729382110881382400,
+     2161727638601728000
+    ],
+    "job_id": "77f81aad-daed-11f1-b71e-bc97e148b76b-O",
+    "rows": 2146
+   },
+   {
+    "source_id": [
+     2161727638601728000,
+     2594073166322073600
+    ],
+    "job_id": "7a5b8629-daed-11f1-b71e-bc97e148b76b-O",
+    "rows": 2211
+   },
+   {
+    "source_id": [
+     2594073166322073600,
+     3026418694042419200
+    ],
+    "job_id": "7c32690e-daed-11f1-b71e-bc97e148b76b-O",
+    "rows": 2852
+   },
+   {
+    "source_id": [
+     3026418694042419200,
+     3458764221762764800
+    ],
+    "job_id": "7e2c8b67-daed-11f1-b71e-bc97e148b76b-O",
+    "rows": 731
+   },
+   {
+    "source_id": [
+     3458764221762764800,
+     3891109749483110400
+    ],
+    "job_id": "7fd07773-daed-11f1-b71e-bc97e148b76b-O",
+    "rows": 6199
+   },
+   {
+    "source_id": [
+     3891109749483110400,
+     4323455277203456000
+    ],
+    "job_id": "81b4a0c6-daed-11f1-b71e-bc97e148b76b-O",
+    "rows": 2153
+   },
+   {
+    "source_id": [
+     4323455277203456000,
+     4755800804923801600
+    ],
+    "job_id": "89acba81-daed-11f1-b71e-bc97e148b76b-O",
+    "rows": 43108
+   },
+   {
+    "source_id": [
+     4755800804923801600,
+     5188146332644147200
+    ],
+    "job_id": "9114a22b-daed-11f1-b71e-bc97e148b76b-O",
+    "rows": 4675
+   },
+   {
+    "source_id": [
+     5188146332644147200,
+     5620491860364492800
+    ],
+    "job_id": "92f41090-daed-11f1-b71e-bc97e148b76b-O",
+    "rows": 5909
+   },
+   {
+    "source_id": [
+     5620491860364492800,
+     6052837388084838400
+    ],
+    "job_id": "962be30e-daed-11f1-b71e-bc97e148b76b-O",
+    "rows": 1006
+   },
+   {
+    "source_id": [
+     6052837388084838400,
+     6485182915805184000
+    ],
+    "job_id": "9b2f74e7-daed-11f1-b71e-bc97e148b76b-O",
+    "rows": 8265
+   },
+   {
+    "source_id": [
+     6485182915805184000,
+     6917528443525529600
+    ],
+    "job_id": "9e87c7b5-daed-11f1-b71e-bc97e148b76b-O",
+    "rows": 10149
+   }
+  ],
+  "rows": 99063,
+  "max_range_rows": 43108
+ },
+ "fetch_opt3_disc_giants": {
+  "query": "SELECT g.source_id, g.ra, g.dec, g.l, g.b, g.pmra, g.pmdec, g.radial_velocity, g.bp_rp, g.phot_g_mean_mag,\n       d.r_med_photogeo, d.r_lo_photogeo, d.r_hi_photogeo\nFROM gaiadr3.gaia_source AS g JOIN external.gaiaedr3_distance AS d ON g.source_id = d.source_id\nWHERE g.radial_velocity IS NOT NULL AND g.bp_rp > 1.0 AND g.ruwe < 1.4 AND d.r_med_photogeo IS NOT NULL\n  AND ABS((d.r_med_photogeo/1000.0*SIN(RADIANS(g.b)) + 0.0208)) < 1.5 AND SQRT((d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*COS(RADIANS(g.l)) - 8.178)*(d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*COS(RADIANS(g.l)) - 8.178) + (d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*SIN(RADIANS(g.l)))*(d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*SIN(RADIANS(g.l)))) > 10 AND SQRT((d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*COS(RADIANS(g.l)) - 8.178)*(d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*COS(RADIANS(g.l)) - 8.178) + (d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*SIN(RADIANS(g.l)))*(d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*SIN(RADIANS(g.l)))) < 24",
+  "job_id": "faa74936-daea-11f1-b71e-bc97e148b76b-O",
+  "rows": 50000,
+  "seconds": 8.9
  }
 }
