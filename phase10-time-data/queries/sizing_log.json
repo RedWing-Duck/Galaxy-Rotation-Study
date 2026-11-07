@@ -1,0 +1,138 @@
+{
+ "opt3_disc_giants_by_wedge": {
+  "query": "SELECT FLOOR(MOD(DEGREES(ATAN2((d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*SIN(RADIANS(g.l))), (d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*COS(RADIANS(g.l)) - 8.178))) + 360.0, 360.0)/45.0) AS phibin, FLOOR(SQRT((d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*COS(RADIANS(g.l)) - 8.178)*(d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*COS(RADIANS(g.l)) - 8.178) + (d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*SIN(RADIANS(g.l)))*(d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*SIN(RADIANS(g.l))))/4.0) AS rbin, COUNT(*) AS n\nFROM gaiadr3.gaia_source AS g JOIN external.gaiaedr3_distance AS d ON g.source_id = d.source_id\nWHERE g.radial_velocity IS NOT NULL AND g.bp_rp > 1.0 AND g.ruwe < 1.4\n  AND d.r_med_photogeo > 3000 AND ABS((d.r_med_photogeo/1000.0*SIN(RADIANS(g.b)) + 0.0208)) < 1.5 AND SQRT((d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*COS(RADIANS(g.l)) - 8.178)*(d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*COS(RADIANS(g.l)) - 8.178) + (d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*SIN(RADIANS(g.l)))*(d.r_med_photogeo/1000.0*COS(RADIANS(g.b))*SIN(RADIANS(g.l)))) > 12\nGROUP BY phibin, rbin",
+  "seconds": 42.9,
+  "rows": [
+   {
+    "phibin": 4,
+    "rbin": 3,
+    "n": 197911
+   },
+   {
+    "phibin": 4,
+    "rbin": 5,
+    "n": 103
+   },
+   {
+    "phibin": 3,
+    "rbin": 4,
+    "n": 1682
+   },
+   {
+    "phibin": 2,
+    "rbin": 4,
+    "n": 151
+   },
+   {
+    "phibin": 5,
+    "rbin": 4,
+    "n": 548
+   },
+   {
+    "phibin": 6,
+    "rbin": 5,
+    "n": 1
+   },
+   {
+    "phibin": 1,
+    "rbin": 4,
+    "n": 20
+   },
+   {
+    "phibin": 6,
+    "rbin": 4,
+    "n": 14
+   },
+   {
+    "phibin": 1,
+    "rbin": 3,
+    "n": 42
+   },
+   {
+    "phibin": 3,
+    "rbin": 3,
+    "n": 138807
+   },
+   {
+    "phibin": 5,
+    "rbin": 5,
+    "n": 14
+   },
+   {
+    "phibin": 2,
+    "rbin": 6,
+    "n": 1
+   },
+   {
+    "phibin": 4,
+    "rbin": 4,
+    "n": 4662
+   },
+   {
+    "phibin": 7,
+    "rbin": 4,
+    "n": 1
+   },
+   {
+    "phibin": 2,
+    "rbin": 3,
+    "n": 6207
+   },
+   {
+    "phibin": 2,
+    "rbin": 5,
+    "n": 1
+   },
+   {
+    "phibin": 5,
+    "rbin": 3,
+    "n": 12173
+   },
+   {
+    "phibin": 3,
+    "rbin": 5,
+    "n": 37
+   },
+   {
+    "phibin": 3,
+    "rbin": 6,
+    "n": 1
+   },
+   {
+    "phibin": 6,
+    "rbin": 3,
+    "n": 313
+   }
+  ]
+ },
+ "opt2_rrl_by_G": {
+  "query": "SELECT FLOOR(g.phot_g_mean_mag) AS gmag, COUNT(*) AS n\nFROM gaiadr3.vari_rrlyrae AS v JOIN gaiadr3.gaia_source AS g ON v.source_id = g.source_id\nWHERE g.phot_g_mean_mag > 16.5 GROUP BY gmag",
+  "seconds": 24.4,
+  "rows": [
+   {
+    "G": 21,
+    "n": 161
+   },
+   {
+    "G": 19,
+    "n": 67933
+   },
+   {
+    "G": 16,
+    "n": 21125
+   },
+   {
+    "G": 20,
+    "n": 54108
+   },
+   {
+    "G": 17,
+    "n": 41823
+   },
+   {
+    "G": 18,
+    "n": 32925
+   }
+  ]
+ }
+}
