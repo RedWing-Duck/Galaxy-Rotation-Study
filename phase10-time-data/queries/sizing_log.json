@@ -892,5 +892,11 @@
   ],
   "rows": 1596077,
   "max_range_rows": 49836
+ },
+ "fetch_opt3b_cepheids": {
+  "query": "SELECT c.source_id, g.ra, g.dec, g.l, g.b, g.pmra, g.pmdec, g.pmra_error, g.pmdec_error, g.radial_velocity,\n       g.radial_velocity_error, g.parallax, g.ruwe, c.type_best_classification, c.mode_best_classification,\n       c.pf, c.p1_o, c.int_average_g, c.int_average_bp, c.int_average_rp\nFROM gaiadr3.vari_cepheid AS c JOIN gaiadr3.gaia_source AS g ON c.source_id = g.source_id\nWHERE c.type_best_classification = 'DCEP'",
+  "job_id": "9b8130dc-daf1-11f1-b71e-bc97e148b76b-O",
+  "rows": 13077,
+  "seconds": 7.1
  }
 }
