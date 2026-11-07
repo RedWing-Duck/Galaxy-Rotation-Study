@@ -112,3 +112,8 @@ Full report: `report/phase9_report.html`. "Pre-reg" = rules committed before fit
 - ❌ Field memory (wakes from mergers/neighbours): **not detected** in galaxies.
 - ✅ Pitch as a field property works if pitch angle ∝ √(enclosed mass) — reproduces a₀, but is MOND-equivalent in rotation curves.
 - ➡️ Next: separate the two stellar disks in MaNGA counter-rotators, or use settled cold gas (HI/CO).
+
+## External results (not verified here)
+
+Tests 1–8 were run outside this repo and saved as provided in `external/2026-11-06-simulations-handoff/`.
+⚠️ **Derived externally — not verified in this repo — verify later.** They are not counted in any verdict above.
