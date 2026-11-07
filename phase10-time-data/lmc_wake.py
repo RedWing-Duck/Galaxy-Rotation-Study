@@ -166,7 +166,7 @@ def jeans_curve(g, m, nboot=200, seed=1):
 
 
 def compare_with_ou(rows):
-    ou = np.genfromtxt(OU_TABLE, delimiter=",", comments="#", names=True)
+    ou = np.genfromtxt(OU_TABLE, delimiter=",", skip_header=1, names=True)
     R, v = np.array([r["R"] for r in rows]), np.array([r["vc"] for r in rows])
     e = np.array([r["err"] for r in rows])
     comp = []

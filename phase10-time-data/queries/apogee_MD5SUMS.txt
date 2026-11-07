@@ -1,0 +1,2 @@
+ebbd510caf33be55e6da957c120d456c  allStar-dr17-synspec_rev1.fits
+3bd18896c2624437001a1fa96b3be9b6  apogee_astroNN-DR17.fits
