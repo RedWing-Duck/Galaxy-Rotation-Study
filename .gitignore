@@ -4,3 +4,5 @@ data/manga/*.fits
 data/manga/run.log
 data/manga/GEMA_2.0.2.fits
 data/manga/MaNGA_gz-v2_0_1.fits
+phase10-time-data/data/apogee/
+phase10-time-data/data/gaia_dr3/*.fits
