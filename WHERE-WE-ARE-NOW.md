@@ -165,3 +165,113 @@ Per-galaxy fits, with two free constants, a and Γ, per galaxy.
 Not supported. A good fit, but the shape that would distinguish it is missing in all 153 galaxies.
 
 **Chapter verdict:** The original rotation laws fail as written. What survives is the Tully–Fisher scaling and a clear requirement: the extra pull must switch off where visible matter is dense.
+
+## 2. Our own galaxy, the Milky Way
+
+### Which model fits the Milky Way's rotation curve?
+
+**What the theory predicted.**
+Clinton's article points to a change near ~15 kpc (kiloparsecs, the standard unit of distance within galaxies), which he calls "loss of coherence". H-01W, with its constant carried over from SPARC, should predict the curve without refitting.
+
+**What we tested it with.**
+
+- Two independent Gaia DR3 rotation curves: Ou et al. 2024 (6–27 kpc, Gaia + APOGEE red giants; error bars include an added 3% systematic, an allowance for errors that shift all points together) and Jiao et al. 2023 (9.5–26.5 kpc).
+- Visible matter: model B2 of de Salas et al. 2019 (stellar disk 3.65×10¹⁰ M☉, bulge 1.55×10¹⁰ M☉, gas and dust; total 6.16×10¹⁰ M☉, where M☉ means masses of the Sun).
+- An alternative thin+thick disk model as a check.
+
+**What we found.**
+
+- Both curves fall in the outer parts: −3.1 km/s per kpc from 19–27 kpc (Ou), −3.6 (Jiao).
+- Constant pitch (H-01) gives the best fit of all models: reduced χ² (misfit per degree of freedom) 0.27 on Ou with B2, and it beats a dark-matter halo by 10–11 in BIC (a score that rewards fit and penalises extra free constants). Its peak sits at a = 15.7 kpc (range 14.1–17.1 kpc), close to Clinton's ~15 kpc.
+- Caution: with its two free constants it is mathematically a finite-mass halo of 2.3×10¹¹ M☉. That matches published Gaia mass estimates (Jiao et al.: 2.06×10¹¹ M☉), so it reads equally well as a light dark-matter halo.
+- H-01W fails. With its SPARC constant, χ²ν ≈ 56. Refitted, it needs v₀ ≈ 134 km/s and still misses (χ²ν 3.2), because it cannot be flat at 6–15 kpc and fall at 20–27 kpc.
+- MOND with the SPARC a₀ also struggles with the decline (χ²ν 5.7). This is a known open problem for MOND, separate from HFT.
+
+**What it means.**
+The Milky Way is the one place constant pitch stands out, but that fit cannot be told apart from a dark-matter halo, and the same peak shape is absent in every SPARC galaxy. H-01W: Not supported.
+
+### Is the Milky Way's outer drop real?
+
+**What the theory predicted.**
+Nothing fixed in advance; this was exploratory. The aim was to check whether the decline is a data artefact.
+
+**What we tested it with.**
+
+- The "extra drop": how much faster the observed curve falls beyond a galaxy's escape-point radius r* = 2·√(G·M_b/a₀) than its own visible matter says it should. MOND's formula was used as a neutral baseline.
+- For the Milky Way, r* = 16.9 kpc.
+- The measurement was repeated using only radii ≤ 22 kpc, where Gaia systematics are small.
+
+**What we found.**
+
+- Milky Way extra drop −0.31 (Ou, B2).
+- With only R ≤ 22 kpc: −0.35 ± 0.13 (Ou) and −0.25 ± 0.15 (Jiao).
+- That places the Milky Way in the steepest 1–9% of SPARC galaxies, about 2.5σ below the typical Milky-Way-like spiral.
+- A coherent 3% systematic tilt could explain up to about a third of it, probably not all.
+
+**What it means.**
+The drop is real in clean data from two independent analyses.
+
+### Is the drop a universal "edge" at the escape point?
+
+**What the theory predicted.**
+If the field fades where the visible matter's escape speed falls to the field speed, every galaxy should drop beyond its own r*. For the Milky Way r* = 16.9 kpc, right where the Gaia curve starts falling, with no fitting.
+
+**What we tested it with.**
+
+- 144 of 153 SPARC galaxies have data beyond their own r* (median 2.4× further out).
+- A dropoff placed at r* (and at 5× the mass-scale radius) was fitted on SPARC.
+
+**What we found.**
+
+- Most SPARC galaxies stay flat beyond r*.
+- SPARC χ²/point: dropoff at r* 249; dropoff at 5·√(G·M_b/a₀) 119; no dropoff 87.
+
+**What it means.**
+Not supported as a universal rule. It is the right radius for the Milky Way, but SPARC rejects it everywhere else.
+
+### Does galaxy type explain it?
+
+**What the theory predicted.**
+Nothing fixed in advance; this was exploratory.
+
+**What we tested it with.**
+138 SPARC galaxies with ≥3 points beyond r*, grouped by Hubble type (the standard classification of galaxy shapes): S0–Sab, Sb–Sbc, Sc–Scd, Sd–Sm, Irregular/BCD. The Milky Way is a barred Sbc.
+
+**What we found.**
+
+| Hubble type | Median extra drop |
+|---|---|
+| S0–Sab | +0.02 |
+| Sb–Sbc | −0.02 |
+| Sc–Scd | −0.07 |
+| Sd–Sm | −0.09 |
+| Irregular/BCD | +0.02 |
+
+- Extra drops are more common in small late-type disks (loosely wound, less centrally concentrated spirals); faster-rotating galaxies drop less.
+- None of the Milky Way's 11 closest counterparts (Sb–Sc, 180–260 km/s) comes near −0.31; they range from −0.14 to +0.18.
+
+**What it means.**
+Not supported. Galaxy type does not explain the Milky Way's drop; if anything it points the other way.
+
+### Does the environment explain it?
+
+**What the theory predicted.**
+From the "storm vs calm lake" idea, with rules fixed in advance: disturbed or grouped galaxies should show a more negative extra drop than isolated ones.
+
+**What we tested it with.**
+
+- SPARC matched to MaNGA environment catalogues found only 4 galaxies, too few to use.
+- Substitute: the Kourkchi & Tully 2017 galaxy-group catalogue, giving 113 SPARC galaxies with both an extra drop and a group.
+- Indicators were group richness (number of members), group mass, and the pull of the strongest neighbour.
+
+**What we found.**
+
+- Grouped minus isolated: +0.002 ± 0.041.
+- Strong minus weak tidal neighbours (neighbours whose gravity distorts the galaxy): −0.034 ± 0.043.
+- All differences are consistent with zero, with 95% within about ±0.1.
+- The Milky Way's −0.31 is several times larger than anything environment allows.
+
+**What it means.**
+Not supported. Environment does not explain extra drops.
+
+**Chapter verdict:** The Milky Way's outer decline is real and unusually steep, but it is not a universal edge, not a galaxy-type effect and not an environment effect. A Milky-Way-specific cause (for example the Large Magellanic Cloud, our largest satellite galaxy) remains the leading explanation, tested further in Chapter 6.
