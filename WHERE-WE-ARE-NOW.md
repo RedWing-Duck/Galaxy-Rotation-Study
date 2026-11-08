@@ -563,3 +563,94 @@ The Bullet Cluster (two colliding galaxy clusters). There, the mass seen through
 Not supported, preliminary.
 
 **Chapter verdict:** The first handedness search was swamped by unsettled gas, and the field shows no memory of a galaxy's history; neither rescues cluster-scale missing mass.
+
+## 6. The Large Magellanic Cloud's wake and signals in time
+
+The Large Magellanic Cloud (LMC), the Milky Way's largest satellite galaxy, about 50 kpc away, is moving through our galaxy's outskirts now and leaves a gravitational wake (detected by Conroy et al. 2021). If HFT's field is handed or carries a "corkscrew", the wake could twist with distance or differ left from right. That is a signature rotation curves cannot see.
+
+All tests below had their predictions and rules fixed in advance. None measures time or travel time directly.
+
+### Can the Milky Way's rotation curve be rebuilt facing toward and away from the LMC?
+
+**What the theory predicted.**
+If the LMC causes the Milky Way's outer drop, the rotation curve should differ between the side facing the LMC and the opposite side.
+
+**What we tested it with.**
+
+- APOGEE DR17 giant stars with Gaia motions, following Ou et al.'s method.
+- Ou's own distances sit in a journal supplement that could not be downloaded here (John is trying to obtain them), so substitute distances (astroNN) were used.
+- A gate: the rebuilt curve must reproduce Ou's 37 published points (90% within 2σ) before any wedge comparison (a comparison between pie-slice sectors of the disc) counts.
+
+**What we found.**
+
+- The gate failed: 63% of points within 2σ, and the curve stops near 19 kpc.
+- Coverage is the decisive problem. Beyond 19 kpc APOGEE has only 13 stars in the LMC-facing wedge and 15 in the opposite wedge.
+- Run anyway as a substitute (with John's approval):
+  - the LMC-facing and opposite wedges end near 15 kpc;
+  - no winding (+1.3°/kpc vs a shuffled control spread of ±27; a shuffled control is the same analysis on randomly reassigned data, showing what chance alone gives);
+  - the extra drop reappears on the Sun's side (−0.41 ± 0.10 beyond 16.9 kpc).
+
+**What it means.**
+Blocked/Inconclusive. The direction split cannot be done with accessible data; it waits on Ou's distances.
+
+### Does the LMC's wake in the outer halo twist like a corkscrew?
+
+**What the theory predicted.**
+The wake is a density excess of halo stars. A corkscrew would show as the wake's position shifting steadily with distance (winding). A handed field would show as lopsidedness across the LMC's orbital plane (asymmetry A).
+
+**What we tested it with.**
+Two independent halo samples, each with shuffled controls:
+
+- Gaia DR3 RR Lyrae stars (old pulsating stars used as distance markers): 23,814 after masks, 50–90 kpc.
+- Conroy et al.'s own 1,301 K giants (cool, bright evolved stars): 60–100 kpc.
+
+**What we found.**
+
+| Measure | RR Lyrae | K giants |
+|---|---|---|
+| Wake density excess δ | +0.49 ± 0.13 vs shuffled control +0.31 (not replicated at the threshold) | +1.04 ± 0.18 (Conroy's wake reproduced) |
+| Winding | +0.5 ± 1.0° per 10 kpc | +1.6 ± 1.4° per 10 kpc |
+| Helical flow | (not given) | +7 ± 13 km/s |
+| Asymmetry | −0.12 ± 0.06 | −0.15 ± 0.06 (about 2.3σ) |
+
+**What it means.**
+Not supported. The wake is real, but there is no corkscrew and no helical flow. One watch item: both samples show the wake slightly lopsided in the same direction (each about 2σ, below the 3σ rule). Even if confirmed, ordinary gravity could produce it; only a standard-gravity simulation compared with an HFT prediction could tell.
+
+### Does the Milky Way's disc rotate differently toward the LMC?
+
+**What the theory predicted.**
+An LMC-tied handed effect would make disc rotation differ between the LMC-facing and opposite sides, growing outward, possibly winding.
+
+**What we tested it with.**
+
+- Gaia DR3 classical Cepheids (young pulsating stars with precise distances), mapped in all directions out to about 20 kpc.
+- Gaia-only giants (coverage only about 80° of the disc beyond 13 kpc, distorted by distance errors).
+
+**What we found.**
+
+- Cepheids: the LMC-facing side rotates faster, +31 ± 4 km/s at 12–20 kpc, but already +26 ± 3 at 6–10 kpc, where the LMC cannot matter. Winding is within the shuffled spread.
+- Giants: no winding beyond the shuffled control.
+
+**What it means.**
+Not supported. The difference is not tied to the LMC.
+
+### Can a timed signal test the theory?
+
+**What the theory predicted.**
+One idea is that signals cross space faster by a "flattening factor" f (travel time = f·D/c; f < 1 means earlier arrival).
+
+**What we tested it with.**
+
+- A calculator of arrival-time shifts for f = 0.999 to 0.5, over distances from 10 kpc to 46.5 billion light years.
+- The best existing timing precision, from the neutron-star merger GW170817 / GRB 170817A (Abbott et al. 2017): gamma rays arrived +1.74 ± 0.05 s after the gravitational wave, so gravity and light speeds differ by between −3×10⁻¹⁵ and +7×10⁻¹⁶ of c (the speed of light).
+
+**What we found.**
+
+- No test is possible without a value for f and a statement of where it applies.
+- For scale, f = 0.999 would be a 10⁻³ difference, 12 orders of magnitude larger than the GW170817 bound. So any f < 1 that affects one messenger but not the other along that line of sight is already excluded.
+- The bound says nothing about an f that affects all signals equally.
+
+**What it means.**
+Blocked: waiting on a value for f from the theory.
+
+**Chapter verdict:** The LMC's wake is real, but no corkscrew, helical flow or LMC-tied direction effect is seen. The Milky Way's steep drop stays unexplained, and timing tests wait on a number from the theory.
