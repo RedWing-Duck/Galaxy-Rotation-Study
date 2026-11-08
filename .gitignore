@@ -9,3 +9,6 @@ phase10-time-data/data/gaia_dr3/*.fits
 phase10-time-data/data/conroy2021/*.fits
 phase11-handedness/data/*.fits
 phase11-handedness/data/*.tsv
+phase11-handedness/data/cubes/*.fits.gz
+phase11-handedness/data/templates/
+phase11-handedness/data/maps/
