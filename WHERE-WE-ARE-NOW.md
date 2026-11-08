@@ -489,3 +489,77 @@ Replacing the smooth switch-off with a "staircase" of N steps (N = 4, 6, 8, 10, 
 Inconclusive, leaning not supported: the data leave room for some step structure but give no preference for eight classes.
 
 **Chapter verdict:** A version built from the lessons so far (an every-mass scalar with a nonlinear kinetic term, a strong-gravity switch-off, and an optional handed term) passes every rotation test, but behaves like MOND. The theory's distinct signature is now its handedness, ε_h.
+
+## 5. First searches for handedness and for a field with memory
+
+### Does gas rotating against its galaxy feel a weaker pull?
+
+**What the theory predicted.**
+Rules were fixed before the full survey. Under the switched bridge, gas rotating against its galaxy's stars feels (1 − ε_h) of the extra pull; gas rotating with them feels (1 + ε_h). Gas is cold, so its rotation traces gravity directly. If ε_h > 0, counter-rotating gas should rotate slower than gas in similar normal galaxies. The rules also named the main risk in advance: counter-rotating gas is usually recently captured and may not have settled.
+
+**What we tested it with.**
+
+- MaNGA velocity maps for 8,904 galaxies; 5,621 gave usable star and gas (Hα, the red glow of hydrogen) measurements, and 3,781 passed all cuts.
+- For each galaxy: the angle between the star and gas rotation directions, and the gas speed at 0.8–1.5 effective radii (the radius containing half the galaxy's light).
+- The detector was first checked on four counter-rotators confirmed by Beom et al. 2022; all gave 167–178°.
+- A Tully–Fisher baseline (scatter 0.083 dex) was fitted on 3,417 normal galaxies (angle below 30°), and 109 counter-rotators (angle above 150°) were compared with it.
+
+**What we found.**
+
+- Counter-rotating gas rotates a median −0.074 dex slower (about 16%), and the fitted ε_h hit its upper bound, +0.9. By the letter of the rule, that is a "detection".
+- First warning sign: even ε_h = 0.9 can only produce −0.072 dex at these radii, because the switch-off suppresses the field in dense inner parts. The deficit is larger than HFT can make.
+- Second warning sign: the named risk applied.
+- The deciding check (designed after seeing the result): a real handed effect must grow steadily with the angle, zero when aligned, about half at 90°, largest at 180°. Measured offsets:
+
+| Angle between star and gas rotation | Galaxies | Speed offset (dex) |
+|---|---|---|
+| 0–30° | 3,417 | 0.00 |
+| 30–60° | 118 | −0.11 ± 0.03 |
+| 60–120° | 93 | −0.28 ± 0.07 |
+| 120–150° | 44 | −0.26 ± 0.07 |
+| 150–180° | 109 | −0.07 ± 0.02 |
+
+- Gas turbulence rises from 80 km/s (aligned) to 120 km/s (perpendicular).
+- The largest handed effect the model allows at 60–120° is −0.02 dex.
+
+**What it means.**
+Not supported. The deficit peaks for perpendicular gas (about 48% slower), not at 180°, and tracks turbulence: this is unsettled captured gas, not a handed force. Gas speeds alone cannot measure ε_h unless the gas is demonstrably settled.
+
+### Does the field remember past mergers and neighbours?
+
+**What the theory predicted.**
+Rules were fixed in advance. If the field relaxes toward today's value only over a memory time τ, galaxies with recent mergers, close neighbours or crowded surroundings carry extra field and should rotate faster than quiet galaxies of the same mass. This could also explain cluster missing mass and the Bullet Cluster offset.
+
+**What we tested it with.**
+848 MaNGA galaxies with settled gas rotating with their stars (baseline scatter 0.052 dex), against three history indicators:
+
+- recent merger or disturbance (Galaxy Zoo votes, 812 galaxies);
+- tidal pull of the nearest neighbour (693);
+- group/cluster halo mass (272).
+
+**What we found.**
+
+- No indicator shows faster rotation.
+- All correlations are slightly negative and none is significant (e.g. merger rho −0.005, p = 0.90; rho is a rank correlation, and p is the chance of a result at least this large arising by luck).
+- At 95% confidence, any extra speed from inherited wakes is below about 1–2% (about 2–5% of the gravitational pull).
+
+**What it means.**
+Not supported: no detectable memory. A memory long enough to explain the Bullet Cluster (τ of at least about 150 million years) should have shown up. Caveat: violent mergers rarely have settled gas, so the strongest wakes may be under-sampled.
+
+### Can the switched bridge explain the Bullet Cluster?
+
+**What the theory predicted.**
+Nothing fixed in advance; this was a preliminary look.
+
+**What we tested it with.**
+The Bullet Cluster (two colliding galaxy clusters). There, the mass seen through gravitational lensing (the bending of background light by mass) sits with the galaxies, not with the hot gas that holds most of the visible mass.
+
+**What we found.**
+
+- With an instant field, the switched bridge puts the mass with the gas, and the clusters come out short of mass by about 2.5×.
+- Adding an "undertow" memory could in principle fix the position but not the amount, and the memory test above finds no supporting wake.
+
+**What it means.**
+Not supported, preliminary.
+
+**Chapter verdict:** The first handedness search was swamped by unsettled gas, and the field shows no memory of a galaxy's history; neither rescues cluster-scale missing mass.
