@@ -529,7 +529,7 @@ The pre-registered "cannot tell" rule by bin of log(g_N/g_c) for the switched br
   - Their inferred switched-bridge a₀ is 1.0–2.2 dex below the median.
   - In the pitch field, Γ for UGC 7577 is 1.1 dex low.
 - **Controls passed:**
-  - (A): they are not at a bound and not in a W-rule region of the switched bridge or pitch field as a whole; in each listed variable their offset exceeds 3× their own per-galaxy uncertainty and 0.5 dex.
+  - (A): in each listed variable their offset exceeds 3× their own per-galaxy uncertainty and 0.5 dex. One caution from the pre-registered rule: their points sit at low g_N where W > 0.95, and for switched-bridge and pitch-field variables that rule labels such regions "cannot tell". Their outlier status therefore rests on the H-01 and H-01W variables, where the W rule does not apply (for example UGC 7577 in H-01 Γ, 2.64 dex low, and CamB, KK98-251, UGC 4483 and D564-8 1.2–1.8 dex low).
   - (B): they do not drive any pooled result (the medians move ≤ 0.05 dex without the top drivers, and these are not the drivers).
   - No setup predicts galaxies with almost no extra pull.
 - **Why it is still unconfirmed:**
