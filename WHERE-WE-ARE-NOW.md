@@ -373,3 +373,119 @@ No data; a review of the theory pieces Clinton added.
 None of these change any test result; each names a piece the field equations must still supply.
 
 **Chapter verdict:** The data point to a definite target: an extra pull sourced by every mass, scaling with each galaxy's visible mass (Tully–Fisher), switching off in strong gravity, with any handedness as a separate, smaller part.
+
+## 4. Building a version that works
+
+### The proposed scalar–torsion "bridge", as written
+
+**What the theory predicted.**
+A proposal shared on 5 November 2026 said that coupling HFT's scalar field φ (a field with a single value at each point) to torsion through a "witness" term λ·W(x)·φ·T_μT^μ, with W(x) switching the effect off in dense regions, "satisfies the physical bridge requirement". That requirement is a field equation that produces the force, sets a₀, and switches off in strong gravity.
+
+**What we tested it with.**
+
+- A review of each claim.
+- Its weak-field consequences, derived and fitted on SPARC under rules fixed in advance: switch-off W = 1/(1 + (g_N/g_c)²), with a handed part added separately with strength ε_h.
+
+**What we found.**
+
+Review:
+
+- The switch-off idea is right, but W(x) was described, not defined.
+- No field equations or force law were given.
+- The torsion-squared term is mirror-symmetric, so it cannot produce handedness.
+- A constant "Θ₈" topological term (a term depending only on the global shape of spacetime) has no effect on the field equations.
+- The claimed "de-braiding beyond 15 kpc from the LMC" (Large Magellanic Cloud) is unsupported.
+
+Fit:
+
+- The witness coupling is inert. The best fit sets it so weak it boosts outer speeds by only 0.1% (SPARC held-out χ²/point 776, worse than visible matter alone). This is because a field sourced by gravitational field energy falls off too fast to give flat curves, and runs away if made stronger.
+- Dwarfs: 77× under-predicted, the same as no field.
+- With the handed part fitted on all SPARC (ε_h = 0.61, not held-out): χ²/point 122, twice MOND's.
+
+**What it means.**
+Not supported as written. What it taught: the every-mass part of the field needs a nonlinear kinetic term (the part of the equations describing how the field changes in space; here a function of (∂φ)²/a₀² instead of the ordinary one). That makes its pull fall off as 1/r with strength √(G·M_b·a₀), and makes a₀ a constant of the field instead of being inserted by hand.
+
+### The switched bridge: nonlinear scalar + switch-off + handed term
+
+**What the theory predicted.**
+Rules were fixed before fitting. The acceleration of a star is g = g_N + (1 + h·ε_h)·W·√(g_N·a₀), with W = 1/(1 + (g_N/g_c)²), where:
+
+- g_N is the Newtonian pull of visible matter;
+- h = +1 for matter rotating with the field and −1 against it;
+- ε_h is the strength of handedness.
+
+Rotating disks feel strength a₀·(1 + ε_h)²; non-rotating dwarfs feel a₀ alone, because the handed part averages out. So comparing disks with dwarfs measures ε_h, and counter-rotating disks check it.
+
+**What we tested it with.**
+
+- SPARC held-out galaxies, the inner-boost test and persistent misses.
+- The 34 dwarfs.
+- The Milky Way, predicted without refitting.
+- The Solar System.
+- The two counter-rotating galaxies NGC 4550 and NGC 3593 (speeds from Coccato et al. 2013, per-disk uncertainty ±15 km/s assumed, not corrected for the lag of hot stellar disks).
+
+**What we found.**
+
+- SPARC held-out χ²/point 60.1 vs MOND 59.6; persistent misses 68% vs MOND 71%. Fitted constants: disk strength 8.35×10⁻¹¹ m/s², switch-off threshold g_c = 2.30×10⁻¹⁰ m/s², stable across the five folds.
+- Inner boost +1 ± 6 km/s (passes).
+- Dwarfs: all 34 at a median 1.38× the prediction (passes).
+- Solar System: extra acceleration at Saturn 9.15×10⁻¹⁹ m/s², far below detectability (passes).
+- Milky Way: better than MOND (χ²ν 3.4 vs 5.7 on Ou), but the decline is still too shallow (−1.2 vs −3.1 km/s per kpc).
+- Handedness: brighter dwarfs want a₀ = 2.54×10⁻¹⁰ m/s², disks 8.35×10⁻¹¹, giving ε_h = −0.43 (−0.48 to −0.31).
+- Counter-rotating disks: NGC 3593 agrees (predicted gap −12, observed −22 ± 23 km/s); NGC 4550 does not (predicted −26, observed +33 ± 23, 2.6σ off), failing the 2σ rule.
+- Sensitivity check (done after the verdict): the dwarf mass-to-light ratio assumed (1 in V band) is low for old stars (1.5–3 typical).
+
+| Dwarf mass-to-light ratio | ε_h | NGC 4550 gap off by |
+|---|---|---|
+| 1.5 | −0.29 | 2.0σ |
+| 2.0 | −0.16 | 1.7σ |
+| 3.0 | +0.06 | 1.3σ |
+
+**What it means.**
+Supported on every test except one handedness rule, and that failure disappears with realistic dwarf mass-to-light ratios. This is the first HFT-derived model to pass every galaxy, dwarf and Solar System test, but its success comes from the parts it shares with MOND. Without the handed term it is a MOND-type theory with a particular switch-off. Handedness is not detected; the data limit it to roughly |ε_h| ≲ 0.4. Whether HFT is a distinct theory rests on ε_h.
+
+### Pitch as a property of the field
+
+**What the theory predicted.**
+Nothing fixed in advance; this was exploratory. Clinton clarified that the helix pitch is a property of the field (it may vary from place to place) rather than set by each star's orbit. The force then returns to the original form with pitch supplied by the field: v² = v_b² + Γ·η/(1 + η²), where η is the tangent of the local pitch angle. This version has no handedness, because the force no longer depends on the star's velocity.
+
+**What we tested it with.**
+
+- Inverting 2,640 reliable SPARC points to find the pitch the field must have.
+- Three pitch laws run through the full held-out pipeline.
+
+**What we found.**
+
+- Required pitch angles are small (median 3.5°, middle half 1.4–8.3°) and follow the square root of the enclosed visible mass (scatter 0.24 dex; local gravity adds nothing).
+
+| Pitch law | SPARC held-out χ²/point | Milky Way χ²ν (Ou / Jiao) | Outcome |
+|---|---|---|---|
+| Constant pitch angle | 496 | 95.9 / 235.0 | Fails |
+| Pitch set by local gravity | 335 | 39.8 / 90.3 | Fails |
+| Pitch set by enclosed mass, with switch-off | 64 | 3.1 / 4.9 | Passes |
+
+- The enclosed-mass law passes the inner boost (+1 ± 6), matches MOND's persistent-miss rate (71%), and predicts the Milky Way better than MOND.
+- Its exponent came out 0.51 without being imposed.
+- Its constants combine into an acceleration scale of 1.05×10⁻¹⁰ m/s², close to the standard 1.2×10⁻¹⁰, with switch-off g_c = 2.23×10⁻¹⁰ m/s².
+
+**What it means.**
+Supported as a description: a field pitch growing as √(enclosed mass) independently recovers the Tully–Fisher scaling and MOND's acceleration scale. But without handedness, rotation curves cannot tell it from MOND.
+
+### Is there room for eight discrete classes (Clinton's eightfold/"Bott" structure)?
+
+**What the theory predicted.**
+Nothing fixed in advance; this was a preliminary check and is reported here for the first time.
+
+**What we tested it with.**
+Replacing the smooth switch-off with a "staircase" of N steps (N = 4, 6, 8, 10, 12, 16), each fitted on SPARC and scored on held-out galaxies.
+
+**What we found.**
+
+- Every staircase scored somewhat better on held-out galaxies than the smooth switch (held-out χ² about 182,600–189,000 vs 192,200).
+- Eight steps was not special: N = 4 scored best, and N = 8 was in the middle (184,400).
+- Each staircase improved only about half the individual galaxies (45–55%).
+
+**What it means.**
+Inconclusive, leaning not supported: the data leave room for some step structure but give no preference for eight classes.
+
+**Chapter verdict:** A version built from the lessons so far (an every-mass scalar with a nonlinear kinetic term, a strong-gravity switch-off, and an optional handed term) passes every rotation test, but behaves like MOND. The theory's distinct signature is now its handedness, ε_h.
