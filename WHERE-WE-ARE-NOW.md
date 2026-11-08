@@ -275,3 +275,101 @@ From the "storm vs calm lake" idea, with rules fixed in advance: disturbed or gr
 Not supported. Environment does not explain extra drops.
 
 **Chapter verdict:** The Milky Way's outer decline is real and unusually steep, but it is not a universal edge, not a galaxy-type effect and not an environment effect. A Milky-Way-specific cause (for example the Large Magellanic Cloud, our largest satellite galaxy) remains the leading explanation, tested further in Chapter 6.
+
+## 3. Looking for the missing piece
+
+After the original laws failed, several fixes and comparisons were tried to find what the theory needs. All are exploratory unless stated.
+
+### Three home-made fixes to the H-01W force
+
+**What the theory predicted.**
+Nothing fixed in advance; this was exploratory (designed after seeing the results). Constants were still fitted on SPARC with held-out galaxies, and the Milky Way was then predicted with no refitting.
+
+**What we tested it with.**
+
+1. "Local source": the field grows with the visible mass enclosed so far, v₀(r) = (G·M_enc(r)·a₀)^¼.
+2. "Coherence switch-off": the effect fades where visible gravity is strong, multiplied by 1/(1 + g_b/g†), where g_b is the pull of visible matter and g† is a fitted switch-off scale.
+3. Switch-off plus an outer "coherence radius" cutoff.
+
+**What we found.**
+
+| Model | SPARC held-out χ²/point | Inner-boost error | Milky Way χ²ν (Ou / Jiao) |
+|---|---|---|---|
+| H-01W + Tully–Fisher | 138 | −65 km/s | 9.3 / 19.3 |
+| MOND | 60 | 0 | 5.7 / 10.8 |
+| Local source | 91 | −40 | 4.5 / 8.4 |
+| Switch-off | 105 | −6 | 7.3 / 14.5 |
+
+- Local source was the best Milky Way predictor of all at that point, better than MOND, but it still over-boosts centres by 40 km/s.
+- Switch-off fixes the inner boost, with g† = 1.87×10⁻¹⁰ m/s².
+- The coherence radius collapsed back to the switch-off version, because SPARC pushed the radius to infinity.
+
+**What it means.**
+The switch-off is needed and works for galaxy centres. The deeper problem: a force proportional to the star's speed is strongest where stars move fastest (inner regions), so fits drag a₀ down 3–7× and leave outskirts under-boosted. The data want an extra pull that weakens as visible gravity strengthens, which is the radial acceleration relation (MOND's curve). A purely speed-proportional force can't do that, and dropping it costs the built-in handedness. That is a trade-off the theory must address.
+
+### Comparison with MOG, the closest existing relative
+
+**What the theory predicted.**
+Nothing fixed in advance; this was exploratory. MOG was added after the rules were fixed, as a benchmark, not a verdict.
+
+**What we tested it with.**
+
+- Clinton said HFT needs a nonsymmetric basic tensor (a mathematical object describing the geometry of spacetime, here allowed to be lopsided; this was Einstein's last unified-field approach). John Moffat's MOG (scalar–tensor–vector gravity, a modified-gravity theory) descends from that line and has published galaxy fits, so it was run as a benchmark.
+- MOG's pull: a(r) = G·M/r² × [1 + α − α·e^(−μr)(1 + μr)]. It is Newtonian close in and stronger far out.
+- MOG was run with its published constants and refitted on SPARC.
+
+**What we found.**
+
+| MOG version | SPARC held-out χ²/point | Inner boost | Milky Way χ²ν (Ou / Jiao) |
+|---|---|---|---|
+| Published constants (α = 8.89, μ = 0.042/kpc) | 249 | +1 ± 6 km/s | 12.8 / 26.1 |
+| Refitted on SPARC (α = 2.41, μ = 0.155/kpc) | 201 | +0 ± 6 km/s | 1.9 / 4.2 |
+
+- The refitted version gives a Milky Way outer slope of −2.8 km/s per kpc vs the measured −3.1. This was the best SPARC-calibrated Milky Way prediction in the whole project at that point.
+- MOG has no handedness, so it predicts no gap between counter-rotating disks. The observed gaps (NGC 4550: 33 ± 23 km/s; NGC 3593: −22 ± 23) are both within about 1.5σ of zero.
+
+**What it means.**
+MOG and H-01W fail in opposite places. H-01W gets the Tully–Fisher scaling but over-boosts centres; MOG gets centres and the Milky Way decline right but cannot scale across galaxy sizes (one switch radius ≈ 6.4 kpc can't suit dwarfs and giants). An HFT version would need both: a strong-gravity switch-off and a strength that scales with each galaxy's mass, plus handedness to differ from MOG.
+
+### What does the field come from: rotation, time, or both?
+
+**What the theory predicted.**
+Three readings were fixed before the comparison:
+
+- (A) Rotation only: systems with no net spin should show no extra mass.
+- (B) Time only: every mass sources the field through its motion through time, with no handedness, and strength following MOND's relation.
+- (A+B) Both, which is Clinton's reading. With no net rotation the handed part averages out, so here it predicts the same as B.
+
+**What we tested it with.**
+34 dwarf spheroidal galaxies (small satellites of the Milky Way and Andromeda held up by random star motions, not rotation) from the McConnachie 2012 catalogue, with a stellar mass-to-light ratio of 1 in the V band (visible light).
+
+**What we found.**
+
+- (A): observed mass is 77× the prediction (median), ranging from 4× to 6,600×. Rejected.
+- (B): median observed/predicted is 3.1×, with half within a factor of 3. Brighter dwarfs fit well (Fornax 1.1×, Leo I 1.3×). The faintest are under-predicted 10–100×; this is a known problem for MOND-like laws too, and tides and binary stars may inflate their speeds.
+- (A+B): same as B here.
+
+**What it means.**
+The field cannot come from rotation alone; a part sourced by every mass is required. That supports Clinton's "both at once" reading, and it means HFT's distinctive, testable signature is its handed (rotation) part.
+
+### What Clinton's added theory pieces would need
+
+**What the theory predicted.**
+Nothing fixed in advance; this was a review.
+
+**What we tested it with.**
+No data; a review of the theory pieces Clinton added.
+
+**What we found.**
+
+- **Teleparallel gravity** (gravity carried by torsion with zero curvature, which Clinton named as HFT's setting). Its standard form is equivalent to General Relativity, so on its own it gives ordinary rotation curves that still need dark matter; HFT needs a modification with its own rotation law. Its torsion (of spacetime) is also different from the helix torsion of each star's path, and a derivation must connect them.
+- **Nonsymmetric tensor.** Its antisymmetric part has the six-component structure of an electromagnetic field, so it could supply the velocity-dependent "magnetic-style" force H-01W needs. Still needed: how ordinary matter couples to it, and the strong-gravity switch-off. Early nonsymmetric theories were shown unstable (Damour, Deser & McCarthy 1993), so an HFT version must avoid that.
+- **Clinton's Lagrangian terms** (the terms in the master equation from which the theory's laws follow):
+  - The parity-odd (mirror-asymmetric) φRR̃ term is suppressed by 1/M_Pl (one over the Planck mass, a tiny factor) unless its coupling is enormous.
+  - Torsion-squared terms couple to intrinsic spin, which stars and gas don't carry in aggregate.
+  - The "Bott periodicity" statement as written was incorrect; the correct form is KO(X) ≅ KO(S⁸∧X).
+
+**What it means.**
+None of these change any test result; each names a piece the field equations must still supply.
+
+**Chapter verdict:** The data point to a definite target: an extra pull sourced by every mass, scaling with each galaxy's visible mass (Tully–Fisher), switching off in strong gravity, with any handedness as a separate, smaller part.
