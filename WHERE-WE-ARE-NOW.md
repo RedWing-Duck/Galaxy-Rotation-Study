@@ -4,7 +4,13 @@
 
 ## The short version
 
-(To be written after all chapters are in.)
+- The original helix rotation laws fail on galaxy centres: the always-on inner boost the worldline version requires is absent, and the constant-pitch peak shape is missing in galaxies.
+- The Tully–Fisher scaling those laws rely on is essentially right.
+- A rebuilt version (a field sourced by every mass, with a strong-gravity switch-off) passes every rotation test from the Solar System to dwarf galaxies, but behaves like MOND.
+- HFT's distinguishing feature, handedness, has not been detected: the cosmic version is below 0.07, and the local version lies between about −0.4 and +0.2. Not detected is not the same as disproved.
+- There is no corkscrew in the Large Magellanic Cloud's wake, and no sign that the field remembers a galaxy's history.
+- The Milky Way's steep outer drop is real and still unexplained.
+- Next progress needs specific inputs from the theory: a rule for which way the field points, a field equation, a law for how wakes form and fade, and a value for the flattening factor f.
 
 ## How the testing worked
 
@@ -743,3 +749,45 @@ A search of every reachable cold-gas survey against the misaligned and counter-r
 Blocked: ruled out with existing reachable data. A small direct test on the few ATLAS3D counter-rotating HI discs (which reach tens of effective radii) is possible in principle if their data can be obtained.
 
 **Chapter verdict:** Handedness is not detected anywhere it can be measured. Cosmic handedness is essentially ruled out (|ε_h| < 0.07); local handedness is limited to roughly −0.4 to +0.2, and testing it further needs the theory to say what sets the field's direction.
+
+## Where things stand
+
+| Question | Answer | Where |
+|---|---|---|
+| Do the original helix rotation laws (constant pitch, worldline) fit galaxies? | No: the always-on boost is absent (14σ), and constant pitch's peak shape is missing everywhere | Ch. 1 |
+| Is the Tully–Fisher scaling the theory needs right? | Yes, essentially (flat speeds predicted to 17%) | Ch. 1 |
+| Is the Milky Way's outer drop real? | Yes, and unusually steep (steepest 1–9%), but not universal, not by type, not by environment | Ch. 2 |
+| Does the field come from rotation alone? | No; a part sourced by every mass is required | Ch. 3 |
+| Is there a version that passes all rotation tests? | Yes: the switched bridge (and the field-pitch version), but both behave like MOND | Ch. 4 |
+| Eight discrete classes? | No preference for eight found (preliminary) | Ch. 4 |
+| Does the field remember a galaxy's history? | No detectable memory (≤ 1–2% in speed) | Ch. 5 |
+| Does the LMC's wake twist like a corkscrew? | No; one ~2σ lopsidedness to watch | Ch. 6 |
+| Is there handedness? | Not detected anywhere: local −0.4 to +0.2; cosmic below 0.07 | Ch. 5, 7 |
+
+- **What is established:** a MOND-like extra pull, sourced by every mass, scaling with visible mass and switching off in strong gravity, fits galaxies, dwarfs, the Milky Way and the Solar System.
+- **What is not established:** anything that makes HFT different from MOND. Handedness, corkscrew wakes, memory, discrete classes and timing effects have all come back not detected or blocked.
+- **"Not detected" is not "disproved":** the local handedness range is still open, and several tests are blocked on inputs only the theory can supply.
+- **The Milky Way's steep outer decline** remains the one unexplained observation that first drew attention to the theory, with no cause yet identified.
+
+## What is still open
+
+- **Which way the field points in a galaxy with two opposite disks** (brighter disk? gas? net spin?). Needs a statement from the theory; it decides the sign of local handedness.
+- **A written field equation (action) in closed form, and a law for how wakes form and fade.** Needed for any simulation of the LMC wake and for predictions for the Rubin Observatory and for gravitational-wave/gamma-ray timing.
+- **A value for the flattening factor f and where it applies.** Needed for any timing test.
+- **An independent prediction of the Milky Way's ~15 kpc feature from the field itself (not fitted).** Needed before that fit counts as evidence.
+- **Ou et al. 2024's own star distances** (John is obtaining them). Needed for the toward/away-from-LMC rotation split.
+- **Data.** ATLAS3D radio maps of the few counter-rotating settled HI discs (access not confirmed) would allow a small direct handedness test at large radii. Deeper radio maps of misaligned MaNGA galaxies would enable the settled-gas test.
+
+## Results we have not checked
+
+[UNVERIFIED — derived externally, verify later] John ran eight further simulations outside this work, described in a hand-off document dated 6 November 2026. These eight external tests were saved as provided and are not verified or counted in any verdict here. Their stated conclusions: no steep switch; no pitch clusters or harmonics; no stepped variable; no vortex "lipping" that carries over to new galaxies; no shared external pitch; no eight-step classifier in gravity, speed, mass or radius; removing two outlier galaxies rescues nothing; and turbulence does not explain the poorly fitting tail.
+
+## Where the details live
+
+| Chapter | Detailed reports and code |
+|---|---|
+| How the testing worked, Ch. 1–2 (main tests, Milky Way) | `report/phase9_report.html` (and `.pdf`), `report/phase9_passfail.md`, `PREREGISTRATION.md`, `run_phase9.py` |
+| Ch. 2 extras, Ch. 3–5 | `explore/` (missing_piece, escape_point, by_type, mw_inner22, mog, dwarfs, bridge, switched, pitch_field, bott_check / bott_prelim, gas_test, memory_test, and their `*_PREREGISTRATION.md` files) |
+| Ch. 2 environment, Ch. 6 | `phase10-time-data/` (`SCOPE-AND-PLAN.md` and the PHASE10 reports) |
+| Ch. 7 | `phase11-handedness/` (`SCOPE-AND-PLAN.md`, `PHASE11-STEP1-STELLAR-DISKS-REPORT.md`, `PHASE11-STEP3-COSMIC-AXIS-REPORT.md`, `STEP2-SETTLED-GAS-SEARCH.md`, `PHASE11-STEP2-SETTLED-GAS-REPORT.md`) |
+| Results we have not checked | `external/2026-11-06-simulations-handoff/` |
