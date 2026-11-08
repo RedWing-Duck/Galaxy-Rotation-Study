@@ -78,3 +78,10 @@ The spin vector is s = a·ℓ + sin i·(r̂ × ℓ).
 - The outer band reaches 1.5 Rₑ (MaNGA Primary) or 2.5 Rₑ (Secondary), not the 5–10 Rₑ of HI rotation curves. W at R_out is computed for each galaxy and reported.
 - An unknown line-of-sight spin (a = 0) dilutes h_i for inclined galaxies whose spin lies near the plane containing ℓ and n̂.
 - This tests only the cosmic-handedness case. A null result here says nothing about local handedness, which Step 1 tested.
+
+## Amendment 1 (2026-11-08, after a 3-galaxy code test and before any measurement run or any spin comparison)
+
+R_max is now the 90th percentile of R over the good gas spaxels **inside the ±30° major-axis wedge**, not over all good spaxels.
+
+- **Reason:** in highly inclined galaxies, deprojecting minor-axis spaxels gives them very large in-plane radii, so R_max landed beyond the major-axis extent. The outer band was then empty (the test galaxy 7443-12704, i = 75°, had 0 band spaxels).
+- **Effect:** without the change, the edge-on galaxies the kinematics-only sample depends on would be lost. No other rule is changed.
