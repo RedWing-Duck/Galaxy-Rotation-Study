@@ -1,0 +1,41 @@
+{
+ "errors_inflated_to_chi2dof_1": {
+  "eps": -0.05,
+  "err_formal": 0.0675,
+  "err_boot": 0.11122173166135295,
+  "ci95_boot": [
+   -0.255,
+   0.2
+  ],
+  "n_systems": 17
+ },
+ "drop_9026-3704": {
+  "n_systems": 16,
+  "eps": -0.165,
+  "err_boot": 0.14422899220943755,
+  "ci95_boot": [
+   -0.39,
+   0.16512499999999933
+  ],
+  "same_sign_fraction": 0.5
+ },
+ "R_ge_1Re_only": {
+  "n_systems": 16,
+  "n_points": 46,
+  "eps": -0.105,
+  "err_boot": 0.17001772253209368,
+  "ci95_boot": [
+   -0.36,
+   0.30024999999999863
+  ],
+  "same_sign_fraction": 0.625
+ },
+ "vc_obs_over_pred_median": 1.422362255640548,
+ "vc_obs_over_pred_16_84": [
+  1.1152089276298194,
+  1.9126563560307472
+ ],
+ "median_abs_gap": 43.476707739039796,
+ "median_pred_gap_eps+0.4": 9.507046367093409,
+ "max_pred_gap_eps+0.4": 32.321876567019615
+}
