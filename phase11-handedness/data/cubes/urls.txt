@@ -1,0 +1,17 @@
+https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/7977/stack/manga-7977-3701-LOGCUBE.fits.gz
+https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/9029/stack/manga-9029-3703-LOGCUBE.fits.gz
+https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/8606/stack/manga-8606-3702-LOGCUBE.fits.gz
+https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/8989/stack/manga-8989-9101-LOGCUBE.fits.gz
+https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/8991/stack/manga-8991-6103-LOGCUBE.fits.gz
+https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/8604/stack/manga-8604-6103-LOGCUBE.fits.gz
+https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/9028/stack/manga-9028-1901-LOGCUBE.fits.gz
+https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/8138/stack/manga-8138-6102-LOGCUBE.fits.gz
+https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/8155/stack/manga-8155-3702-LOGCUBE.fits.gz
+https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/8444/stack/manga-8444-3701-LOGCUBE.fits.gz
+https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/8143/stack/manga-8143-1902-LOGCUBE.fits.gz
+https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/8143/stack/manga-8143-3702-LOGCUBE.fits.gz
+https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/8243/stack/manga-8243-6104-LOGCUBE.fits.gz
+https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/9043/stack/manga-9043-12705-LOGCUBE.fits.gz
+https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/9868/stack/manga-9868-12704-LOGCUBE.fits.gz
+https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/8615/stack/manga-8615-3702-LOGCUBE.fits.gz
+https://data.sdss.org/sas/dr17/manga/spectro/redux/v3_1_1/9026/stack/manga-9026-3704-LOGCUBE.fits.gz
