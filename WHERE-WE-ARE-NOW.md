@@ -591,7 +591,7 @@ If the LMC causes the Milky Way's outer drop, the rotation curve should differ b
   - the extra drop reappears on the Sun's side (−0.41 ± 0.10 beyond 16.9 kpc).
 
 **What it means.**
-Blocked/Inconclusive. The direction split cannot be done with accessible data; it waits on Ou's distances.
+Blocked. The direction split cannot be done with accessible data; it waits on Ou's distances.
 
 ### Does the LMC's wake in the outer halo twist like a corkscrew?
 
@@ -610,7 +610,7 @@ Two independent halo samples, each with shuffled controls:
 |---|---|---|
 | Wake density excess δ | +0.49 ± 0.13 vs shuffled control +0.31 (not replicated at the threshold) | +1.04 ± 0.18 (Conroy's wake reproduced) |
 | Winding | +0.5 ± 1.0° per 10 kpc | +1.6 ± 1.4° per 10 kpc |
-| Helical flow | (not given) | +7 ± 13 km/s |
+| Helical flow | not measured | +7 ± 13 km/s |
 | Asymmetry | −0.12 ± 0.06 | −0.15 ± 0.06 (about 2.3σ) |
 
 **What it means.**
@@ -654,3 +654,92 @@ One idea is that signals cross space faster by a "flattening factor" f (travel t
 Blocked: waiting on a value for f from the theory.
 
 **Chapter verdict:** The LMC's wake is real, but no corkscrew, helical flow or LMC-tied direction effect is seen. The Milky Way's steep drop stays unexplained, and timing tests wait on a number from the theory.
+
+## 7. Measuring handedness directly
+
+By this point the only feature that could separate HFT from MOND is handedness, ε_h: how much more strongly matter rotating with the field is pulled than matter rotating against it. Earlier estimates (|ε_h| ≲ 0.4) depended on an assumed dwarf mass-to-light ratio. These tests measure it directly.
+
+### Two star disks spinning opposite ways in the same galaxy
+
+**What the theory predicted.**
+Rules were fixed before any fitting, including a detection rule.
+
+- At any radius, the switched bridge with its fitted constants (g_c = 2.30×10⁻¹⁰ m/s², disk strength 8.35×10⁻¹¹ m/s², not refitted) predicts a speed gap between the co-rotating and counter-rotating disk, set by ε_h.
+- ε_h = 0 gives zero gap everywhere. ε_h = +0.4 gives 0.1–32 km/s across the measured rings (median 9.5 km/s), smallest at inner radii where the switch-off suppresses the field.
+- "Co" was defined in advance as the brighter disk.
+- A detection required ε_h inconsistent with zero at 3σ, the same sign in at least two-thirds of galaxies, and no galaxy more than 3σ the other way.
+
+**What we tested it with.**
+
+- 17 MaNGA galaxies whose two counter-rotating stellar disks are spectroscopically separable (their light can be split into two sets of stars by their spectra; Bevacqua et al. 2022).
+- NGC 4550 was dropped before fitting: the only available file was a single spectrum, not a map.
+- Each galaxy's map was cut into rings and wedges along its major axis (its long axis on the sky). Each wedge's spectrum was fitted with two stellar components (pPXF, a standard spectrum-fitting method, with 100 noise trials per wedge).
+- Each disk's speed was corrected for its own random-motion lag (asymmetric drift), using its own dispersion (spread of star speeds) and light profile.
+
+**What we found.**
+
+- In all 17 galaxies the two disks separated in at least two rings: 88 rings in total, 0.38–2.12 effective radii; 152 of 194 usable wedges separated.
+- Joint result: ε_h = −0.18 ± 0.15 (error from resampling galaxies), 95% range −0.38 to +0.17; consistent with zero at 1.2σ. Same-sign fraction 53%; 3 galaxies beyond 3σ the other way. The detection rule was not met on any count.
+- Variants: anisotropy (the balance of star motions in different directions) β = −0.3: −0.21 ± 0.14; β = +0.3: −0.105 ± 0.15; no drift correction: −0.325 ± 0.19. None detected.
+- The measured gaps between disks (median |43| km/s, both signs) are much larger than any handed effect the theory allows (median 9.5 km/s at ε_h = +0.4). They come mostly from the two disks being different star populations with different thickness and random motions. The error quoted includes that galaxy-to-galaxy scatter; the narrower formal ±0.03 is not trustworthy.
+- If "co" is defined instead as the disk the ionised gas follows: ε_h = +0.45 ± 0.28 (14 galaxies), the opposite sign, still not detected. In 10 of those 14 the gas follows the fainter disk. The two definitions disagree and are reported separately, not averaged.
+- Checks chosen after seeing the result: errors inflated to match scatter, −0.05 ± 0.11; dropping one galaxy with an unphysical fit, −0.17 ± 0.14; only rings beyond 1 effective radius, −0.11 ± 0.17.
+- Measured circular speeds sit a median 1.42× above the model's prediction from stellar mass, likely from inclination errors (errors in the tilt of the galaxy to our line of sight) in these round galaxies and from the drift correction [UNVERIFIED — no independent inclinations obtained].
+
+**What it means.**
+Not detected; the allowed range tightens, mostly on the positive side (about −0.4 < ε_h < +0.2). This is the first direct measurement free of any dwarf mass-to-light assumption. Two lessons for the theory:
+
+1. It must say which disk sets the field's direction in a galaxy with two opposite disks.
+2. If the field follows a galaxy's net spin, these galaxies largely cancel themselves (light split 51–72% vs 28–49%), which would shrink the predicted effect to roughly 0.02–0.44 of the tabulated values [estimate, not fitted].
+
+### Galaxies spinning with or against one cosmic direction, at their outer edges
+
+**What the theory predicted.**
+Rules were fixed before measuring. Handedness has two possible meanings:
+
+- "Local": the field follows each galaxy's own spin. Then ordinary galaxies are all h = +1 and the effect hides inside a₀, untestable without counter-rotating matter.
+- "Cosmic": one fixed direction in the universe. Galaxies spinning with it should rotate faster at their outer radii than those spinning against it.
+
+Outer radii are where the switched bridge allows the largest effect. With ε_h = 0.2, the split would be a median 0.05 dex (about 12%), which would stand out at about 15σ in this sample. The direction is unknown, so 2,000 directions were scanned. A detection needed a chance probability below 0.00135 after accounting for scanning the whole sky, confirmation in two independent halves, and survival with a looser spin cut.
+
+**What we tested it with.**
+
+- Outer gas rotation speeds for 4,262 MaNGA galaxies (gas aligned with stars), measured at a median 1.45 effective radii, where the switch-off is almost fully off (median W = 0.98).
+- 3-D spin direction for 1,959 of them, from their velocity maps plus Galaxy Zoo 1 arm-winding votes (760 with a clear winding) or, for 1,199 edge-on galaxies, from the velocity map alone.
+- Significance calibrated with 2,000 shuffled versions of the data.
+- The meaning of Galaxy Zoo's clockwise/anticlockwise labels could not be confirmed, so both readings were run [UNVERIFIED — check source].
+
+**What we found.**
+
+- The best direction stands out at 3.5σ, but shuffled data typically reach 3.9σ: chance probability 0.67 (baseline). No version came close (lowest 0.21).
+- The best direction jumps around the sky between versions, as noise does.
+- For any cosmic direction, |ε_h| < 0.073 at 95% (variants 0.062–0.081; 0.13–0.17 using only the 760 clear-winding galaxies).
+- Control (spin toward vs away from us, which should be zero): +0.02 ± 0.02.
+
+**What it means.**
+Not detected; cosmic handedness is limited to |ε_h| < 0.07, about 5× tighter than the counter-rotating disks. Caveat: this uses stellar mass only; adding gas mass would loosen the limit to about 0.085 [estimate, not refitted]. MaNGA reaches 1–2.5 effective radii, not the 5–10 that radio (HI, neutral hydrogen) rotation curves reach.
+
+### Can settled cold gas give an independent check?
+
+**What the theory predicted.**
+The plan: use only gas that is demonstrably settled (calm, regular, beyond the switch-off), measured in radio (HI) or molecular (CO, carbon monoxide) maps, and test whether the speed offset grows steadily with the gas–star angle as handedness predicts. About 20 settled galaxies per angle range are needed.
+
+**What we tested it with.**
+A search of every reachable cold-gas survey against the misaligned and counter-rotating MaNGA galaxies:
+
+- HI-MaNGA, ALFALFA, xCOLD GASS: single-dish (one radio dish pointed at the whole galaxy), so no maps and no rotation direction.
+- ALMaQUEST: ALMA CO maps, 46 + 5 galaxies; data page unreachable (HTTP 503).
+- MASCOT: single-dish CO, 186 galaxies.
+- Apertif: resolved HI cubes (maps with velocity information) over about 1,000 square degrees; 13,604 cubes queried.
+
+**What we found.**
+
+- Only 7 counter-rotating and 13 misaligned MaNGA galaxies have settled gas at all, and zero of them have resolved cold-gas maps in any survey.
+- ALMaQUEST: 0 overlap with any misaligned set.
+- Apertif covers 7 stellar counter-rotators, 7 gas counter-rotators and 37 misaligned galaxies, but 0 settled ones, and those covered are only about 2 beams (the telescope's smallest resolvable patch) across.
+- Outside MaNGA, the ATLAS3D survey (Serra et al. 2014) has radio maps of about 36 settled HI discs in early-type galaxies (smooth, mostly older galaxies), roughly 3–5 of them counter-rotating [approximate, from the paper's percentages]. Whether its data are public was not confirmed.
+
+**What it means.**
+Blocked: ruled out with existing reachable data. A small direct test on the few ATLAS3D counter-rotating HI discs (which reach tens of effective radii) is possible in principle if their data can be obtained.
+
+**Chapter verdict:** Handedness is not detected anywhere it can be measured. Cosmic handedness is essentially ruled out (|ε_h| < 0.07); local handedness is limited to roughly −0.4 to +0.2, and testing it further needs the theory to say what sets the field's direction.
