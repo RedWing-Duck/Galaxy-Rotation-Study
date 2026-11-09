@@ -1,0 +1,474 @@
+{
+ "A_speed_by_zone": [
+  {
+   "lo": -3,
+   "hi": -1.5,
+   "n": 846,
+   "ngal": 97,
+   "mean_W": 0.9995964772269998,
+   "v_obs_med": 66.35,
+   "obs_minus_pred": -1.2273979824195145,
+   "err": 1.1756877521642566,
+   "obs_minus_visible_only": 38.05562643121756,
+   "obs_minus_no_switch": -1.2337669293369142,
+   "frac_pct": -2.0274375044124255
+  },
+  {
+   "lo": -1.5,
+   "hi": -1,
+   "n": 770,
+   "ngal": 116,
+   "mean_W": 0.9964431103715587,
+   "v_obs_med": 111.0,
+   "obs_minus_pred": -0.839740632476996,
+   "err": 1.6975492668469954,
+   "obs_minus_visible_only": 51.1709907530443,
+   "obs_minus_no_switch": -0.9967113412564679,
+   "frac_pct": -0.8790748545752229
+  },
+  {
+   "lo": -1,
+   "hi": -0.5,
+   "n": 603,
+   "ngal": 83,
+   "mean_W": 0.964014460246017,
+   "v_obs_med": 172.0,
+   "obs_minus_pred": -4.010860132825371,
+   "err": 2.2938065187177727,
+   "obs_minus_visible_only": 50.938384516235786,
+   "obs_minus_no_switch": -5.723400223780629,
+   "frac_pct": -2.87593057719523
+  },
+  {
+   "lo": -0.5,
+   "hi": -0.25,
+   "n": 269,
+   "ngal": 62,
+   "mean_W": 0.8511532687510631,
+   "v_obs_med": 190.0,
+   "obs_minus_pred": -1.8299888003329556,
+   "err": 3.596320017324002,
+   "obs_minus_visible_only": 40.03137314210616,
+   "obs_minus_no_switch": -8.194000074858117,
+   "frac_pct": -1.1793128122428465
+  },
+  {
+   "lo": -0.25,
+   "hi": 0,
+   "n": 232,
+   "ngal": 48,
+   "mean_W": 0.6476411691237536,
+   "v_obs_med": 217.0,
+   "obs_minus_pred": 2.048550262453645,
+   "err": 7.415058307798004,
+   "obs_minus_visible_only": 39.621867826244724,
+   "obs_minus_no_switch": -19.26263494691429,
+   "frac_pct": 0.9508060634328566
+  },
+  {
+   "lo": 0,
+   "hi": 0.25,
+   "n": 156,
+   "ngal": 34,
+   "mean_W": 0.36487735703752866,
+   "v_obs_med": 248.0,
+   "obs_minus_pred": 9.643200959644105,
+   "err": 10.584037445130662,
+   "obs_minus_visible_only": 29.031258250068774,
+   "obs_minus_no_switch": -21.102218009387613,
+   "frac_pct": 3.534014023529382
+  },
+  {
+   "lo": 0.25,
+   "hi": 0.5,
+   "n": 127,
+   "ngal": 29,
+   "mean_W": 0.16001830327020836,
+   "v_obs_med": 237.0,
+   "obs_minus_pred": 5.854835493863106,
+   "err": 4.776169243355092,
+   "obs_minus_visible_only": 12.556274812854667,
+   "obs_minus_no_switch": -28.54482993491814,
+   "frac_pct": 2.1055614769011415
+  },
+  {
+   "lo": 0.5,
+   "hi": 1,
+   "n": 123,
+   "ngal": 22,
+   "mean_W": 0.04538268940950097,
+   "v_obs_med": 239.0,
+   "obs_minus_pred": 2.4857846607925467,
+   "err": 8.13273608546008,
+   "obs_minus_visible_only": 3.7113571701301,
+   "obs_minus_no_switch": -25.26930770530373,
+   "frac_pct": 1.0023325245131236
+  },
+  {
+   "lo": 1,
+   "hi": 3,
+   "n": 39,
+   "ngal": 12,
+   "mean_W": 0.005423202380204333,
+   "v_obs_med": 232.0,
+   "obs_minus_pred": 2.517135953360537,
+   "err": 10.617748553639105,
+   "obs_minus_visible_only": 2.5536380835696377,
+   "obs_minus_no_switch": -15.916585953088713,
+   "frac_pct": 0.9254176299119621
+  }
+ ],
+ "B_switch_key": [
+  {
+   "key": "visible-matter pull g_N (as published)",
+   "heldout_chi2_pt": 60.13349121937794,
+   "median_gal_chi2": 10.692994356627901,
+   "inner_resid": 1.4050204985034611,
+   "a0": 2577.811481294447,
+   "xc": 7081.995758906984,
+   "frac_pts_switched_half": 0.1404671717171717
+  },
+  {
+   "key": "visible-matter speed v_b",
+   "heldout_chi2_pt": 69.34938324749852,
+   "median_gal_chi2": 10.243077303759044,
+   "inner_resid": -15.595342151097157,
+   "a0": 2693.665191646647,
+   "xc": 391.9358987126478,
+   "frac_pts_switched_half": 0.0
+  },
+  {
+   "key": "enclosed visible mass",
+   "heldout_chi2_pt": 63.58788573421262,
+   "median_gal_chi2": 12.203166849764816,
+   "inner_resid": -18.96366311870389,
+   "a0": 2241.3114766857757,
+   "xc": 3.206777040667726e+19,
+   "frac_pts_switched_half": 0.0
+  },
+  {
+   "key": "radius (inverse: switch off inside)",
+   "heldout_chi2_pt": 63.21501640616919,
+   "median_gal_chi2": 12.415968856790714,
+   "inner_resid": -9.513453298949571,
+   "a0": 2354.217508017315,
+   "xc": 0.9395910878387695,
+   "frac_pts_switched_half": 0.10606060606060606
+  },
+  {
+   "key": "surface-density proxy v_b^2/r^2",
+   "heldout_chi2_pt": 58.3388718349429,
+   "median_gal_chi2": 11.120874804400112,
+   "inner_resid": 1.7417058557419693,
+   "a0": 2504.3628005692135,
+   "xc": 1266.2335845817197,
+   "frac_pts_switched_half": 0.1909722222222222
+  },
+  {
+   "key": "specific angular momentum proxy 1/(r v_b)",
+   "heldout_chi2_pt": 63.60834618801885,
+   "median_gal_chi2": 12.424279602372584,
+   "inner_resid": -19.017620783478833,
+   "a0": 2257.6137210991396,
+   "xc": 0.13492671528002947,
+   "frac_pts_switched_half": 0.032512626262626264
+  },
+  {
+   "key": "orbital frequency v_b/r",
+   "heldout_chi2_pt": 56.470519448013654,
+   "median_gal_chi2": 10.513819980868114,
+   "inner_resid": 1.2769167332216966,
+   "a0": 2665.958216526791,
+   "xc": 39.49916320565508,
+   "frac_pts_switched_half": 0.16761363636363635
+  },
+  {
+   "key": "no switch-off at all",
+   "heldout_chi2_pt": 63.5872930295496,
+   "median_gal_chi2": 12.204184587198627,
+   "inner_resid": -18.963699830413816
+  }
+ ],
+ "C_residual_vs_properties": [
+  {
+   "prop": "gas fraction (gas mass / visible mass)",
+   "region": "all radii",
+   "rho": -0.006021068714567166,
+   "p": 0.9411166867246604,
+   "N": 153,
+   "partial_rho_mass_fixed": 0.07203099456814671,
+   "partial_rho_gasfrac_fixed": -0.020663721081414118
+  },
+  {
+   "prop": "gas fraction (gas mass / visible mass)",
+   "region": "outer half",
+   "rho": -0.05345583209360299,
+   "p": 0.5116574306207042,
+   "N": 153,
+   "partial_rho_mass_fixed": -0.060145058331897684,
+   "partial_rho_gasfrac_fixed": -0.05061715847222027
+  },
+  {
+   "prop": "disk central surface brightness (log)",
+   "region": "all radii",
+   "rho": 0.13391635046211878,
+   "p": 0.09887921177202441,
+   "N": 153,
+   "partial_rho_mass_fixed": 0.12023472505456745,
+   "partial_rho_gasfrac_fixed": 0.19434809135443812
+  },
+  {
+   "prop": "disk central surface brightness (log)",
+   "region": "outer half",
+   "rho": 0.1999597919459327,
+   "p": 0.013206076307645172,
+   "N": 153,
+   "partial_rho_mass_fixed": 0.24439077749638596,
+   "partial_rho_gasfrac_fixed": 0.2407241338555676
+  },
+  {
+   "prop": "effective surface brightness (log)",
+   "region": "all radii",
+   "rho": 0.10580552424345047,
+   "p": 0.19303050903091926,
+   "N": 153,
+   "partial_rho_mass_fixed": 0.08878683383832982,
+   "partial_rho_gasfrac_fixed": 0.176058191882126
+  },
+  {
+   "prop": "effective surface brightness (log)",
+   "region": "outer half",
+   "rho": 0.15970762125886928,
+   "p": 0.04861533029558557,
+   "N": 153,
+   "partial_rho_mass_fixed": 0.23631289518230325,
+   "partial_rho_gasfrac_fixed": 0.20256860086869777
+  },
+  {
+   "prop": "inclination",
+   "region": "all radii",
+   "rho": -0.04286812619988214,
+   "p": 0.5987889056399052,
+   "N": 153,
+   "partial_rho_mass_fixed": -0.051485082628397835,
+   "partial_rho_gasfrac_fixed": -0.0448894083209569
+  },
+  {
+   "prop": "inclination",
+   "region": "outer half",
+   "rho": 0.07757193261873417,
+   "p": 0.340549492013097,
+   "N": 153,
+   "partial_rho_mass_fixed": 0.07565765509154065,
+   "partial_rho_gasfrac_fixed": 0.06860222300467458
+  },
+  {
+   "prop": "sin(inclination)",
+   "region": "all radii",
+   "rho": -0.04286812619988214,
+   "p": 0.5987889056399052,
+   "N": 153,
+   "partial_rho_mass_fixed": -0.051485082628397835,
+   "partial_rho_gasfrac_fixed": -0.0448894083209569
+  },
+  {
+   "prop": "sin(inclination)",
+   "region": "outer half",
+   "rho": 0.07757193261873417,
+   "p": 0.340549492013097,
+   "N": 153,
+   "partial_rho_mass_fixed": 0.07565765509154065,
+   "partial_rho_gasfrac_fixed": 0.06860222300467458
+  },
+  {
+   "prop": "distance (log)",
+   "region": "all radii",
+   "rho": 0.04772811607615578,
+   "p": 0.5579717813942525,
+   "N": 153,
+   "partial_rho_mass_fixed": 0.0051893744881427685,
+   "partial_rho_gasfrac_fixed": 0.04953060267934685
+  },
+  {
+   "prop": "distance (log)",
+   "region": "outer half",
+   "rho": -0.024056354364152696,
+   "p": 0.7678692471127078,
+   "N": 153,
+   "partial_rho_mass_fixed": -0.050783642904099535,
+   "partial_rho_gasfrac_fixed": -0.05004128404071714
+  },
+  {
+   "prop": "distance method flag",
+   "region": "all radii",
+   "rho": -0.16463830649965766,
+   "p": 0.041985696532712335,
+   "N": 153,
+   "partial_rho_mass_fixed": -0.16255223017851236,
+   "partial_rho_gasfrac_fixed": -0.1694214126795241
+  },
+  {
+   "prop": "distance method flag",
+   "region": "outer half",
+   "rho": -0.0883349652498135,
+   "p": 0.27756450028230994,
+   "N": 153,
+   "partial_rho_mass_fixed": -0.0876271794987503,
+   "partial_rho_gasfrac_fixed": -0.10149658184510871
+  },
+  {
+   "prop": "disk scale length (log)",
+   "region": "all radii",
+   "rho": 0.032124443478381,
+   "p": 0.6934329855525062,
+   "N": 153,
+   "partial_rho_mass_fixed": -0.04692653014198983,
+   "partial_rho_gasfrac_fixed": 0.035313952090948335
+  },
+  {
+   "prop": "disk scale length (log)",
+   "region": "outer half",
+   "rho": -0.0439338412400033,
+   "p": 0.5897243674183583,
+   "N": 153,
+   "partial_rho_mass_fixed": -0.11954234708566801,
+   "partial_rho_gasfrac_fixed": -0.0931522039339252
+  },
+  {
+   "prop": "HI radius / disk scale length",
+   "region": "all radii",
+   "rho": 0.11743152548521676,
+   "p": 0.15378112232913987,
+   "N": 149,
+   "partial_rho_mass_fixed": 0.11337691473875085,
+   "partial_rho_gasfrac_fixed": 0.11764231865398737
+  },
+  {
+   "prop": "HI radius / disk scale length",
+   "region": "outer half",
+   "rho": 0.14097224741520045,
+   "p": 0.08636940965849246,
+   "N": 149,
+   "partial_rho_mass_fixed": 0.1436523826780959,
+   "partial_rho_gasfrac_fixed": 0.14028540857929384
+  },
+  {
+   "prop": "quality flag",
+   "region": "all radii",
+   "rho": -0.2958293006466519,
+   "p": 0.00020510174037769116,
+   "N": 153,
+   "partial_rho_mass_fixed": -0.29081702680719584,
+   "partial_rho_gasfrac_fixed": -0.29854198192493797
+  },
+  {
+   "prop": "quality flag",
+   "region": "outer half",
+   "rho": -0.22308439065157357,
+   "p": 0.005574873517119816,
+   "N": 153,
+   "partial_rho_mass_fixed": -0.22874262431899758,
+   "partial_rho_gasfrac_fixed": -0.21772224464631523
+  },
+  {
+   "prop": "bulge light fraction",
+   "region": "all radii",
+   "rho": 0.08100610277378761,
+   "p": 0.3195368993171366,
+   "N": 153,
+   "partial_rho_mass_fixed": 0.052989780270411846,
+   "partial_rho_gasfrac_fixed": 0.09376121341627511
+  },
+  {
+   "prop": "bulge light fraction",
+   "region": "outer half",
+   "rho": 0.11346008085776332,
+   "p": 0.16258563676212082,
+   "N": 153,
+   "partial_rho_mass_fixed": 0.12482298608785246,
+   "partial_rho_gasfrac_fixed": 0.10097366632046793
+  },
+  {
+   "prop": "number of points",
+   "region": "all radii",
+   "rho": 0.2051598478194556,
+   "p": 0.01095920936231035,
+   "N": 153,
+   "partial_rho_mass_fixed": 0.2007477271234978,
+   "partial_rho_gasfrac_fixed": 0.21530188495421668
+  },
+  {
+   "prop": "number of points",
+   "region": "outer half",
+   "rho": 0.21557965406669793,
+   "p": 0.00744513045497864,
+   "N": 153,
+   "partial_rho_mass_fixed": 0.2400066212759746,
+   "partial_rho_gasfrac_fixed": 0.21000549413415587
+  },
+  {
+   "prop": "max speed (log)",
+   "region": "all radii",
+   "rho": 0.23507504260429873,
+   "p": 0.0034448427272611086,
+   "N": 153,
+   "partial_rho_mass_fixed": 0.6377605979788006,
+   "partial_rho_gasfrac_fixed": 0.4069589348896242
+  },
+  {
+   "prop": "max speed (log)",
+   "region": "outer half",
+   "rho": 0.21932351532235722,
+   "p": 0.006451977466683416,
+   "N": 153,
+   "partial_rho_mass_fixed": 0.7390560573959146,
+   "partial_rho_gasfrac_fixed": 0.31034785955308136
+  },
+  {
+   "prop": "visible mass (log)",
+   "region": "all radii",
+   "rho": 0.06542760644927827,
+   "p": 0.42167460734396295,
+   "N": 153,
+   "partial_rho_mass_fixed": -0.009219069951185295,
+   "partial_rho_gasfrac_fixed": 0.09701089190785038
+  },
+  {
+   "prop": "visible mass (log)",
+   "region": "outer half",
+   "rho": 0.02027461702384303,
+   "p": 0.8035525387860429,
+   "N": 153,
+   "partial_rho_mass_fixed": -0.007525343563536103,
+   "partial_rho_gasfrac_fixed": -0.03424655536590807
+  },
+  {
+   "prop": "last radius / disk scale length",
+   "region": "all radii",
+   "rho": 0.19523407449104038,
+   "p": 0.01558774448026943,
+   "N": 153,
+   "partial_rho_mass_fixed": 0.18433962624701583,
+   "partial_rho_gasfrac_fixed": 0.195919414483686
+  },
+  {
+   "prop": "last radius / disk scale length",
+   "region": "outer half",
+   "rho": 0.23058649297039388,
+   "p": 0.004136582357959668,
+   "N": 153,
+   "partial_rho_mass_fixed": 0.2376570626267139,
+   "partial_rho_gasfrac_fixed": 0.2261439207103082
+  }
+ ],
+ "C_n_tests": 30,
+ "C_bonferroni_p": 0.0016666666666666668,
+ "gal_resid_spread_dex": 0.07727181776289262,
+ "gal_resid_median_dex": -0.01372899326329396,
+ "C_gas_split": {
+  "median_gas_fraction": 0.4437372862233904,
+  "resid_gas_rich": -0.012671890184724841,
+  "resid_star_rich": -0.01372899326329396,
+  "err": 0.015675803353578256
+ }
+}
