@@ -1,0 +1,2099 @@
+{
+ "n_classified_non_empty": 85,
+ "table_best_repair": {
+  "inner ray": {
+   "speed scale": 2,
+   "mass-to-light": 3,
+   "none": 12
+  },
+  "outer ray": {
+   "speed scale": 7,
+   "mass-to-light": 3,
+   "none": 6
+  },
+  "whole-curve": {
+   "speed scale": 3,
+   "mass-to-light": 1,
+   "none": 8
+  },
+  "local": {
+   "speed scale": 3,
+   "mass-to-light": 22,
+   "none": 3
+  },
+  "mixed": {
+   "speed scale": 4,
+   "mass-to-light": 2,
+   "none": 6
+  }
+ },
+ "detail": {
+  "inner ray": {
+   "n": 17,
+   "n_with_bulge": 6,
+   "repaired_by_speed_scale": 3,
+   "repaired_by_disk_ml": 2,
+   "repaired_by_bulge_ml": 2,
+   "repaired_by_any": 5
+  },
+  "outer ray": {
+   "n": 16,
+   "n_with_bulge": 3,
+   "repaired_by_speed_scale": 9,
+   "repaired_by_disk_ml": 4,
+   "repaired_by_bulge_ml": 0,
+   "repaired_by_any": 10
+  },
+  "whole-curve": {
+   "n": 12,
+   "n_with_bulge": 4,
+   "repaired_by_speed_scale": 4,
+   "repaired_by_disk_ml": 2,
+   "repaired_by_bulge_ml": 1,
+   "repaired_by_any": 4
+  },
+  "local": {
+   "n": 28,
+   "n_with_bulge": 8,
+   "repaired_by_speed_scale": 17,
+   "repaired_by_disk_ml": 20,
+   "repaired_by_bulge_ml": 5,
+   "repaired_by_any": 25
+  },
+  "mixed": {
+   "n": 12,
+   "n_with_bulge": 3,
+   "repaired_by_speed_scale": 4,
+   "repaired_by_disk_ml": 5,
+   "repaired_by_bulge_ml": 1,
+   "repaired_by_any": 6
+  }
+ },
+ "P1": {
+  "speed_scale": 3,
+  "mass_to_light": 1,
+  "direction_right": true,
+  "p": 0.625,
+  "outcome": "direction right, too few to tell"
+ },
+ "P2": {
+  "mass_to_light": 3,
+  "speed_scale": 2,
+  "direction_right": true,
+  "p": 1.0,
+  "outcome": "direction right, too few to tell"
+ },
+ "P3": {
+  "local_none": 3,
+  "local_total": 28,
+  "others_none": 32,
+  "others_total": 57,
+  "local_rate": 0.10714285714285714,
+  "other_rates": {
+   "inner ray": 0.7058823529411765,
+   "outer ray": 0.375,
+   "whole-curve": 0.6666666666666666,
+   "mixed": 0.5
+  },
+  "direction_right": false,
+  "p": 5.0905633350473177e-05,
+  "outcome": "not supported"
+ },
+ "overall": {
+  "chi2": 39.098594701038316,
+  "p_permutation": 9.999000099990002e-05,
+  "diagnostic": true
+ },
+ "rows": [
+  {
+   "galaxy": "CamB",
+   "cls": "All",
+   "group": "whole-curve",
+   "has_bulge": false,
+   "scale_limit": 1.1188495071525766,
+   "chi2_before": 872.8297815545204,
+   "fits": {
+    "speed scale": {
+     "value": 0.8937803207293105,
+     "chi2": 579.5777122923542,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.250003896615219,
+     "chi2": 568.5995963332828,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "D631-7",
+   "cls": "Inner ray",
+   "group": "inner ray",
+   "has_bulge": false,
+   "scale_limit": 1.069405631812119,
+   "chi2_before": 382.41684163024433,
+   "fits": {
+    "speed scale": {
+     "value": 0.9351039993014555,
+     "chi2": 270.1664512912904,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.250003896615219,
+     "chi2": 270.6217760268446,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "DDO154",
+   "cls": "Inner ray",
+   "group": "inner ray",
+   "has_bulge": false,
+   "scale_limit": 1.0737203709084329,
+   "chi2_before": 69.20296809328062,
+   "fits": {
+    "speed scale": {
+     "value": 0.9313465957270998,
+     "chi2": 41.08094210934753,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.250003896615219,
+     "chi2": 19.202421541100524,
+     "repaired": true
+    }
+   },
+   "best": "disk mass-to-light",
+   "best_kind": "mass-to-light"
+  },
+  {
+   "galaxy": "DDO161",
+   "cls": "Outer ray",
+   "group": "outer ray",
+   "has_bulge": false,
+   "scale_limit": 1.3851297160937774,
+   "chi2_before": 895.7349981960114,
+   "fits": {
+    "speed scale": {
+     "value": 0.7629952674552278,
+     "chi2": 49.9652840654292,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.250003896615219,
+     "chi2": 659.74248592822,
+     "repaired": false
+    }
+   },
+   "best": "speed scale",
+   "best_kind": "speed scale"
+  },
+  {
+   "galaxy": "DDO168",
+   "cls": "Window",
+   "group": "local",
+   "has_bulge": false,
+   "scale_limit": 1.1247931598019343,
+   "chi2_before": 217.45254036812796,
+   "fits": {
+    "speed scale": {
+     "value": 0.8890576282446185,
+     "chi2": 103.31437574398694,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.250003896615219,
+     "chi2": 168.19268704641257,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "DDO170",
+   "cls": "Outer ray",
+   "group": "outer ray",
+   "has_bulge": false,
+   "scale_limit": 1.3759113931721598,
+   "chi2_before": 127.63064498664289,
+   "fits": {
+    "speed scale": {
+     "value": 0.8296605235297252,
+     "chi2": 6.272303573692955,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.250003896615219,
+     "chi2": 83.57874382594896,
+     "repaired": false
+    }
+   },
+   "best": "speed scale",
+   "best_kind": "speed scale"
+  },
+  {
+   "galaxy": "ESO563-G021",
+   "cls": "Mixed",
+   "group": "mixed",
+   "has_bulge": false,
+   "scale_limit": 1.162092593408428,
+   "chi2_before": 317.38947325511674,
+   "fits": {
+    "speed scale": {
+     "value": 1.095475500975688,
+     "chi2": 237.20681964815094,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.6668735186299309,
+     "chi2": 239.897020726884,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "F568-V1",
+   "cls": "Window",
+   "group": "local",
+   "has_bulge": false,
+   "scale_limit": 1.5339573648249394,
+   "chi2_before": 155.0830778614731,
+   "fits": {
+    "speed scale": {
+     "value": 1.441773135290569,
+     "chi2": 17.427854190366485,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.9999961145088642,
+     "chi2": 49.59337971630912,
+     "repaired": false
+    }
+   },
+   "best": "speed scale",
+   "best_kind": "speed scale"
+  },
+  {
+   "galaxy": "F571-8",
+   "cls": "Two rays",
+   "group": "whole-curve",
+   "has_bulge": false,
+   "scale_limit": 1.2230287425795636,
+   "chi2_before": 417.96207609759443,
+   "fits": {
+    "speed scale": {
+     "value": 0.8921813989040887,
+     "chi2": 372.1955330855717,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.32581479972519894,
+     "chi2": 360.1235533609844,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "F574-1",
+   "cls": "Window",
+   "group": "local",
+   "has_bulge": false,
+   "scale_limit": 1.210503018268142,
+   "chi2_before": 60.281759717788916,
+   "fits": {
+    "speed scale": {
+     "value": 1.0909575513222125,
+     "chi2": 30.459198712352073,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.7256948229236051,
+     "chi2": 23.89977164765854,
+     "repaired": true
+    }
+   },
+   "best": "disk mass-to-light",
+   "best_kind": "mass-to-light"
+  },
+  {
+   "galaxy": "F583-1",
+   "cls": "Window",
+   "group": "local",
+   "has_bulge": false,
+   "scale_limit": 1.3038817006012084,
+   "chi2_before": 105.18727120402994,
+   "fits": {
+    "speed scale": {
+     "value": 1.1258855635885872,
+     "chi2": 72.33290028953083,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.9999952162594972,
+     "chi2": 42.00911505577662,
+     "repaired": true
+    }
+   },
+   "best": "disk mass-to-light",
+   "best_kind": "mass-to-light"
+  },
+  {
+   "galaxy": "IC2574",
+   "cls": "Mixed",
+   "group": "mixed",
+   "has_bulge": false,
+   "scale_limit": 1.086633671606588,
+   "chi2_before": 898.9019475912279,
+   "fits": {
+    "speed scale": {
+     "value": 0.9202765206272628,
+     "chi2": 465.4877971228646,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.250003896615219,
+     "chi2": 288.5170439761155,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "IC4202",
+   "cls": "Inner ray",
+   "group": "inner ray",
+   "has_bulge": true,
+   "scale_limit": 1.1047306986359104,
+   "chi2_before": 899.0137676017737,
+   "fits": {
+    "speed scale": {
+     "value": 0.9052023313471009,
+     "chi2": 722.7160853642886,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.46878300117953864,
+     "chi2": 897.281841492109,
+     "repaired": false
+    },
+    "bulge mass-to-light": {
+     "value": 0.35000625890403586,
+     "chi2": 422.9939504554115,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "KK98-251",
+   "cls": "Outer ray",
+   "group": "outer ray",
+   "has_bulge": false,
+   "scale_limit": 1.3741032917571292,
+   "chi2_before": 355.55309997451434,
+   "fits": {
+    "speed scale": {
+     "value": 0.7277519362371904,
+     "chi2": 13.382702575156069,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.250003896615219,
+     "chi2": 277.2773633087383,
+     "repaired": false
+    }
+   },
+   "best": "speed scale",
+   "best_kind": "speed scale"
+  },
+  {
+   "galaxy": "NGC0024",
+   "cls": "Mixed",
+   "group": "mixed",
+   "has_bulge": false,
+   "scale_limit": 1.0735786238249692,
+   "chi2_before": 208.10115030964946,
+   "fits": {
+    "speed scale": {
+     "value": 1.0735723955802372,
+     "chi2": 117.89741675309358,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.9999961145088642,
+     "chi2": 20.935796552229334,
+     "repaired": true
+    }
+   },
+   "best": "disk mass-to-light",
+   "best_kind": "mass-to-light"
+  },
+  {
+   "galaxy": "NGC0055",
+   "cls": "Mixed",
+   "group": "mixed",
+   "has_bulge": false,
+   "scale_limit": 1.0591490621340693,
+   "chi2_before": 379.5219644543518,
+   "fits": {
+    "speed scale": {
+     "value": 0.9441581920389233,
+     "chi2": 206.05933725464982,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.250003896615219,
+     "chi2": 147.97257334457933,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "NGC0289",
+   "cls": "Multi-window",
+   "group": "local",
+   "has_bulge": false,
+   "scale_limit": 1.3518963112327889,
+   "chi2_before": 115.36859831381977,
+   "fits": {
+    "speed scale": {
+     "value": 0.9053224005889307,
+     "chi2": 26.506565110309626,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.3330430392746428,
+     "chi2": 57.97557207237783,
+     "repaired": false
+    }
+   },
+   "best": "speed scale",
+   "best_kind": "speed scale"
+  },
+  {
+   "galaxy": "NGC0801",
+   "cls": "Outer ray",
+   "group": "outer ray",
+   "has_bulge": false,
+   "scale_limit": 1.1053800797360456,
+   "chi2_before": 153.52985898442148,
+   "fits": {
+    "speed scale": {
+     "value": 0.9046705927289432,
+     "chi2": 82.54370101931437,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.366960975318376,
+     "chi2": 101.80559308248934,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "NGC0891",
+   "cls": "Window",
+   "group": "local",
+   "has_bulge": true,
+   "scale_limit": 1.0517485730838927,
+   "chi2_before": 112.94047592202492,
+   "fits": {
+    "speed scale": {
+     "value": 0.950800754332891,
+     "chi2": 48.81567914080412,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.3238025419333061,
+     "chi2": 17.14080340835428,
+     "repaired": true
+    },
+    "bulge mass-to-light": {
+     "value": 0.3556045686662247,
+     "chi2": 74.65572206680449,
+     "repaired": false
+    }
+   },
+   "best": "disk mass-to-light",
+   "best_kind": "mass-to-light"
+  },
+  {
+   "galaxy": "NGC1003",
+   "cls": "Window",
+   "group": "local",
+   "has_bulge": false,
+   "scale_limit": 1.362079037324926,
+   "chi2_before": 110.4290466331701,
+   "fits": {
+    "speed scale": {
+     "value": 0.9642154449362649,
+     "chi2": 91.56515202784023,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.36385583477332006,
+     "chi2": 63.225078458523456,
+     "repaired": true
+    }
+   },
+   "best": "disk mass-to-light",
+   "best_kind": "mass-to-light"
+  },
+  {
+   "galaxy": "NGC2841",
+   "cls": "Two rays",
+   "group": "whole-curve",
+   "has_bulge": true,
+   "scale_limit": 1.1411481200689775,
+   "chi2_before": 667.3664251580726,
+   "fits": {
+    "speed scale": {
+     "value": 1.1411405110064767,
+     "chi2": 107.74185291909156,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.9999961145088642,
+     "chi2": 92.20473404876502,
+     "repaired": true
+    },
+    "bulge mass-to-light": {
+     "value": 1.399993741095964,
+     "chi2": 219.23265747309674,
+     "repaired": false
+    }
+   },
+   "best": "disk mass-to-light",
+   "best_kind": "mass-to-light"
+  },
+  {
+   "galaxy": "NGC2903",
+   "cls": "Inner ray",
+   "group": "inner ray",
+   "has_bulge": false,
+   "scale_limit": 1.3547289748469837,
+   "chi2_before": 266.5078692435189,
+   "fits": {
+    "speed scale": {
+     "value": 0.9616122775099994,
+     "chi2": 246.69760615503992,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.42867648401821,
+     "chi2": 230.24721917617083,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "NGC2915",
+   "cls": "Mixed",
+   "group": "mixed",
+   "has_bulge": false,
+   "scale_limit": 1.1121380924356872,
+   "chi2_before": 285.644783532399,
+   "fits": {
+    "speed scale": {
+     "value": 1.1121321426539008,
+     "chi2": 162.69862565681447,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.9999961145088642,
+     "chi2": 168.1197436718256,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "NGC2955",
+   "cls": "Two rays",
+   "group": "whole-curve",
+   "has_bulge": true,
+   "scale_limit": 1.2126782802220841,
+   "chi2_before": 79.83971974186153,
+   "fits": {
+    "speed scale": {
+     "value": 0.9473804150652566,
+     "chi2": 51.22217838342423,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.3257198828421009,
+     "chi2": 37.00319911896628,
+     "repaired": false
+    },
+    "bulge mass-to-light": {
+     "value": 0.6490950365087199,
+     "chi2": 77.54784936706258,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "NGC2976",
+   "cls": "Window",
+   "group": "local",
+   "has_bulge": false,
+   "scale_limit": 1.22130054189937,
+   "chi2_before": 121.35745891876077,
+   "fits": {
+    "speed scale": {
+     "value": 0.8954223720460472,
+     "chi2": 31.44087667679538,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.33554929977344394,
+     "chi2": 25.447918462413256,
+     "repaired": true
+    }
+   },
+   "best": "disk mass-to-light",
+   "best_kind": "mass-to-light"
+  },
+  {
+   "galaxy": "NGC3109",
+   "cls": "Mixed",
+   "group": "mixed",
+   "has_bulge": false,
+   "scale_limit": 1.0859936185133459,
+   "chi2_before": 122.21034893914769,
+   "fits": {
+    "speed scale": {
+     "value": 1.0714494774827659,
+     "chi2": 92.63347000649028,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.635057828769511,
+     "chi2": 118.73276802739568,
+     "repaired": true
+    }
+   },
+   "best": "disk mass-to-light",
+   "best_kind": "mass-to-light"
+  },
+  {
+   "galaxy": "NGC3726",
+   "cls": "Inner ray",
+   "group": "inner ray",
+   "has_bulge": false,
+   "scale_limit": 1.1601141814586748,
+   "chi2_before": 181.00376193437555,
+   "fits": {
+    "speed scale": {
+     "value": 0.861987708466713,
+     "chi2": 24.937040504397803,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.2625032743737017,
+     "chi2": 16.53751059092722,
+     "repaired": true
+    }
+   },
+   "best": "disk mass-to-light",
+   "best_kind": "mass-to-light"
+  },
+  {
+   "galaxy": "NGC3769",
+   "cls": "Window",
+   "group": "local",
+   "has_bulge": false,
+   "scale_limit": 1.1516482158749066,
+   "chi2_before": 52.34557667407502,
+   "fits": {
+    "speed scale": {
+     "value": 0.8941180746933624,
+     "chi2": 9.253360414934626,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.3079780117371555,
+     "chi2": 5.718820004476208,
+     "repaired": true
+    }
+   },
+   "best": "disk mass-to-light",
+   "best_kind": "mass-to-light"
+  },
+  {
+   "galaxy": "NGC3877",
+   "cls": "Two rays",
+   "group": "whole-curve",
+   "has_bulge": false,
+   "scale_limit": 1.1493094750306558,
+   "chi2_before": 119.38600587872185,
+   "fits": {
+    "speed scale": {
+     "value": 0.8950819888974085,
+     "chi2": 61.45378486889035,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.35524376284226206,
+     "chi2": 62.61234476170514,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "NGC3917",
+   "cls": "Inner ray",
+   "group": "inner ray",
+   "has_bulge": false,
+   "scale_limit": 1.1497565975587516,
+   "chi2_before": 36.304423947377394,
+   "fits": {
+    "speed scale": {
+     "value": 0.9929392233153744,
+     "chi2": 36.006135004208915,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.4887504665610217,
+     "chi2": 36.033547055140545,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "NGC4010",
+   "cls": "Window",
+   "group": "local",
+   "has_bulge": false,
+   "scale_limit": 1.1489979622373965,
+   "chi2_before": 58.06249438099581,
+   "fits": {
+    "speed scale": {
+     "value": 0.9115161763616718,
+     "chi2": 25.859502522890303,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.34949259394188303,
+     "chi2": 21.920302340959612,
+     "repaired": true
+    }
+   },
+   "best": "disk mass-to-light",
+   "best_kind": "mass-to-light"
+  },
+  {
+   "galaxy": "NGC4013",
+   "cls": "Window",
+   "group": "local",
+   "has_bulge": true,
+   "scale_limit": 1.1489979622373965,
+   "chi2_before": 122.8896132822279,
+   "fits": {
+    "speed scale": {
+     "value": 0.9319877899362832,
+     "chi2": 47.49265492033878,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.35688191899287597,
+     "chi2": 40.759496505794665,
+     "repaired": true
+    },
+    "bulge mass-to-light": {
+     "value": 0.35000625890403586,
+     "chi2": 64.41719856187957,
+     "repaired": true
+    }
+   },
+   "best": "disk mass-to-light",
+   "best_kind": "mass-to-light"
+  },
+  {
+   "galaxy": "NGC4088",
+   "cls": "Outer ray",
+   "group": "outer ray",
+   "has_bulge": false,
+   "scale_limit": 1.1519436987643417,
+   "chi2_before": 313.2567254707974,
+   "fits": {
+    "speed scale": {
+     "value": 0.868101287486227,
+     "chi2": 50.164544540983755,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.250003896615219,
+     "chi2": 14.394433907847448,
+     "repaired": true
+    }
+   },
+   "best": "disk mass-to-light",
+   "best_kind": "mass-to-light"
+  },
+  {
+   "galaxy": "NGC4157",
+   "cls": "Window",
+   "group": "local",
+   "has_bulge": true,
+   "scale_limit": 1.1498902224248364,
+   "chi2_before": 110.99713212378639,
+   "fits": {
+    "speed scale": {
+     "value": 0.8830878839327688,
+     "chi2": 10.908630255533632,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.31456092639752914,
+     "chi2": 9.430709279562484,
+     "repaired": true
+    },
+    "bulge mass-to-light": {
+     "value": 0.35000625890403586,
+     "chi2": 102.48781836908009,
+     "repaired": false
+    }
+   },
+   "best": "disk mass-to-light",
+   "best_kind": "mass-to-light"
+  },
+  {
+   "galaxy": "NGC4217",
+   "cls": "Inner ray",
+   "group": "inner ray",
+   "has_bulge": true,
+   "scale_limit": 1.1490949791995035,
+   "chi2_before": 683.8777374909108,
+   "fits": {
+    "speed scale": {
+     "value": 0.870253287242876,
+     "chi2": 236.12800431638908,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.250003896615219,
+     "chi2": 608.3864684870354,
+     "repaired": false
+    },
+    "bulge mass-to-light": {
+     "value": 0.35000625890403586,
+     "chi2": 100.8344612745295,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "NGC4559",
+   "cls": "Mixed",
+   "group": "mixed",
+   "has_bulge": false,
+   "scale_limit": 1.3503525159339422,
+   "chi2_before": 322.8144905402894,
+   "fits": {
+    "speed scale": {
+     "value": 0.8568571290403357,
+     "chi2": 10.808177330260918,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.25899433469786076,
+     "chi2": 28.54656836403405,
+     "repaired": true
+    }
+   },
+   "best": "speed scale",
+   "best_kind": "speed scale"
+  },
+  {
+   "galaxy": "NGC5055",
+   "cls": "Mixed",
+   "group": "mixed",
+   "has_bulge": false,
+   "scale_limit": 1.1615429023943136,
+   "chi2_before": 211.9001856281982,
+   "fits": {
+    "speed scale": {
+     "value": 0.8788709137679723,
+     "chi2": 6.614318547156344,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.3278600790282325,
+     "chi2": 21.19394356219186,
+     "repaired": true
+    }
+   },
+   "best": "speed scale",
+   "best_kind": "speed scale"
+  },
+  {
+   "galaxy": "NGC5371",
+   "cls": "Two rays",
+   "group": "whole-curve",
+   "has_bulge": false,
+   "scale_limit": 1.2909159459001613,
+   "chi2_before": 371.16757150548,
+   "fits": {
+    "speed scale": {
+     "value": 0.8536959865293371,
+     "chi2": 152.43092778057218,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.30673187914908545,
+     "chi2": 173.72433977571853,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "NGC5585",
+   "cls": "Window",
+   "group": "local",
+   "has_bulge": false,
+   "scale_limit": 1.357383115910038,
+   "chi2_before": 342.52429758530604,
+   "fits": {
+    "speed scale": {
+     "value": 0.8709160228195216,
+     "chi2": 160.0245860863869,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.26589803450550503,
+     "chi2": 86.15477437460748,
+     "repaired": true
+    }
+   },
+   "best": "disk mass-to-light",
+   "best_kind": "mass-to-light"
+  },
+  {
+   "galaxy": "NGC5907",
+   "cls": "Inner ray",
+   "group": "inner ray",
+   "has_bulge": false,
+   "scale_limit": 1.0534602410748604,
+   "chi2_before": 48.148370605458226,
+   "fits": {
+    "speed scale": {
+     "value": 0.9701248510566937,
+     "chi2": 40.979500095962855,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.4592889877407876,
+     "chi2": 43.83893130022127,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "NGC5985",
+   "cls": "Mixed",
+   "group": "mixed",
+   "has_bulge": true,
+   "scale_limit": 1.2873768938391088,
+   "chi2_before": 715.8405260520369,
+   "fits": {
+    "speed scale": {
+     "value": 1.2716179608925993,
+     "chi2": 119.020594170002,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.999996263718413,
+     "chi2": 180.09333343422975,
+     "repaired": false
+    },
+    "bulge mass-to-light": {
+     "value": 1.399993741095964,
+     "chi2": 522.8029090974474,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "NGC6015",
+   "cls": "Multi-window",
+   "group": "local",
+   "has_bulge": false,
+   "scale_limit": 1.3535023955535446,
+   "chi2_before": 117.68945717214429,
+   "fits": {
+    "speed scale": {
+     "value": 1.0407102008767966,
+     "chi2": 91.85483437148169,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.581644521833491,
+     "chi2": 90.02985412877035,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "NGC6195",
+   "cls": "Outer ray",
+   "group": "outer ray",
+   "has_bulge": true,
+   "scale_limit": 1.146301319638299,
+   "chi2_before": 205.99870383967843,
+   "fits": {
+    "speed scale": {
+     "value": 0.8785172021790768,
+     "chi2": 37.55802652819046,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.250003896615219,
+     "chi2": 36.94601755699652,
+     "repaired": true
+    },
+    "bulge mass-to-light": {
+     "value": 0.4290931989563401,
+     "chi2": 123.85120177197317,
+     "repaired": false
+    }
+   },
+   "best": "disk mass-to-light",
+   "best_kind": "mass-to-light"
+  },
+  {
+   "galaxy": "NGC6674",
+   "cls": "Window",
+   "group": "local",
+   "has_bulge": true,
+   "scale_limit": 1.2849048887780077,
+   "chi2_before": 46.57745633181045,
+   "fits": {
+    "speed scale": {
+     "value": 1.0725512106300097,
+     "chi2": 21.015969789215003,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.6594102571702254,
+     "chi2": 20.575185019695045,
+     "repaired": true
+    },
+    "bulge mass-to-light": {
+     "value": 1.399993741095964,
+     "chi2": 25.219961635763994,
+     "repaired": true
+    }
+   },
+   "best": "disk mass-to-light",
+   "best_kind": "mass-to-light"
+  },
+  {
+   "galaxy": "NGC6946",
+   "cls": "Inner ray",
+   "group": "inner ray",
+   "has_bulge": true,
+   "scale_limit": 1.3685058553665594,
+   "chi2_before": 261.7491504246539,
+   "fits": {
+    "speed scale": {
+     "value": 0.901567571410337,
+     "chi2": 24.02754151911715,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.3373582076565156,
+     "chi2": 42.869851742130436,
+     "repaired": false
+    },
+    "bulge mass-to-light": {
+     "value": 0.4008436135852305,
+     "chi2": 187.59485331571662,
+     "repaired": true
+    }
+   },
+   "best": "speed scale",
+   "best_kind": "speed scale"
+  },
+  {
+   "galaxy": "NGC7331",
+   "cls": "Window",
+   "group": "local",
+   "has_bulge": true,
+   "scale_limit": 1.1093134363668469,
+   "chi2_before": 167.08703315255858,
+   "fits": {
+    "speed scale": {
+     "value": 0.9056878005942686,
+     "chi2": 14.84442078439993,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.3548867215573116,
+     "chi2": 12.02922443989071,
+     "repaired": true
+    },
+    "bulge mass-to-light": {
+     "value": 0.35000625890403586,
+     "chi2": 128.4902987863025,
+     "repaired": true
+    }
+   },
+   "best": "disk mass-to-light",
+   "best_kind": "mass-to-light"
+  },
+  {
+   "galaxy": "UGC00128",
+   "cls": "Window",
+   "group": "local",
+   "has_bulge": false,
+   "scale_limit": 1.3126327904656803,
+   "chi2_before": 72.98000794113112,
+   "fits": {
+    "speed scale": {
+     "value": 1.023086798934723,
+     "chi2": 68.8665264299374,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.7131584816167156,
+     "chi2": 44.77895383670496,
+     "repaired": true
+    }
+   },
+   "best": "disk mass-to-light",
+   "best_kind": "mass-to-light"
+  },
+  {
+   "galaxy": "UGC00731",
+   "cls": "Two rays",
+   "group": "whole-curve",
+   "has_bulge": false,
+   "scale_limit": 1.360172358601512,
+   "chi2_before": 183.84504730270586,
+   "fits": {
+    "speed scale": {
+     "value": 1.0319050612626206,
+     "chi2": 179.92099134377878,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.9999961145088642,
+     "chi2": 120.91805689213376,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "UGC02259",
+   "cls": "Inner ray",
+   "group": "inner ray",
+   "has_bulge": false,
+   "scale_limit": 1.3755715935297712,
+   "chi2_before": 120.63594013907237,
+   "fits": {
+    "speed scale": {
+     "value": 1.2043241252603882,
+     "chi2": 33.15848499237167,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.9999961145088642,
+     "chi2": 21.00804683358842,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "UGC02487",
+   "cls": "Two rays",
+   "group": "whole-curve",
+   "has_bulge": true,
+   "scale_limit": 1.3277396370521477,
+   "chi2_before": 194.11291968389656,
+   "fits": {
+    "speed scale": {
+     "value": 1.1985157856162514,
+     "chi2": 8.721780728994233,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.9999933672732758,
+     "chi2": 15.062313284568326,
+     "repaired": true
+    },
+    "bulge mass-to-light": {
+     "value": 1.399993741095964,
+     "chi2": 64.20794757137911,
+     "repaired": true
+    }
+   },
+   "best": "speed scale",
+   "best_kind": "speed scale"
+  },
+  {
+   "galaxy": "UGC02885",
+   "cls": "Inner ray",
+   "group": "inner ray",
+   "has_bulge": true,
+   "scale_limit": 1.1286093024329473,
+   "chi2_before": 28.214475894421874,
+   "fits": {
+    "speed scale": {
+     "value": 1.0233911702885186,
+     "chi2": 24.256946312683613,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.5256303948846273,
+     "chi2": 27.33291730814179,
+     "repaired": false
+    },
+    "bulge mass-to-light": {
+     "value": 1.0244359778841672,
+     "chi2": 7.90142482418384,
+     "repaired": true
+    }
+   },
+   "best": "bulge mass-to-light",
+   "best_kind": "mass-to-light"
+  },
+  {
+   "galaxy": "UGC02916",
+   "cls": "Mixed",
+   "group": "mixed",
+   "has_bulge": true,
+   "scale_limit": 1.2330956713286216,
+   "chi2_before": 208.1734462248961,
+   "fits": {
+    "speed scale": {
+     "value": 0.9072359560548462,
+     "chi2": 52.851035170758394,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.250003896615219,
+     "chi2": 136.10317751342328,
+     "repaired": false
+    },
+    "bulge mass-to-light": {
+     "value": 0.5208577807430677,
+     "chi2": 83.41261085838904,
+     "repaired": false
+    }
+   },
+   "best": "speed scale",
+   "best_kind": "speed scale"
+  },
+  {
+   "galaxy": "UGC02953",
+   "cls": "Two rays",
+   "group": "whole-curve",
+   "has_bulge": true,
+   "scale_limit": 1.3799759658460287,
+   "chi2_before": 430.6249034695506,
+   "fits": {
+    "speed scale": {
+     "value": 1.0894202044265822,
+     "chi2": 139.48388205167333,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.7130658627083885,
+     "chi2": 114.21806876638755,
+     "repaired": false
+    },
+    "bulge mass-to-light": {
+     "value": 0.8520057172741544,
+     "chi2": 357.5287091698191,
+     "repaired": false
+    }
+   },
+   "best": "speed scale",
+   "best_kind": "speed scale"
+  },
+  {
+   "galaxy": "UGC03205",
+   "cls": "Window",
+   "group": "local",
+   "has_bulge": true,
+   "scale_limit": 1.231948338872835,
+   "chi2_before": 159.79457653244768,
+   "fits": {
+    "speed scale": {
+     "value": 1.0647163661347583,
+     "chi2": 95.68889797088019,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.6309842829646246,
+     "chi2": 115.10573804547074,
+     "repaired": false
+    },
+    "bulge mass-to-light": {
+     "value": 1.0931504706245534,
+     "chi2": 94.86661259709214,
+     "repaired": true
+    }
+   },
+   "best": "bulge mass-to-light",
+   "best_kind": "mass-to-light"
+  },
+  {
+   "galaxy": "UGC03580",
+   "cls": "Window",
+   "group": "local",
+   "has_bulge": true,
+   "scale_limit": 1.2983412450776133,
+   "chi2_before": 1724.2068197049543,
+   "fits": {
+    "speed scale": {
+     "value": 0.7702165661429426,
+     "chi2": 397.3442144578515,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.250003896615219,
+     "chi2": 1100.710753740864,
+     "repaired": false
+    },
+    "bulge mass-to-light": {
+     "value": 0.35000625890403586,
+     "chi2": 742.6172641056061,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "UGC04278",
+   "cls": "Window",
+   "group": "local",
+   "has_bulge": false,
+   "scale_limit": 1.3494330517657576,
+   "chi2_before": 101.63018593316548,
+   "fits": {
+    "speed scale": {
+     "value": 1.109948586671785,
+     "chi2": 64.44469156205847,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.7222800274725791,
+     "chi2": 64.19191059591223,
+     "repaired": true
+    }
+   },
+   "best": "disk mass-to-light",
+   "best_kind": "mass-to-light"
+  },
+  {
+   "galaxy": "UGC04325",
+   "cls": "Inner ray",
+   "group": "inner ray",
+   "has_bulge": false,
+   "scale_limit": 1.3816567976047844,
+   "chi2_before": 143.1477577604269,
+   "fits": {
+    "speed scale": {
+     "value": 1.2267960431360316,
+     "chi2": 42.6448841056023,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.9999961145088642,
+     "chi2": 31.98051696274647,
+     "repaired": false
+    }
+   },
+   "best": "speed scale",
+   "best_kind": "speed scale"
+  },
+  {
+   "galaxy": "UGC04483",
+   "cls": "Outer ray",
+   "group": "outer ray",
+   "has_bulge": false,
+   "scale_limit": 1.1202616952374922,
+   "chi2_before": 69.3081612303456,
+   "fits": {
+    "speed scale": {
+     "value": 0.8926536891368104,
+     "chi2": 14.668616332367371,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.250003896615219,
+     "chi2": 42.997201615428175,
+     "repaired": false
+    }
+   },
+   "best": "speed scale",
+   "best_kind": "speed scale"
+  },
+  {
+   "galaxy": "UGC04499",
+   "cls": "Outer ray",
+   "group": "outer ray",
+   "has_bulge": false,
+   "scale_limit": 1.366979947085259,
+   "chi2_before": 40.36411459713928,
+   "fits": {
+    "speed scale": {
+     "value": 0.9058214625197711,
+     "chi2": 7.677601051749324,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.27879164053726707,
+     "chi2": 12.491096200293839,
+     "repaired": true
+    }
+   },
+   "best": "speed scale",
+   "best_kind": "speed scale"
+  },
+  {
+   "galaxy": "UGC05253",
+   "cls": "Inner ray",
+   "group": "inner ray",
+   "has_bulge": true,
+   "scale_limit": 1.3647945180024748,
+   "chi2_before": 35.591584610250386,
+   "fits": {
+    "speed scale": {
+     "value": 1.014205186289212,
+     "chi2": 30.148507176515256,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.5389407962679477,
+     "chi2": 33.984975202938514,
+     "repaired": false
+    },
+    "bulge mass-to-light": {
+     "value": 0.7386205706229724,
+     "chi2": 27.192495250283912,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "UGC05721",
+   "cls": "Window",
+   "group": "local",
+   "has_bulge": false,
+   "scale_limit": 1.369708137044798,
+   "chi2_before": 299.64557251232077,
+   "fits": {
+    "speed scale": {
+     "value": 1.2860224904155901,
+     "chi2": 35.97796178181482,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.9999961145088642,
+     "chi2": 111.36153418328313,
+     "repaired": false
+    }
+   },
+   "best": "speed scale",
+   "best_kind": "speed scale"
+  },
+  {
+   "galaxy": "UGC05764",
+   "cls": "Inner ray",
+   "group": "inner ray",
+   "has_bulge": false,
+   "scale_limit": 1.4351893120554504,
+   "chi2_before": 175.26478749277527,
+   "fits": {
+    "speed scale": {
+     "value": 1.2074949658759262,
+     "chi2": 71.38897355704016,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.9999961145088642,
+     "chi2": 101.76888304489832,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "UGC05986",
+   "cls": "Mixed",
+   "group": "mixed",
+   "has_bulge": false,
+   "scale_limit": 1.3500152313324276,
+   "chi2_before": 124.26917878458313,
+   "fits": {
+    "speed scale": {
+     "value": 1.140124772974344,
+     "chi2": 43.37199407191655,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.7641317790572209,
+     "chi2": 57.12171386654202,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "UGC06446",
+   "cls": "Window",
+   "group": "local",
+   "has_bulge": false,
+   "scale_limit": 1.365819862675636,
+   "chi2_before": 99.6456931766269,
+   "fits": {
+    "speed scale": {
+     "value": 1.128117314249078,
+     "chi2": 42.251011525335215,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.9999961145088642,
+     "chi2": 12.199669160432483,
+     "repaired": true
+    }
+   },
+   "best": "disk mass-to-light",
+   "best_kind": "mass-to-light"
+  },
+  {
+   "galaxy": "UGC06614",
+   "cls": "Window",
+   "group": "local",
+   "has_bulge": true,
+   "scale_limit": 1.6335320065663836,
+   "chi2_before": 123.19763817181962,
+   "fits": {
+    "speed scale": {
+     "value": 0.8414893009054658,
+     "chi2": 21.968100266807472,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.250003896615219,
+     "chi2": 79.80456357394895,
+     "repaired": false
+    },
+    "bulge mass-to-light": {
+     "value": 0.35000625890403586,
+     "chi2": 13.384519670564872,
+     "repaired": true
+    }
+   },
+   "best": "bulge mass-to-light",
+   "best_kind": "mass-to-light"
+  },
+  {
+   "galaxy": "UGC06667",
+   "cls": "Outer ray",
+   "group": "outer ray",
+   "has_bulge": false,
+   "scale_limit": 1.1489979622373965,
+   "chi2_before": 236.87014486377052,
+   "fits": {
+    "speed scale": {
+     "value": 1.1489937353882513,
+     "chi2": 107.79197099418613,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.9999961145088642,
+     "chi2": 133.2999627403833,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "UGC06786",
+   "cls": "Outer ray",
+   "group": "outer ray",
+   "has_bulge": true,
+   "scale_limit": 1.2904575337539972,
+   "chi2_before": 304.7606109123785,
+   "fits": {
+    "speed scale": {
+     "value": 1.1444027350217032,
+     "chi2": 44.44349391569309,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.9881111145876151,
+     "chi2": 36.43351058280612,
+     "repaired": true
+    },
+    "bulge mass-to-light": {
+     "value": 1.1569336362222011,
+     "chi2": 167.1747180074348,
+     "repaired": false
+    }
+   },
+   "best": "disk mass-to-light",
+   "best_kind": "mass-to-light"
+  },
+  {
+   "galaxy": "UGC06787",
+   "cls": "Outer ray",
+   "group": "outer ray",
+   "has_bulge": true,
+   "scale_limit": 1.2892745805043642,
+   "chi2_before": 372.7845603483829,
+   "fits": {
+    "speed scale": {
+     "value": 1.0743510916361603,
+     "chi2": 246.62640670750704,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.9999961145088642,
+     "chi2": 132.4606419067956,
+     "repaired": false
+    },
+    "bulge mass-to-light": {
+     "value": 0.7780918332790636,
+     "chi2": 346.8051980431097,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "UGC06818",
+   "cls": "Window",
+   "group": "local",
+   "has_bulge": false,
+   "scale_limit": 1.152225126069952,
+   "chi2_before": 62.5638157822631,
+   "fits": {
+    "speed scale": {
+     "value": 0.8678892672237682,
+     "chi2": 34.32137675534097,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.250003896615219,
+     "chi2": 23.708516763860374,
+     "repaired": true
+    }
+   },
+   "best": "disk mass-to-light",
+   "best_kind": "mass-to-light"
+  },
+  {
+   "galaxy": "UGC07089",
+   "cls": "Window",
+   "group": "local",
+   "has_bulge": false,
+   "scale_limit": 1.1504014220519396,
+   "chi2_before": 104.93514107953207,
+   "fits": {
+    "speed scale": {
+     "value": 0.8692650419243888,
+     "chi2": 15.843225203723987,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.250003896615219,
+     "chi2": 10.628985819963109,
+     "repaired": true
+    }
+   },
+   "best": "disk mass-to-light",
+   "best_kind": "mass-to-light"
+  },
+  {
+   "galaxy": "UGC07125",
+   "cls": "All",
+   "group": "whole-curve",
+   "has_bulge": false,
+   "scale_limit": 1.347134572764801,
+   "chi2_before": 988.0010040490675,
+   "fits": {
+    "speed scale": {
+     "value": 0.7423206026999687,
+     "chi2": 57.0243418784681,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.250003896615219,
+     "chi2": 646.6900961223748,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "UGC07399",
+   "cls": "All",
+   "group": "whole-curve",
+   "has_bulge": false,
+   "scale_limit": 1.3619892521972445,
+   "chi2_before": 375.5421914177377,
+   "fits": {
+    "speed scale": {
+     "value": 1.3619811354497124,
+     "chi2": 21.198331370958424,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.9999961145088642,
+     "chi2": 156.25764571253734,
+     "repaired": false
+    }
+   },
+   "best": "speed scale",
+   "best_kind": "speed scale"
+  },
+  {
+   "galaxy": "UGC07524",
+   "cls": "Outer ray",
+   "group": "outer ray",
+   "has_bulge": false,
+   "scale_limit": 1.1197374145773464,
+   "chi2_before": 76.20609110067313,
+   "fits": {
+    "speed scale": {
+     "value": 0.954712276660046,
+     "chi2": 55.75591025533503,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.42469445207751844,
+     "chi2": 68.25192864332277,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "UGC07577",
+   "cls": "Outer ray",
+   "group": "outer ray",
+   "has_bulge": false,
+   "scale_limit": 1.0760053039664208,
+   "chi2_before": 131.49074176901357,
+   "fits": {
+    "speed scale": {
+     "value": 0.929369011683581,
+     "chi2": 97.99781186522578,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.250003896615219,
+     "chi2": 85.24897705377953,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "UGC07603",
+   "cls": "Outer ray",
+   "group": "outer ray",
+   "has_bulge": false,
+   "scale_limit": 1.3509723992223486,
+   "chi2_before": 79.22651088923229,
+   "fits": {
+    "speed scale": {
+     "value": 1.133525784605175,
+     "chi2": 25.76912768260819,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.8074395917748612,
+     "chi2": 43.539472768978634,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "UGC08286",
+   "cls": "Window",
+   "group": "local",
+   "has_bulge": false,
+   "scale_limit": 1.03283525188064,
+   "chi2_before": 191.68742015205777,
+   "fits": {
+    "speed scale": {
+     "value": 1.0328315567507769,
+     "chi2": 142.28729690875906,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.9999961145088642,
+     "chi2": 20.45025515006467,
+     "repaired": true
+    }
+   },
+   "best": "disk mass-to-light",
+   "best_kind": "mass-to-light"
+  },
+  {
+   "galaxy": "UGC08490",
+   "cls": "Window",
+   "group": "local",
+   "has_bulge": false,
+   "scale_limit": 1.1547890007745085,
+   "chi2_before": 198.14749570119272,
+   "fits": {
+    "speed scale": {
+     "value": 1.1468608316357656,
+     "chi2": 13.200211974779632,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.9999948120635791,
+     "chi2": 11.651613879401518,
+     "repaired": true
+    }
+   },
+   "best": "disk mass-to-light",
+   "best_kind": "mass-to-light"
+  },
+  {
+   "galaxy": "UGC08837",
+   "cls": "All",
+   "group": "whole-curve",
+   "has_bulge": false,
+   "scale_limit": 1.0604071055322404,
+   "chi2_before": 251.24072378586789,
+   "fits": {
+    "speed scale": {
+     "value": 0.9430382117575047,
+     "chi2": 173.38937410154492,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.250003896615219,
+     "chi2": 101.31640584686426,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "UGC09037",
+   "cls": "Inner ray",
+   "group": "inner ray",
+   "has_bulge": false,
+   "scale_limit": 1.1380364118548372,
+   "chi2_before": 773.1709796981937,
+   "fits": {
+    "speed scale": {
+     "value": 0.8787122447326207,
+     "chi2": 240.95467858545746,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.250003896615219,
+     "chi2": 116.215819772866,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "UGC09133",
+   "cls": "Inner ray",
+   "group": "inner ray",
+   "has_bulge": true,
+   "scale_limit": 1.2898119388972245,
+   "chi2_before": 74.45068358912805,
+   "fits": {
+    "speed scale": {
+     "value": 0.983874730993021,
+     "chi2": 67.35479653663211,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.44263972851867756,
+     "chi2": 65.4891621011589,
+     "repaired": false
+    },
+    "bulge mass-to-light": {
+     "value": 0.7020375598839833,
+     "chi2": 74.44018289528262,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "UGC11455",
+   "cls": "Inner ray",
+   "group": "inner ray",
+   "has_bulge": false,
+   "scale_limit": 1.161982068193155,
+   "chi2_before": 204.3907246593278,
+   "fits": {
+    "speed scale": {
+     "value": 0.9266504404223065,
+     "chi2": 124.71890927426905,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.3913392887056373,
+     "chi2": 124.43768391045928,
+     "repaired": false
+    }
+   },
+   "best": "none",
+   "best_kind": "none"
+  },
+  {
+   "galaxy": "UGC11557",
+   "cls": "Outer ray",
+   "group": "outer ray",
+   "has_bulge": false,
+   "scale_limit": 1.9236960280898066,
+   "chi2_before": 261.8544419126663,
+   "fits": {
+    "speed scale": {
+     "value": 0.650140652025122,
+     "chi2": 12.410252366799519,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.250003896615219,
+     "chi2": 74.85758280387948,
+     "repaired": false
+    }
+   },
+   "best": "speed scale",
+   "best_kind": "speed scale"
+  },
+  {
+   "galaxy": "UGC11914",
+   "cls": "Mixed",
+   "group": "mixed",
+   "has_bulge": true,
+   "scale_limit": 1.5202243707413172,
+   "chi2_before": 495.1204429877168,
+   "fits": {
+    "speed scale": {
+     "value": 1.1663703107865595,
+     "chi2": 12.542906782813983,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.9525728869381822,
+     "chi2": 67.94711924951615,
+     "repaired": true
+    },
+    "bulge mass-to-light": {
+     "value": 1.1564840324986974,
+     "chi2": 65.65611617723285,
+     "repaired": true
+    }
+   },
+   "best": "speed scale",
+   "best_kind": "speed scale"
+  },
+  {
+   "galaxy": "UGC12506",
+   "cls": "Window",
+   "group": "local",
+   "has_bulge": false,
+   "scale_limit": 1.1061342192030137,
+   "chi2_before": 200.9457898095681,
+   "fits": {
+    "speed scale": {
+     "value": 1.1061287907158486,
+     "chi2": 90.68125070844837,
+     "repaired": false
+    },
+    "disk mass-to-light": {
+     "value": 0.8108768083743423,
+     "chi2": 62.969809064070304,
+     "repaired": true
+    }
+   },
+   "best": "disk mass-to-light",
+   "best_kind": "mass-to-light"
+  },
+  {
+   "galaxy": "UGC12632",
+   "cls": "Outer ray",
+   "group": "outer ray",
+   "has_bulge": false,
+   "scale_limit": 1.3723009705966907,
+   "chi2_before": 51.33409621316734,
+   "fits": {
+    "speed scale": {
+     "value": 0.9693116611607526,
+     "chi2": 46.708543015729724,
+     "repaired": true
+    },
+    "disk mass-to-light": {
+     "value": 0.5236265175578928,
+     "chi2": 51.06891049722566,
+     "repaired": false
+    }
+   },
+   "best": "speed scale",
+   "best_kind": "speed scale"
+  }
+ ]
+}
