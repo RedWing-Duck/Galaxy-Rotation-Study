@@ -1,0 +1,555 @@
+{
+ "n_gal": 153,
+ "n_gal_with_bulge": 31,
+ "n_pts": 3168,
+ "n_pts_in_bulge_gal": 1132,
+ "n_pts_bulge_share_over_half": 418,
+ "switch_keys": {
+  "pull of visible matter g_N (published)": {
+   "chi2_pt": 60.133514835106546,
+   "median_gal": 10.693013389373034,
+   "inner": 1.405021591122562,
+   "params": [
+    2577.8118558839797,
+    7081.990559342149
+   ],
+   "frac_gal_better": 0.0,
+   "top2_gainers": [
+    "CamB",
+    "D512-2"
+   ],
+   "chi2_without_top2": 60.09194344719894,
+   "published_without_same2": 60.09194344719894
+  },
+  "worldline pitch length a = c*r/v_b (short pitch switches off)": {
+   "chi2_pt": 56.47051281533108,
+   "median_gal": 10.513927017186306,
+   "inner": 1.276919061905005,
+   "params": [
+    2665.9560795581147,
+    39.499181931399455
+   ],
+   "frac_gal_better": 0.5424836601307189,
+   "top2_gainers": [
+    "UGC02953",
+    "NGC5055"
+   ],
+   "chi2_without_top2": 40.659077728219934,
+   "published_without_same2": 40.33932117674945
+  },
+  "pitch-field pitch angle (eta ~ sqrt(M_enc)), large pitch switches off": {
+   "chi2_pt": 64.24069294738652,
+   "median_gal": 11.981395786194946,
+   "inner": -18.963663137913386,
+   "params": [
+    2241.3114700616775,
+    11713570688616.033
+   ],
+   "frac_gal_better": 0.477124183006536,
+   "top2_gainers": [
+    "UGC02953",
+    "UGC11914"
+   ],
+   "chi2_without_top2": 61.59839904270352,
+   "published_without_same2": 51.433720708450515
+  },
+  "pitch-field pitch angle, small pitch switches off": {
+   "chi2_pt": 63.852841695949266,
+   "median_gal": 12.478528603466245,
+   "inner": -19.047330431079672,
+   "params": [
+    2263.422952257498,
+    0.00031652341719190963
+   ],
+   "frac_gal_better": 0.48366013071895425,
+   "top2_gainers": [
+    "UGC02953",
+    "UGC11914"
+   ],
+   "chi2_without_top2": 62.16436946905707,
+   "published_without_same2": 51.433720708450515
+  },
+  "pitch-field pitch length a = eta*r, large switches off": {
+   "chi2_pt": 63.769130599894375,
+   "median_gal": 12.203166905639632,
+   "inner": -18.963663090166733,
+   "params": [
+    2241.311485261063,
+    370367694443965.9
+   ],
+   "frac_gal_better": 0.477124183006536,
+   "top2_gainers": [
+    "UGC02953",
+    "UGC11914"
+   ],
+   "chi2_without_top2": 61.894367117898454,
+   "published_without_same2": 51.433720708450515
+  },
+  "pitch-field pitch length a = eta*r, small switches off": {
+   "chi2_pt": 63.5759543892021,
+   "median_gal": 13.562147374474401,
+   "inner": -18.9977281691269,
+   "params": [
+    2255.345861844701,
+    0.00027514914013590703
+   ],
+   "frac_gal_better": 0.47058823529411764,
+   "top2_gainers": [
+    "UGC02953",
+    "UGC11914"
+   ],
+   "chi2_without_top2": 61.80855819504419,
+   "published_without_same2": 51.433720708450515
+  },
+  "inert share of the pull (bulge / all visible)": {
+   "chi2_pt": 65.04933547888692,
+   "median_gal": 11.926231526040448,
+   "inner": -18.40669485911195,
+   "params": [
+    2318.2686095613717,
+    1.6762503496474659
+   ],
+   "frac_gal_better": 0.47058823529411764,
+   "top2_gainers": [
+    "UGC02953",
+    "UGC11914"
+   ],
+   "chi2_without_top2": 63.48259443031823,
+   "published_without_same2": 51.433720708450515
+  },
+  "inert-to-spinning ratio (bulge pull / disk+gas pull)": {
+   "chi2_pt": 61.67991701211495,
+   "median_gal": 11.967888970956206,
+   "inner": -2.4516569520417306,
+   "params": [
+    2321.7861325622785,
+    5.689370286247489
+   ],
+   "frac_gal_better": 0.477124183006536,
+   "top2_gainers": [
+    "UGC02953",
+    "UGC11914"
+   ],
+   "chi2_without_top2": 60.09795375421209,
+   "published_without_same2": 51.433720708450515
+  },
+  "pull of inert matter alone": {
+   "chi2_pt": 64.91772887993467,
+   "median_gal": 11.937539589357025,
+   "inner": -8.628750159346907,
+   "params": [
+    2330.96121978037,
+    6933.600701334386
+   ],
+   "frac_gal_better": 0.47058823529411764,
+   "top2_gainers": [
+    "UGC02953",
+    "UGC11914"
+   ],
+   "chi2_without_top2": 62.86334289037925,
+   "published_without_same2": 51.433720708450515
+  },
+  "pull of spinning matter alone": {
+   "chi2_pt": 62.552051179978946,
+   "median_gal": 9.348565867427528,
+   "inner": -13.096988941692246,
+   "params": [
+    2548.833727293435,
+    5473.989098410966
+   ],
+   "frac_gal_better": 0.6274509803921569,
+   "top2_gainers": [
+    "UGC06787",
+    "NGC5055"
+   ],
+   "chi2_without_top2": 49.08264468677162,
+   "published_without_same2": 45.34343637297727
+  },
+  "g_N with threshold depending on inert share: g_c*(1+q*fb)^-1": {
+   "chi2_pt": 64.64913072322543,
+   "median_gal": 10.692998395142393,
+   "inner": 1.4050201694116424,
+   "params": [
+    2577.809301133062,
+    7082.000263955283,
+    8.589190735580244e-15
+   ],
+   "frac_gal_better": 0.45751633986928103,
+   "top2_gainers": [
+    "NGC6015",
+    "UGC11820"
+   ],
+   "chi2_without_top2": 65.26594755764049,
+   "published_without_same2": 60.626459033414605
+  },
+  "no switch-off": {
+   "chi2_pt": 63.587942432452294,
+   "median_gal": 12.20315603730176,
+   "inner": -18.96363782071944,
+   "params": [
+    2241.311823091594
+   ],
+   "frac_gal_better": 0.477124183006536,
+   "top2_gainers": [
+    "UGC02953",
+    "UGC11914"
+   ],
+   "chi2_without_top2": 61.70225796872843,
+   "published_without_same2": 51.433720708450515
+  }
+ },
+ "zone_test": [
+  {
+   "zone": "g_N from 1x to 3x g_c",
+   "kind": "spinning-dominated (inert share < 10%)",
+   "n": 55,
+   "ngal": 11,
+   "median_inert_share": 0.0,
+   "median_gN_over_gc": 1.7421046306210557,
+   "v_obs": 213.0,
+   "obs_minus_switched": 1.4928678268669557,
+   "e1": 6.957698254651932,
+   "obs_minus_noswitch": -26.5330729195839,
+   "e2": 6.098378456574198,
+   "obs_minus_visible": 17.723821889210342,
+   "e3": 8.2337585850996
+  },
+  {
+   "zone": "g_N from 1x to 3x g_c",
+   "kind": "mixed (10-50%)",
+   "n": 88,
+   "ngal": 13,
+   "median_inert_share": 0.34881051639989613,
+   "median_gN_over_gc": 1.4224941574797523,
+   "v_obs": 285.5,
+   "obs_minus_switched": 34.65395154830621,
+   "e1": 14.64861187060301,
+   "obs_minus_noswitch": 3.3956725415598044,
+   "e2": 13.522288731390432,
+   "obs_minus_visible": 53.64888742311604,
+   "e3": 16.022595385222505
+  },
+  {
+   "zone": "g_N from 1x to 3x g_c",
+   "kind": "inert-dominated (inert share > 50%)",
+   "n": 129,
+   "ngal": 21,
+   "median_inert_share": 0.7829504628951269,
+   "median_gN_over_gc": 1.7846881236189909,
+   "v_obs": 237.0,
+   "obs_minus_switched": 3.7719880308061136,
+   "e1": 5.138878841275549,
+   "obs_minus_noswitch": -29.694188524905485,
+   "e2": 5.290837834250886,
+   "obs_minus_visible": 14.570059408210682,
+   "e3": 5.485866651439345
+  },
+  {
+   "zone": "g_N above 3x g_c",
+   "kind": "spinning-dominated (inert share < 10%)",
+   "n": 10,
+   "ngal": 3,
+   "median_inert_share": 0.0,
+   "median_gN_over_gc": 4.151017670429703,
+   "v_obs": 151.5,
+   "obs_minus_switched": 6.180181097284731,
+   "e1": 31.512730400773368,
+   "obs_minus_noswitch": -12.139486186419262,
+   "e2": 31.425644146061277,
+   "obs_minus_visible": 6.955649792393018,
+   "e3": 31.85194873786801
+  },
+  {
+   "zone": "g_N above 3x g_c",
+   "kind": "mixed (10-50%)",
+   "n": 5,
+   "ngal": 3
+  },
+  {
+   "zone": "g_N above 3x g_c",
+   "kind": "inert-dominated (inert share > 50%)",
+   "n": 158,
+   "ngal": 18,
+   "median_inert_share": 0.9200670656172548,
+   "median_gN_over_gc": 5.737450924236123,
+   "v_obs": 239.5,
+   "obs_minus_switched": 3.0822949099028563,
+   "e1": 6.051171349577492,
+   "obs_minus_noswitch": -24.313695158816216,
+   "e2": 7.910140101153739,
+   "obs_minus_visible": 4.358449301353758,
+   "e3": 6.294186445806951
+  },
+  {
+   "zone": "g_N above g_c (all)",
+   "kind": "spinning-dominated (inert share < 10%)",
+   "n": 65,
+   "ngal": 11,
+   "median_inert_share": 0.0,
+   "median_gN_over_gc": 1.940244745123443,
+   "v_obs": 206.0,
+   "obs_minus_switched": 2.020151781169659,
+   "e1": 7.885079358889295,
+   "obs_minus_noswitch": -26.396461774708484,
+   "e2": 7.48685239629302,
+   "obs_minus_visible": 16.453107581730308,
+   "e3": 8.78914347557262
+  },
+  {
+   "zone": "g_N above g_c (all)",
+   "kind": "mixed (10-50%)",
+   "n": 93,
+   "ngal": 13,
+   "median_inert_share": 0.34574242321175896,
+   "median_gN_over_gc": 1.4307891120931286,
+   "v_obs": 285.0,
+   "obs_minus_switched": 34.270375991572735,
+   "e1": 15.965380095272225,
+   "obs_minus_noswitch": 2.9032596456218016,
+   "e2": 15.497071481907453,
+   "obs_minus_visible": 52.6347588307776,
+   "e3": 17.95321531874142
+  },
+  {
+   "zone": "g_N above g_c (all)",
+   "kind": "inert-dominated (inert share > 50%)",
+   "n": 287,
+   "ngal": 24,
+   "median_inert_share": 0.8514861732375303,
+   "median_gN_over_gc": 3.303065482837122,
+   "v_obs": 239.0,
+   "obs_minus_switched": 3.590485411150212,
+   "e1": 3.7893995170133303,
+   "obs_minus_noswitch": -26.524410165328703,
+   "e2": 4.482667098070749,
+   "obs_minus_visible": 9.143129395795597,
+   "e3": 4.62320819567848
+  }
+ ],
+ "required_W": {
+  "n": 970,
+  "rho_W_vs_gN": -0.2993150409134375,
+  "rho_W_vs_inert_share": -0.15631375136014145,
+  "partial_W_vs_inert_share_at_fixed_gN": 0.03998774227364432,
+  "partial_W_vs_gN_at_fixed_inert_share": -0.2613036783546549,
+  "rho_gN_vs_inert_share": 0.6220467497811398
+ },
+ "galaxies_in_switch_zone": [
+  {
+   "name": "UGC02953",
+   "n_pts": 115,
+   "n_switch_zone": 70,
+   "has_bulge": true,
+   "n_spin_dom": 0,
+   "n_inert_dom": 35,
+   "max_gN_over_gc": 16.12427113701526
+  },
+  {
+   "name": "UGC11914",
+   "n_pts": 65,
+   "n_switch_zone": 60,
+   "has_bulge": true,
+   "n_spin_dom": 0,
+   "n_inert_dom": 32,
+   "max_gN_over_gc": 16.247694335608745
+  },
+  {
+   "name": "UGC05253",
+   "n_pts": 73,
+   "n_switch_zone": 46,
+   "has_bulge": true,
+   "n_spin_dom": 0,
+   "n_inert_dom": 46,
+   "max_gN_over_gc": 19.33582853244259
+  },
+  {
+   "name": "UGC06787",
+   "n_pts": 71,
+   "n_switch_zone": 28,
+   "has_bulge": true,
+   "n_spin_dom": 0,
+   "n_inert_dom": 28,
+   "max_gN_over_gc": 31.981338969808334
+  },
+  {
+   "name": "NGC3521",
+   "n_pts": 41,
+   "n_switch_zone": 27,
+   "has_bulge": false,
+   "n_spin_dom": 27,
+   "n_inert_dom": 0,
+   "max_gN_over_gc": 5.2958066560862385
+  },
+  {
+   "name": "UGC09133",
+   "n_pts": 68,
+   "n_switch_zone": 26,
+   "has_bulge": true,
+   "n_spin_dom": 0,
+   "n_inert_dom": 24,
+   "max_gN_over_gc": 13.673382119587096
+  },
+  {
+   "name": "UGC02916",
+   "n_pts": 43,
+   "n_switch_zone": 16,
+   "has_bulge": true,
+   "n_spin_dom": 0,
+   "n_inert_dom": 16,
+   "max_gN_over_gc": 4.93415207152361
+  },
+  {
+   "name": "UGC03546",
+   "n_pts": 30,
+   "n_switch_zone": 15,
+   "has_bulge": true,
+   "n_spin_dom": 0,
+   "n_inert_dom": 14,
+   "max_gN_over_gc": 24.541470497871202
+  },
+  {
+   "name": "UGC08699",
+   "n_pts": 41,
+   "n_switch_zone": 14,
+   "has_bulge": true,
+   "n_spin_dom": 0,
+   "n_inert_dom": 14,
+   "max_gN_over_gc": 12.718044135959191
+  },
+  {
+   "name": "NGC2903",
+   "n_pts": 34,
+   "n_switch_zone": 13,
+   "has_bulge": false,
+   "n_spin_dom": 13,
+   "n_inert_dom": 0,
+   "max_gN_over_gc": 8.6338817192763
+  },
+  {
+   "name": "NGC5005",
+   "n_pts": 18,
+   "n_switch_zone": 12,
+   "has_bulge": true,
+   "n_spin_dom": 0,
+   "n_inert_dom": 4,
+   "max_gN_over_gc": 12.988145594221416
+  },
+  {
+   "name": "NGC2955",
+   "n_pts": 24,
+   "n_switch_zone": 11,
+   "has_bulge": true,
+   "n_spin_dom": 0,
+   "n_inert_dom": 9,
+   "max_gN_over_gc": 3.775008783886717
+  },
+  {
+   "name": "UGC03580",
+   "n_pts": 47,
+   "n_switch_zone": 11,
+   "has_bulge": true,
+   "n_spin_dom": 0,
+   "n_inert_dom": 11,
+   "max_gN_over_gc": 2.586476358584252
+  },
+  {
+   "name": "NGC2841",
+   "n_pts": 50,
+   "n_switch_zone": 9,
+   "has_bulge": true,
+   "n_spin_dom": 0,
+   "n_inert_dom": 8,
+   "max_gN_over_gc": 2.196110777402913
+  },
+  {
+   "name": "NGC7331",
+   "n_pts": 36,
+   "n_switch_zone": 9,
+   "has_bulge": true,
+   "n_spin_dom": 5,
+   "n_inert_dom": 0,
+   "max_gN_over_gc": 3.357860754596219
+  },
+  {
+   "name": "NGC5055",
+   "n_pts": 28,
+   "n_switch_zone": 7,
+   "has_bulge": false,
+   "n_spin_dom": 7,
+   "n_inert_dom": 0,
+   "max_gN_over_gc": 3.9815356825897075
+  },
+  {
+   "name": "NGC6195",
+   "n_pts": 23,
+   "n_switch_zone": 7,
+   "has_bulge": true,
+   "n_spin_dom": 0,
+   "n_inert_dom": 7,
+   "max_gN_over_gc": 4.317434376891682
+  },
+  {
+   "name": "NGC6946",
+   "n_pts": 58,
+   "n_switch_zone": 7,
+   "has_bulge": true,
+   "n_spin_dom": 0,
+   "n_inert_dom": 4,
+   "max_gN_over_gc": 28.505563842897985
+  },
+  {
+   "name": "UGC06786",
+   "n_pts": 45,
+   "n_switch_zone": 7,
+   "has_bulge": true,
+   "n_spin_dom": 0,
+   "n_inert_dom": 7,
+   "max_gN_over_gc": 10.528618820562313
+  },
+  {
+   "name": "NGC0891",
+   "n_pts": 18,
+   "n_switch_zone": 6,
+   "has_bulge": true,
+   "n_spin_dom": 0,
+   "n_inert_dom": 1,
+   "max_gN_over_gc": 8.112645494878903
+  },
+  {
+   "name": "NGC4217",
+   "n_pts": 19,
+   "n_switch_zone": 6,
+   "has_bulge": true,
+   "n_spin_dom": 0,
+   "n_inert_dom": 6,
+   "max_gN_over_gc": 2.767192916783822
+  },
+  {
+   "name": "UGC03205",
+   "n_pts": 48,
+   "n_switch_zone": 6,
+   "has_bulge": true,
+   "n_spin_dom": 0,
+   "n_inert_dom": 6,
+   "max_gN_over_gc": 3.8026255134804994
+  },
+  {
+   "name": "NGC0801",
+   "n_pts": 13,
+   "n_switch_zone": 5,
+   "has_bulge": false,
+   "n_spin_dom": 5,
+   "n_inert_dom": 0,
+   "max_gN_over_gc": 2.0362464753365614
+  },
+  {
+   "name": "NGC7814",
+   "n_pts": 18,
+   "n_switch_zone": 5,
+   "has_bulge": true,
+   "n_spin_dom": 0,
+   "n_inert_dom": 5,
+   "max_gN_over_gc": 18.874426755843036
+  }
+ ]
+}
