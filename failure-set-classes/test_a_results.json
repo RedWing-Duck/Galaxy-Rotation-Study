@@ -1,0 +1,281 @@
+{
+ "switched bridge|tol=9.0": {
+  "n_windows": 43,
+  "n_galaxies": 40,
+  "transition": {
+   "observed": 0.20930232558139536,
+   "null_mean": 0.16622325581395347,
+   "null_sd": 0.04364301716814742,
+   "excess_points": 4.307906976744189,
+   "p_one_sided": 0.23415316936612676
+  },
+  "weak pull": {
+   "observed": 0.7674418604651163,
+   "null_mean": 0.8223488372093023,
+   "null_sd": 0.04173805746292944,
+   "excess_points": -5.490697674418598,
+   "p_one_sided": 0.9424115176964607
+  },
+  "strong pull": {
+   "observed": 0.023255813953488372,
+   "null_mean": 0.011427906976744185,
+   "null_sd": 0.013422574883210855,
+   "excess_points": 1.1827906976744187,
+   "p_one_sided": 0.44991001799640074
+  },
+  "transition_sign": {
+   "n": 9,
+   "model_too_low": 5,
+   "model_too_high": 4
+  },
+  "top2_by_window_points": [
+   "UGC03580",
+   "UGC11914"
+  ]
+ },
+ "switched bridge|tol=9.0|without top 2": {
+  "n_windows": 41,
+  "n_galaxies": 38,
+  "transition": {
+   "observed": 0.1951219512195122,
+   "null_mean": 0.14114634146341465,
+   "null_sd": 0.04204492512459616,
+   "excess_points": 5.397560975609755,
+   "p_one_sided": 0.16036792641471706
+  },
+  "weak pull": {
+   "observed": 0.8048780487804879,
+   "null_mean": 0.8562926829268294,
+   "null_sd": 0.04174036630954462,
+   "excess_points": -5.141463414634151,
+   "p_one_sided": 0.9348130373925215
+  },
+  "strong pull": {
+   "observed": 0.0,
+   "null_mean": 0.0025609756097560977,
+   "null_sd": 0.007476912710228943,
+   "excess_points": -0.25609756097560976,
+   "p_one_sided": 1.0
+  },
+  "transition_sign": {
+   "n": 8,
+   "model_too_low": 5,
+   "model_too_high": 3
+  },
+  "top2_by_window_points": [
+   "NGC2915",
+   "UGC05721"
+  ]
+ },
+ "switched bridge|tol=4.0": {
+  "n_windows": 57,
+  "n_galaxies": 48,
+  "transition": {
+   "observed": 0.2631578947368421,
+   "null_mean": 0.2305228070175438,
+   "null_sd": 0.040859705468010835,
+   "excess_points": 3.2635087719298292,
+   "p_one_sided": 0.27634473105378926
+  },
+  "weak pull": {
+   "observed": 0.7017543859649122,
+   "null_mean": 0.7481754385964913,
+   "null_sd": 0.04080403060375101,
+   "excess_points": -4.642105263157903,
+   "p_one_sided": 0.9148170365926814
+  },
+  "strong pull": {
+   "observed": 0.03508771929824561,
+   "null_mean": 0.02130175438596491,
+   "null_sd": 0.016932491018085978,
+   "excess_points": 1.3785964912280704,
+   "p_one_sided": 0.35012997400519896
+  },
+  "transition_sign": {
+   "n": 15,
+   "model_too_low": 8,
+   "model_too_high": 7
+  },
+  "top2_by_window_points": [
+   "UGC11914",
+   "UGC02953"
+  ]
+ },
+ "switched bridge|tol=4.0|without top 2": {
+  "n_windows": 55,
+  "n_galaxies": 46,
+  "transition": {
+   "observed": 0.23636363636363636,
+   "null_mean": 0.21001090909090908,
+   "null_sd": 0.04069414090667391,
+   "excess_points": 2.635272727272728,
+   "p_one_sided": 0.3313337332533493
+  },
+  "weak pull": {
+   "observed": 0.7272727272727273,
+   "null_mean": 0.7704763636363636,
+   "null_sd": 0.04035328925526404,
+   "excess_points": -4.320363636363633,
+   "p_one_sided": 0.9024195160967806
+  },
+  "strong pull": {
+   "observed": 0.03636363636363636,
+   "null_mean": 0.019512727272727272,
+   "null_sd": 0.01647880441783694,
+   "excess_points": 1.685090909090909,
+   "p_one_sided": 0.28594281143771244
+  },
+  "transition_sign": {
+   "n": 13,
+   "model_too_low": 6,
+   "model_too_high": 7
+  },
+  "top2_by_window_points": [
+   "UGC03580",
+   "NGC6946"
+  ]
+ },
+ "MOND|tol=9.0": {
+  "n_windows": 42,
+  "n_galaxies": 37,
+  "transition": {
+   "observed": 0.2619047619047619,
+   "null_mean": 0.1602,
+   "null_sd": 0.040241852740873406,
+   "excess_points": 10.17047619047619,
+   "p_one_sided": 0.009798040391921616
+  },
+  "weak pull": {
+   "observed": 0.7142857142857143,
+   "null_mean": 0.8242999999999998,
+   "null_sd": 0.037554613594970906,
+   "excess_points": -11.001428571428551,
+   "p_one_sided": 1.0
+  },
+  "strong pull": {
+   "observed": 0.023809523809523808,
+   "null_mean": 0.0155,
+   "null_sd": 0.015893619564376855,
+   "excess_points": 0.8309523809523809,
+   "p_one_sided": 0.5450909818036392
+  },
+  "transition_sign": {
+   "n": 11,
+   "model_too_low": 7,
+   "model_too_high": 4
+  },
+  "top2_by_window_points": [
+   "NGC2841",
+   "UGC03580"
+  ]
+ },
+ "MOND|tol=9.0|without top 2": {
+  "n_windows": 40,
+  "n_galaxies": 35,
+  "transition": {
+   "observed": 0.225,
+   "null_mean": 0.13469,
+   "null_sd": 0.0392154803617143,
+   "excess_points": 9.031,
+   "p_one_sided": 0.023795240951809637
+  },
+  "weak pull": {
+   "observed": 0.75,
+   "null_mean": 0.8491350000000001,
+   "null_sd": 0.03656332554623554,
+   "excess_points": -9.913500000000008,
+   "p_one_sided": 0.9998000399920016
+  },
+  "strong pull": {
+   "observed": 0.025,
+   "null_mean": 0.016175,
+   "null_sd": 0.016545222119995852,
+   "excess_points": 0.8825000000000003,
+   "p_one_sided": 0.5446910617876425
+  },
+  "transition_sign": {
+   "n": 9,
+   "model_too_low": 6,
+   "model_too_high": 3
+  },
+  "top2_by_window_points": [
+   "IC2574",
+   "NGC2915"
+  ]
+ },
+ "MOND|tol=4.0": {
+  "n_windows": 55,
+  "n_galaxies": 44,
+  "transition": {
+   "observed": 0.2545454545454545,
+   "null_mean": 0.2193490909090909,
+   "null_sd": 0.04217271986517405,
+   "excess_points": 3.519636363636361,
+   "p_one_sided": 0.2611477704459108
+  },
+  "weak pull": {
+   "observed": 0.6909090909090909,
+   "null_mean": 0.7394363636363636,
+   "null_sd": 0.039697363403090456,
+   "excess_points": -4.852727272727265,
+   "p_one_sided": 0.9268146370725855
+  },
+  "strong pull": {
+   "observed": 0.05454545454545454,
+   "null_mean": 0.041214545454545455,
+   "null_sd": 0.022836955406345325,
+   "excess_points": 1.3330909090909087,
+   "p_one_sided": 0.3993201359728054
+  },
+  "transition_sign": {
+   "n": 14,
+   "model_too_low": 8,
+   "model_too_high": 6
+  },
+  "top2_by_window_points": [
+   "UGC11914",
+   "UGC03580"
+  ]
+ },
+ "MOND|tol=4.0|without top 2": {
+  "n_windows": 51,
+  "n_galaxies": 42,
+  "transition": {
+   "observed": 0.23529411764705882,
+   "null_mean": 0.18182745098039219,
+   "null_sd": 0.04092435309071955,
+   "excess_points": 5.346666666666663,
+   "p_one_sided": 0.14417116576684663
+  },
+  "weak pull": {
+   "observed": 0.7254901960784313,
+   "null_mean": 0.7867647058823529,
+   "null_sd": 0.04003158595277804,
+   "excess_points": -6.127450980392157,
+   "p_one_sided": 0.9620075984803039
+  },
+  "strong pull": {
+   "observed": 0.0392156862745098,
+   "null_mean": 0.0314078431372549,
+   "null_sd": 0.021328762125591653,
+   "excess_points": 0.7807843137254904,
+   "p_one_sided": 0.5042991401719656
+  },
+  "transition_sign": {
+   "n": 12,
+   "model_too_low": 7,
+   "model_too_high": 5
+  },
+  "top2_by_window_points": [
+   "UGC02953",
+   "NGC6946"
+  ]
+ },
+ "conditions": {
+  "c1_excess_at_tol9": false,
+  "c2_same_direction_tol4": false,
+  "c3_survives_drivers": false,
+  "c4_mond_control_clean": false
+ },
+ "verdict": "no evidence that windows sit at the switch-off"
+}
