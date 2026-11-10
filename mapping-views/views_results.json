@@ -1,0 +1,60 @@
+{
+ "one_relation": {
+  "n_points": 3168,
+  "scatter_dex_all": 0.1876221218627528,
+  "scatter_dex_good_errors": 0.1328282531000162,
+  "robust_scatter_dex": 0.1278886276420276,
+  "median_meas_err_dex": 0.03474355855226014,
+  "spearman_g_vs_gN": 0.9455208131610789,
+  "between_galaxy_dex": 0.15454363552578523,
+  "within_galaxy_dex": 0.1339827732130188
+ },
+ "slopes": {
+  "n": 1900,
+  "n_galaxies": 131,
+  "rho_obs_vs_visible": 0.7767341314761407,
+  "rho_obs_vs_model": 0.79218127265555,
+  "scatter_obs_minus_model": 0.21481945619760842,
+  "median_obs_minus_model": 0.003663482517486605,
+  "deep": {
+   "n": 901,
+   "fit_slope_intercept": [
+    0.42928021558538504,
+    0.22395181395114608
+   ],
+   "predicted": [
+    0.5,
+    0.25
+   ],
+   "rho": 0.7642687889697986,
+   "median_obs": 0.2437655933166494,
+   "median_vis": 0.154715419473483
+  },
+  "high": {
+   "n": 250,
+   "fit_slope_intercept": [
+    0.44696688494948106,
+    0.07538028270817217
+   ],
+   "predicted": [
+    1.0,
+    0.0
+   ],
+   "rho": 0.47108606537704606
+  },
+  "rho_resid_vs_log_gN": -0.008048153271831348
+ },
+ "scaled": {
+  "n_outer": 1166,
+  "median_v_over_v0_outer": 1.108479232091819,
+  "scatter_dex_outer": 0.08986607805880577,
+  "scatter_dex_raw_speed_outer": 0.276243568699253
+ },
+ "implied_constant": {
+  "n": 2978,
+  "median_low_pull_SI": 7.7865079312416e-11,
+  "scatter_dex_low_pull": 0.571573048351718,
+  "fitted_strength_SI": 8.354168801952032e-11,
+  "frac_points_excess_negative": 0.05997474747474747
+ }
+}
