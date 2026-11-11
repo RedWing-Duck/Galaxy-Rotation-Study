@@ -1,0 +1,48 @@
+# HI-to-star kinematic alignment classes, Serra et al. 2014, MNRAS 444, 3388 (ATLAS3D XXVI; arXiv:1401.3180), section 4.1.
+# Transcribed 2026-11-11 from the arXiv LaTeX source. The paper gives these classes in its text; per-galaxy angles appear only in figures.
+# Verbatim source sentences:
+#  "~30 per cent of the systems host corotating HI (NGC 2859, NGC 3838, NGC 3945, NGC 4026, NGC 4036, NGC 4203, NGC 5582, UGC 06176),
+#   while counterrotating and polar HI distributions account each for ~10 per cent of the sample (NGC 3626, NGC 3941 and NGC 6798 in the
+#   first group, NGC 2594, NGC 3998 and NGC 4262 in the second). Note however that the observed misalignment of polar systems depends on
+#   viewing angle and it is likely that the HI is on a polar configuration in a larger fraction of all ETGs (e.g., NGC 3619, NGC 5103 and UGC 09519).
+#   In most of the remaining systems the misalignment angle varies significantly with radius, indicating the presence of a warp.
+#   In the two most extreme cases the HI changes from polar to corotating (NGC 2685) and from counter- to corotating (NGC 5173)"
+#  "[d galaxies:] We find that most (8/10) of the ds are corotating. The exceptions are one counterrotator (NGC 3032) and one polar system (NGC 3499)"
+# Remaining D galaxies not named in a group are listed as "warped_or_other". d galaxies other than NGC 3032 and NGC 3499 are "corotating".
+name	hi_class_serra2012	alignment	note
+NGC2859	D	corotating	named
+NGC3838	D	corotating	named
+NGC3945	D	corotating	named
+NGC4026	u	corotating	named (u with some ordered rotation)
+NGC4036	D	corotating	named
+NGC4203	D	corotating	named
+NGC5582	D	corotating	named
+UGC06176	D	corotating	named
+NGC3626	D	counterrotating	named
+NGC3941	D	counterrotating	named
+NGC6798	D	counterrotating	named
+NGC2594	D	polar	named
+NGC3998	D	polar	named
+NGC4262	D	polar	named
+NGC3619	D	likely_polar	named as likely polar
+NGC5103	D	likely_polar	named as likely polar
+UGC09519	D	likely_polar	named as likely polar
+NGC2685	D	warped_or_other	polar to corotating with radius
+NGC5173	D	warped_or_other	counter to corotating with radius
+NGC2764	D	warped_or_other	not named in a group
+NGC3414	D	warped_or_other	not named in a group
+NGC3522	D	warped_or_other	not named in a group
+NGC4278	D	warped_or_other	not named in a group
+NGC5631	D	warped_or_other	not named in a group
+UGC03960	D	warped_or_other	not named in a group
+NGC1023	u	warped_or_other	not named in a group (u with some ordered rotation)
+NGC3032	d	counterrotating	named
+NGC3499	d	polar	named
+NGC2824	d	corotating	8/10 d corotating
+NGC3182	d	corotating	8/10 d corotating
+NGC3489	d	corotating	8/10 d corotating
+NGC4150	d	corotating	8/10 d corotating
+NGC4710	d	corotating	8/10 d corotating
+NGC5422	d	corotating	8/10 d corotating
+NGC5866	d	corotating	8/10 d corotating
+UGC05408	d	corotating	8/10 d corotating
