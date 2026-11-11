@@ -176,7 +176,7 @@ Neither gain improves the prediction, and the motor template alone does not reli
 | >0.5 | 66 | 0.984 | 0.794 | 0.85 | no |
 
 - **Shape:** the light and mass predictions correlate at 0.96–0.99 in every gas-fraction bin, so the two models have the same shape.
-- **Size:** they differ by a small offset that grows with gas fraction. Per galaxy, the difference stays below the median error bar until a gas fraction of about 0.78 (running median). Only 25 SPARC galaxies are above that.
+- **Size:** they differ by a small offset that grows with gas fraction. Per galaxy, the difference stays below the median error bar until a gas fraction of about 0.78 (running median). Only 24 SPARC galaxies are above that.
 - **Why Track B could still decide:** the offset has the same sign across all 66 gas-rich galaxies (966 points), so it adds up even where no single galaxy can show it.
 
 ### D2. Are the harmonics a subset of sin and cos?
@@ -222,5 +222,5 @@ Neither gain improves the prediction, and the motor template alone does not reli
 
 **What would decide the remaining questions:**
 - **Angle shapes:** settled cold-gas rotation at large angles, at least 20 galaxies in each of the 30–60°, 60–120° and 120–150° bins (at the settled scatter of 0.06 dex, enough to see a 0.04 dex offset at 3σ). The earlier search found 0 such MaNGA galaxies with resolved HI or CO; ATLAS3D has roughly 3–5 per bin.
-- **Gas against stars as the source, galaxy by galaxy:** galaxies with gas fractions above about 0.8 and accurate stellar mass-to-light ratios. SPARC has 25. A sample of 50 or more with independent stellar masses (from spectra, not a fixed ratio) would let α be measured instead of being degenerate with the mass-to-light ratio. LITTLE THINGS (26 gas-rich dwarfs, downloaded earlier) is the nearest reachable addition.
+- **Gas against stars as the source, galaxy by galaxy:** galaxies with gas fractions above about 0.8 and accurate stellar mass-to-light ratios. SPARC has 24. A sample of 50 or more with independent stellar masses (from spectra, not a fixed ratio) would let α be measured instead of being degenerate with the mass-to-light ratio. LITTLE THINGS (26 gas-rich dwarfs, downloaded earlier) is the nearest reachable addition.
 - **8D:** a coupling rule from the theory, written down before simulating.
