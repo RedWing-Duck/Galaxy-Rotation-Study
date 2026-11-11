@@ -1,0 +1,725 @@
+{
+ "n": 20,
+ "params_used": {
+  "mass": [
+   2093.032938840336,
+   5748.81564440921
+  ],
+  "light": [
+   3484.541992415321,
+   3329.6542066500147
+  ],
+  "light_Wtotal": [
+   3552.6627727239756,
+   3279.5044407977252
+  ],
+  "both": [
+   2386.9970306791756,
+   5024.079981598044,
+   0.678504090641843
+  ]
+ },
+ "primary_all_SED": {
+  "rows": {
+   "mass": {
+    "n": 20,
+    "chi2_gal": 11.386356306042595,
+    "median_ratio": 0.984137655861897,
+    "median_abs_pct": 20.80324141342103
+   },
+   "light": {
+    "n": 20,
+    "chi2_gal": 18.16342455304411,
+    "median_ratio": 0.6831558454140869,
+    "median_abs_pct": 37.273726502131396
+   },
+   "light_Wtotal": {
+    "n": 20,
+    "chi2_gal": 18.05144068578184,
+    "median_ratio": 0.6854059871443252,
+    "median_abs_pct": 37.073323172891826
+   },
+   "both": {
+    "n": 20,
+    "chi2_gal": 11.611578917142939,
+    "median_ratio": 0.935961996563885,
+    "median_abs_pct": 23.806964217078857
+   }
+  },
+  "n": 20,
+  "verdict": "light fails",
+  "alpha_both_consts": {
+   "alpha": 1.1,
+   "chi2_min_per_gal": 11.189576110378656,
+   "boot_median": 1.095,
+   "ci68": [
+    0.735,
+    1.635
+   ],
+   "ci95": [
+    0.49,
+    2.515374999999998
+   ],
+   "stars_only_excluded": true,
+   "full_gas_excluded": false,
+   "consistent_with_sparc_0p68": true,
+   "at_grid_edge": false,
+   "drivers": [
+    "IC_1613",
+    "UGC_8508"
+   ],
+   "alpha_without_drivers": 1.105
+  },
+  "alpha_mass_consts": {
+   "alpha": 1.3,
+   "chi2_min_per_gal": 11.248382947346618,
+   "boot_median": 1.295,
+   "ci68": [
+    0.865,
+    1.925
+   ],
+   "ci95": [
+    0.585,
+    2.940499999999997
+   ],
+   "stars_only_excluded": true,
+   "full_gas_excluded": false,
+   "consistent_with_sparc_0p68": true,
+   "at_grid_edge": false,
+   "drivers": [
+    "IC_1613",
+    "UGC_8508"
+   ],
+   "alpha_without_drivers": 1.3
+  }
+ },
+ "v1_flat": {
+  "rows": {
+   "mass": {
+    "n": 13,
+    "chi2_gal": 13.834187708847894,
+    "median_ratio": 0.9390381420276027,
+    "median_abs_pct": 23.06827037255298
+   },
+   "light": {
+    "n": 13,
+    "chi2_gal": 19.586662107469365,
+    "median_ratio": 0.6719893913061826,
+    "median_abs_pct": 41.22204517843295
+   },
+   "light_Wtotal": {
+    "n": 13,
+    "chi2_gal": 19.485922342780377,
+    "median_ratio": 0.6745001725936015,
+    "median_abs_pct": 40.99742346471669
+   },
+   "both": {
+    "n": 13,
+    "chi2_gal": 13.836542764556354,
+    "median_ratio": 0.8891709577605869,
+    "median_abs_pct": 26.59748109903264
+   }
+  },
+  "n": 13,
+  "verdict": "light fails",
+  "alpha_both_consts": {
+   "alpha": 1.055,
+   "chi2_min_per_gal": 13.534646013719223,
+   "boot_median": 1.0474999999999999,
+   "ci68": [
+    0.555,
+    2.1357999999999993
+   ],
+   "ci95": [
+    0.264875,
+    3.0
+   ],
+   "stars_only_excluded": true,
+   "full_gas_excluded": false,
+   "consistent_with_sparc_0p68": true,
+   "at_grid_edge": false,
+   "drivers": [
+    "IC_1613",
+    "DDO_50"
+   ],
+   "alpha_without_drivers": 2.215
+  },
+  "alpha_mass_consts": {
+   "alpha": 1.27,
+   "chi2_min_per_gal": 13.73634689049259,
+   "boot_median": 1.26,
+   "ci68": [
+    0.665,
+    2.5607999999999995
+   ],
+   "ci95": [
+    0.325,
+    3.0
+   ],
+   "stars_only_excluded": true,
+   "full_gas_excluded": false,
+   "consistent_with_sparc_0p68": true,
+   "at_grid_edge": false,
+   "drivers": [
+    "IC_1613",
+    "DDO_50"
+   ],
+   "alpha_without_drivers": 2.635
+  }
+ },
+ "v2_no_sparc_overlap": {
+  "rows": {
+   "mass": {
+    "n": 16,
+    "chi2_gal": 13.578064787093735,
+    "median_ratio": 1.0555135130874205,
+    "median_abs_pct": 20.80324141342103
+   },
+   "light": {
+    "n": 16,
+    "chi2_gal": 16.92424114290715,
+    "median_ratio": 0.732172429135995,
+    "median_abs_pct": 34.384567097499485
+   },
+   "light_Wtotal": {
+    "n": 16,
+    "chi2_gal": 16.84868279681156,
+    "median_ratio": 0.7347068399534329,
+    "median_abs_pct": 34.14219469470211
+   },
+   "both": {
+    "n": 16,
+    "chi2_gal": 13.611804119216574,
+    "median_ratio": 1.010445129904157,
+    "median_abs_pct": 23.806964217078857
+   }
+  },
+  "n": 16,
+  "verdict": "light fails",
+  "alpha_both_consts": {
+   "alpha": 0.925,
+   "chi2_min_per_gal": 13.47101991416557,
+   "boot_median": 0.915,
+   "ci68": [
+    0.495,
+    1.63
+   ],
+   "ci95": [
+    0.249875,
+    2.7451249999999994
+   ],
+   "stars_only_excluded": true,
+   "full_gas_excluded": false,
+   "consistent_with_sparc_0p68": true,
+   "at_grid_edge": false,
+   "drivers": [
+    "IC_1613",
+    "UGC_8508"
+   ],
+   "alpha_without_drivers": 0.91
+  },
+  "alpha_mass_consts": {
+   "alpha": 1.11,
+   "chi2_min_per_gal": 13.559563768148404,
+   "boot_median": 1.1,
+   "ci68": [
+    0.6,
+    1.9557999999999993
+   ],
+   "ci95": [
+    0.31,
+    3.0
+   ],
+   "stars_only_excluded": true,
+   "full_gas_excluded": false,
+   "consistent_with_sparc_0p68": true,
+   "at_grid_edge": false,
+   "drivers": [
+    "IC_1613",
+    "UGC_8508"
+   ],
+   "alpha_without_drivers": 1.085
+  }
+ },
+ "v3_MstarK": {
+  "rows": {
+   "mass": {
+    "n": 19,
+    "chi2_gal": 14.037892846318051,
+    "median_ratio": 0.9424724265182761,
+    "median_abs_pct": 21.22423871133342
+   },
+   "light": {
+    "n": 19,
+    "chi2_gal": 21.80327031155366,
+    "median_ratio": 0.6340698273353772,
+    "median_abs_pct": 38.72761602911159
+   },
+   "light_Wtotal": {
+    "n": 19,
+    "chi2_gal": 21.650479454245755,
+    "median_ratio": 0.6363916187869015,
+    "median_abs_pct": 38.507963149453815
+   },
+   "both": {
+    "n": 19,
+    "chi2_gal": 14.513690460771041,
+    "median_ratio": 0.8936385986705755,
+    "median_abs_pct": 24.27015184619471
+   }
+  },
+  "n": 19,
+  "verdict": "light fails",
+  "alpha_both_consts": {
+   "alpha": 1.42,
+   "chi2_min_per_gal": 13.420824241559611,
+   "boot_median": 1.395,
+   "ci68": [
+    0.87,
+    2.27
+   ],
+   "ci95": [
+    0.54,
+    3.0
+   ],
+   "stars_only_excluded": true,
+   "full_gas_excluded": false,
+   "consistent_with_sparc_0p68": true,
+   "at_grid_edge": false,
+   "drivers": [
+    "IC_1613",
+    "UGC_8508"
+   ],
+   "alpha_without_drivers": 1.37
+  },
+  "alpha_mass_consts": {
+   "alpha": 1.67,
+   "chi2_min_per_gal": 13.458325014657472,
+   "boot_median": 1.635,
+   "ci68": [
+    1.025,
+    2.6557999999999993
+   ],
+   "ci95": [
+    0.64,
+    3.0
+   ],
+   "stars_only_excluded": true,
+   "full_gas_excluded": false,
+   "consistent_with_sparc_0p68": true,
+   "at_grid_edge": false,
+   "drivers": [
+    "IC_1613",
+    "UGC_8508"
+   ],
+   "alpha_without_drivers": 1.61
+  }
+ },
+ "v4_gas_1p33": {
+  "rows": {
+   "mass": {
+    "n": 20,
+    "chi2_gal": 11.462901290818799,
+    "median_ratio": 0.9709632511237125,
+    "median_abs_pct": 21.75983050404281
+   },
+   "light": {
+    "n": 20,
+    "chi2_gal": 18.392377935137382,
+    "median_ratio": 0.6785709170729897,
+    "median_abs_pct": 37.61945509995696
+   },
+   "light_Wtotal": {
+    "n": 20,
+    "chi2_gal": 18.27457000697763,
+    "median_ratio": 0.6808429733496557,
+    "median_abs_pct": 37.416165831670284
+   },
+   "both": {
+    "n": 20,
+    "chi2_gal": 11.733619536874414,
+    "median_ratio": 0.9235519055224871,
+    "median_abs_pct": 24.686230261632208
+   }
+  },
+  "n": 20,
+  "verdict": "light fails",
+  "alpha_both_consts": {
+   "alpha": 1.175,
+   "chi2_min_per_gal": 11.188398511621795,
+   "boot_median": 1.17,
+   "ci68": [
+    0.785,
+    1.745
+   ],
+   "ci95": [
+    0.53,
+    2.6752499999999984
+   ],
+   "stars_only_excluded": true,
+   "full_gas_excluded": false,
+   "consistent_with_sparc_0p68": true,
+   "at_grid_edge": false,
+   "drivers": [
+    "IC_1613",
+    "UGC_8508"
+   ],
+   "alpha_without_drivers": 1.18
+  },
+  "alpha_mass_consts": {
+   "alpha": 1.39,
+   "chi2_min_per_gal": 11.247335821692767,
+   "boot_median": 1.385,
+   "ci68": [
+    0.93,
+    2.05
+   ],
+   "ci95": [
+    0.63,
+    3.0
+   ],
+   "stars_only_excluded": true,
+   "full_gas_excluded": false,
+   "consistent_with_sparc_0p68": true,
+   "at_grid_edge": false,
+   "drivers": [
+    "IC_1613",
+    "UGC_8508"
+   ],
+   "alpha_without_drivers": 1.385
+  }
+ },
+ "gas_rich": {
+  "rows": {
+   "mass": {
+    "n": 16,
+    "chi2_gal": 8.338167996067906,
+    "median_ratio": 0.984137655861897,
+    "median_abs_pct": 17.056758286128243
+   },
+   "light": {
+    "n": 16,
+    "chi2_gal": 16.963976464779435,
+    "median_ratio": 0.6831558454140869,
+    "median_abs_pct": 34.384567097499485
+   },
+   "light_Wtotal": {
+    "n": 16,
+    "chi2_gal": 16.782234893290752,
+    "median_ratio": 0.6854059871443252,
+    "median_abs_pct": 34.14219469470211
+   },
+   "both": {
+    "n": 16,
+    "chi2_gal": 8.662412899637893,
+    "median_ratio": 0.935961996563885,
+    "median_abs_pct": 18.909353705177985
+   }
+  },
+  "n": 16,
+  "verdict": "light fails",
+  "alpha_both_consts": {
+   "alpha": 1.125,
+   "chi2_min_per_gal": 8.100690305245196,
+   "boot_median": 1.12,
+   "ci68": [
+    0.74,
+    1.65
+   ],
+   "ci95": [
+    0.48,
+    2.365
+   ],
+   "stars_only_excluded": true,
+   "full_gas_excluded": false,
+   "consistent_with_sparc_0p68": true,
+   "at_grid_edge": false,
+   "drivers": [
+    "IC_1613",
+    "UGC_8508"
+   ],
+   "alpha_without_drivers": 1.13
+  },
+  "alpha_mass_consts": {
+   "alpha": 1.32,
+   "chi2_min_per_gal": 8.151001455116408,
+   "boot_median": 1.315,
+   "ci68": [
+    0.875,
+    1.93
+   ],
+   "ci95": [
+    0.5748749999999999,
+    2.760124999999999
+   ],
+   "stars_only_excluded": true,
+   "full_gas_excluded": false,
+   "consistent_with_sparc_0p68": true,
+   "at_grid_edge": false,
+   "drivers": [
+    "IC_1613",
+    "UGC_8508"
+   ],
+   "alpha_without_drivers": 1.32
+  }
+ },
+ "gas_poor": {
+  "rows": {
+   "mass": {
+    "n": 4,
+    "chi2_gal": 23.57910954594135,
+    "median_ratio": 0.8573726152490628,
+    "median_abs_pct": 49.193237061376394
+   },
+   "light": {
+    "n": 4,
+    "chi2_gal": 22.961216906102802,
+    "median_ratio": 0.8914857221461296,
+    "median_abs_pct": 47.83217619056862
+   },
+   "light_Wtotal": {
+    "n": 4,
+    "chi2_gal": 23.128263855746198,
+    "median_ratio": 0.8950239591877889,
+    "median_abs_pct": 47.849930066254835
+   },
+   "both": {
+    "n": 4,
+    "chi2_gal": 23.408242987163128,
+    "median_ratio": 0.8643031005445863,
+    "median_abs_pct": 48.9177709093833
+   }
+  },
+  "n": 4,
+  "verdict": "count only (<10 galaxies)",
+  "galaxies": [
+   "DDO_101",
+   "DDO_216",
+   "NGC_1569",
+   "NGC_3738"
+  ]
+ },
+ "per_galaxy": [
+  {
+   "name": "CVnIdwA",
+   "Rmax": 2.59,
+   "Vobs": 23.5,
+   "fgas": 0.8558823529411764,
+   "sig_lnV": 0.11856337819999714,
+   "V_mass": 24.69178699751103,
+   "V_light": 18.095530130624972,
+   "V_both": 23.652745589915096,
+   "flat": false
+  },
+  {
+   "name": "DDO_50",
+   "Rmax": 9.81,
+   "Vobs": 35.7,
+   "fgas": 0.9259362772498603,
+   "sig_lnV": 0.14278306923163925,
+   "V_mass": 64.93377432038588,
+   "V_light": 43.449493907172496,
+   "V_both": 61.96416297723926,
+   "flat": true
+  },
+  {
+   "name": "DDO_52",
+   "Rmax": 5.43,
+   "Vobs": 60.2,
+   "fgas": 0.8629323696437791,
+   "sig_lnV": 0.1118033988749895,
+   "V_mass": 46.62736531718833,
+   "V_light": 34.62533358534105,
+   "V_both": 44.74320072719797,
+   "flat": false
+  },
+  {
+   "name": "DDO_53",
+   "Rmax": 1.45,
+   "Vobs": 28.6,
+   "fgas": 0.8782936010037641,
+   "sig_lnV": 0.1118033988749895,
+   "V_mass": 32.90514042076351,
+   "V_light": 24.85284087834511,
+   "V_both": 31.6585562882464,
+   "flat": true
+  },
+  {
+   "name": "DDO_70",
+   "Rmax": 2.0,
+   "Vobs": 43.9,
+   "fgas": 0.6597222222222222,
+   "sig_lnV": 0.1118033988749895,
+   "V_mass": 29.049276960191648,
+   "V_light": 25.803522166667932,
+   "V_both": 28.3968601833692,
+   "flat": true
+  },
+  {
+   "name": "DDO_87",
+   "Rmax": 7.39,
+   "Vobs": 56.6,
+   "fgas": 0.8990429144797777,
+   "sig_lnV": 0.12575838034667194,
+   "V_mass": 43.543358969135014,
+   "V_light": 29.808603448234358,
+   "V_both": 41.54582569794753,
+   "flat": true
+  },
+  {
+   "name": "DDO_101",
+   "Rmax": 1.95,
+   "Vobs": 64.5,
+   "fgas": 0.3473053892215569,
+   "sig_lnV": 0.15023163814472204,
+   "V_mass": 34.21060971030061,
+   "V_light": 34.792635824936156,
+   "V_both": 34.30096275902337,
+   "flat": true
+  },
+  {
+   "name": "DDO_126",
+   "Rmax": 3.99,
+   "Vobs": 37.2,
+   "fgas": 0.9098998887652948,
+   "sig_lnV": 0.1118033988749895,
+   "V_mass": 38.287622712698315,
+   "V_light": 26.201933439301232,
+   "V_both": 36.55841291565921,
+   "flat": false
+  },
+  {
+   "name": "DDO_133",
+   "Rmax": 3.48,
+   "Vobs": 46.1,
+   "fgas": 0.8086847073631215,
+   "sig_lnV": 0.11181863156301836,
+   "V_mass": 37.313073524427445,
+   "V_light": 29.518718196890454,
+   "V_both": 35.98649803630801,
+   "flat": false
+  },
+  {
+   "name": "DDO_154",
+   "Rmax": 7.32,
+   "Vobs": 47.8,
+   "fgas": 0.9770083102493075,
+   "sig_lnV": 0.11387850068735952,
+   "V_mass": 44.88602318891941,
+   "V_light": 23.765454674274213,
+   "V_both": 42.50237178095605,
+   "flat": true
+  },
+  {
+   "name": "DDO_168",
+   "Rmax": 3.14,
+   "Vobs": 60.3,
+   "fgas": 0.815979867882982,
+   "sig_lnV": 0.1118156660878526,
+   "V_mass": 46.10976759478116,
+   "V_light": 37.03663405377672,
+   "V_both": 44.56899213289175,
+   "flat": false
+  },
+  {
+   "name": "DDO_210",
+   "Rmax": 0.31,
+   "Vobs": 12.0,
+   "fgas": 0.7000000000000001,
+   "sig_lnV": 0.11180592555423263,
+   "V_mass": 12.723752230262672,
+   "V_light": 11.071039080340196,
+   "V_both": 12.404252841613575,
+   "flat": false
+  },
+  {
+   "name": "DDO_216",
+   "Rmax": 1.12,
+   "Vobs": 18.9,
+   "fgas": 0.245,
+   "sig_lnV": 0.11863580413522327,
+   "V_mass": 22.384180615721835,
+   "V_light": 23.50310886935171,
+   "V_both": 22.619677415383162,
+   "flat": true
+  },
+  {
+   "name": "IC_1613",
+   "Rmax": 2.71,
+   "Vobs": 16.9,
+   "fgas": 0.6730987514188422,
+   "sig_lnV": 0.1118033988749895,
+   "V_mass": 32.09817954032574,
+   "V_light": 28.227257104267487,
+   "V_both": 31.330947652141784,
+   "flat": true
+  },
+  {
+   "name": "NGC_1569",
+   "Rmax": 3.05,
+   "Vobs": 29.1,
+   "fgas": 0.35803997877233323,
+   "sig_lnV": 0.11180538533914823,
+   "V_mass": 55.21170992690358,
+   "V_light": 55.886839279913104,
+   "V_both": 55.30386418027861,
+   "flat": false
+  },
+  {
+   "name": "NGC_2366",
+   "Rmax": 8.08,
+   "Vobs": 58.2,
+   "fgas": 0.9397464837645425,
+   "sig_lnV": 0.11202952071523502,
+   "V_mass": 61.9074972389094,
+   "V_light": 40.40955783217989,
+   "V_both": 59.03752404284138,
+   "flat": true
+  },
+  {
+   "name": "NGC_3738",
+   "Rmax": 1.75,
+   "Vobs": 125.5,
+   "fgas": 0.2125,
+   "sig_lnV": 0.11188199264474148,
+   "V_mass": 60.96014522954639,
+   "V_light": 63.24393859842491,
+   "V_both": 61.47576205221639,
+   "flat": true
+  },
+  {
+   "name": "UGC_8508",
+   "Rmax": 1.86,
+   "Vobs": 46.0,
+   "fgas": 0.6071428571428571,
+   "sig_lnV": 0.11180363499211067,
+   "V_mass": 21.572187705840722,
+   "V_light": 19.621947771793693,
+   "V_both": 21.159760961069324,
+   "flat": true
+  },
+  {
+   "name": "WLM",
+   "Rmax": 3.04,
+   "Vobs": 37.3,
+   "fgas": 0.8308977035490606,
+   "sig_lnV": 0.11180451898436829,
+   "V_mass": 32.62096035107537,
+   "V_light": 25.065204295720612,
+   "V_both": 31.376564071852872,
+   "flat": true
+  },
+  {
+   "name": "HARO_29",
+   "Rmax": 5.03,
+   "Vobs": 30.5,
+   "fgas": 0.8673469387755102,
+   "sig_lnV": 0.1182075853325499,
+   "V_mass": 32.821614387773494,
+   "V_light": 23.560781483264243,
+   "V_both": 31.393200271214475,
+   "flat": true
+  }
+ ],
+ "gas_fraction_median": 0.8234387857160212
+}
