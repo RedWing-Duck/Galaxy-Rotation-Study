@@ -1,0 +1,56 @@
+{
+ "real_b2": {
+  "n_pred": 32,
+  "n_disc": 27,
+  "n_dropped": 5,
+  "S": 0.2222222222222222,
+  "matched_frac": 0.34375,
+  "n_absent": 16,
+  "median_ratio_matched": 1.091470712681137
+ },
+ "real_b0": {
+  "n_pred": 33,
+  "n_disc": 32,
+  "n_dropped": 1,
+  "S": 0.25,
+  "matched_frac": 0.3333333333333333,
+  "n_absent": 16,
+  "median_ratio_matched": 1.0541745472909039
+ },
+ "real_b1": {
+  "n_pred": 33,
+  "n_disc": 32,
+  "n_dropped": 1,
+  "S": 0.25,
+  "matched_frac": 0.3333333333333333,
+  "n_absent": 16,
+  "median_ratio_matched": 1.0601012680843682
+ },
+ "real_b3": {
+  "n_pred": 29,
+  "n_disc": 24,
+  "n_dropped": 5,
+  "S": 0.25,
+  "matched_frac": 0.3448275862068966,
+  "n_absent": 15,
+  "median_ratio_matched": 1.1269438889356653
+ },
+ "fitted_ml": {
+  "n_galaxies": 45,
+  "median_disk": 0.4916857592904814,
+  "disk_at_bound": 13,
+  "n_with_bulge": 17,
+  "median_bulge": 0.745771405398904,
+  "bulge_at_bound": 3
+ },
+ "matched_null_b2": {
+  "observed": 0.34375,
+  "null_mean": 0.1180125,
+  "null_sd": 0.053154431553258094,
+  "p": 0.0005998800239952009
+ },
+ "lag_b2": {
+  "n": 11,
+  "verdict": "too few to tell"
+ }
+}
