@@ -52,5 +52,497 @@
  "lag_b2": {
   "n": 11,
   "verdict": "too few to tell"
- }
+ },
+ "simulations": {
+  "point-by-point truth": {
+   "S": {
+    "range95": [
+     0.26666666666666666,
+     0.6196428571428573
+    ],
+    "median": 0.4549731182795699
+   },
+   "n_pred": {
+    "range95": [
+     31.0,
+     33.0
+    ],
+    "median": 32.0
+   },
+   "n_disc": {
+    "range95": [
+     23.0,
+     31.0
+    ],
+    "median": 27.0
+   },
+   "matched_frac": {
+    "range95": [
+     0.5,
+     0.8066028225806452
+    ],
+    "median": 0.65625
+   },
+   "n_absent": {
+    "range95": [
+     0.0,
+     6.025000000000006
+    ],
+    "median": 3.0
+   },
+   "median_ratio_matched": {
+    "range95": [
+     1.0850663353525498,
+     1.5764829789540153
+    ],
+    "median": 1.2570284457255885
+   }
+  },
+  "smooth-halo truth": {
+   "S": {
+    "range95": [
+     0.12903225806451613,
+     0.43361111111111117
+    ],
+    "median": 0.27586206896551724
+   },
+   "n_pred": {
+    "range95": [
+     32.0,
+     33.0
+    ],
+    "median": 32.0
+   },
+   "n_disc": {
+    "range95": [
+     27.0,
+     32.0
+    ],
+    "median": 30.0
+   },
+   "matched_frac": {
+    "range95": [
+     0.3125,
+     0.5625
+    ],
+    "median": 0.4375
+   },
+   "n_absent": {
+    "range95": [
+     3.9750000000000005,
+     11.025000000000006
+    ],
+    "median": 7.0
+   },
+   "median_ratio_matched": {
+    "range95": [
+     1.016854749958841,
+     1.6888202570000708
+    ],
+    "median": 1.282731204750962
+   }
+  }
+ },
+ "verdict": {
+  "S_real": 0.2222222222222222,
+  "range_point_by_point": [
+   0.26666666666666666,
+   0.6196428571428573
+  ],
+  "range_smooth_halo": [
+   0.12903225806451613,
+   0.43361111111111117
+  ],
+  "overlap": 0.1669444444444445,
+  "half_narrower_width": 0.15228942652329752,
+  "in_pp": false,
+  "in_sh": true,
+  "verdict": "cannot tell"
+ },
+ "real_rows_b2": [
+  {
+   "galaxy": "ESO563-G021",
+   "i": 18,
+   "r": 23.68,
+   "kind": 1,
+   "Pm": 30.048193820246922,
+   "Ph": 4.503059201812675,
+   "Po": 7.0,
+   "matched_sig": false,
+   "off": null,
+   "Po_sig": null
+  },
+  {
+   "galaxy": "IC4202",
+   "i": 21,
+   "r": 16.52,
+   "kind": 1,
+   "Pm": 5.843046809292758,
+   "Ph": 5.42022448324704,
+   "Po": 12.0,
+   "matched_sig": true,
+   "off": -0.0466101694915254,
+   "Po_sig": 12.0
+  },
+  {
+   "galaxy": "NGC0024",
+   "i": 24,
+   "r": 2.76,
+   "kind": 1,
+   "Pm": 5.265797260090309,
+   "Ph": 4.347682035169328,
+   "Po": 1.0,
+   "matched_sig": false,
+   "off": null,
+   "Po_sig": null
+  },
+  {
+   "galaxy": "NGC0289",
+   "i": 4,
+   "r": 5.43,
+   "kind": 1,
+   "Pm": 6.69428301553819,
+   "Ph": 9.442035299244083,
+   "Po": 21.0,
+   "matched_sig": true,
+   "off": -0.3627992633517495,
+   "Po_sig": 21.0
+  },
+  {
+   "galaxy": "NGC0289",
+   "i": 20,
+   "r": 49.92,
+   "kind": 1,
+   "Pm": 7.607302002825293,
+   "Ph": 0.0,
+   "Po": 0.0,
+   "matched_sig": false,
+   "off": null,
+   "Po_sig": null
+  },
+  {
+   "galaxy": "NGC0289",
+   "i": 8,
+   "r": 13.57,
+   "kind": -1,
+   "Pm": 6.69428301553819,
+   "Ph": 11.462153992020149,
+   "Po": 0.0,
+   "matched_sig": false,
+   "off": null,
+   "Po_sig": null
+  },
+  {
+   "galaxy": "NGC2841",
+   "i": 22,
+   "r": 10.93,
+   "kind": 1,
+   "Pm": 21.2942290992778,
+   "Ph": 23.42446420578017,
+   "Po": 0.0,
+   "matched_sig": false,
+   "off": null,
+   "Po_sig": null
+  },
+  {
+   "galaxy": "NGC2841",
+   "i": 4,
+   "r": 4.8,
+   "kind": -1,
+   "Pm": 7.167669507321932,
+   "Ph": 1.8306652145410567,
+   "Po": 0.0,
+   "matched_sig": false,
+   "off": null,
+   "Po_sig": null
+  },
+  {
+   "galaxy": "NGC2903",
+   "i": 10,
+   "r": 3.52,
+   "kind": 1,
+   "Pm": 39.63309256336319,
+   "Ph": 39.66132904571003,
+   "Po": 37.0,
+   "matched_sig": true,
+   "off": 0.0,
+   "Po_sig": 37.0
+  },
+  {
+   "galaxy": "NGC3521",
+   "i": 22,
+   "r": 4.29,
+   "kind": 1,
+   "Pm": 28.168987136481633,
+   "Ph": 21.385074470556788,
+   "Po": 14.0,
+   "matched_sig": false,
+   "off": null,
+   "Po_sig": null
+  },
+  {
+   "galaxy": "NGC4013",
+   "i": 4,
+   "r": 8.36,
+   "kind": 1,
+   "Pm": 7.147542827511074,
+   "Ph": 0.0,
+   "Po": 0.0,
+   "matched_sig": false,
+   "off": null,
+   "Po_sig": null
+  },
+  {
+   "galaxy": "NGC5055",
+   "i": 11,
+   "r": 8.62,
+   "kind": 1,
+   "Pm": 25.340461820096266,
+   "Ph": 32.49933928533471,
+   "Po": 34.0,
+   "matched_sig": true,
+   "off": 0.0,
+   "Po_sig": 34.0
+  },
+  {
+   "galaxy": "NGC6015",
+   "i": 22,
+   "r": 11.95,
+   "kind": 1,
+   "Pm": 14.028520444046535,
+   "Ph": 0.0,
+   "Po": 0.0,
+   "matched_sig": false,
+   "off": null,
+   "Po_sig": null
+  },
+  {
+   "galaxy": "NGC6503",
+   "i": 3,
+   "r": 3.04,
+   "kind": 1,
+   "Pm": 12.953989336003644,
+   "Ph": 1.6314811973456074,
+   "Po": 7.0,
+   "matched_sig": true,
+   "off": 0.24671052631578946,
+   "Po_sig": 7.0
+  },
+  {
+   "galaxy": "NGC6946",
+   "i": 20,
+   "r": 7.3,
+   "kind": 1,
+   "Pm": 19.66523854726904,
+   "Ph": 24.54104103210318,
+   "Po": 26.0,
+   "matched_sig": true,
+   "off": -0.10273972602739727,
+   "Po_sig": 26.0
+  },
+  {
+   "galaxy": "NGC6946",
+   "i": 3,
+   "r": 1.22,
+   "kind": -1,
+   "Pm": 36.452143345071775,
+   "Ph": 35.42717656302443,
+   "Po": 24.0,
+   "matched_sig": true,
+   "off": 0.0,
+   "Po_sig": 24.0
+  },
+  {
+   "galaxy": "NGC7331",
+   "i": 6,
+   "r": 5.88,
+   "kind": 1,
+   "Pm": 22.025078309101104,
+   "Ph": 22.347396301656147,
+   "Po": 23.0,
+   "matched_sig": true,
+   "off": 0.0,
+   "Po_sig": 23.0
+  },
+  {
+   "galaxy": "UGC02916",
+   "i": 9,
+   "r": 3.33,
+   "kind": 1,
+   "Pm": 11.888544438269065,
+   "Ph": 0.0,
+   "Po": 0.0,
+   "matched_sig": false,
+   "off": null,
+   "Po_sig": null
+  },
+  {
+   "galaxy": "UGC02916",
+   "i": 33,
+   "r": 12.67,
+   "kind": -1,
+   "Pm": 10.366295120634362,
+   "Ph": 0.0,
+   "Po": 4.0,
+   "matched_sig": false,
+   "off": null,
+   "Po_sig": null
+  },
+  {
+   "galaxy": "UGC02953",
+   "i": 76,
+   "r": 13.22,
+   "kind": 1,
+   "Pm": 68.85385238020234,
+   "Ph": 0.0,
+   "Po": 0.0,
+   "matched_sig": false,
+   "off": null,
+   "Po_sig": null
+  },
+  {
+   "galaxy": "UGC03205",
+   "i": 27,
+   "r": 9.12,
+   "kind": 1,
+   "Pm": 32.29011322311817,
+   "Ph": 0.0,
+   "Po": 0.0,
+   "matched_sig": false,
+   "off": null,
+   "Po_sig": null
+  },
+  {
+   "galaxy": "UGC05253",
+   "i": 30,
+   "r": 3.93,
+   "kind": 1,
+   "Pm": 27.785888863973156,
+   "Ph": 2.804292193905013,
+   "Po": 0.0,
+   "matched_sig": false,
+   "off": null,
+   "Po_sig": null
+  },
+  {
+   "galaxy": "UGC06786",
+   "i": 27,
+   "r": 7.1,
+   "kind": 1,
+   "Pm": 35.981636864037824,
+   "Ph": 4.0194704630675915,
+   "Po": 0.0,
+   "matched_sig": false,
+   "off": null,
+   "Po_sig": null
+  },
+  {
+   "galaxy": "UGC06787",
+   "i": 4,
+   "r": 0.59,
+   "kind": 1,
+   "Pm": 52.22311449840251,
+   "Ph": 40.57876306301176,
+   "Po": 57.0,
+   "matched_sig": true,
+   "off": -0.2033898305084746,
+   "Po_sig": 57.0
+  },
+  {
+   "galaxy": "UGC06787",
+   "i": 44,
+   "r": 8.26,
+   "kind": 1,
+   "Pm": 8.036478811490468,
+   "Ph": 23.287868299182463,
+   "Po": 0.0,
+   "matched_sig": false,
+   "off": null,
+   "Po_sig": null
+  },
+  {
+   "galaxy": "UGC06787",
+   "i": 25,
+   "r": 4.61,
+   "kind": -1,
+   "Pm": 8.036478811490468,
+   "Ph": 0.0,
+   "Po": 0.0,
+   "matched_sig": false,
+   "off": null,
+   "Po_sig": null
+  },
+  {
+   "galaxy": "UGC08699",
+   "i": 2,
+   "r": 0.65,
+   "kind": 1,
+   "Pm": 39.99679013831178,
+   "Ph": 24.843730435614702,
+   "Po": 0.0,
+   "matched_sig": false,
+   "off": null,
+   "Po_sig": null
+  },
+  {
+   "galaxy": "UGC08699",
+   "i": 29,
+   "r": 9.53,
+   "kind": 1,
+   "Pm": 14.42232413178209,
+   "Ph": 9.375582124197535,
+   "Po": 11.0,
+   "matched_sig": false,
+   "off": null,
+   "Po_sig": null
+  },
+  {
+   "galaxy": "UGC08699",
+   "i": 14,
+   "r": 5.87,
+   "kind": -1,
+   "Pm": 14.42232413178209,
+   "Ph": 15.006634710143288,
+   "Po": 16.0,
+   "matched_sig": true,
+   "off": 0.0,
+   "Po_sig": 16.0
+  },
+  {
+   "galaxy": "UGC09133",
+   "i": 4,
+   "r": 1.58,
+   "kind": 1,
+   "Pm": 53.9909059045215,
+   "Ph": 66.13271403807795,
+   "Po": 0.0,
+   "matched_sig": false,
+   "off": null,
+   "Po_sig": null
+  },
+  {
+   "galaxy": "UGC11455",
+   "i": 26,
+   "r": 22.62,
+   "kind": 1,
+   "Pm": 28.836892771193504,
+   "Ph": 0.0,
+   "Po": 22.0,
+   "matched_sig": true,
+   "off": -0.182581786030062,
+   "Po_sig": 22.0
+  },
+  {
+   "galaxy": "UGC11914",
+   "i": 30,
+   "r": 3.28,
+   "kind": 1,
+   "Pm": 16.174929937330035,
+   "Ph": 8.739345256708475,
+   "Po": 0.0,
+   "matched_sig": false,
+   "off": null,
+   "Po_sig": null
+  }
+ ]
 }
