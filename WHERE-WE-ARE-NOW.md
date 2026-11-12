@@ -1,16 +1,34 @@
 # Where We Are Right Now: Testing Helix Field Theory Against the Sky
 
-*Status as of 8 November 2026. Prepared for John Holder. Theory by Clinton Desveaux.*
+*Status as of 12 November 2026 (first edition 8 November; Chapters 8–11 and the closing sections updated 12 November). Prepared for John Holder. Theory by Clinton Desveaux.*
 
 ## The short version
 
-- The original helix rotation laws fail on galaxy centres: the always-on inner boost the worldline version requires is absent, and the constant-pitch peak shape is missing in galaxies.
-- The Tully–Fisher scaling those laws rely on is essentially right.
-- A rebuilt version (a field sourced by every mass, with a strong-gravity switch-off) passes every rotation test from the Solar System to dwarf galaxies, but behaves like MOND.
-- HFT's distinguishing feature, handedness, has not been detected: the cosmic version is below 0.07, and the local version lies between about −0.4 and +0.2. Not detected is not the same as disproved.
-- There is no corkscrew in the Large Magellanic Cloud's wake, and no sign that the field remembers a galaxy's history.
-- The Milky Way's steep outer drop is real and still unexplained.
-- Next progress needs specific inputs from the theory: a rule for which way the field points, a field equation, a law for how wakes form and fade, and a value for the flattening factor f.
+**Rotation laws**
+- **The original laws fail on galaxy centres.** The always-on inner boost the worldline version requires is absent, and the constant-pitch peak shape is missing in galaxies.
+- **The Tully–Fisher scaling those laws rely on is essentially right.**
+- **A rebuilt version passes every rotation test** from the Solar System to dwarf galaxies, but behaves like MOND. It is a field sourced by every mass, with a strong-gravity switch-off. Checked from the inside, point by point, it holds up: its predicted speeds match the observed ones to within a few per cent in every range of pull.
+- **The extra pull is sourced by all visible matter, gas included, not by starlight alone.** In gas-dominated dwarfs with independently measured star masses, a stars-only field predicts speeds about one-third too low. The gas counts with a weight of about 1, with a 95% range of 0.49–2.5.
+
+**Handedness and the angle between gas and stars**
+- **Handedness, HFT's distinguishing feature, has not been detected.** The cosmic version is below 0.07, and the local version lies between about −0.4 and +0.2. Not detected is not the same as disproved.
+- **No angle shape survives the turbulence correction.** Gas rotating at an angle to its stars is slower, but neither a sin shape (peaking at 90°) nor a cos shape (growing to 180°) holds up once gas turbulence is corrected for. The cos "watch item" did not survive a split-sample check.
+- **Settled gas at 90° shows no large slowdown.** In 15 polar-ring galaxies, any slowdown is under about 0.07 dex. That rules out the large raw slowdown (0.28 dex) seen in unsettled gas.
+
+**Other signatures**
+- **The 8-dimensional extension of John's motor model adds nothing** until the theory says how the extra planes couple.
+- **No corkscrew** in the Large Magellanic Cloud's wake.
+- **No memory:** no sign that the field remembers a galaxy's history.
+- **Where the model fails tells you what is wrong.** The shape of the misfit (classifying failures as in John's thesis) diagnoses what is wrong with a galaxy. And the small bumps in the visible matter show up in the rotation, but weaker than a point-by-point law predicts. This is open: most likely a limit of the mass models, possibly physics.
+
+**Still open**
+- **The Milky Way's steep outer drop is real and still unexplained.**
+- **Next progress needs specific inputs from the theory:**
+  - a rule for which way the field points;
+  - a rule for how the 8D planes couple;
+  - a field equation;
+  - a law for how wakes form and fade;
+  - a value for the flattening factor f.
 
 ## Background: the puzzle this theory is trying to solve
 
@@ -95,6 +113,10 @@ A few kinds of number appear again and again. Here is how to read them.
 | Galaxy Zoo 1 | Volunteer classifications of spiral-arm winding direction: members of the public voted on whether each galaxy's spiral arms wind clockwise or anticlockwise on the sky. Combined with a velocity map, the winding direction helps pin down which way a galaxy spins in three dimensions. |
 | Galaxy group catalogue | Kourkchi & Tully 2017. |
 | Cold gas surveys checked | HI-MaNGA, ALFALFA, xCOLD GASS, ALMaQUEST, MASCOT, Apertif. |
+| THINGS | Radio (HI) velocity maps of 13 nearby galaxies (Walter et al. 2008); rotation curves rebuilt here from the public maps. |
+| LITTLE THINGS | 26 gas-rich dwarf galaxies with radio rotation curves and gas masses (Oh et al. 2015); 20 have star masses measured from their colours (Zhang et al. 2012), independently of their rotation. |
+| ATLAS3D | 260 nearby early-type galaxies; radio (HI) maps of 166 (Serra et al. 2012), alignment of gas and stars (Serra et al. 2014), HI rotation speeds for 16 (den Heijer et al. 2015). |
+| Polar-ring galaxies | Gas-rich rings orbiting at about 90° to their host's stars; HI speeds and masses for 15 (arXiv:2601.22222). |
 
 ## 1. The original models against 153 galaxies
 
@@ -834,7 +856,429 @@ In plain terms: the right kind of gas maps for this check are not available in a
 
 Blocked: ruled out with existing reachable data. A small direct test on the few ATLAS3D counter-rotating HI discs (which reach tens of effective radii) is possible in principle if their data can be obtained.
 
+*Update, 11 November:* the ATLAS3D maps turned out to be public, and published HI speeds exist for 16 of its galaxies. That test, together with 15 polar-ring galaxies, is in Chapter 11.
+
 **Chapter verdict:** Handedness is not detected anywhere it can be measured. Cosmic handedness is essentially ruled out (|ε_h| < 0.07); local handedness is limited to roughly −0.4 to +0.2, and testing it further needs the theory to say what sets the field's direction.
+
+## 8. Checking the equations from the inside
+
+Fitting a whole rotation curve can hide which part of a formula is doing the work. These checks take the formulas apart and compare them with the data piece by piece.
+
+### Solving each equation for each of its variables, point by point
+
+**What the theory predicted.**
+Rules were fixed before the run. If a law is right, a quantity it treats as a universal constant should come out the same at every data point, with no drift with radius or mass and no clusters.
+
+**What we tested it with.**
+
+- **Equations:** four, with 21 variables between them: constant pitch, worldline, switched bridge, and pitch field.
+- **Method:** each variable was solved for on its own at every one of the 3,168 SPARC points, holding the others at their published values.
+
+**What we found.**
+
+- **The pitch-field exponent β is constant.**
+  - It comes out at 0.509, varying by only 0.04 dex from galaxy to galaxy.
+  - It shows no drift, no outlier galaxy and no clustering.
+  - The inversion compresses scatter, so it looks steadier than the raw data are.
+- **The switched bridge shows no drift that survives the checks.** Its strength varies from galaxy to galaxy by an amount that differences in mass-to-light ratio could produce.
+- **The original laws fail through steady drift, not noise.**
+  - Under constant pitch, the pitch each point requires rises with the mass enclosed, which is exactly the pitch-field law.
+  - Under the worldline law, the required flow speed v₀ rises outward.
+- **Three exact degeneracies:** the data measure only a combination of constants, not each one.
+  - Constant pitch: only Γ·η₀/(1 + η₀²) is measured.
+  - Pitch field: only Γ·M_x^(−β) is measured.
+  - Switched bridge: only a₀·(1 + ε_h)² is measured.
+  - The last one means **handedness cannot be read from ordinary galaxies at all**: it hides inside a₀. It can only be measured where something rotates the other way (Chapters 5, 7 and 11).
+- **The switch-off threshold cannot be read from the data.** At 46–60% of points there is no solution, because across most of the range the switch is fully on or fully off.
+- **One unexpected group: slow dwarfs** rotating at 18–48 km/s, such as UGC 7577, CamB, KK98-251, D564-8 and UGC 8837.
+  - They show far less extra pull than any version of the theory, or MOND, allows.
+  - They have few points (6–15 each) and SPARC's middle quality flag (2 of 3).
+  - They survived every check that could be run.
+
+**What it means.**
+In plain terms: the working law holds together point by point, the original laws drift in exactly the way that points to the working law, and some things (handedness in ordinary galaxies, the exact switch-off threshold) cannot be measured from rotation curves at all.
+
+Supported for the switched bridge and pitch field; not supported for the original laws. The slow dwarfs are unexplained, most likely by limits of the data for such slow galaxies (turbulence and tilt), which could not be tested here.
+
+### Comparing predicted and observed speeds directly
+
+**What the theory predicted.**
+John asked whether, with the switch-off added, the model's speeds actually match the observed speeds, not only its average misfit score.
+
+**What we tested it with.**
+SPARC's 3,168 points, sorted into ranges by how strong the visible matter's pull is compared with the switch-off threshold. In each range, the median of observed minus predicted speed.
+
+**What we found.**
+
+- **Every range matches within a few per cent.** The median difference lies between −4.0 and +9.6 km/s (−2.9% to +3.5%), in weak-pull regions as well as strong.
+- **Without the switch-off, the model is far too fast where the pull is strong:** by 8 to 29 km/s wherever the visible pull is near or above the threshold.
+- **With visible matter alone, it is far too slow where the pull is weak:** by 38 to 51 km/s.
+
+**What it means.**
+In plain terms: the switched model gets the actual speeds right to a few per cent across the whole range, and the switch-off is what makes the dense inner regions come out right.
+
+Supported.
+
+### Is the switch-off tied to the right quantity? (exploratory)
+
+**What the theory predicted.**
+Nothing fixed in advance. John asked whether the switch-off might be set by the helix pitch, or by the share of "inert" (non-rotating, bulge) matter, rather than by the strength of the pull.
+
+**What we tested it with.**
+The switch-off refitted keyed to each candidate quantity, scored on held-out galaxies (lower is better).
+
+**What we found.**
+
+| What the switch-off responds to | Held-out score |
+|---|---|
+| Pull of visible matter (as published) | 60.1 |
+| Orbital frequency of visible matter (equivalently, the worldline helix pitch) | 56.5 |
+| Surface density | 58.3 |
+| Pitch-field pitch angle or pitch length | 63.6–64.2 |
+| Share of inert (bulge) matter | 65.0 |
+| No switch-off | 63.6 |
+
+- **Orbital frequency (the worldline pitch) looks better, but only because of two galaxies,** UGC 2953 and NGC 5055. Without them it scores 40.7 against 40.3 for the published switch.
+- **Keying to the field's pitch, or to the inert share, does no better than no switch at all.**
+- **Mixed galaxies say the same.** Bulge-plus-disk galaxies, where inert and spinning matter are mixed, show the same thing.
+
+**What it means.**
+In plain terms: the strength of the visible matter's pull is as good a trigger for the switch-off as anything that can be tested; pitch and inert-matter triggers don't help.
+
+Not supported (pitch and inert keys); the published key stands.
+
+### The three galaxies that dominate the misfit
+
+**What we tested it with.**
+UGC 2953, UGC 11914 and NGC 5055 together produce about 32% of the whole sample's misfit from under 7% of its points. Each was examined alone, with distance, tilt and mass-to-light ratio allowed to move within their catalogue uncertainties.
+
+**What we found.**
+
+- **NGC 5055:** its error bars are among the smallest in SPARC (median 1.2%).
+  - Its misfit per point is 796.
+  - With the standard 5% error floor this drops to 7.6, against MOND's 8.6.
+  - A tilt within 1.5σ of the catalogue value gives 7.9.
+- **UGC 11914:** a distance or tilt change of 1.1σ cuts its misfit per point from 86 to 1.7.
+- **UGC 2953:** 115 points with 1.8% errors.
+  - A distance change of 0.7σ, or a disk mass-to-light ratio 0.14 dex higher, cuts its misfit per point from 173 to 17–19.
+  - With the 5% floor it scores 3.7, against MOND's 3.1.
+
+**What it means.**
+In plain terms: these three are not telling us something new about gravity; they combine very small error bars with distances and tilts that are slightly off, within their stated uncertainties.
+
+Explained by the data, not the law.
+
+### Other ways of graphing the same data
+
+**What the theory predicted.**
+John noticed that, graphed as speed against radius, no single predicted-versus-observed relation matches every galaxy. The question was whether another way of plotting the data shows one.
+
+**What we tested it with.**
+The same SPARC data shown several ways (figure: `mapping-views/mapping_views.png`).
+
+**What we found.**
+
+- **Observed pull against visible pull:** all 3,168 points fall on one relation (rank correlation 0.95).
+  - The scatter is 0.13 dex, against measurement errors of about 0.035 dex.
+  - The scatter splits almost evenly between galaxy-to-galaxy (0.15 dex) and within-galaxy (0.13 dex).
+- **Outer speed divided by the speed the visible mass predicts:** this scatters by 0.09 dex, against 0.28 dex for the raw speeds.
+- **Local steepness of each curve, observed against predicted:** these follow each other (correlation 0.79), with a scatter of 0.21 dex.
+- **The model's strength solved at each point:**
+  - the median is 7.8×10⁻¹¹ m/s², against the fitted 8.35×10⁻¹¹;
+  - it scatters widely (0.57 dex) where the pull is weak.
+
+**What it means.**
+In plain terms: speed-against-radius graphs look different for every galaxy, but plotted as "pull observed" against "pull from visible matter", every galaxy falls on one curve. The leftover spread is larger than the measurement errors and is the size that errors in distance, tilt and mass-to-light ratio produce.
+
+**Chapter verdict:** Taken apart piece by piece, the working law holds. Its speeds match to a few per cent, its switch-off is keyed to the right quantity, and its worst galaxies are explained by their data. Handedness cannot be measured in ordinary galaxies, and a group of slow dwarfs remains unexplained.
+
+## 9. Reading the shape of where a model fails
+
+John's thesis classifies the set of places where a filter fails (its "failure set") by shape. Applied along a galaxy's radius, the failure set is where the model misses the observed speed by more than a tolerance, and it falls into classes:
+
+- an **inner ray**: failing from the centre outward;
+- an **outer ray**: failing from some radius to the edge;
+- a **window**: failing in a stretch touching neither end;
+- **whole curve**, and **mixed**.
+
+### Do the classes say anything? (three tests)
+
+**What the theory predicted.**
+Rules were fixed before the three tests ran. An exploratory first pass had been seen, and what it showed was recorded.
+
+- **Test A:** if the switch-off's shape is wrong, the model's windows should cluster where the switch is acting.
+- **Test B:** if the classes are useful, a galaxy's class should predict which single adjustment repairs it:
+  - whole-curve by the overall speed scale (distance and tilt);
+  - inner ray by mass-to-light;
+  - windows by nothing.
+
+**What we tested it with.**
+SPARC under the switched bridge with its published constants, with a tolerance of 3σ and 2σ as a variant. MOND was run the same way as a control.
+
+**What we found.**
+
+- **Test A: no.**
+  - 21% of the 43 windows sit in the switch-off's transition zone, against 17% expected by chance (p = 0.23).
+  - MOND, which has no switch-off, does show clustering there (26% against 16%, p = 0.010). That is consistent with the switch-off removing a local failure MOND has; it was not a pre-registered claim.
+- **Test B: the class is diagnostic** (p = 0.0001, 85 galaxies), but not in the way predicted.
+  - **Windows** are the easiest to repair: 25 of 28 by one plausible adjustment, mostly the disk's mass-to-light ratio. This is the opposite of the prediction.
+  - **Outer rays** are most often repaired by the speed scale (7 of 16). These galaxies have the largest distance uncertainties.
+  - **Inner rays** (12 of 17) and **whole-curve** galaxies (8 of 12) are usually repaired by nothing within the allowed bounds. These 29 galaxies are the short list for individual attention.
+  - The two directional predictions were right but had too few galaxies to tell.
+
+**What it means.**
+In plain terms: where a model fails along a galaxy tells you what kind of problem it is. Local failures are small mass-to-light errors, outer failures are distance errors, and failures from the centre or across the whole curve are problems no single adjustment fixes. The switch-off is not where the failures are.
+
+Supported as a diagnostic; the switch-off's shape is not implicated.
+
+### Do bumps in the visible matter show up in the rotation?
+
+**What the theory predicted.**
+Rules were fixed in advance.
+
+- **A point-by-point law** (the switched bridge, MOND or the pitch field) ties the pull at each radius to the visible matter at that radius. So every bump or dip in the predicted curve should appear in the observed curve at the same place and the same height.
+- **A smooth dark-matter halo** predicts weaker features.
+- **A field with a wake or memory** predicts displaced features.
+
+**What we tested it with.**
+
+- **Galaxies:** the 45 SPARC galaxies with at least 25 points.
+- **Features:** bumps and dips of at least 5 km/s in the predicted curve (31 in 21 galaxies).
+- **Comparison:** a "smooth-halo" version built from each galaxy's own smoothed curve.
+- **Second pass, fixed in advance after the first:**
+  - mass-to-light ratios fitted per galaxy, to remove artificial bumps;
+  - predicted curves blurred for telescope resolution;
+  - each model calibrated with 200 simulated samples.
+
+**What we found.**
+
+- **Position: the features are there.** 45% of predicted features are matched in the observed curve, against 12% by chance (p = 0.0002).
+- **Height: weaker than point-by-point predicts.**
+  - Observed features are closer to the smooth-halo height in 23 of 31 cases (p = 0.011, just short of the 0.01 rule): cannot tell by the rule.
+  - The second pass found the same: the real value (0.22) lies outside the point-by-point simulations' range (0.27–0.62) and inside the smooth-halo range (0.13–0.43).
+  - The two simulated ranges overlap too much to decide, so the result is again "cannot tell".
+- **Missing features:** 16 of 32 predicted features have no observed counterpart. That is more than either model allows (0–6 point-by-point; 4–11 smooth halo).
+  - **Where the missing ones are:** mostly small inner bumps in galaxies with a bulge (13 of 16), at about 20% of the galaxy's extent. That is where the bulge hands over to the disk.
+- **Lag:** too few matched features to tell.
+- **More features from rebuilt curves:**
+  - Rotation curves for 13 THINGS galaxies were rebuilt from the public radio maps, by fitting tilted rings (the disk treated as a set of concentric rings, each with its own tilt and orientation).
+  - The rebuild passed its accuracy check against SPARC in 8 of 9 test galaxies. NGC 6946, nearly face-on, failed.
+  - But the visible-matter models for those galaxies are smooth, giving only 8 predicted features against the 30 needed. The test stops there.
+
+**What it means.**
+In plain terms: the bumps in the visible matter do show up in the rotation at the right places, but often weaker than a strict point-by-point law says, or not at all. Three explanations remain:
+
+1. The bulge/disk mass split in the visible-matter models is too lumpy (most likely; it fits where the misses are).
+2. The telescopes blur more than assumed.
+3. The extra pull genuinely smooths small features, as a halo or a field with some reach would.
+
+Position: supported. Height: cannot tell. This is the open result most relevant to what kind of law this is. Deciding it needs disk-only galaxies with well-sampled features, or visible-matter models rebuilt at higher resolution.
+
+**Chapter verdict:** The shape of a model's failure is a working diagnostic, and the switch-off is not where the model fails. Visible-matter features appear in the rotation at the right places but weaker than a strict point-by-point law predicts; whether that is the data or the physics cannot yet be told.
+
+## 10. What sources the extra pull: starlight or all visible mass?
+
+Chapter 3 showed the field cannot come from rotation alone. A sharper question followed from the "light" idea: is the extra pull produced by stars (light) only, with gas contributing just its ordinary gravity? Or is it produced by all visible mass, stars and gas together?
+
+### Starlight against all mass on SPARC
+
+**What the theory predicted.**
+Rules were fixed in advance.
+
+- **Light:** g = g_N + W(g★)·√(g★·a₀), where g★ is the pull of the stars alone. Ordinary gravity from all mass is unchanged.
+- **Mass:** the same with g_N, the pull of stars and gas, in place of g★.
+- **Both:** source g★ + α·g_gas, with the gas weight α fitted.
+- **Deciding sample:** gas-rich galaxies, where the two differ.
+- **"Light fails"** if, on the gas-rich galaxies, its misfit is more than 10% worse **and** its median speed more than 5% lower.
+
+**What we tested it with.**
+All 153 SPARC galaxies (66 gas-rich), every model refitted from scratch and scored on held-out galaxies.
+
+**What we found.**
+
+- **Gas-rich galaxies:** light scores 11.50 against 9.03 for mass (27% worse). Its median predicted speed is 0.905 of observed, against 0.976. **Light fails**, in all three versions of the sample.
+- **Outer parts:** under light, gas-rich galaxies' outer parts come out 13.5% too slow, against 1.1% under mass.
+- **Gas-poor galaxies:** the two tie, as they must, since there is little gas to tell them apart.
+- **Gas weight α:** fitted, it comes out at 0.68–0.70. But on SPARC it is tangled up with the assumed star mass-to-light ratio, so it cannot be read as gas pulling less.
+- **Same shape, different size:** the two models' predictions have the same shape (correlation 0.96–0.99). They differ by a small offset that grows with gas fraction. That is why the answer comes from adding up many gas-rich galaxies, not from any single one.
+
+**What it means.**
+In plain terms: if only stars produced the extra pull, gas-rich galaxies would rotate too slowly, and they don't.
+
+Not supported (light-only field).
+
+### Independent star masses in gas-dominated dwarfs
+
+**What the theory predicted.**
+Rules were fixed in advance.
+
+- **Prediction:** light fails again, and the gas weight α lands near SPARC's 0.68.
+- **Constants:** fixed from the SPARC fit, not refitted.
+
+**What we tested it with.**
+
+- **Galaxies:** 20 LITTLE THINGS dwarfs whose star masses were measured from their colours, independently of their rotation. Their median gas fraction is 0.82.
+- **Predicted:** the speed at the outermost measured radius, from all mass treated as enclosed.
+
+**What we found.**
+
+| Model | Median predicted ÷ observed speed | Misfit per galaxy |
+|---|---|---|
+| All mass | 0.98 | 11.4 |
+| Stars only | 0.68 | 18.2 |
+
+- **Light fails** by the rule, in every version: flat curves only, without the galaxies shared with SPARC, the other star-mass estimate, and the gas counted the SPARC way.
+- **Gas weight α = 1.10,** with a 68% range of 0.74–1.64 and a 95% range of 0.49–2.52.
+  - Stars only (α = 0) is excluded.
+  - Full weight (α = 1) and SPARC's 0.68 are both allowed.
+  - Removing the two most influential galaxies leaves it at 1.1.
+- **Individual galaxies still miss widely** (for example NGC 3738: 61 km/s predicted, 126 observed), because each is treated as a point mass. This affects both models alike.
+
+**What it means.**
+In plain terms: with star masses that do not depend on the rotation, gas has to pull about as much as stars do. The extra pull follows all visible matter, not just the light.
+
+Not supported (light-only field); every-mass source confirmed.
+
+**Chapter verdict:** The extra pull is sourced by all visible matter, gas included. A field sourced by starlight alone is ruled out on two independent samples.
+
+## 11. Does the angle between gas and stars matter, and with what shape?
+
+Chapter 5 found that gas rotating at an angle to its stars rotates slower, most of all near 90°, and that this tracks gas turbulence. This chapter asks whether any part of it is a property of the field.
+
+The idea for the shape came from John's separate work on motor control ("reafference": a system sensing its own output). In an illustrative motor model, feedback coupled along the readout shifts timing by 3.4%, but feedback coupled at right angles to it shifts timing by 18.3%. By analogy, an effect could depend on geometry, largest at right angles. This is an analogy, not a prediction from Clinton's theory.
+
+- **Sin shape:** peaks at 90°.
+- **Cos (handed) shape:** grows steadily to 180°.
+
+### Sin or cos?
+
+**What the theory predicted.**
+Rules were fixed in advance, including six conditions for a "watch item":
+
+- strength under every turbulence control;
+- both halves of the sample;
+- a shuffled control;
+- surviving removal of the strongest galaxies;
+- no tilt artefact;
+- a matched comparison.
+
+The verdict rests only on the turbulence controls. The strongest is a pressure correction: random gas motions hold gas up like pressure, so turbulent gas rotates slower than gravity alone would make it, and the correction adds that support back with a strength k (k = 2 fixed in advance).
+
+**What we tested it with.**
+The same 3,781 MaNGA galaxies as Chapter 5.
+
+**What we found.**
+
+| Shape | Angle only | With a straight-line turbulence term | With the pressure correction (k = 2) | Outcome |
+|---|---|---|---|---|
+| Sin | 0.279 ± 0.023 | 0.323 ± 0.023 | 0.039 ± 0.014 (2.7σ) | Not supported |
+| Cos | 0.204 ± 0.021 | 0.216 ± 0.021 | 0.051 ± 0.010 (5.0σ) | Watch item |
+
+- **Sin collapses under the pressure correction.**
+- **Cos passed every rule.** Counter-rotating gas stays about 7% slow after the correction, which would correspond to handedness ε_h ≈ +0.3.
+  - That is above the +0.17 limit from the two-disk measurement.
+  - The gas is almost all unsettled.
+- **Follow-up (exploratory):** the sin coefficient is a smooth function of the correction strength alone, k_s(k) ≈ 0.294·exp(−k/1.18) − 0.023, crossing zero near k = 3. Nothing in the data fixes k independently, so the sin term has no value of its own.
+
+**What it means.**
+In plain terms: the 90° slowdown is turbulence; a leftover slowdown of counter-rotating gas survived, but in unsettled gas only.
+
+Sin: not supported. Cos: watch item (later not confirmed; see below).
+
+### The motor model itself, and its 8-dimensional extension
+
+**What the theory predicted.**
+Rules were fixed in advance.
+
+- **Gate:** the motor model must reproduce the published 3.4% and 18.3% first.
+- **8D:** extended literally to 8 dimensions, the six extra directions should give exactly 0%, because they never feed back into the rotating plane.
+
+**What we tested it with.**
+The model as written in John's note, run in 6 and 8 dimensions, with the coupling direction swept from 0° to 180°.
+
+**What we found.**
+
+- **Gate passed:** 3.37% and 18.33%.
+- **Every extra 8D direction gives exactly 0%.** "8D adds nothing in this model."
+- **The model's own angle curve is a sine** (correlation 0.998 with sin θ), with no handed part. So the analogy itself predicts the sin shape, which the data do not support after correction.
+
+**What it means.**
+In plain terms: making the motor model 8-dimensional changes nothing unless the theory says how the extra planes connect to the rotating one; and its angle shape is the one the data already rejected.
+
+8D: blocked until a coupling rule is supplied.
+
+### Which shape predicts galaxies it has not seen?
+
+**What the theory predicted.**
+Rules were fixed in advance.
+
+- **Method:** each shape is fitted on one half of MaNGA (even-numbered plates) and used to predict the other half, then the halves are swapped.
+- **Shapes:** cos, sin, sin + cos, the motor model's curve, and a "ladder" adding higher harmonics (sin 2θ, sin 4θ).
+- **Pass rule:** a shape passes only if it beats "no angle effect" in both directions under every turbulence correction.
+
+**What we found.**
+
+- **Before the pressure correction,** every shape helps.
+- **With it,** none passes.
+  - The cos watch item improves the prediction in one half (2.4σ) but not the other (0.9σ). **It does not hold up.**
+- **The motor curve and sin are indistinguishable.**
+- **The ladder never beats sin + cos.**
+- **No gain:** scaling the effect by each galaxy's star or gas fraction (1,048 galaxies with radio gas measurements) does not help.
+- **No entanglement:** the angle effect is unrelated to whether the field is sourced by light or mass.
+
+**What it means.**
+In plain terms: once turbulence is accounted for, no angle shape predicts new galaxies better than no angle effect at all.
+
+Not supported (every shape, including cos).
+
+### Settled gas at large angles: polar rings and early-type galaxies
+
+**What the theory predicted.**
+Rules were fixed in advance.
+
+- **The test:** gas that has settled at a large angle is the clean case Chapter 7 could not find in MaNGA.
+- **The prediction:** if a sin-shaped slowdown were real, settled gas at 90° would rotate slower than aligned gas of the same mass.
+- **Two reference sizes:**
+  - 0.28 dex, the raw MaNGA offset at 60–120°;
+  - about 0.03 dex, the sin term left after the pressure correction.
+- **Comparison:** each galaxy against the mass–speed relation fitted on SPARC (scatter 0.06 dex).
+
+**What we tested it with.**
+
+- **Polar-ring galaxies:** 15 with HI speeds and masses (arXiv:2601.22222).
+  - Their speeds assume the ring is seen edge-on.
+  - A tilted ring is really faster, so this can only make them look slower than they are.
+- **ATLAS3D early-type galaxies:** 16 with published HI rotation speeds (den Heijer et al. 2015), grouped by the published gas–star alignment (Serra et al. 2014).
+  - The ATLAS3D maps were found to be public. They were not used for a rebuild, because the published speeds come from fuller data than the maps.
+
+**What we found.**
+
+- **Polar rings:**
+  - The median offset is −0.012 dex (95% range −0.072 to +0.060).
+  - Any slowdown is at most 0.072 dex (95% upper limit).
+  - That rules out the large raw slowdown, robustly by the pre-set rule (limit below 0.20 dex).
+  - It cannot test the small corrected one (0.03 dex).
+- **Gas in the host's plane instead:** if the gas lay in the host's own plane instead of the ring, the rings would rotate far faster than the relation (+0.157 dex). That supports the gas being in the ring.
+
+**ATLAS3D, by alignment group:**
+
+| Alignment group | Galaxies | Median offset (dex) |
+|---|---|---|
+| Corotating | 7 | +0.001 |
+| Counter-rotating | 3 | +0.008 |
+| Polar | 2 | +0.096 |
+
+- **Polar against corotating:** +0.075 ± 0.035 (faster, not slower).
+- **Counter-rotating against corotating:** −0.026 ± 0.029.
+- **Count rule:** every group is under 20 galaxies, so these are counts only.
+- **Cross-check:** NGC 2685 is in both samples, and its two speeds agree (144 and 147 km/s).
+
+**What it means.**
+In plain terms: gas that has had time to settle at right angles to its stars orbits at the normal speed for its galaxy's mass. The big slowdown seen in MaNGA belongs to unsettled, churning gas, not to the field. Counter-rotating settled gas is not slow either, though the numbers are small.
+
+Large angle effect: not supported. Small angle effect (about 0.03 dex): cannot tell. Deciding it would need about 20 settled galaxies per angle range with resolved radio or millimetre maps, which no current survey has.
+
+**Chapter verdict:** No angle shape survives the turbulence correction or the split-sample test, the motor analogy predicts the shape the data reject, and settled gas at 90° shows no large slowdown. The cos watch item from the first angle test did not hold up. Any remaining angle effect is below about 0.07 dex.
 
 ## Where things stand
 
@@ -849,20 +1293,38 @@ Blocked: ruled out with existing reachable data. A small direct test on the few 
 | Does the field remember a galaxy's history? | No detectable memory (≤ 1–2% in speed) | Ch. 5 |
 | Does the LMC's wake twist like a corkscrew? | No; one ~2σ lopsidedness to watch | Ch. 6 |
 | Is there handedness? | Not detected anywhere: local −0.4 to +0.2; cosmic below 0.07 | Ch. 5, 7 |
+| Does the working law hold point by point? | Yes: speeds match to a few per cent in every range of pull; worst galaxies explained by their data; slow dwarfs unexplained | Ch. 8 |
+| Is the switch-off keyed to pitch or to inert matter? | No; the pull of visible matter is as good a key as any | Ch. 8 |
+| Does the shape of a model's failure diagnose the problem? | Yes (p = 0.0001); failures do not sit at the switch-off | Ch. 9 |
+| Do visible-matter bumps show up in the rotation? | At the right places, yes; at full height, cannot tell (weaker than point-by-point predicts) | Ch. 9 |
+| Is the extra pull sourced by starlight alone? | No; all visible mass, gas weight about 1 (95%: 0.49–2.5) | Ch. 10 |
+| Does an 8D motor model add anything? | Not without a rule for coupling the extra planes | Ch. 11 |
+| Does the gas–star angle change the pull? | No shape survives the turbulence correction; settled polar gas shows no slowdown above 0.07 dex | Ch. 11 |
 
-- **What is established:** a MOND-like extra pull, sourced by every mass, scaling with visible mass and switching off in strong gravity, fits galaxies, dwarfs, the Milky Way and the Solar System.
-- **What is not established:** anything that makes HFT different from MOND. Handedness, corkscrew wakes, memory, discrete classes and timing effects have all come back not detected or blocked.
-- **"Not detected" is not "disproved":** the local handedness range is still open, and several tests are blocked on inputs only the theory can supply.
+- **What is established:** a MOND-like extra pull, sourced by every mass, gas included, fits galaxies, dwarfs, the Milky Way and the Solar System. It scales with visible mass and switches off in strong gravity. It holds point by point.
+- **What is not established:** anything that makes HFT different from MOND. Handedness, corkscrew wakes, memory, discrete classes, timing effects, angle effects and the 8D extension have all come back not detected, not supported or blocked.
+- **"Not detected" is not "disproved":**
+  - the local handedness range is still open;
+  - an angle effect below about 0.07 dex is still allowed;
+  - several tests are blocked on inputs only the theory can supply.
 - **The Milky Way's steep outer decline** remains the one unexplained observation that first drew attention to the theory, with no cause yet identified.
+- **Two smaller open observations:** the slow dwarfs that show too little extra pull, and the visible-matter features that appear weaker in the rotation than a point-by-point law predicts.
 
 ## What is still open
 
 - **Which way the field points in a galaxy with two opposite disks** (brighter disk? gas? net spin?). Needs a statement from the theory; it decides the sign of local handedness.
-- **A written field equation (action) in closed form, and a law for how wakes form and fade.** Needed for any simulation of the LMC wake and for predictions for the Rubin Observatory and for gravitational-wave/gamma-ray timing.
+- **A rule for how the extra planes of the 8D model couple to the rotating plane.** John is working on this. Without it the 8D model predicts nothing new.
+- **A written field equation (action) in closed form, and a law for how wakes form and fade.** Needed for:
+  - any simulation of the LMC wake;
+  - predictions for the Rubin Observatory;
+  - gravitational-wave/gamma-ray timing.
 - **A value for the flattening factor f and where it applies.** Needed for any timing test.
 - **An independent prediction of the Milky Way's ~15 kpc feature from the field itself (not fitted).** Needed before that fit counts as evidence.
 - **Ou et al. 2024's own star distances** (John is obtaining them). Needed for the toward/away-from-LMC rotation split.
-- **Data.** ATLAS3D radio maps of the few counter-rotating settled HI discs (access not confirmed) would allow a small direct handedness test at large radii. Deeper radio maps of misaligned MaNGA galaxies would enable the settled-gas test.
+- **Data:**
+  - **A small angle effect (about 0.03 dex):** settled gas at large angles is needed, about 20 galaxies per angle range with resolved radio or millimetre maps. No current survey has them.
+  - **Feature heights:** disk-only galaxies with well-sampled features, or visible-matter models rebuilt at higher resolution, would show whether the weak features are the data or the physics.
+  - **The slow dwarfs:** published gas turbulence and independent tilt measurements for those galaxies.
 
 ## Results we have not checked
 
@@ -900,6 +1362,7 @@ Blocked: ruled out with existing reachable data. A small direct test on the few 
 | Effective radius | The radius containing half a galaxy's light; used as a galaxy-sized ruler. |
 | Epsilon h (ε_h) | The strength of handedness: the extra pull is multiplied by (1 + ε_h) for matter moving with the field and (1 − ε_h) for matter moving against it. 0 means no handedness. |
 | Exploratory | A result from an idea tried after seeing the data; a lead, not evidence. |
+| Failure set, ray, window | From John's thesis: the set of places where a model misses by more than a tolerance. Along a galaxy, a ray runs from the centre outward (inner) or to the edge (outer); a window touches neither end. |
 | g_c, g† | Switch-off thresholds: the strength of visible-matter pull above which the extra pull fades away. |
 | g_N, g_b | The pull of visible matter alone, calculated with ordinary (Newtonian) gravity. |
 | Gaia | A space telescope that measures the positions, distances and motions of Milky Way stars; DR3 is its third data release. |
@@ -911,6 +1374,7 @@ Blocked: ruled out with existing reachable data. A small direct test on the few 
 | H-alpha (Hα) | The red glow of hydrogen; used to measure how ionised gas moves. |
 | Halo (stellar) | The thin, roughly round cloud of old stars surrounding the Milky Way's disc. |
 | Handedness | A left/right preference: matter rotating with the field is pulled more than matter rotating against it, like a current in a pool that helps swimmers going one way and slows those going the other. |
+| Harmonics ("ladder") | Adding higher-frequency versions of a shape (sin 2θ, sin 4θ) to a fit. |
 | Held-out | Fitting a model's constants on some galaxies and scoring it on galaxies it has never seen (cross-validation); done here in five folds, meaning five different splits. |
 | HI | Neutral atomic hydrogen gas; its radio glow traces gas far out in galaxies. |
 | HI-MaNGA | A single-dish radio survey of hydrogen gas in MaNGA galaxies. |
@@ -922,13 +1386,16 @@ Blocked: ruled out with existing reachable data. A small direct test on the few 
 | kpc | Kiloparsec, the usual unit of distance in galaxies; about 3,260 light years. |
 | Lagrangian (action) | The master expression from which a theory's equations follow. |
 | Late-type disk | A loosely wound, less centrally concentrated spiral galaxy. |
+| LITTLE THINGS | A radio survey of gas-rich dwarf galaxies with rotation curves. |
 | LMC | Large Magellanic Cloud, the Milky Way's largest satellite galaxy. |
 | MaNGA | A survey (part of SDSS) that made velocity maps of about 10,000 nearby galaxies. |
 | MASCOT | A single-dish survey of molecular (CO) gas in MaNGA galaxies. |
 | Mass-to-light ratio | How much mass corresponds to each unit of starlight; needed to turn a galaxy's brightness into its mass. |
 | Mock | A simulated data set made from a known model, used to check that the tools find the right answer. |
 | MOG | John Moffat's modified gravity (scalar–tensor–vector gravity); HFT's closest existing relative. |
+| Moment map | A map made from a radio data cube: total gas (moment 0) or average velocity (moment 1) at each point. |
 | MOND | Modified Newtonian Dynamics, proposed by Mordehai Milgrom in 1983: gravity follows a modified rule at very weak pulls, set by a₀. |
+| Motor model (reafference) | From John's work on motor control: a system feeling the effect of its own output. Used here only as an analogy for an angle-dependent effect. |
 | NFW | The standard mathematical shape assumed for a dark-matter halo, named after its authors' initials. |
 | NGC 3593, NGC 4550 | Two nearby galaxies, each with two counter-rotating star disks (NGC numbers come from a standard catalogue of galaxies). |
 | Nonsymmetric tensor | A mathematical object describing the geometry of spacetime that is allowed to be lopsided; Einstein's last unified-field approach used it. |
@@ -936,16 +1403,20 @@ Blocked: ruled out with existing reachable data. A small direct test on the few 
 | Persistent misses | Galaxies where a model misses two or more neighbouring points by more than 3σ. |
 | Pitch | How tightly a helix is wound: how far apart its coils are. |
 | Planck mass (M_Pl) | A fundamental, very large mass scale in physics; dividing by it makes an effect tiny. |
+| Polar-ring galaxy | A galaxy with a ring of gas and stars orbiting at about 90° to the host's own stars. |
 | pPXF | A standard method for fitting galaxy spectra; used here to separate two star disks. |
 | Pre-registration | Writing down predictions and pass/fail rules before looking at the data. |
+| Pressure support | Random gas motions holding gas up like pressure, so turbulent gas rotates slower than gravity alone would make it. |
 | r* (escape-point radius) | The radius where the escape speed from a galaxy's visible matter falls to the field speed. |
 | Radial acceleration relation | The observed one-to-one link, point by point in galaxies, between the pull expected from visible matter and the pull actually measured; MOND's curve. |
 | Rotation curve | A graph of how fast stars and gas orbit at each distance from a galaxy's centre. |
 | RR Lyrae | Old pulsating stars used as distance markers. |
 | Scalar field | A field with a single value at each point, like temperature in a room. |
 | SDSS | The Sloan Digital Sky Survey, the large survey that includes APOGEE and MaNGA. |
+| SED stellar mass | A star mass worked out from a galaxy's colours across many wavelengths, independently of its rotation. |
 | Shuffled control | The same analysis run on randomly reassigned data, to show how often a pattern turns up by luck. |
 | Sigma (σ) | Standard deviation: how many units of uncertainty a result lies from "nothing there". 2σ arises by chance about 1 time in 20, 3σ about 1 time in 370. |
+| Sin and cos shapes | Two ways an effect could depend on the gas–star angle: sin peaks at 90°; (1 − cos)/2 grows steadily to 180° (handed). |
 | Single-dish | A radio telescope that observes a whole galaxy at once, giving the total gas but no map. |
 | Solar mass (M☉) | The mass of the Sun, used as a unit. |
 | Spacetime | Space and time treated together, as in Einstein's relativity. |
@@ -954,7 +1425,9 @@ Blocked: ruled out with existing reachable data. A small direct test on the few 
 | Switched bridge | The rebuilt HFT version of Chapter 4: an every-mass field with a nonlinear kinetic term, a switch-off and an optional handed term. |
 | Systematic error | An error that shifts many measurements the same way, rather than scattering them randomly. |
 | Teleparallel gravity | A formulation of gravity in which torsion, not curvature, carries gravity; Clinton named it as HFT's setting. |
+| THINGS | A radio survey that mapped hydrogen gas in nearby galaxies at high resolution. |
 | Tidal | Relating to the stretching pull of a neighbouring galaxy. |
+| Tilted rings | Fitting a galaxy's velocity map as a set of concentric rings, each with its own tilt and orientation, to get its rotation curve. |
 | Topological term | A term depending only on the global shape of spacetime. |
 | Torsion | The mathematical measure of twist: how much a curve or space turns like a corkscrew. |
 | Tully–Fisher relation | The observed rule that a galaxy's visible mass is proportional to its rotation speed to the 4th power. |
@@ -972,4 +1445,9 @@ Blocked: ruled out with existing reachable data. A small direct test on the few 
 | Ch. 2 extras, Ch. 3–5 | `explore/` (missing_piece, escape_point, by_type, mw_inner22, mog, dwarfs, bridge, switched, pitch_field, bott_check / bott_prelim, gas_test, memory_test, plus `BRIDGE_`, `SWITCHED_`, `GAS_TEST_` and `MEMORY_PREREGISTRATION.md`) |
 | Ch. 2 environment, Ch. 6 | `phase10-time-data/` (`SCOPE-AND-PLAN.md` and the PHASE10 reports) |
 | Ch. 7 | `phase11-handedness/` (`SCOPE-AND-PLAN.md`, `PHASE11-STEP1-STELLAR-DISKS-REPORT.md`, `PHASE11-STEP3-COSMIC-AXIS-REPORT.md`, `STEP2-SETTLED-GAS-SEARCH.md`, `PHASE11-STEP2-SETTLED-GAS-REPORT.md`, `STEP1-IMPLEMENTATION-PREREGISTRATION.md`, `OUTER-SPIN-PREREGISTRATION.md`) |
+| Ch. 8 | `phase12-variable-isolation/` (`PHASE12-VARIABLE-ISOLATION-REPORT.md`, `PHASE12-OUTLIER-TABLES.md`), `once-over-checks/` (speed comparison, switch-off keys, the three galaxies), `mapping-views/` (`mapping_views.png`) |
+| Ch. 9 | `failure-set-classes/` (`FAILURE-SET-TESTS-REPORT.md`, `FEATURE-HEIGHTS-2-REPORT.md`), `things-rebuild/` (`README.md`) |
+| Ch. 10 | `phase14-8d-light/PHASE14-8D-LIGHT-REPORT.md` (light against mass), `decisive-tests/DECISIVE-TESTS-REPORT.md` (Test 1) |
+| Ch. 11 | `phase13-reafference-angle/`, `phase13b-exploratory-sin/`, `phase14-8d-light/PHASE14-8D-LIGHT-REPORT.md` (motor model, held-out shapes), `decisive-tests/DECISIVE-TESTS-REPORT.md` (Test 2) |
+| Whole study in one document | `HFT-STUDY-COMPLETE-OVERVIEW.md` (with every formula), `HFT-STUDY-DATA-APPENDIX.md` (data sources; written 10 November) |
 | Results we have not checked | `external/2026-11-06-simulations-handoff/` |
