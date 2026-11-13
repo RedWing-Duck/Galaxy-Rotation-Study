@@ -1,6 +1,6 @@
 # Where We Are Right Now: Testing Helix Field Theory Against the Sky
 
-*Status as of 12 November 2026 (first edition 8 November; Chapters 8–11 and the closing sections updated 12 November). Prepared for John Holder. Theory by Clinton Desveaux.*
+*Status as of 13 November 2026 (first edition 8 November; Chapters 8–11 added 12 November; Chapter 12 added 13 November and still in progress). Prepared for John Holder. Theory by Clinton Desveaux.*
 
 ## The short version
 
@@ -16,6 +16,7 @@
 - **Settled gas at 90° shows no large slowdown.** In 15 polar-ring galaxies, any slowdown is under about 0.07 dex. That rules out the large raw slowdown (0.28 dex) seen in unsettled gas.
 
 **Other signatures**
+- **Handedness does not hide in growing or decaying galaxies.** An idea taken from Walter Russell's writings says handedness might cancel in balanced galaxies and show only in growing (star-forming) or decaying (quenched) ones. Tested separately in each group, it is not detected. In growing galaxies the limit is below 0.09 (Chapter 12).
 - **The 8-dimensional extension of John's motor model adds nothing** until the theory says how the extra planes couple.
 - **No corkscrew** in the Large Magellanic Cloud's wake.
 - **No memory:** no sign that the field remembers a galaxy's history.
@@ -1280,6 +1281,66 @@ Large angle effect: not supported. Small angle effect (about 0.03 dex): cannot t
 
 **Chapter verdict:** No angle shape survives the turbulence correction or the split-sample test, the motor analogy predicts the shape the data reject, and settled gas at 90° shows no large slowdown. The cos watch item from the first angle test did not hold up. Any remaining angle effect is below about 0.07 dex.
 
+## 12. Ideas taken from Walter Russell's octave picture
+
+John noticed that Walter Russell's "octave" (four pairs of opposite tones, centred on a rest point, with paired words for inward and outward motion: gravitation and compression against radiation and expansion) is close to the structure he is reaching for. It is a balance of four on each side of a zero, rather than a ladder of eight steps.
+
+Russell's work is not established physics. Only the structure of his ideas is used here, translated into statements the data can test. Three tests were chosen, to be run in the order John set: 4, then 2, then 3.
+
+Two structural points were noted before testing:
+
+- **The switch-off is already a mirror around a centre.** W(below the threshold) + W(the mirror point above) = 1. The earlier eight-step "staircase" was built as four steps on each side of the threshold, and eight was not special there (Chapter 4).
+- **The mirror suggests a coupling rule for John's 8D model.** Any rotation in eight dimensions breaks into exactly four independent planes, each a pair of opposite spins around rest. The motor model run so far spun only one of the four (Chapter 11).
+
+### Does handedness show only in galaxies out of balance?
+
+**What the theory predicted.**
+Rules were fixed in advance.
+
+- **Russell's picture:** inward and outward motion balance in equilibrium. Translated, handedness cancels in balanced galaxies and appears only in growing (star-forming) or decaying (quenched) ones, possibly with opposite signs.
+- **Why the pooled tests could have missed it:** if growing and decaying galaxies had opposite signs, mixing them would cancel the signal.
+- **Groups,** by colour (NUV − r):
+  - growing: below 4;
+  - balanced (green valley): 4 to 5;
+  - decaying: above 5.
+
+**What we tested it with.**
+
+- **Part A:** the cosmic-direction sample of Chapter 7 (1,959 galaxies), scanned separately for each group.
+  - A "mirror" version gave growing galaxies +ε_h and decaying ones −ε_h along the same direction.
+  - Each scan was checked against 5,000 shuffles.
+  - The threshold was divided by the number of scans.
+- **Part B:** counter-rotating gas against aligned gas within each group, from the MaNGA gas sample, with the pressure correction (k = 2).
+
+**What we found.**
+
+**Part A: not detected in any group.**
+
+| Group | Galaxies | Chance probability | 95% limit on handedness, any direction |
+|---|---|---|---|
+| Growing | 1,609 | 0.34 | 0.088 |
+| Balanced | 285 | 0.60 | 0.24 |
+| Decaying | 65 | 0.84 | 0.61 |
+| Mirror (growing +, decaying −) | 1,674 | 0.28 | 0.090 |
+
+**Part B: cannot tell.** Counter-rotating gas compared with aligned gas in the same group:
+
+| Group | Counter-rotators | Offset (dex) |
+|---|---|---|
+| Growing | 28 | −0.098 ± 0.029 (3.4σ) |
+| Balanced | 51 | −0.009 ± 0.015 |
+| Decaying | 30 | −0.056 ± 0.023 (2.4σ) |
+
+- **The shape is the predicted one,** but the decaying group falls short of the 3σ rule. It also differs from the balanced group by only 1.7σ, where 2σ was required.
+- **With gas turbulence added as a control, the pattern disappears.** All three groups agree, and by the rule it is not supported. Turbulence differs between the groups (median 77 to 131 km/s), and that drives part of the pattern.
+
+**What it means.**
+In plain terms: splitting galaxies into growing, balanced and decaying does not uncover a hidden left/right effect. Among star-forming galaxies, any direction-tied effect is below about 0.09. The one hint, in counter-rotating gas, has the predicted shape but does not meet the rule and fades when turbulence is controlled.
+
+Not detected (cosmic); cannot tell, leaning not supported (local). There are too few quenched galaxies with measured outer gas rotation (65) to test the decaying side well.
+
+*Tests 2 (do disks settle at the balance point?) and 3 (do balanced counter-rotating disks cancel?) follow, each run when John signals.*
+
 ## Where things stand
 
 | Question | Answer | Where |
@@ -1300,6 +1361,7 @@ Large angle effect: not supported. Small angle effect (about 0.03 dex): cannot t
 | Is the extra pull sourced by starlight alone? | No; all visible mass, gas weight about 1 (95%: 0.49–2.5) | Ch. 10 |
 | Does an 8D motor model add anything? | Not without a rule for coupling the extra planes | Ch. 11 |
 | Does the gas–star angle change the pull? | No shape survives the turbulence correction; settled polar gas shows no slowdown above 0.07 dex | Ch. 11 |
+| Does handedness show only in growing or decaying galaxies (Russell's balance)? | Not detected; below 0.09 in growing galaxies; counter-rotating gas hint does not meet the rule | Ch. 12 |
 
 - **What is established:** a MOND-like extra pull, sourced by every mass, gas included, fits galaxies, dwarfs, the Milky Way and the Solar System. It scales with visible mass and switches off in strong gravity. It holds point by point.
 - **What is not established:** anything that makes HFT different from MOND. Handedness, corkscrew wakes, memory, discrete classes, timing effects, angle effects and the 8D extension have all come back not detected, not supported or blocked.
@@ -1449,5 +1511,6 @@ Large angle effect: not supported. Small angle effect (about 0.03 dex): cannot t
 | Ch. 9 | `failure-set-classes/` (`FAILURE-SET-TESTS-REPORT.md`, `FEATURE-HEIGHTS-2-REPORT.md`), `things-rebuild/` (`README.md`) |
 | Ch. 10 | `phase14-8d-light/PHASE14-8D-LIGHT-REPORT.md` (light against mass), `decisive-tests/DECISIVE-TESTS-REPORT.md` (Test 1) |
 | Ch. 11 | `phase13-reafference-angle/`, `phase13b-exploratory-sin/`, `phase14-8d-light/PHASE14-8D-LIGHT-REPORT.md` (motor model, held-out shapes), `decisive-tests/DECISIVE-TESTS-REPORT.md` (Test 2) |
+| Ch. 12 | `russell-tests/` (`TEST4-PREREGISTRATION.md`, `TEST4-REPORT.md`) |
 | Whole study in one document | `HFT-STUDY-COMPLETE-OVERVIEW.md` (with every formula), `HFT-STUDY-DATA-APPENDIX.md` (data sources; written 10 November) |
 | Results we have not checked | `external/2026-11-06-simulations-handoff/` |
