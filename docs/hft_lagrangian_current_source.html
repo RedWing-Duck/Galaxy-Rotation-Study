@@ -1,0 +1,88 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="katex.min.css">
+<script src="katex.min.js"></script>
+<style>
+  :root { --ink:#16181d; --fix:#0a5fc2; --note:#6b7280; --rule:#e3e6ea; --fixbg:#eef5fd; }
+  body { margin:0; background:#fff; color:var(--ink); font-family: "Helvetica Neue", Arial, sans-serif; }
+  .page { width:1500px; padding:44px 56px 40px; box-sizing:border-box; }
+  h1 { font-size:34px; margin:0 0 6px; font-weight:700; letter-spacing:-0.3px; }
+  .sub { font-size:16px; color:var(--note); margin-bottom:18px; }
+  .legend { display:flex; gap:34px; font-size:16px; margin-bottom:26px; padding:12px 16px; border:1px solid var(--rule); border-radius:8px; }
+  .legend span b { display:inline-block; width:14px; height:14px; border-radius:3px; margin-right:8px; vertical-align:-2px; }
+  .full { font-size:23px; text-align:center; padding:18px 0 22px; border-top:2px solid var(--ink); border-bottom:1px solid var(--rule); margin-bottom:20px; }
+  table { width:100%; border-collapse:collapse; }
+  td { vertical-align:middle; padding:11px 10px; border-bottom:1px solid var(--rule); }
+  td.m { width:44%; font-size:21px; }
+  td.s { width:15%; font-size:15px; font-weight:600; }
+  td.n { font-size:15px; line-height:1.38; }
+  .fix { color:var(--fix); }
+  .note { color:var(--note); }
+  h2 { font-size:19px; margin:28px 0 10px; }
+  .defs { display:grid; grid-template-columns: 1fr; gap:10px; font-size:20px; }
+  .defs div { padding:6px 0; }
+  .box { background:var(--fixbg); border:2px solid var(--fix); border-radius:10px; padding:16px 22px; color:var(--fix); }
+  .box .row { display:flex; align-items:center; gap:28px; font-size:21px; padding:6px 0; }
+  .box .lab { font-size:15px; width:250px; flex:none; font-weight:600; }
+  .missing { font-size:15px; color:var(--note); line-height:1.6; columns:2; column-gap:40px; }
+  .foot { margin-top:22px; font-size:13px; color:var(--note); border-top:1px solid var(--rule); padding-top:10px; }
+</style></head>
+<body><div class="page">
+<h1>Helix Field Theory: the Lagrangian as it stands now</h1>
+<div class="sub">Clinton Desveaux's Lagrangian (shared 5 November 2026), with every fix and addition from testing it against galaxies (through 13 November 2026)</div>
+<div class="legend">
+  <span><b style="background:#16181d"></b>Clinton's original terms</span>
+  <span><b style="background:#0a5fc2"></b>Fixes and additions from the tests</span>
+  <span><b style="background:#9ca3af"></b>Notes: what the data say about a term</span>
+</div>
+
+<div class="full" data-tex="\mathcal{L}_{\rm HFT} = -\tfrac14 Z(\varphi)F_{\mu\nu}F^{\mu\nu} + {\color{#0a5fc2}\cancel{\color{#16181d}\tfrac12\partial_\mu\varphi\,\partial^\mu\varphi}} {\color{#0a5fc2}\;-\;\frac{a_0^2}{8\pi G}\,\mathcal{F}\!\left(\frac{(\partial\varphi)^2}{a_0^2}\right)} - V_8(\varphi) + \mathcal{L}_{\rm matter}[\psi,A_\mu,\varphi] {\color{#0a5fc2}\;-\;\rho_b\,\varphi} + \mathcal{L}_{\rm EW}{\color{#0a5fc2}[W(g_N)]} + \frac{\lambda}{M_{\rm Pl}}\varphi R_{\mu\nu\rho\sigma}\tilde R^{\mu\nu\rho\sigma} + \tfrac12 T_\mu T^\mu + \mathcal{L}_{\rm top}"></div>
+
+<table>
+<tr><td class="m" data-tex="-\tfrac14 Z(\varphi)F_{\mu\nu}F^{\mu\nu}"></td><td class="s">Gauge sector</td>
+<td class="n note">Could carry the original speed-dependent ("worldline") force. That force's always-on boost in galaxy centres is not seen (14σ).</td></tr>
+<tr><td class="m" data-tex="{\color{#0a5fc2}\cancel{\color{#16181d}\tfrac12\partial_\mu\varphi\,\partial^\mu\varphi}}\;\;{\color{#0a5fc2}\longrightarrow\; -\frac{a_0^2}{8\pi G}\,\mathcal{F}\!\left(\frac{(\partial\varphi)^2}{a_0^2}\right),\quad \mathcal{F}(y)\to\tfrac23\,y^{3/2}\ (y\ll1)}"></td><td class="s fix">Scalar kinetic term: replaced</td>
+<td class="n fix">An ordinary kinetic term gives a pull that fades too fast (the "bridge" as written changed outer speeds by only 0.1%). A kinetic function of (∂φ)²/a₀² gives the long-range pull √(g<sub>N</sub>·a₀) that keeps rotation curves flat.</td></tr>
+<tr><td class="m" data-tex="-\,V_8(\varphi)"></td><td class="s">Eight-well potential</td>
+<td class="n note">No preference for eight steps in rotation data. Reading the eight as a mirror of four around a rest point is open (eight dimensions = four paired rotation planes).</td></tr>
+<tr><td class="m" data-tex="+\,\mathcal{L}_{\rm matter}[\psi,A_\mu,\varphi]\;{\color{#0a5fc2}-\;\rho_b\,\varphi,\quad \rho_b=\rho_\star+\rho_{\rm gas}}"></td><td class="s fix">Matter source: added</td>
+<td class="n fix">Every visible mass sources the field, gas included. Rotation alone fails (non-rotating dwarfs), and starlight alone fails (gas-rich galaxies). The gas weight is 1.1 (95% range 0.49–2.5).</td></tr>
+<tr><td class="m" data-tex="+\,\mathcal{L}_{\rm EW} = \lambda\,W(x)\,\varphi\,T_\mu T^\mu,\quad {\color{#0a5fc2}W = \frac{1}{1+(g_N/g_c)^2}}"></td><td class="s fix">Switch-off: defined</td>
+<td class="n fix">W made explicit and measured: g<sub>c</sub> = 2.30×10⁻¹⁰ m/s². It must switch off the every-mass pull. Coupled only to torsion, as written, it has no visible effect.</td></tr>
+<tr><td class="m" data-tex="+\,\frac{\lambda}{M_{\rm Pl}}\,\varphi\,R_{\mu\nu\rho\sigma}\tilde R^{\mu\nu\rho\sigma}"></td><td class="s">Chiral term</td>
+<td class="n note">R is zero in teleparallel gravity, and 1/M<sub>Pl</sub> makes the term negligible. No handedness is detected in galaxies.</td></tr>
+<tr><td class="m" data-tex="+\,\tfrac12 T_\mu T^\mu + \mathcal{L}_{\rm top}"></td><td class="s">Torsion and topology</td>
+<td class="n note">Torsion of this kind couples to intrinsic spin, which stars and gas do not carry in bulk. No role in rotation curves.</td></tr>
+</table>
+
+<h2>Sector definitions</h2>
+<div class="defs">
+  <div data-tex="V_8(\varphi)=V_0\Big[1-\cos\!\Big(\frac{2\pi\varphi}{8\,\varphi_0}\Big)\Big]+\sum_{k=1}^{8}\Lambda_k\Big(\frac{\varphi}{\varphi_0}\Big)^{2k},\qquad KO(X)\cong KO({\color{#0a5fc2}\cancel{\color{#16181d}X\times S^8}}\;{\color{#0a5fc2}S^8\wedge X})"></div>
+  <div data-tex="\mathcal{L}_{\rm top}=\frac{\Theta_8}{32\pi^2}\,\epsilon^{\mu\nu\rho\sigma}\,T^{\alpha}{}_{\mu\nu}\,T_{\alpha\rho\sigma},\qquad \Theta_8 = 8\pi n"></div>
+</div>
+
+<h2 class="fix">What the full action must reduce to in galaxies (all measured)</h2>
+<div class="box">
+  <div class="row"><span class="lab">Weak-field law (switched bridge)</span><span data-tex="g = g_N + (1 + h\,\epsilon_h)\,W\sqrt{g_N\,a_0},\qquad W=\frac{1}{1+(g_N/g_c)^2},\qquad v=\sqrt{g\,r}"></span></div>
+  <div class="row"><span class="lab">Fitted constants</span><span data-tex="a_0(1+\epsilon_h)^2 = 8.35\times10^{-11}\ {\rm m/s^2},\qquad g_c = 2.30\times10^{-10}\ {\rm m/s^2}"></span></div>
+  <div class="row"><span class="lab">Handedness (measured)</span><span data-tex="|\epsilon_h| < 0.07\ \text{(cosmic)},\qquad -0.38 < \epsilon_h < +0.17\ \text{(local)}"></span></div>
+  <div class="row"><span class="lab">Pitch as a field property</span><span data-tex="\frac{\eta}{1+\eta^2} = W\Big(\frac{M_{\rm enc}}{M_x}\Big)^{\beta}\;\Rightarrow\;\tan\psi \approx \frac{\sqrt{G\,M_{\rm enc}\,a_0}}{\Gamma},\quad \beta=0.512"></span></div>
+</div>
+
+<h2 class="note">Still missing before the action can be varied</h2>
+<div class="missing">
+  • f(T, φ): the teleparallel gravity term itself<br>
+  • W written in terms of a frame-independent quantity<br>
+  • A term that produces handedness, and which way the field points<br>
+  • How matter couples to the tetrad, φ and A<sub>μ</sub><br>
+  • The rule coupling the four planes of the 8D model<br>
+  • Values of λ, Θ<sub>8</sub> (n) and Z(φ)
+</div>
+
+<div class="foot">Blue terms are the weak-field requirements found from the data. The kinetic function and source term are the standard form that produces the measured law (as in Bekenstein and Milgrom's 1984 formulation). They are not yet derived from the full theory. Sources: the HFT test reports, especially the overview Part 8 and the 8 November–13 November reports.</div>
+</div>
+<script>
+document.querySelectorAll('[data-tex]').forEach(el => katex.render(el.getAttribute('data-tex'), el, {displayMode:false, throwOnError:true, trust:true, strict:false}));
+document.body.setAttribute('data-done','1');
+</script>
+</body></html>
