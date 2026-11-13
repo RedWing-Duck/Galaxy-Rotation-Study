@@ -4,7 +4,7 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); P11 = os.path.join(ROOT, "phase11-handedness")
 sys.path.insert(0, P11)
 import step1_analyse as S1                  # noqa: E402
-ns = {}
+ns = {"__file__": os.path.join(ROOT, "russell-tests", "test3_balanced_cancel.py")}
 src = open(os.path.join(ROOT, "russell-tests", "test3_balanced_cancel.py")).read().split("base = json.load")[0]
 exec(compile(src, "test3_defs", "exec"), ns)
 REAL = {s["plateifu"]: s for s in json.load(open(os.path.join(P11, "step1_results.json")))["systems"]}
