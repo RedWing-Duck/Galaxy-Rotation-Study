@@ -18,7 +18,7 @@
 **Other signatures**
 - **Disks do not settle at the switch-off point.** A second Russell-inspired idea, that disk densities gather at the balance point g_c, is not supported (Chapter 12).
 - **The switch-off can be written as torsion.** In a weak field, torsion is the square of the pull, so "switch off above a critical torsion" is exactly the fitted switch-off (Chapter 13).
-- **A handedness term that fits every null:** a gradient–rotation coupling would leave speeds untouched and push co- and counter-rotating material vertically apart. Not yet testable here (Chapter 13).
+- **A handedness term that fits every null:** a simple gradient–rotation coupling would leave speeds untouched and push co- and counter-rotating material vertically apart. Not yet testable here. The exact relativistic form proposed vanishes for steady disks altogether (Chapter 13).
 - **Evenly matched opposite disks do not cancel.** A third idea, that handedness cancels when two counter-rotating disks are equal, is not seen. The speed gap trends with the light split the opposite way. Mock spectra show the fitting does not create that trend, so its cause is unknown (Chapters 12 and 14).
 - **A direction-free twist (bitorsion) does not fit as one effect.** Two-disk galaxies and counter-rotating gas would need it with opposite signs (Chapter 14).
 - **Handedness does not hide in growing or decaying galaxies.** An idea taken from Walter Russell's writings says handedness might cancel in balanced galaxies and show only in growing (star-forming) or decaying (quenched) ones. Tested separately in each group, it is not detected. In growing galaxies the limit is below 0.09 (Chapter 12).
@@ -1524,6 +1524,16 @@ No data test now: no quantity in this study measures vertical offsets. The obser
 
 Each also needs a value for the coupling strength κ.
 
+### Addendum: the suggestion's exact formulas
+
+The formulas in the original suggestion had been lost from the pasted text, so A and C used readings of them. John later supplied the exact forms, checked here.
+
+- **The switch-off,** W = 1/[1 + (√|T_μT^μ|/T_c)²], is exactly the version the data supported. √|T_μT^μ| equals the pull divided by c², so T_c = g_c/c² ≈ 2.6×10⁻²⁷ m⁻¹.
+- **The handedness term,** ℒ_dir = f(φ)·ε^{μνρσ}·∂_μφ·T_ν·Ω_ρσ, was checked symbolically. It is **identically zero** for a steady, rotating, axisymmetric galaxy in a weak field.
+  - So this exact form has no effect on ordinary disk galaxies: neither speeds nor vertical offsets.
+  - It could act only in bars, spiral arms, warps or mergers, or through relativistic corrections about a thousand times smaller.
+  - The vertical offset found above belongs to the simpler reading tested in C.
+
 **Chapter verdict:** One gap is closed: the switch-off is "linear in torsion", matching the data exactly. Pure rotations of the 8D planes cannot produce handedness. A gradient–rotation term can, but it would show up as a vertical offset between oppositely rotating material, not as a speed difference. That points the handedness search to a new kind of observation.
 
 ## 14. Bitorsion: a twist that does not care about direction
@@ -1593,9 +1603,33 @@ In plain terms: no bitorsion angle shape matches the gas data. The unsettled MaN
 
 No shape consistent. The rejections rest on two settled polar galaxies.
 
+### Is the two-disk trend caused by template mismatch or by the random-motion correction?
+
+**What we tested it with.**
+Rules were fixed in advance.
+
+- **Template mismatch:** mock galaxies with equal gravity in both disks, built from two different stellar libraries:
+  - XSL, made from different real stars, in three noise realisations;
+  - FSPS, in one.
+  - The fit still used its usual templates, so real stars and templates disagree, as in real galaxies.
+- **The random-motion (drift) correction:** the real data reanalysed with the correction scaled from zero up to three times its standard size, for both disks together and for each disk separately.
+
+**What we found.**
+
+- **Template mismatch does not produce the trend:** rank correlations of +0.23, −0.15 and +0.64 for XSL, and −0.03 for FSPS, against −0.74 in the real galaxies. One XSL realisation even shows the opposite sign.
+- **The drift correction can wash the trend out, but only if it is about twice too small:**
+  - with the correction at its standard size or weaker, the trend stays (−0.53 to −0.74);
+  - doubled, it disappears (about −0.2), mainly when the brighter disk's correction is doubled.
+- **The trend follows the light split, not the difference in the disks' random motions.** Controlling for that difference, the correlation with the light split stays at −0.70.
+
+**What it means.**
+In plain terms: neither the fitting nor imperfect templates create the trend. It could only be a correction error if the standard correction is about half what it should be, and even then the trend's tie to light is unexplained.
+
+Template mismatch: ruled out. Drift correction: possible only with a factor-2 error. The trend remains a measured pattern with no identified ordinary cause. It could be settled by measured disk thicknesses, or by two-disk galaxies with resolved gas, which needs no drift correction.
+
 **Chapter verdict:** A direction-free twist is a clean idea and fits the cosmic null, but the data do not support it as one effect. The two-disk galaxies and the counter-rotating gas need it with opposite signs, and no angle shape fits the gas.
 
-One useful result came out of it: the two-disk speed trend is not made by the fitting method. It is now an unexplained real pattern, and the best remaining lead for anything that depends on counter-rotation.
+One useful result came out of it: the two-disk speed trend is not made by the fitting method, nor by template mismatch. It would need the random-motion correction to be about twice too small. It is now the best remaining lead for anything that depends on counter-rotation, but no model yet fits it.
 
 ## Where things stand
 
@@ -1624,6 +1658,7 @@ One useful result came out of it: the two-disk speed trend is not made by the fi
 | Does tipping the 8D planes into each other produce handedness? | No: extra dimensions matter and a symmetric cos part appears, but no left/right preference | Ch. 13 |
 | What would a gradient–rotation handedness term do? | No speed effect; a vertical offset between co- and counter-rotating material, untested | Ch. 13 |
 | Is the two-disk speed-gap trend made by the fitting? | No; mocks with equal gravity show no trend. Cause unknown | Ch. 14 |
+| …or by template mismatch, or the random-motion correction? | Not mismatch; only a correction about twice too small could remove it, and the trend follows light, not dispersion | Ch. 14 |
 | Can a direction-free twist (bitorsion) explain counter-rotation? | No single strength: two-disk galaxies and counter-rotating gas need opposite signs; no angle shape fits | Ch. 14 |
 
 - **What is established:** a MOND-like extra pull, sourced by every mass, gas included, fits galaxies, dwarfs, the Milky Way and the Solar System. It scales with visible mass and switches off in strong gravity. It holds point by point.
@@ -1651,7 +1686,10 @@ One useful result came out of it: the two-disk speed trend is not made by the fi
   - **Feature heights:** disk-only galaxies with well-sampled features, or visible-matter models rebuilt at higher resolution, would show whether the weak features are the data or the physics.
   - **The slow dwarfs:** published gas turbulence and independent tilt measurements for those galaxies.
   - **A gradient–rotation handedness term (Chapter 13):** vertical offsets between co- and counter-rotating material: edge-on counter-rotating galaxies, or prograde against retrograde stars in the Milky Way (Gaia).
-  - **The two-disk speed difference against the light split (Chapters 12, 14):** the mocks show the separation fitting does not make it. The remaining ordinary checks are template mismatch (mocks built from different stellar libraries) and the random-motion (drift) correction.
+  - **The two-disk speed difference against the light split (Chapters 12, 14):**
+    - neither the separation fitting nor template mismatch makes it;
+    - it would need the random-motion correction to be about twice too small;
+    - deciding checks: measured disk thicknesses or anisotropies, or two-disk galaxies with resolved gas, which needs no drift correction.
   - **A possible gap near g_c between faint and dense disks (Chapter 12):** a pre-registered test on a larger, more complete disk sample.
 
 ## Results we have not checked
@@ -1779,6 +1817,6 @@ One useful result came out of it: the two-disk speed trend is not made by the fi
 | Ch. 11 | `phase13-reafference-angle/`, `phase13b-exploratory-sin/`, `phase14-8d-light/PHASE14-8D-LIGHT-REPORT.md` (motor model, held-out shapes), `decisive-tests/DECISIVE-TESTS-REPORT.md` (Test 2) |
 | Ch. 12 | `russell-tests/` (`TEST4-PREREGISTRATION.md`, `TEST4-REPORT.md`, `TEST2-PREREGISTRATION.md`, `TEST2-REPORT.md`, `TEST3-PREREGISTRATION.md`, `TEST3-REPORT.md`) |
 | Ch. 13 | `torsion-tests/` (`A-`, `B-`, `C-PREREGISTRATION.md` and `-REPORT.md`; `tegr_weak_field.py`), `docs/hft_lagrangian_current.png` |
-| Ch. 14 | `bitorsion-tests/` (`STEP1–3-PREREGISTRATION.md` and `-REPORT.md`, mock fits in `mock_results/`) |
+| Ch. 14 | `bitorsion-tests/` (`STEP1–3-PREREGISTRATION.md` and `-REPORT.md`, `CAUSES-PREREGISTRATION.md`, `CAUSES-REPORT.md`, mock fits in `mock_results/`) |
 | Whole study in one document | `HFT-STUDY-COMPLETE-OVERVIEW.md` (with every formula), `HFT-STUDY-DATA-APPENDIX.md` (data sources; written 10 November) |
 | Results we have not checked | `external/2026-11-06-simulations-handoff/` |
