@@ -1,6 +1,6 @@
 # Where We Are Right Now: Testing Helix Field Theory Against the Sky
 
-*Status as of 13 November 2026 (first edition 8 November; Chapters 8–11 added 12 November; Chapter 12 added 13 November). Prepared for John Holder. Theory by Clinton Desveaux.*
+*Status as of 13 November 2026 (first edition 8 November; Chapters 8–11 added 12 November; Chapters 12 and 13 added 13 November). Prepared for John Holder. Theory by Clinton Desveaux.*
 
 ## The short version
 
@@ -17,6 +17,8 @@
 
 **Other signatures**
 - **Disks do not settle at the switch-off point.** A second Russell-inspired idea, that disk densities gather at the balance point g_c, is not supported (Chapter 12).
+- **The switch-off can be written as torsion.** In a weak field, torsion is the square of the pull, so "switch off above a critical torsion" is exactly the fitted switch-off (Chapter 13).
+- **A handedness term that fits every null:** a gradient–rotation coupling would leave speeds untouched and push co- and counter-rotating material vertically apart. Not yet testable here (Chapter 13).
 - **Evenly matched opposite disks do not cancel.** A third idea, that handedness cancels when two counter-rotating disks are equal, is not seen. The speed gap trends with the light split the opposite way, more likely a measurement effect (Chapter 12).
 - **Handedness does not hide in growing or decaying galaxies.** An idea taken from Walter Russell's writings says handedness might cancel in balanced galaxies and show only in growing (star-forming) or decaying (quenched) ones. Tested separately in each group, it is not detected. In growing galaxies the limit is below 0.09 (Chapter 12).
 - **The 8-dimensional extension of John's motor model adds nothing** until the theory says how the extra planes couple.
@@ -1427,6 +1429,102 @@ Two leads came out of the tests, both noticed rather than tested:
 
 The mirror structure of the switch-off, and the four paired planes of an 8D rotation, remain available for John's 8D coupling rule.
 
+## 13. Closing gaps in the Lagrangian: torsion, plane coupling, handedness
+
+After the Lagrangian was drawn up with every fix marked (`docs/hft_lagrangian_current.png`), John brought a set of suggestions aimed at three of its "still missing" items:
+
+- writing the switch-off in the theory's own terms;
+- a rule for coupling the four planes of the 8D model;
+- a term that produces handedness.
+
+Each was turned into a test with rules written in advance (A, B, C). Test B is exploratory, at John's request.
+
+### Can the switch-off be written in terms of torsion?
+
+**What the theory predicted.**
+Rules were fixed in advance. The suggestion was to key the switch-off to teleparallel torsion, the quantity that carries gravity in Clinton's framework, instead of to the Newtonian pull.
+
+- **First, a derivation:** in a weak gravitational field, the torsion scalar comes out as exactly (pull)²/c⁴, derived symbolically.
+- **So a switch-off linear in torsion,** W = 1/(1 + T/T_c), is exactly the switch-off already fitted from galaxies, W = 1/(1 + (g/g_c)²).
+- **A switch-off in torsion squared** would be much steeper, a fourth power.
+- **Which pull the torsion sees:** torsion belongs to the whole field, so the switch might respond to the total pull rather than the visible pull alone. Both were tested.
+
+**What we tested it with.**
+SPARC, 153 galaxies, scored on unseen galaxies exactly as in the earlier switch-key test. The check passed: the current model reproduced its published score (60.13).
+
+**What we found.**
+
+| Switch-off | Score on unseen galaxies | Reading |
+|---|---|---|
+| Linear in torsion of visible matter (= current) | 60.13 | — |
+| Torsion squared | 64.75 (+7.7%) | Worse |
+| Linear in torsion of the total field | 59.33 (−1.3%) | Equivalent |
+
+- **Steepness:** left free, the data choose 1.72, close to the 2 that linear torsion gives.
+- **Total field:** its threshold is about 1.5 times higher (3.48×10⁻¹⁰ m/s²), and its small gain comes from two galaxies.
+- **Critical torsion:** T_c = 6.5×10⁻⁵⁴ m⁻². That corresponds to a length c²/g_c of about 12.7 billion parsecs, the size of the observable universe. This echoes the known coincidence between MOND's scale and the cosmic expansion rate (noted, not tested).
+
+**What it means.**
+In plain terms: the switch-off can be stated in the theory's own language, as "the extra pull turns off when torsion exceeds a critical value", with no loss against the data. The square in the fitted formula is what torsion naturally gives.
+
+Supported: one "still missing" item is closed in its simplest form. Two points remain for the theory:
+- the result assumes the extra field affects time and space equally;
+- a frame-independent version needs the covariant form of teleparallel gravity.
+
+### Does a "pitch inside a pitch" coupling of the 8D planes produce anything? (exploratory)
+
+**What the theory predicted.**
+Nothing; this was a scan. In the motor model, the primary rotating plane was tipped into the other planes at a rate ζ. Four families were run:
+- two planes;
+- a chain of four planes;
+- a chain with all planes spinning;
+- a chain with the planes spinning in tones 1:2:3:4.
+
+Two outcomes were looked for: whether the extra dimensions start to matter, and whether the angle curve gains a handed part.
+
+**What we found.**
+
+- **With no tipping,** the published motor results are reproduced exactly.
+- **Once the planes are tipped,** the extra dimensions start to matter: feedback along them changes timing by 1–16%, and much more in the spinning chains. This happens by construction.
+- **A cos-like part appears** in the angle curve, growing roughly as ζ². It is clear from a tip rate of about 0.2–0.3 of the primary spin.
+- **But reversing the direction of the tip gives exactly the same curve.** So the 0°/180° difference is an asymmetry between positive and negative feedback, not a left/right handedness, and it does not say which way the field points.
+- **At strong coupling,** the spinning chains behave erratically.
+- **Square-root behaviour** (β ≈ 0.5) cannot be tested in this model, which has no mass.
+
+**What it means.**
+In plain terms: tipping the planes into each other makes all eight dimensions matter, but it cannot make the field prefer one rotation sense. A coupling rule built only from rotations of the four planes will not produce handedness. The rule would need something tied to the primary spin's direction.
+
+Exploratory; no galaxy claim. Useful as a constraint on John's coupling rule.
+
+### What would a "gradient aligned with rotation" term do?
+
+**What the theory predicted.**
+Rules were fixed in advance. The suggestion was a coupling between the field's gradient and the local rotation (∂φ·Ω), so the field picks a "north/south" sense relative to the rotation. Two concrete forms were worked out and checked by integrating orbits:
+- a particle form;
+- a fluid form.
+
+A data test would follow only if the term predicted a first-order handed effect on something already measured.
+
+**What we found.**
+
+- **The term acts like a magnetic force:** always at right angles to the motion, so it never changes orbital energy.
+- **In a perfectly round field it vanishes.**
+- **In a flattened galaxy's mid-plane,** its force is purely vertical, so circular speeds are unchanged. Speed changes on inclined orbits are identical for both senses of rotation.
+- **It predicts no handedness in rotation speeds,** which fits every null result so far.
+- **It does produce a first-order handed effect: a vertical offset.** Co-rotating and counter-rotating material are pushed to opposite sides of the mid-plane. A circular orbit with a push along its axis is literally a pitch.
+
+**What it means.**
+In plain terms: this is the first handedness term found that does not contradict any measurement so far, because it hides handedness in vertical structure, not in speed. It also answers "which way the field points": relative to each orbit's own rotation.
+
+No data test now: no quantity in this study measures vertical offsets. The observations that would test it are:
+- the heights of the two disks in edge-on counter-rotating galaxies;
+- the mean heights of prograde against retrograde stars in the Milky Way;
+- offsets of inclined rings.
+
+Each also needs a value for the coupling strength κ.
+
+**Chapter verdict:** One gap is closed: the switch-off is "linear in torsion", matching the data exactly. Pure rotations of the 8D planes cannot produce handedness. A gradient–rotation term can, but it would show up as a vertical offset between oppositely rotating material, not as a speed difference. That points the handedness search to a new kind of observation.
+
 ## Where things stand
 
 | Question | Answer | Where |
@@ -1450,6 +1548,9 @@ The mirror structure of the switch-off, and the four paired planes of an 8D rota
 | Does handedness show only in growing or decaying galaxies (Russell's balance)? | Not detected; below 0.09 in growing galaxies; counter-rotating gas hint does not meet the rule | Ch. 12 |
 | Do disks settle at the switch-off balance point g_c? | No; disks split into a faint group below g_c and a dense group above it | Ch. 12 |
 | Do evenly matched counter-rotating disks cancel? | No; the speed gap trends with the light split the opposite way, likely a measurement effect (untested) | Ch. 12 |
+| Can the switch-off be written in terms of torsion? | Yes: linear in torsion equals the fitted switch-off; torsion squared is worse; total-field torsion equivalent | Ch. 13 |
+| Does tipping the 8D planes into each other produce handedness? | No: extra dimensions matter and a symmetric cos part appears, but no left/right preference | Ch. 13 |
+| What would a gradient–rotation handedness term do? | No speed effect; a vertical offset between co- and counter-rotating material, untested | Ch. 13 |
 
 - **What is established:** a MOND-like extra pull, sourced by every mass, gas included, fits galaxies, dwarfs, the Milky Way and the Solar System. It scales with visible mass and switches off in strong gravity. It holds point by point.
 - **What is not established:** anything that makes HFT different from MOND. Handedness, corkscrew wakes, memory, discrete classes, timing effects, angle effects and the 8D extension have all come back not detected, not supported or blocked.
@@ -1475,6 +1576,7 @@ The mirror structure of the switch-off, and the four paired planes of an 8D rota
   - **A small angle effect (about 0.03 dex):** settled gas at large angles is needed, about 20 galaxies per angle range with resolved radio or millimetre maps. No current survey has them.
   - **Feature heights:** disk-only galaxies with well-sampled features, or visible-matter models rebuilt at higher resolution, would show whether the weak features are the data or the physics.
   - **The slow dwarfs:** published gas turbulence and independent tilt measurements for those galaxies.
+  - **A gradient–rotation handedness term (Chapter 13):** vertical offsets between co- and counter-rotating material: edge-on counter-rotating galaxies, or prograde against retrograde stars in the Milky Way (Gaia).
   - **The two-disk speed difference against the light split (Chapter 12):** simulated two-disk spectra with known, equal-speed disks put through the same fitting, to see whether the separation method makes the trend.
   - **A possible gap near g_c between faint and dense disks (Chapter 12):** a pre-registered test on a larger, more complete disk sample.
 
@@ -1602,5 +1704,6 @@ The mirror structure of the switch-off, and the four paired planes of an 8D rota
 | Ch. 10 | `phase14-8d-light/PHASE14-8D-LIGHT-REPORT.md` (light against mass), `decisive-tests/DECISIVE-TESTS-REPORT.md` (Test 1) |
 | Ch. 11 | `phase13-reafference-angle/`, `phase13b-exploratory-sin/`, `phase14-8d-light/PHASE14-8D-LIGHT-REPORT.md` (motor model, held-out shapes), `decisive-tests/DECISIVE-TESTS-REPORT.md` (Test 2) |
 | Ch. 12 | `russell-tests/` (`TEST4-PREREGISTRATION.md`, `TEST4-REPORT.md`, `TEST2-PREREGISTRATION.md`, `TEST2-REPORT.md`, `TEST3-PREREGISTRATION.md`, `TEST3-REPORT.md`) |
+| Ch. 13 | `torsion-tests/` (`A-`, `B-`, `C-PREREGISTRATION.md` and `-REPORT.md`; `tegr_weak_field.py`), `docs/hft_lagrangian_current.png` |
 | Whole study in one document | `HFT-STUDY-COMPLETE-OVERVIEW.md` (with every formula), `HFT-STUDY-DATA-APPENDIX.md` (data sources; written 10 November) |
 | Results we have not checked | `external/2026-11-06-simulations-handoff/` |
