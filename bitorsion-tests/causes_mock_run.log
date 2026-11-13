@@ -21,3 +21,188 @@ a string value was expected. [astropy.wcs.wcs]
 WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 57022.000000 from DATE-OBS'. [astropy.wcs.wcs]
 /usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1213: RuntimeWarning: Mean of empty slice
   return np.nanmean(a, axis, out=out, keepdims=keepdims)
+8143-3702 x0 mocked 13 separated 9 nB 115 in 293 s
+WARNING: FITSFixedWarning: PLATEID = 8155 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 57310.000000 from DATE-OBS'. [astropy.wcs.wcs]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1213: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+8155-3702 x0 mocked 16 separated 16 nB 115 in 483 s
+WARNING: FITSFixedWarning: PLATEID = 8243 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 57092.000000 from DATE-OBS'. [astropy.wcs.wcs]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1213: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+8243-6104 x0 mocked 5 separated 5 nB 115 in 109 s
+WARNING: FITSFixedWarning: PLATEID = 8444 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 57867.000000 from DATE-OBS'. [astropy.wcs.wcs]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1213: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+8444-3701 x0 mocked 7 separated 6 nB 115 in 159 s
+WARNING: FITSFixedWarning: PLATEID = 8604 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 57186.000000 from DATE-OBS'. [astropy.wcs.wcs]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1213: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+8604-6103 x0 mocked 11 separated 8 nB 115 in 210 s
+WARNING: FITSFixedWarning: PLATEID = 8606 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 57164.000000 from DATE-OBS'. [astropy.wcs.wcs]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1213: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+8606-3702 x0 mocked 5 separated 5 nB 115 in 156 s
+WARNING: FITSFixedWarning: PLATEID = 8615 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 57269.000000 from DATE-OBS'. [astropy.wcs.wcs]
+8615-3702 x0 mocked 9 separated 6 nB 115 in 146 s
+WARNING: FITSFixedWarning: PLATEID = 8989 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 57805.000000 from DATE-OBS'. [astropy.wcs.wcs]
+8989-9101 x0 mocked 4 separated 3 nB 115 in 85 s
+WARNING: FITSFixedWarning: PLATEID = 8991 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 57806.000000 from DATE-OBS'. [astropy.wcs.wcs]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1213: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+8991-6103 x0 mocked 12 separated 10 nB 115 in 280 s
+WARNING: FITSFixedWarning: PLATEID = 9026 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 57513.000000 from DATE-OBS'. [astropy.wcs.wcs]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1213: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+9026-3704 x0 mocked 10 separated 7 nB 115 in 205 s
+WARNING: FITSFixedWarning: PLATEID = 9028 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 57576.000000 from DATE-OBS'. [astropy.wcs.wcs]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1213: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+9028-1901 x0 mocked 8 separated 6 nB 115 in 136 s
+WARNING: FITSFixedWarning: PLATEID = 9029 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 57510.000000 from DATE-OBS'. [astropy.wcs.wcs]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1213: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+9029-3703 x0 mocked 15 separated 15 nB 115 in 341 s
+exists /home/user/HFT/bitorsion-tests/mock_results/x0/9043-12705.json
+WARNING: FITSFixedWarning: PLATEID = 9868 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 57893.000000 from DATE-OBS'. [astropy.wcs.wcs]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1213: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+9868-12704 x0 mocked 10 separated 10 nB 115 in 209 s
+WARNING: FITSFixedWarning: PLATEID = 7977 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 56899.000000 from DATE-OBS'. [astropy.wcs.wcs]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1213: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+7977-3701 x1 mocked 7 separated 4 nB 115 in 143 s
+WARNING: FITSFixedWarning: PLATEID = 8138 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 56959.000000 from DATE-OBS'. [astropy.wcs.wcs]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1213: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+8138-6102 x1 mocked 8 separated 5 nB 115 in 183 s
+WARNING: FITSFixedWarning: PLATEID = 8143 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 57022.000000 from DATE-OBS'. [astropy.wcs.wcs]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1213: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+8143-1902 x1 mocked 8 separated 8 nB 115 in 173 s
+WARNING: FITSFixedWarning: PLATEID = 8143 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 57022.000000 from DATE-OBS'. [astropy.wcs.wcs]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1213: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+8143-3702 x1 mocked 13 separated 10 nB 115 in 326 s
+WARNING: FITSFixedWarning: PLATEID = 8155 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 57310.000000 from DATE-OBS'. [astropy.wcs.wcs]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1213: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+8155-3702 x1 mocked 16 separated 16 nB 115 in 497 s
+WARNING: FITSFixedWarning: PLATEID = 8243 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 57092.000000 from DATE-OBS'. [astropy.wcs.wcs]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1213: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+8243-6104 x1 mocked 5 separated 5 nB 115 in 109 s
+WARNING: FITSFixedWarning: PLATEID = 8444 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 57867.000000 from DATE-OBS'. [astropy.wcs.wcs]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1213: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+8444-3701 x1 mocked 7 separated 6 nB 115 in 166 s
+WARNING: FITSFixedWarning: PLATEID = 8604 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 57186.000000 from DATE-OBS'. [astropy.wcs.wcs]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1213: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+8604-6103 x1 mocked 11 separated 8 nB 115 in 220 s
+WARNING: FITSFixedWarning: PLATEID = 8606 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 57164.000000 from DATE-OBS'. [astropy.wcs.wcs]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1213: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+8606-3702 x1 mocked 5 separated 5 nB 115 in 169 s
+WARNING: FITSFixedWarning: PLATEID = 8615 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 57269.000000 from DATE-OBS'. [astropy.wcs.wcs]
+8615-3702 x1 mocked 9 separated 7 nB 115 in 160 s
+WARNING: FITSFixedWarning: PLATEID = 8989 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 57805.000000 from DATE-OBS'. [astropy.wcs.wcs]
+8989-9101 x1 mocked 4 separated 4 nB 115 in 96 s
+WARNING: FITSFixedWarning: PLATEID = 8991 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 57806.000000 from DATE-OBS'. [astropy.wcs.wcs]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1213: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+8991-6103 x1 mocked 12 separated 10 nB 115 in 286 s
+WARNING: FITSFixedWarning: PLATEID = 9026 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 57513.000000 from DATE-OBS'. [astropy.wcs.wcs]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1213: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+9026-3704 x1 mocked 10 separated 7 nB 115 in 215 s
+WARNING: FITSFixedWarning: PLATEID = 9028 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 57576.000000 from DATE-OBS'. [astropy.wcs.wcs]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1213: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+9028-1901 x1 mocked 8 separated 6 nB 115 in 138 s
+WARNING: FITSFixedWarning: PLATEID = 9029 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 57510.000000 from DATE-OBS'. [astropy.wcs.wcs]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1213: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+9029-3703 x1 mocked 15 separated 15 nB 115 in 338 s
+WARNING: FITSFixedWarning: PLATEID = 9043 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 57921.000000 from DATE-OBS'. [astropy.wcs.wcs]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1213: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+9043-12705 x1 mocked 4 separated 4 nB 115 in 94 s
+WARNING: FITSFixedWarning: PLATEID = 9868 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 57893.000000 from DATE-OBS'. [astropy.wcs.wcs]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1213: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+9868-12704 x1 mocked 10 separated 10 nB 115 in 198 s
+WARNING: FITSFixedWarning: PLATEID = 7977 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 56899.000000 from DATE-OBS'. [astropy.wcs.wcs]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1213: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+7977-3701 x2 mocked 7 separated 4 nB 115 in 137 s
+WARNING: FITSFixedWarning: PLATEID = 8138 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 56959.000000 from DATE-OBS'. [astropy.wcs.wcs]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1213: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+8138-6102 x2 mocked 8 separated 6 nB 115 in 187 s
+WARNING: FITSFixedWarning: PLATEID = 8143 / Current plate 
+a string value was expected. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 57022.000000 from DATE-OBS'. [astropy.wcs.wcs]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1213: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
