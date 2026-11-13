@@ -1,6 +1,6 @@
 # Where We Are Right Now: Testing Helix Field Theory Against the Sky
 
-*Status as of 13 November 2026 (first edition 8 November; Chapters 8–11 added 12 November; Chapter 12 added 13 November and still in progress). Prepared for John Holder. Theory by Clinton Desveaux.*
+*Status as of 13 November 2026 (first edition 8 November; Chapters 8–11 added 12 November; Chapter 12 added 13 November). Prepared for John Holder. Theory by Clinton Desveaux.*
 
 ## The short version
 
@@ -17,6 +17,7 @@
 
 **Other signatures**
 - **Disks do not settle at the switch-off point.** A second Russell-inspired idea, that disk densities gather at the balance point g_c, is not supported (Chapter 12).
+- **Evenly matched opposite disks do not cancel.** A third idea, that handedness cancels when two counter-rotating disks are equal, is not seen. The speed gap trends with the light split the opposite way, more likely a measurement effect (Chapter 12).
 - **Handedness does not hide in growing or decaying galaxies.** An idea taken from Walter Russell's writings says handedness might cancel in balanced galaxies and show only in growing (star-forming) or decaying (quenched) ones. Tested separately in each group, it is not detected. In growing galaxies the limit is below 0.09 (Chapter 12).
 - **The 8-dimensional extension of John's motor model adds nothing** until the theory says how the extra planes couple.
 - **No corkscrew** in the Large Magellanic Cloud's wake.
@@ -1378,7 +1379,53 @@ In plain terms: disks do not gather at the switch-off point, and many are much d
 
 Not supported. A possible gap near g_c between faint and dense disks could be tested separately on a larger, more complete sample.
 
-*Test 3 (do balanced counter-rotating disks cancel?) follows when John signals.*
+### Do evenly matched counter-rotating disks cancel?
+
+**What the theory predicted.**
+Rules were fixed in advance (exploratory, because the two-disk measurements had already been seen).
+
+- **Russell's picture:** opposed spirals cancel when they are equal.
+- **Translated:** in a galaxy with two star disks spinning opposite ways, the handed effect is weighted by how unequal the disks are, ε_eff = ε_h × I.
+  - I is the brighter disk's share of the light minus the fainter disk's share.
+  - Two equal disks (I = 0) should show no effect, and the effect should grow as one disk dominates.
+- **"Cancellation" required three things:**
+  - this scaled effect being different from zero;
+  - the scaled model fitting better than the original constant one;
+  - each galaxy's effect shrinking toward zero as its disks become equal.
+
+**What we tested it with.**
+The 17 MaNGA galaxies with two separated star disks from Chapter 7 (88 rings). Their light splits range from 51/49 to 72/28, so I runs from 0.01 to 0.44.
+
+**What we found.**
+
+- **The speed gap does depend on the light split.**
+  - The scaled model fits better than the constant one (misfit 789.5 against 861.4), in 96% of resamples.
+  - Its scale factor is −1.35 (95% range −1.57 to −0.30).
+- **But the pattern runs the wrong way for cancellation.**
+  - In the most evenly matched galaxies, the slightly brighter disk is often much faster. Every galaxy with I below 0.13 has ε ≥ 0, and four are at the top of the fitted range.
+  - In the most unequal galaxies, the brighter disk is slower. Every galaxy with I above 0.2 has ε < 0.
+  - The size of the effect does not shrink toward balance (rank correlation −0.18, where a positive one was required).
+- **Variants:** with different assumptions about star motions, or without the drift correction, the reading is the same "cannot tell" or "not supported".
+
+**What it means.**
+In plain terms: equal disks do not cancel. Instead, the measured speed difference flips from favouring the brighter disk to favouring the fainter one as the disks become more unequal. That is not what HFT's handedness predicts in any version.
+
+A likely ordinary cause, not tested: when two disks are nearly equal, which one counts as "brighter" is almost arbitrary, and separating two nearly equal components is hardest.
+
+Cannot tell (by the rule); cancellation not seen. The trend is worth checking as a property of the measurement method, using simulated two-disk galaxies with known speeds, before reading anything physical into it. It also means part of the scatter in the earlier two-disk result (ε_h = −0.18 ± 0.15) follows the light split rather than being random.
+
+**Chapter verdict:** None of the three Russell-inspired ideas finds support in the data:
+
+- handedness does not hide in growing or decaying galaxies;
+- disks do not gather at the switch-off point;
+- evenly matched opposite disks do not cancel.
+
+Two leads came out of the tests, both noticed rather than tested:
+
+- a possible gap near g_c between faint and dense disks;
+- a trend of the two-disk speed difference with the light split.
+
+The mirror structure of the switch-off, and the four paired planes of an 8D rotation, remain available for John's 8D coupling rule.
 
 ## Where things stand
 
@@ -1402,6 +1449,7 @@ Not supported. A possible gap near g_c between faint and dense disks could be te
 | Does the gas–star angle change the pull? | No shape survives the turbulence correction; settled polar gas shows no slowdown above 0.07 dex | Ch. 11 |
 | Does handedness show only in growing or decaying galaxies (Russell's balance)? | Not detected; below 0.09 in growing galaxies; counter-rotating gas hint does not meet the rule | Ch. 12 |
 | Do disks settle at the switch-off balance point g_c? | No; disks split into a faint group below g_c and a dense group above it | Ch. 12 |
+| Do evenly matched counter-rotating disks cancel? | No; the speed gap trends with the light split the opposite way, likely a measurement effect (untested) | Ch. 12 |
 
 - **What is established:** a MOND-like extra pull, sourced by every mass, gas included, fits galaxies, dwarfs, the Milky Way and the Solar System. It scales with visible mass and switches off in strong gravity. It holds point by point.
 - **What is not established:** anything that makes HFT different from MOND. Handedness, corkscrew wakes, memory, discrete classes, timing effects, angle effects and the 8D extension have all come back not detected, not supported or blocked.
@@ -1427,6 +1475,8 @@ Not supported. A possible gap near g_c between faint and dense disks could be te
   - **A small angle effect (about 0.03 dex):** settled gas at large angles is needed, about 20 galaxies per angle range with resolved radio or millimetre maps. No current survey has them.
   - **Feature heights:** disk-only galaxies with well-sampled features, or visible-matter models rebuilt at higher resolution, would show whether the weak features are the data or the physics.
   - **The slow dwarfs:** published gas turbulence and independent tilt measurements for those galaxies.
+  - **The two-disk speed difference against the light split (Chapter 12):** simulated two-disk spectra with known, equal-speed disks put through the same fitting, to see whether the separation method makes the trend.
+  - **A possible gap near g_c between faint and dense disks (Chapter 12):** a pre-registered test on a larger, more complete disk sample.
 
 ## Results we have not checked
 
@@ -1551,6 +1601,6 @@ Not supported. A possible gap near g_c between faint and dense disks could be te
 | Ch. 9 | `failure-set-classes/` (`FAILURE-SET-TESTS-REPORT.md`, `FEATURE-HEIGHTS-2-REPORT.md`), `things-rebuild/` (`README.md`) |
 | Ch. 10 | `phase14-8d-light/PHASE14-8D-LIGHT-REPORT.md` (light against mass), `decisive-tests/DECISIVE-TESTS-REPORT.md` (Test 1) |
 | Ch. 11 | `phase13-reafference-angle/`, `phase13b-exploratory-sin/`, `phase14-8d-light/PHASE14-8D-LIGHT-REPORT.md` (motor model, held-out shapes), `decisive-tests/DECISIVE-TESTS-REPORT.md` (Test 2) |
-| Ch. 12 | `russell-tests/` (`TEST4-PREREGISTRATION.md`, `TEST4-REPORT.md`, `TEST2-PREREGISTRATION.md`, `TEST2-REPORT.md`) |
+| Ch. 12 | `russell-tests/` (`TEST4-PREREGISTRATION.md`, `TEST4-REPORT.md`, `TEST2-PREREGISTRATION.md`, `TEST2-REPORT.md`, `TEST3-PREREGISTRATION.md`, `TEST3-REPORT.md`) |
 | Whole study in one document | `HFT-STUDY-COMPLETE-OVERVIEW.md` (with every formula), `HFT-STUDY-DATA-APPENDIX.md` (data sources; written 10 November) |
 | Results we have not checked | `external/2026-11-06-simulations-handoff/` |
