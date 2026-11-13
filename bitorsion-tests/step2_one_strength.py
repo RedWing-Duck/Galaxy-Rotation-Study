@@ -20,6 +20,7 @@ for s in systems:
         if a.get("gap") is None or not a.get("egap"): continue
         pred = v_of(a["R_kpc"], a["gN"], fct, KB) - v_of(a["R_kpc"], a["gN"], fco, KB)
         c += (a["gap"] - pred) ** 2 / a["egap"] ** 2
+    c = np.where(np.isfinite(c), c, np.inf)   # unphysical (1 + kappa*s < 0) excluded
     curves.append(c)
 C = sum(curves); i = int(np.argmin(C)); bs = []
 for _ in range(2000):
@@ -52,6 +53,15 @@ kmed = float(np.median(kx[cr]))
 E3 = {}
 for s in (1.0, 0.8):
     E3[f"s={s}"] = dict(kappa=dE3 / (s * kmed), err=eE3 / (s * kmed), delta_dex=dE3, delta_err=eE3, k_median=kmed, n_counter=int(cr.sum()), n_aligned=int(al.sum()))
+KBW = np.round(np.arange(-3, 20.0001, 0.05), 3); cw = []
+for s in systems:
+    fco = s["flux_frac_co"]; fct = 1 - fco; c = np.zeros(len(KBW))
+    for a in s["annuli"]:
+        if a.get("gap") is None or not a.get("egap"): continue
+        c += (a["gap"] - (v_of(a["R_kpc"], a["gN"], fct, KBW) - v_of(a["R_kpc"], a["gN"], fco, KBW))) ** 2 / a["egap"] ** 2
+    cw.append(np.where(np.isfinite(c), c, np.inf))
+CW = sum(cw); bw = [KBW[int(np.argmin(sum(cw[j] for j in rng.integers(0, len(cw), len(cw)))))] for _ in range(2000)]
+E1["variant_wide_grid_-3_to_20"] = dict(kappa=float(KBW[int(np.argmin(CW))]), err=float(np.std(bw)), ci95=[float(np.percentile(bw, 2.5)), float(np.percentile(bw, 97.5))], chi2_min=float(CW.min()), chi2_at_0=float(CW[np.argmin(abs(KBW))]))
 out.update(E1=E1, E2=E2, E3=E3)
 # ---------- agreement (primary: E2 q=0.5, E3 s=1)
 used = {"E2": E2["q=0.5"], "E3": E3["s=1.0"]}
