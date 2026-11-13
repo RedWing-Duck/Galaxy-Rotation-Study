@@ -1,0 +1,1432 @@
+{
+ "erratum": {
+  "joint_eps_h": -0.25,
+  "err_boot": 0.17576367365016013,
+  "ci95": [
+   -0.51,
+   0.1751249999999993
+  ],
+  "n_systems": 17,
+  "n_points": 88,
+  "same_sign": 0.6470588235294118,
+  "detection": false,
+  "test3": {
+   "rho": -0.6873978215706025,
+   "p": 0.00229512123622836,
+   "eps_h": -1.67,
+   "ci95": [
+    -1.9401249999999999,
+    -0.7398750000000007
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false
+  },
+  "original": {
+   "eps": -0.175,
+   "err_boot": 0.145,
+   "ci95": [
+    -0.38,
+    0.17
+   ]
+  }
+ },
+ "against_the_trend": {
+  "rho": -0.22200862221743267,
+  "p": 0.39177441322182255,
+  "eps_h": 2.15,
+  "ci95": [
+   2.15,
+   2.15
+  ],
+  "n_points": 84,
+  "n_galaxies": 17,
+  "present": false,
+  "absent": false
+ },
+ "reverse": {
+  "rho": -0.44635201522615686,
+  "p": 0.07249547234747904,
+  "eps_h": -2.05,
+  "ci95": [
+   -2.15,
+   -1.865
+  ],
+  "n_points": 87,
+  "n_galaxies": 17,
+  "present": false,
+  "absent": false
+ },
+ "common": [
+  {
+   "rho": -0.7731342989969503,
+   "p": 0.0002731102152045562,
+   "eps_h": -1.355,
+   "ci95": [
+    -1.68,
+    1.2754999999999972
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": false,
+   "absent": false,
+   "setting": {
+    "rz": 0.3,
+    "rphi": 0.5,
+    "flare": 0.0,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.7143524097657086,
+   "p": 0.0012741385794846657,
+   "eps_h": -1.77,
+   "ci95": [
+    -2.11,
+    -0.5298750000000008
+   ],
+   "n_points": 84,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.3,
+    "rphi": 0.5,
+    "flare": 0.0,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.6773752509092665,
+   "p": 0.0028138877246274333,
+   "eps_h": -0.96,
+   "ci95": [
+    -1.46,
+    1.4953749999999981
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": false,
+   "absent": false,
+   "setting": {
+    "rz": 0.3,
+    "rphi": 0.5,
+    "flare": 0.5,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.7238115367004943,
+   "p": 0.001020468854052428,
+   "eps_h": -1.475,
+   "ci95": [
+    -1.8051249999999999,
+    0.10587499999999522
+   ],
+   "n_points": 87,
+   "n_galaxies": 17,
+   "present": false,
+   "absent": false,
+   "setting": {
+    "rz": 0.3,
+    "rphi": 0.5,
+    "flare": 0.5,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.4229426866921116,
+   "p": 0.09074744087582194,
+   "eps_h": -0.49,
+   "ci95": [
+    -1.275,
+    1.9859999999999947
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": false,
+   "absent": false,
+   "setting": {
+    "rz": 0.3,
+    "rphi": 0.5,
+    "flare": 1.0,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.7501714982747433,
+   "p": 0.0005233178860610321,
+   "eps_h": -1.125,
+   "ci95": [
+    -1.51,
+    0.9952499999999986
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": false,
+   "absent": false,
+   "setting": {
+    "rz": 0.3,
+    "rphi": 0.5,
+    "flare": 1.0,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.750939055963545,
+   "p": 0.0005126311774232285,
+   "eps_h": -1.43,
+   "ci95": [
+    -1.665,
+    -0.395
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.3,
+    "rphi": 0.75,
+    "flare": 0.0,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.7039704268079732,
+   "p": 0.001610168232188599,
+   "eps_h": -1.71,
+   "ci95": [
+    -2.045,
+    -0.5592500000000041
+   ],
+   "n_points": 86,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.3,
+    "rphi": 0.75,
+    "flare": 0.0,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.6794210506336836,
+   "p": 0.0027009031579131957,
+   "eps_h": -1.185,
+   "ci95": [
+    -1.46,
+    0.03
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": false,
+   "absent": false,
+   "setting": {
+    "rz": 0.3,
+    "rphi": 0.75,
+    "flare": 0.5,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.7213453985856714,
+   "p": 0.0010821820215491992,
+   "eps_h": -1.525,
+   "ci95": [
+    -1.77,
+    -0.675
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.3,
+    "rphi": 0.75,
+    "flare": 0.5,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.4471757969455651,
+   "p": 0.0719065359470303,
+   "eps_h": -0.855,
+   "ci95": [
+    -1.2851249999999999,
+    0.32537499999999797
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": false,
+   "absent": false,
+   "setting": {
+    "rz": 0.3,
+    "rphi": 0.75,
+    "flare": 1.0,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.7484729178487223,
+   "p": 0.0005476268251978922,
+   "eps_h": -1.29,
+   "ci95": [
+    -1.55,
+    -0.2993750000000034
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.3,
+    "rphi": 0.75,
+    "flare": 1.0,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.7312099510449626,
+   "p": 0.0008525079484216851,
+   "eps_h": -1.465,
+   "ci95": [
+    -1.7,
+    -0.699625000000002
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.3,
+    "rphi": 1.0,
+    "flare": 0.0,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.7122136274034762,
+   "p": 0.001338153109708511,
+   "eps_h": -1.655,
+   "ci95": [
+    -1.975,
+    -0.9048750000000008
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.3,
+    "rphi": 1.0,
+    "flare": 0.0,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.6810112059745383,
+   "p": 0.002615663283644308,
+   "eps_h": -1.28,
+   "ci95": [
+    -1.515,
+    -0.4948750000000007
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.3,
+    "rphi": 1.0,
+    "flare": 0.5,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.7164131223560257,
+   "p": 0.0012148683936761934,
+   "eps_h": -1.525,
+   "ci95": [
+    -1.785,
+    -0.7048750000000007
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.3,
+    "rphi": 1.0,
+    "flare": 0.5,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.5479132017519837,
+   "p": 0.022789637069879177,
+   "eps_h": -1.075,
+   "ci95": [
+    -1.37,
+    -0.14475000000000135
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.3,
+    "rphi": 1.0,
+    "flare": 1.0,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.7460067797338995,
+   "p": 0.0005845849010933814,
+   "eps_h": -1.36,
+   "ci95": [
+    -1.58,
+    -0.45
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.3,
+    "rphi": 1.0,
+    "flare": 1.0,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.7374928280845433,
+   "p": 0.0007284739339445053,
+   "eps_h": -1.485,
+   "ci95": [
+    -1.765,
+    -0.01437500000000341
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.5,
+    "rphi": 0.5,
+    "flare": 0.0,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.7221399497366258,
+   "p": 0.0010619716372203076,
+   "eps_h": -1.715,
+   "ci95": [
+    -2.0151250000000003,
+    -0.6493750000000035
+   ],
+   "n_points": 86,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.5,
+    "rphi": 0.5,
+    "flare": 0.0,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.7928634039155328,
+   "p": 0.0001468638904564375,
+   "eps_h": -1.22,
+   "ci95": [
+    -1.54,
+    0.5852499999999986
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": false,
+   "absent": false,
+   "setting": {
+    "rz": 0.5,
+    "rphi": 0.5,
+    "flare": 0.5,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.7320662720697753,
+   "p": 0.0008346409927650236,
+   "eps_h": -1.5,
+   "ci95": [
+    -1.775,
+    -0.12450000000000273
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.5,
+    "rphi": 0.5,
+    "flare": 0.5,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.6437365868117476,
+   "p": 0.005295690807063678,
+   "eps_h": -0.89,
+   "ci95": [
+    -1.385125,
+    1.2601249999999993
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": false,
+   "absent": false,
+   "setting": {
+    "rz": 0.5,
+    "rphi": 0.5,
+    "flare": 1.0,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.7928634039155328,
+   "p": 0.0001468638904564375,
+   "eps_h": -1.24,
+   "ci95": [
+    -1.54,
+    0.4301249999999993
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": false,
+   "absent": false,
+   "setting": {
+    "rz": 0.5,
+    "rphi": 0.5,
+    "flare": 1.0,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.6828637297079105,
+   "p": 0.002519141617945042,
+   "eps_h": -1.52,
+   "ci95": [
+    -1.760125,
+    -0.79
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.5,
+    "rphi": 0.75,
+    "flare": 0.0,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.733768116831591,
+   "p": 0.0008000514867308337,
+   "eps_h": -1.675,
+   "ci95": [
+    -1.995,
+    -0.9043750000000035
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.5,
+    "rphi": 0.75,
+    "flare": 0.0,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.7657358846524819,
+   "p": 0.0003393996715964575,
+   "eps_h": -1.325,
+   "ci95": [
+    -1.540125,
+    -0.5198750000000008
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.5,
+    "rphi": 0.75,
+    "flare": 0.5,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.679566553290161,
+   "p": 0.0026930105554286666,
+   "eps_h": -1.53,
+   "ci95": [
+    -1.765,
+    -0.4998750000000007
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.5,
+    "rphi": 0.75,
+    "flare": 0.5,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.6633926657983658,
+   "p": 0.003693652308375931,
+   "eps_h": -1.1,
+   "ci95": [
+    -1.405,
+    0.13037499999999796
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": false,
+   "absent": false,
+   "setting": {
+    "rz": 0.5,
+    "rphi": 0.75,
+    "flare": 1.0,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.7657358846524819,
+   "p": 0.0003393996715964575,
+   "eps_h": -1.34,
+   "ci95": [
+    -1.57,
+    -0.4143750000000034
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.5,
+    "rphi": 0.75,
+    "flare": 1.0,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.697116606127023,
+   "p": 0.0018695165107432347,
+   "eps_h": -1.515,
+   "ci95": [
+    -1.765,
+    -0.6647500000000014
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.5,
+    "rphi": 1.0,
+    "flare": 0.0,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.7114198493138776,
+   "p": 0.0013625747101145248,
+   "eps_h": -1.645,
+   "ci95": [
+    -1.97,
+    -0.7393750000000034
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.5,
+    "rphi": 1.0,
+    "flare": 0.0,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.7464699941714139,
+   "p": 0.0005774894860797085,
+   "eps_h": -1.375,
+   "ci95": [
+    -1.595,
+    -0.4992500000000041
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.5,
+    "rphi": 1.0,
+    "flare": 0.5,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.697116606127023,
+   "p": 0.0018695165107432347,
+   "eps_h": -1.515,
+   "ci95": [
+    -1.77,
+    -0.7645000000000027
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.5,
+    "rphi": 1.0,
+    "flare": 0.5,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.6781347250383295,
+   "p": 0.0027715025782285496,
+   "eps_h": -1.21,
+   "ci95": [
+    -1.455,
+    -0.3998750000000007
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.5,
+    "rphi": 1.0,
+    "flare": 1.0,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.7361422272746082,
+   "p": 0.0007537881001065409,
+   "eps_h": -1.37,
+   "ci95": [
+    -1.59,
+    -0.655
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.5,
+    "rphi": 1.0,
+    "flare": 1.0,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.6873978215706025,
+   "p": 0.00229512123622836,
+   "eps_h": -1.585,
+   "ci95": [
+    -1.845125,
+    -0.4398750000000007
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.7,
+    "rphi": 0.5,
+    "flare": 0.0,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.7317453380034823,
+   "p": 0.0008413005463891916,
+   "eps_h": -1.695,
+   "ci95": [
+    -1.98,
+    -0.6492500000000041
+   ],
+   "n_points": 87,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.7,
+    "rphi": 0.5,
+    "flare": 0.0,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.744474174986212,
+   "p": 0.0006085790779361029,
+   "eps_h": -1.375,
+   "ci95": [
+    -1.63,
+    -0.024125000000004775
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.7,
+    "rphi": 0.5,
+    "flare": 0.5,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.7271031109032005,
+   "p": 0.0009426547441452812,
+   "eps_h": -1.51,
+   "ci95": [
+    -1.755,
+    -0.34475000000000133
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.7,
+    "rphi": 0.5,
+    "flare": 0.5,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.7641300706047843,
+   "p": 0.00035543023413760807,
+   "eps_h": -1.12,
+   "ci95": [
+    -1.46,
+    0.33512499999999934
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": false,
+   "absent": false,
+   "setting": {
+    "rz": 0.7,
+    "rphi": 0.5,
+    "flare": 1.0,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.7534051940783678,
+   "p": 0.00047951508536244136,
+   "eps_h": -1.275,
+   "ci95": [
+    -1.55,
+    -0.1391250000000048
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.7,
+    "rphi": 0.5,
+    "flare": 1.0,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.6799530798207404,
+   "p": 0.0026721352791219586,
+   "eps_h": -1.58,
+   "ci95": [
+    -1.83,
+    -0.8998750000000008
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.7,
+    "rphi": 0.75,
+    "flare": 0.0,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.6890715817961642,
+   "p": 0.002216660740806638,
+   "eps_h": -1.655,
+   "ci95": [
+    -1.94,
+    -0.9191250000000049
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.7,
+    "rphi": 0.75,
+    "flare": 0.0,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.751405332975853,
+   "p": 0.0005062282467866481,
+   "eps_h": -1.42,
+   "ci95": [
+    -1.625,
+    -0.6097500000000013
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.7,
+    "rphi": 0.75,
+    "flare": 0.5,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.6890715817961642,
+   "p": 0.002216660740806638,
+   "eps_h": -1.525,
+   "ci95": [
+    -1.76,
+    -0.6448750000000008
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.7,
+    "rphi": 0.75,
+    "flare": 0.5,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.7420169817448388,
+   "p": 0.0006487516165539244,
+   "eps_h": -1.245,
+   "ci95": [
+    -1.485,
+    -0.24487500000000068
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.7,
+    "rphi": 0.75,
+    "flare": 1.0,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.7558713321931907,
+   "p": 0.00044819816689436846,
+   "eps_h": -1.35,
+   "ci95": [
+    -1.5651249999999999,
+    -0.57
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.7,
+    "rphi": 0.75,
+    "flare": 1.0,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.697324143903752,
+   "p": 0.0018611898308045932,
+   "eps_h": -1.58,
+   "ci95": [
+    -1.85,
+    -0.7698750000000008
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.7,
+    "rphi": 1.0,
+    "flare": 0.0,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.7015706849811754,
+   "p": 0.0016973759870592634,
+   "eps_h": -1.635,
+   "ci95": [
+    -1.945,
+    -0.915
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.7,
+    "rphi": 1.0,
+    "flare": 0.0,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.7336760891597854,
+   "p": 0.0008018910562177597,
+   "eps_h": -1.45,
+   "ci95": [
+    -1.675,
+    -0.74
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.7,
+    "rphi": 1.0,
+    "flare": 0.5,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.6873978215706025,
+   "p": 0.00229512123622836,
+   "eps_h": -1.52,
+   "ci95": [
+    -1.790125,
+    -0.83
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.7,
+    "rphi": 1.0,
+    "flare": 0.5,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.7277231659511313,
+   "p": 0.0009285604734306315,
+   "eps_h": -1.29,
+   "ci95": [
+    -1.525,
+    -0.6593750000000035
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.7,
+    "rphi": 1.0,
+    "flare": 1.0,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.7272749225048751,
+   "p": 0.0009387317595090213,
+   "eps_h": -1.4,
+   "ci95": [
+    -1.63,
+    -0.675
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 0.7,
+    "rphi": 1.0,
+    "flare": 1.0,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.6873978215706025,
+   "p": 0.00229512123622836,
+   "eps_h": -1.67,
+   "ci95": [
+    -1.925,
+    -0.7948750000000008
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 1.0,
+    "rphi": 0.5,
+    "flare": 0.0,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.6828637297079105,
+   "p": 0.002519141617945042,
+   "eps_h": -1.665,
+   "ci95": [
+    -1.935125,
+    -0.76
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 1.0,
+    "rphi": 0.5,
+    "flare": 0.0,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.7146952079867636,
+   "p": 0.0012641171626798786,
+   "eps_h": -1.52,
+   "ci95": [
+    -1.745,
+    -0.8396250000000021
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 1.0,
+    "rphi": 0.5,
+    "flare": 0.5,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.7146952079867636,
+   "p": 0.0012641171626798786,
+   "eps_h": -1.52,
+   "ci95": [
+    -1.735,
+    -0.5442500000000041
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 1.0,
+    "rphi": 0.5,
+    "flare": 0.5,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.7423075725616652,
+   "p": 0.0006438890772048947,
+   "eps_h": -1.345,
+   "ci95": [
+    -1.565,
+    -0.4448750000000007
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 1.0,
+    "rphi": 0.5,
+    "flare": 1.0,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.7423075725616652,
+   "p": 0.0006438890772048947,
+   "eps_h": -1.325,
+   "ci95": [
+    -1.565,
+    -0.4245000000000027
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 1.0,
+    "rphi": 0.5,
+    "flare": 1.0,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.6799530798207404,
+   "p": 0.0026721352791219586,
+   "eps_h": -1.64,
+   "ci95": [
+    -1.915125,
+    -0.8697500000000014
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 1.0,
+    "rphi": 0.75,
+    "flare": 0.0,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.6799530798207404,
+   "p": 0.0026721352791219586,
+   "eps_h": -1.64,
+   "ci95": [
+    -1.925,
+    -0.9347500000000014
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 1.0,
+    "rphi": 0.75,
+    "flare": 0.0,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.7146952079867636,
+   "p": 0.0012641171626798786,
+   "eps_h": -1.525,
+   "ci95": [
+    -1.76,
+    -0.8297500000000013
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 1.0,
+    "rphi": 0.75,
+    "flare": 0.5,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.7122136274034762,
+   "p": 0.001338153109708511,
+   "eps_h": -1.52,
+   "ci95": [
+    -1.76,
+    -0.555
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 1.0,
+    "rphi": 0.75,
+    "flare": 0.5,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.7106887878392304,
+   "p": 0.0013853901747520828,
+   "eps_h": -1.375,
+   "ci95": [
+    -1.59,
+    -0.57
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 1.0,
+    "rphi": 0.75,
+    "flare": 1.0,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.7077816389541459,
+   "p": 0.0014792531380718897,
+   "eps_h": -1.395,
+   "ci95": [
+    -1.61,
+    -0.6348750000000007
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 1.0,
+    "rphi": 0.75,
+    "flare": 1.0,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.6990041451373702,
+   "p": 0.0017948990917737793,
+   "eps_h": -1.61,
+   "ci95": [
+    -1.9201249999999999,
+    -0.9148750000000008
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 1.0,
+    "rphi": 1.0,
+    "flare": 0.0,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.6948425633204647,
+   "p": 0.0019627721991133267,
+   "eps_h": -1.615,
+   "ci95": [
+    -1.935,
+    -0.8598750000000007
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 1.0,
+    "rphi": 1.0,
+    "flare": 0.0,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.7122136274034762,
+   "p": 0.001338153109708511,
+   "eps_h": -1.51,
+   "ci95": [
+    -1.775,
+    -0.7798750000000008
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 1.0,
+    "rphi": 1.0,
+    "flare": 0.5,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.7146952079867636,
+   "p": 0.0012641171626798786,
+   "eps_h": -1.515,
+   "ci95": [
+    -1.78,
+    -0.7998750000000008
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 1.0,
+    "rphi": 1.0,
+    "flare": 0.5,
+    "align": "sph"
+   }
+  },
+  {
+   "rho": -0.7100758533915842,
+   "p": 0.001404760520688378,
+   "eps_h": -1.405,
+   "ci95": [
+    -1.6401249999999998,
+    -0.8247500000000013
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 1.0,
+    "rphi": 1.0,
+    "flare": 1.0,
+    "align": "cyl"
+   }
+  },
+  {
+   "rho": -0.7117427585907179,
+   "p": 0.001352596102498254,
+   "eps_h": -1.405,
+   "ci95": [
+    -1.645125,
+    -0.7697500000000014
+   ],
+   "n_points": 88,
+   "n_galaxies": 17,
+   "present": true,
+   "absent": false,
+   "setting": {
+    "rz": 1.0,
+    "rphi": 1.0,
+    "flare": 1.0,
+    "align": "sph"
+   }
+  }
+ ],
+ "reading_part2": "partly"
+}

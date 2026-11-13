@@ -11,7 +11,7 @@
 - **The extra pull is sourced by all visible matter, gas included, not by starlight alone.** In gas-dominated dwarfs with independently measured star masses, a stars-only field predicts speeds about one-third too low. The gas counts with a weight of about 1, with a 95% range of 0.49–2.5.
 
 **Handedness and the angle between gas and stars**
-- **Handedness, HFT's distinguishing feature, has not been detected.** The cosmic version is below 0.07, and the local version lies between about −0.4 and +0.2. Not detected is not the same as disproved.
+- **Handedness, HFT's distinguishing feature, has not been detected.** The cosmic version is below 0.07, and the local version lies between about −0.5 and +0.2 (corrected 13 November; see the erratum in Chapter 7). Not detected is not the same as disproved.
 - **No angle shape survives the turbulence correction.** Gas rotating at an angle to its stars is slower, but neither a sin shape (peaking at 90°) nor a cos shape (growing to 180°) holds up once gas turbulence is corrected for. The cos "watch item" did not survive a split-sample check.
 - **Settled gas at 90° shows no large slowdown.** In 15 polar-ring galaxies, any slowdown is under about 0.07 dex. That rules out the large raw slowdown (0.28 dex) seen in unsettled gas.
 
@@ -794,6 +794,7 @@ Rules were fixed before any fitting, including a detection rule.
 
 - In all 17 galaxies the two disks separated in at least two rings: 88 rings in total, 0.38–2.12 effective radii; 152 of 194 usable wedges separated.
 - Joint result: ε_h = −0.18 ± 0.15 (error from resampling galaxies), 95% range −0.38 to +0.17; consistent with zero at 1.2σ. Same-sign fraction 53%; 3 galaxies beyond 3σ the other way. The detection rule was not met on any count.
+- *Erratum, 13 November:* the random-motion correction used one wrong sign (+0.5·σ_R² where the Jeans equation gives −0.5·σ_R²), so every ring was over-corrected. With the corrected formula, ε_h = −0.25 ± 0.18 (95% range −0.51 to +0.18), still not detected. Details in `bitorsion-tests/THICKNESS-REPORT.md`.
 - Variants: anisotropy (the balance of star motions in different directions) β = −0.3: −0.21 ± 0.14; β = +0.3: −0.105 ± 0.15; no drift correction: −0.325 ± 0.19. None detected.
 - The measured gaps between disks (median |43| km/s, both signs) are much larger than any handed effect the theory allows (median 9.5 km/s at ε_h = +0.4). They come mostly from the two disks being different star populations with different thickness and random motions. The error quoted includes that galaxy-to-galaxy scatter; the narrower formal ±0.03 is not trustworthy.
 - If "co" is defined instead as the disk the ionised gas follows: ε_h = +0.45 ± 0.28 (14 galaxies), the opposite sign, still not detected. In 10 of those 14 the gas follows the fainter disk. The two definitions disagree and are reported separately, not averaged.
@@ -864,7 +865,7 @@ Blocked: ruled out with existing reachable data. A small direct test on the few 
 
 *Update, 11 November:* the ATLAS3D maps turned out to be public, and published HI speeds exist for 16 of its galaxies. That test, together with 15 polar-ring galaxies, is in Chapter 11.
 
-**Chapter verdict:** Handedness is not detected anywhere it can be measured. Cosmic handedness is essentially ruled out (|ε_h| < 0.07); local handedness is limited to roughly −0.4 to +0.2, and testing it further needs the theory to say what sets the field's direction.
+**Chapter verdict:** Handedness is not detected anywhere it can be measured. Cosmic handedness is essentially ruled out (|ε_h| < 0.07); local handedness is limited to roughly −0.5 to +0.2 (after the 13 November correction), and testing it further needs the theory to say what sets the field's direction.
 
 ## 8. Checking the equations from the inside
 
@@ -1627,6 +1628,26 @@ In plain terms: neither the fitting nor imperfect templates create the trend. It
 
 Template mismatch: ruled out. Drift correction: possible only with a factor-2 error. The trend remains a measured pattern with no identified ordinary cause. It could be settled by measured disk thicknesses, or by two-disk galaxies with resolved gas, which needs no drift correction.
 
+### Thickness, a corrected formula, and two classic counter-rotating galaxies
+
+**What we found.**
+
+- **An error in the random-motion correction.** It had one sign wrong (+0.5·σ_R² where the Jeans equation gives −0.5·σ_R²), so every ring was over-corrected.
+  - With the formula fixed, local handedness is ε_h = −0.25 ± 0.18 (95% range −0.51 to +0.18), still not detected.
+  - The two-disk trend survives (ρ = −0.69).
+- **Thickness and anisotropy can't be measured for these 17 galaxies**, so they were varied over generous physical ranges.
+  - With the same physics for both disks, the trend survives every one of 72 settings (ρ from −0.79 to −0.42).
+  - It weakens only if, in every ring, the brighter disk is given the largest possible correction and the fainter the smallest. Even then it overshoots into an opposite effect instead of vanishing.
+- **NGC 4550 and NGC 3593** (Coccato et al. 2013) both have ionized gas rotating with their secondary disk.
+  - Both are consistent with the standard correction.
+  - Their published dispersions are only ranges, so they cannot exclude a doubled one either: cannot tell.
+  - NGC 4550's two disks have measured thicknesses: the main one is razor-thin, the secondary thicker. The thicker, hotter disk is the slower one, as ordinary random-motion lag predicts.
+
+**What it means.**
+In plain terms: the correction formula had a mistake, now fixed. It changes the handedness limits a little but not the conclusions. The two-disk trend survives every reasonable assumption about the disks' thickness. It would take the brighter disk being at the physical extreme of thickness or hotness in every galaxy to explain it away.
+
+The trend remains unexplained. Settling it needs two-disk galaxies with resolved cold gas, mapped at MaNGA's resolution.
+
 **Chapter verdict:** A direction-free twist is a clean idea and fits the cosmic null, but the data do not support it as one effect. The two-disk galaxies and the counter-rotating gas need it with opposite signs, and no angle shape fits the gas.
 
 One useful result came out of it: the two-disk speed trend is not made by the fitting method, nor by template mismatch. It would need the random-motion correction to be about twice too small. It is now the best remaining lead for anything that depends on counter-rotation, but no model yet fits it.
@@ -1643,7 +1664,7 @@ One useful result came out of it: the two-disk speed trend is not made by the fi
 | Eight discrete classes? | No preference for eight found (preliminary) | Ch. 4 |
 | Does the field remember a galaxy's history? | No detectable memory (≤ 1–2% in speed) | Ch. 5 |
 | Does the LMC's wake twist like a corkscrew? | No; one ~2σ lopsidedness to watch | Ch. 6 |
-| Is there handedness? | Not detected anywhere: local −0.4 to +0.2; cosmic below 0.07 | Ch. 5, 7 |
+| Is there handedness? | Not detected anywhere: local −0.5 to +0.2 (corrected); cosmic below 0.07 | Ch. 5, 7 |
 | Does the working law hold point by point? | Yes: speeds match to a few per cent in every range of pull; worst galaxies explained by their data; slow dwarfs unexplained | Ch. 8 |
 | Is the switch-off keyed to pitch or to inert matter? | No; the pull of visible matter is as good a key as any | Ch. 8 |
 | Does the shape of a model's failure diagnose the problem? | Yes (p = 0.0001); failures do not sit at the switch-off | Ch. 9 |
@@ -1659,6 +1680,7 @@ One useful result came out of it: the two-disk speed trend is not made by the fi
 | What would a gradient–rotation handedness term do? | No speed effect; a vertical offset between co- and counter-rotating material, untested | Ch. 13 |
 | Is the two-disk speed-gap trend made by the fitting? | No; mocks with equal gravity show no trend. Cause unknown | Ch. 14 |
 | …or by template mismatch, or the random-motion correction? | Not mismatch; only a correction about twice too small could remove it, and the trend follows light, not dispersion | Ch. 14 |
+| …or by disk thickness or anisotropy? | Not with the same physics for both disks; only at the physical extreme for the brighter disk in every ring | Ch. 14 |
 | Can a direction-free twist (bitorsion) explain counter-rotation? | No single strength: two-disk galaxies and counter-rotating gas need opposite signs; no angle shape fits | Ch. 14 |
 
 - **What is established:** a MOND-like extra pull, sourced by every mass, gas included, fits galaxies, dwarfs, the Milky Way and the Solar System. It scales with visible mass and switches off in strong gravity. It holds point by point.
@@ -1817,6 +1839,6 @@ One useful result came out of it: the two-disk speed trend is not made by the fi
 | Ch. 11 | `phase13-reafference-angle/`, `phase13b-exploratory-sin/`, `phase14-8d-light/PHASE14-8D-LIGHT-REPORT.md` (motor model, held-out shapes), `decisive-tests/DECISIVE-TESTS-REPORT.md` (Test 2) |
 | Ch. 12 | `russell-tests/` (`TEST4-PREREGISTRATION.md`, `TEST4-REPORT.md`, `TEST2-PREREGISTRATION.md`, `TEST2-REPORT.md`, `TEST3-PREREGISTRATION.md`, `TEST3-REPORT.md`) |
 | Ch. 13 | `torsion-tests/` (`A-`, `B-`, `C-PREREGISTRATION.md` and `-REPORT.md`; `tegr_weak_field.py`), `docs/hft_lagrangian_current.png` |
-| Ch. 14 | `bitorsion-tests/` (`STEP1–3-PREREGISTRATION.md` and `-REPORT.md`, `CAUSES-PREREGISTRATION.md`, `CAUSES-REPORT.md`, mock fits in `mock_results/`) |
+| Ch. 14 | `bitorsion-tests/` (`STEP1–3-PREREGISTRATION.md` and `-REPORT.md`, `CAUSES-PREREGISTRATION.md`, `CAUSES-REPORT.md`, `THICKNESS-PREREGISTRATION.md`, `THICKNESS-REPORT.md`, mock fits in `mock_results/`) |
 | Whole study in one document | `HFT-STUDY-COMPLETE-OVERVIEW.md` (with every formula), `HFT-STUDY-DATA-APPENDIX.md` (data sources; written 10 November) |
 | Results we have not checked | `external/2026-11-06-simulations-handoff/` |
