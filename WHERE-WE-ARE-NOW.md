@@ -16,6 +16,7 @@
 - **Settled gas at 90° shows no large slowdown.** In 15 polar-ring galaxies, any slowdown is under about 0.07 dex. That rules out the large raw slowdown (0.28 dex) seen in unsettled gas.
 
 **Other signatures**
+- **Disks do not settle at the switch-off point.** A second Russell-inspired idea, that disk densities gather at the balance point g_c, is not supported (Chapter 12).
 - **Handedness does not hide in growing or decaying galaxies.** An idea taken from Walter Russell's writings says handedness might cancel in balanced galaxies and show only in growing (star-forming) or decaying (quenched) ones. Tested separately in each group, it is not detected. In growing galaxies the limit is below 0.09 (Chapter 12).
 - **The 8-dimensional extension of John's motor model adds nothing** until the theory says how the extra planes couple.
 - **No corkscrew** in the Large Magellanic Cloud's wake.
@@ -1339,7 +1340,45 @@ In plain terms: splitting galaxies into growing, balanced and decaying does not 
 
 Not detected (cosmic); cannot tell, leaning not supported (local). There are too few quenched galaxies with measured outer gas rotation (65) to test the decaying side well.
 
-*Tests 2 (do disks settle at the balance point?) and 3 (do balanced counter-rotating disks cancel?) follow, each run when John signals.*
+### Do galaxy disks settle at the balance point?
+
+**What the theory predicted.**
+Rules were fixed in advance.
+
+- **Russell's picture:** matter accumulates where inward and outward motion balance.
+- **For the switched bridge,** the balance point is the switch-off threshold g_c, where the switch is exactly half on.
+- **Prediction:** each disk's own characteristic pull should pile up at g_c and rarely exceed it.
+  - "Pile-up": the most common value lies within g_c's uncertainty range, and is closer to g_c than to MOND's a₀.
+  - "Ceiling": 95% of disks lie below the top of that range.
+- **Stated in advance:**
+  - earlier studies found disk densities clustering near MOND's scale instead;
+  - g_c was fitted on these same galaxies, so a ceiling in the visible pull would be partly circular.
+
+**What we tested it with.**
+
+- **Primary measure:** each SPARC disk's central density turned into a pull (2πGΣ₀, mass-to-light ratio 0.5), for the 153 main galaxies.
+- **Variants:**
+  - all 175 galaxies;
+  - the visible matter's own pull at 2.2 disk scale lengths, where a disk's rotation peaks (148 galaxies).
+
+**What we found.**
+
+| Measure | Most common value against g_c | Top 5% against g_c | Share above g_c | Reading |
+|---|---|---|---|---|
+| Disk central density (primary) | 0.71 dex below (about 5 times) | 1.06 dex above (about 11 times) | 44% | Not supported |
+| Same, all 175 galaxies | 0.73 dex below | 1.05 dex above | 41% | Not supported |
+| Visible pull at the rotation peak | 1.50 dex below | 0.08 dex below | 3% | Ceiling only |
+
+- **Two groups of disks.** They fall into a large faint group, about 0.7 dex below g_c, and a dense group about 0.4 dex above it.
+- **The ceiling is in the variant only,** and it is the one that is partly circular, as stated in advance.
+- **Noticed afterwards, not tested:** the gap between the two groups falls near g_c. Only 2 galaxies sit just above g_c, against 5–8 in neighbouring bins. That is too few to count, and it is not a finding.
+
+**What it means.**
+In plain terms: disks do not gather at the switch-off point, and many are much denser than it. The working law handles those dense centres by switching the extra pull off there, as before.
+
+Not supported. A possible gap near g_c between faint and dense disks could be tested separately on a larger, more complete sample.
+
+*Test 3 (do balanced counter-rotating disks cancel?) follows when John signals.*
 
 ## Where things stand
 
@@ -1362,6 +1401,7 @@ Not detected (cosmic); cannot tell, leaning not supported (local). There are too
 | Does an 8D motor model add anything? | Not without a rule for coupling the extra planes | Ch. 11 |
 | Does the gas–star angle change the pull? | No shape survives the turbulence correction; settled polar gas shows no slowdown above 0.07 dex | Ch. 11 |
 | Does handedness show only in growing or decaying galaxies (Russell's balance)? | Not detected; below 0.09 in growing galaxies; counter-rotating gas hint does not meet the rule | Ch. 12 |
+| Do disks settle at the switch-off balance point g_c? | No; disks split into a faint group below g_c and a dense group above it | Ch. 12 |
 
 - **What is established:** a MOND-like extra pull, sourced by every mass, gas included, fits galaxies, dwarfs, the Milky Way and the Solar System. It scales with visible mass and switches off in strong gravity. It holds point by point.
 - **What is not established:** anything that makes HFT different from MOND. Handedness, corkscrew wakes, memory, discrete classes, timing effects, angle effects and the 8D extension have all come back not detected, not supported or blocked.
@@ -1511,6 +1551,6 @@ Not detected (cosmic); cannot tell, leaning not supported (local). There are too
 | Ch. 9 | `failure-set-classes/` (`FAILURE-SET-TESTS-REPORT.md`, `FEATURE-HEIGHTS-2-REPORT.md`), `things-rebuild/` (`README.md`) |
 | Ch. 10 | `phase14-8d-light/PHASE14-8D-LIGHT-REPORT.md` (light against mass), `decisive-tests/DECISIVE-TESTS-REPORT.md` (Test 1) |
 | Ch. 11 | `phase13-reafference-angle/`, `phase13b-exploratory-sin/`, `phase14-8d-light/PHASE14-8D-LIGHT-REPORT.md` (motor model, held-out shapes), `decisive-tests/DECISIVE-TESTS-REPORT.md` (Test 2) |
-| Ch. 12 | `russell-tests/` (`TEST4-PREREGISTRATION.md`, `TEST4-REPORT.md`) |
+| Ch. 12 | `russell-tests/` (`TEST4-PREREGISTRATION.md`, `TEST4-REPORT.md`, `TEST2-PREREGISTRATION.md`, `TEST2-REPORT.md`) |
 | Whole study in one document | `HFT-STUDY-COMPLETE-OVERVIEW.md` (with every formula), `HFT-STUDY-DATA-APPENDIX.md` (data sources; written 10 November) |
 | Results we have not checked | `external/2026-11-06-simulations-handoff/` |
