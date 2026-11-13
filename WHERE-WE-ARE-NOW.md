@@ -1,6 +1,6 @@
 # Where We Are Right Now: Testing Helix Field Theory Against the Sky
 
-*Status as of 13 November 2026 (first edition 8 November; Chapters 8–11 added 12 November; Chapters 12 and 13 added 13 November). Prepared for John Holder. Theory by Clinton Desveaux.*
+*Status as of 13 November 2026 (first edition 8 November; Chapters 8–11 added 12 November; Chapters 12–14 added 13 November). Prepared for John Holder. Theory by Clinton Desveaux.*
 
 ## The short version
 
@@ -19,7 +19,8 @@
 - **Disks do not settle at the switch-off point.** A second Russell-inspired idea, that disk densities gather at the balance point g_c, is not supported (Chapter 12).
 - **The switch-off can be written as torsion.** In a weak field, torsion is the square of the pull, so "switch off above a critical torsion" is exactly the fitted switch-off (Chapter 13).
 - **A handedness term that fits every null:** a gradient–rotation coupling would leave speeds untouched and push co- and counter-rotating material vertically apart. Not yet testable here (Chapter 13).
-- **Evenly matched opposite disks do not cancel.** A third idea, that handedness cancels when two counter-rotating disks are equal, is not seen. The speed gap trends with the light split the opposite way, more likely a measurement effect (Chapter 12).
+- **Evenly matched opposite disks do not cancel.** A third idea, that handedness cancels when two counter-rotating disks are equal, is not seen. The speed gap trends with the light split the opposite way. Mock spectra show the fitting does not create that trend, so its cause is unknown (Chapters 12 and 14).
+- **A direction-free twist (bitorsion) does not fit as one effect.** Two-disk galaxies and counter-rotating gas would need it with opposite signs (Chapter 14).
 - **Handedness does not hide in growing or decaying galaxies.** An idea taken from Walter Russell's writings says handedness might cancel in balanced galaxies and show only in growing (star-forming) or decaying (quenched) ones. Tested separately in each group, it is not detected. In growing galaxies the limit is below 0.09 (Chapter 12).
 - **The 8-dimensional extension of John's motor model adds nothing** until the theory says how the extra planes couple.
 - **No corkscrew** in the Large Magellanic Cloud's wake.
@@ -1525,6 +1526,77 @@ Each also needs a value for the coupling strength κ.
 
 **Chapter verdict:** One gap is closed: the switch-off is "linear in torsion", matching the data exactly. Pure rotations of the 8D planes cannot produce handedness. A gradient–rotation term can, but it would show up as a vertical offset between oppositely rotating material, not as a speed difference. That points the handedness search to a new kind of observation.
 
+## 14. Bitorsion: a twist that does not care about direction
+
+Test B showed that tipping the 8D planes into each other produces an effect that depends only on whether two rotations are with or against each other, not on which way either one turns. John asked whether such a direction-free "bitorsion" could explain galaxies with two counter-rotating components without having to pick a direction.
+
+In galaxy terms, bitorsion means each component feels the extra pull scaled by the share of the galaxy's mass rotating against it: g = g_N + (1 + κ_b·s)·W·√(g_N·a₀), with s the opposed share. Flipping every rotation changes nothing, so it does not conflict with the cosmic-direction limit. In a two-disk galaxy, the fainter disk sees more opposed matter than the brighter one, so the gap between them should grow with the imbalance. That is the pattern seen in Test 3 (Chapter 12).
+
+Three steps were run in order, each with rules written in advance.
+
+### Is the two-disk trend made by the fitting?
+
+**What we tested it with.**
+- Mock spectra for all 152 separated wedges of the 17 two-disk galaxies, in which both disks feel identical gravity.
+- They were run through the identical separation and analysis pipeline, in three independent noise realisations.
+
+**What we found.**
+- **Mock gaps come back near zero:** median 1–4.5 km/s.
+- **No trend with the light split:** rank correlations of +0.15, −0.08 and +0.35, against −0.74 in the real galaxies.
+
+**What it means.**
+In plain terms: the separation method does not create the trend. It is a real pattern in the measurements, though template mismatch and errors in the random-motion correction remain possible ordinary causes. This replaces the earlier "likely a measurement effect" with "not made by the fitting; cause unknown".
+
+### Can one bitorsion strength fit all the data?
+
+**What we tested it with.**
+The strength κ_b, estimated three independent ways:
+- from the two-disk gaps;
+- from settled HI in counter-rotating early-type galaxies (ATLAS3D);
+- from MaNGA counter-rotating gas after the turbulence correction.
+
+**What we found.**
+
+| Estimate | κ_b |
+|---|---|
+| Two-disk galaxies | +3.0 (at the edge of the pre-set range; about +5 on a wider range) |
+| Settled HI (ATLAS3D) | −0.25 ± 0.28 |
+| MaNGA counter-rotating gas | −0.54 ± 0.18 |
+
+- **The two-disk sign is opposite to both gas estimates,** at 4.4σ and 4.9σ.
+- **Two problems in my own code** were found and fixed during the run, and both are recorded in the report:
+  - a calculation that returned an invalid number for strongly negative κ_b;
+  - an estimate sitting at the edge of the pre-set range.
+
+**What it means.**
+In plain terms: in two-disk galaxies the disk surrounded by more opposed matter is faster, while counter-rotating gas is slower or unchanged. One direction-free twist cannot do both.
+
+Inconsistent, no single bitorsion strength. It would need to act differently on stars and gas, which needs a reason from the theory.
+
+### Does the predicted angle shape match the angle data?
+
+**What we tested it with.**
+- The bitorsion strength was fixed by the MaNGA counter-rotating gas, which comes out 0.036 dex slow.
+- Its predictions at other angles were compared with MaNGA's 30–60°, 60–120° and 120–150° gas, settled polar HI, and polar rings.
+- Two kinds of shape:
+  - the simple "opposed share" (1 − cos θ)/2;
+  - the angle curves from the 8D plane-tipping scan.
+
+**What we found.**
+
+- **Most of the 8D-derived shapes are rejected.** They predict a large slowdown at 90°, but the two settled polar early-type systems are faster than their aligned neighbours (3.1–3.6σ).
+- **The simple opposed-share shape is "cannot tell"** (2.4–2.6σ tensions).
+- **The MaNGA gas does not follow any smooth shape.** Its slowdown peaks at 120–150° (−0.079 dex) and falls back at 150–180° (−0.036 dex).
+
+**What it means.**
+In plain terms: no bitorsion angle shape matches the gas data. The unsettled MaNGA gas pattern is not one smooth function of angle.
+
+No shape consistent. The rejections rest on two settled polar galaxies.
+
+**Chapter verdict:** A direction-free twist is a clean idea and fits the cosmic null, but the data do not support it as one effect. The two-disk galaxies and the counter-rotating gas need it with opposite signs, and no angle shape fits the gas.
+
+One useful result came out of it: the two-disk speed trend is not made by the fitting method. It is now an unexplained real pattern, and the best remaining lead for anything that depends on counter-rotation.
+
 ## Where things stand
 
 | Question | Answer | Where |
@@ -1551,6 +1623,8 @@ Each also needs a value for the coupling strength κ.
 | Can the switch-off be written in terms of torsion? | Yes: linear in torsion equals the fitted switch-off; torsion squared is worse; total-field torsion equivalent | Ch. 13 |
 | Does tipping the 8D planes into each other produce handedness? | No: extra dimensions matter and a symmetric cos part appears, but no left/right preference | Ch. 13 |
 | What would a gradient–rotation handedness term do? | No speed effect; a vertical offset between co- and counter-rotating material, untested | Ch. 13 |
+| Is the two-disk speed-gap trend made by the fitting? | No; mocks with equal gravity show no trend. Cause unknown | Ch. 14 |
+| Can a direction-free twist (bitorsion) explain counter-rotation? | No single strength: two-disk galaxies and counter-rotating gas need opposite signs; no angle shape fits | Ch. 14 |
 
 - **What is established:** a MOND-like extra pull, sourced by every mass, gas included, fits galaxies, dwarfs, the Milky Way and the Solar System. It scales with visible mass and switches off in strong gravity. It holds point by point.
 - **What is not established:** anything that makes HFT different from MOND. Handedness, corkscrew wakes, memory, discrete classes, timing effects, angle effects and the 8D extension have all come back not detected, not supported or blocked.
@@ -1577,7 +1651,7 @@ Each also needs a value for the coupling strength κ.
   - **Feature heights:** disk-only galaxies with well-sampled features, or visible-matter models rebuilt at higher resolution, would show whether the weak features are the data or the physics.
   - **The slow dwarfs:** published gas turbulence and independent tilt measurements for those galaxies.
   - **A gradient–rotation handedness term (Chapter 13):** vertical offsets between co- and counter-rotating material: edge-on counter-rotating galaxies, or prograde against retrograde stars in the Milky Way (Gaia).
-  - **The two-disk speed difference against the light split (Chapter 12):** simulated two-disk spectra with known, equal-speed disks put through the same fitting, to see whether the separation method makes the trend.
+  - **The two-disk speed difference against the light split (Chapters 12, 14):** the mocks show the separation fitting does not make it. The remaining ordinary checks are template mismatch (mocks built from different stellar libraries) and the random-motion (drift) correction.
   - **A possible gap near g_c between faint and dense disks (Chapter 12):** a pre-registered test on a larger, more complete disk sample.
 
 ## Results we have not checked
@@ -1705,5 +1779,6 @@ Each also needs a value for the coupling strength κ.
 | Ch. 11 | `phase13-reafference-angle/`, `phase13b-exploratory-sin/`, `phase14-8d-light/PHASE14-8D-LIGHT-REPORT.md` (motor model, held-out shapes), `decisive-tests/DECISIVE-TESTS-REPORT.md` (Test 2) |
 | Ch. 12 | `russell-tests/` (`TEST4-PREREGISTRATION.md`, `TEST4-REPORT.md`, `TEST2-PREREGISTRATION.md`, `TEST2-REPORT.md`, `TEST3-PREREGISTRATION.md`, `TEST3-REPORT.md`) |
 | Ch. 13 | `torsion-tests/` (`A-`, `B-`, `C-PREREGISTRATION.md` and `-REPORT.md`; `tegr_weak_field.py`), `docs/hft_lagrangian_current.png` |
+| Ch. 14 | `bitorsion-tests/` (`STEP1–3-PREREGISTRATION.md` and `-REPORT.md`, mock fits in `mock_results/`) |
 | Whole study in one document | `HFT-STUDY-COMPLETE-OVERVIEW.md` (with every formula), `HFT-STUDY-DATA-APPENDIX.md` (data sources; written 10 November) |
 | Results we have not checked | `external/2026-11-06-simulations-handoff/` |
