@@ -1648,6 +1648,24 @@ In plain terms: the correction formula had a mistake, now fixed. It changes the 
 
 The trend remains unexplained. Settling it needs two-disk galaxies with resolved cold gas, mapped at MaNGA's resolution.
 
+### Does the ionized gas say which disk is right?
+
+**What we tested it with.**
+Rules were fixed in advance. In 8 of the 17 two-disk galaxies, the ionized gas is calm enough (intrinsic dispersion 33–55 km/s) to give a third, independent estimate of the circular speed. Each disk's corrected speed was compared with it.
+
+- **If the correction were wrong,** a disk's offset from the gas would follow the size of its own correction.
+- **If the disks truly differ,** the offset would follow the light split.
+
+**What we found.**
+
+- **Both patterns appear,** so by the rule it is "cannot tell".
+- **The correction-size pattern is partly built into how I defined the statistic.** Both quantities contain the same corrected speed. This was spotted after the run and is disclosed; that half cannot be trusted.
+- **The light pattern does not share that flaw, and it survives:** controlling for correction size, the brighter disk sits lower against the gas when the light is unbalanced (partial correlation −0.69).
+- **Corrected stellar speeds generally run above the gas,** by 20–30%. So the gas, if anything, says the corrections are too large, not too small. That is the opposite of what a drift explanation of the trend needed.
+
+**What it means.**
+In plain terms: the gas does not rescue the "correction error" explanation, and the trend's link to light shows up again against an independent tracer. But this is 8 galaxies with warm gas, so it is a pointer, not proof. The decisive check is replication on new two-disk galaxies (about 147 candidates are public).
+
 **Chapter verdict:** A direction-free twist is a clean idea and fits the cosmic null, but the data do not support it as one effect. The two-disk galaxies and the counter-rotating gas need it with opposite signs, and no angle shape fits the gas.
 
 One useful result came out of it: the two-disk speed trend is not made by the fitting method, nor by template mismatch. It would need the random-motion correction to be about twice too small. It is now the best remaining lead for anything that depends on counter-rotation, but no model yet fits it.
@@ -1681,6 +1699,7 @@ One useful result came out of it: the two-disk speed trend is not made by the fi
 | Is the two-disk speed-gap trend made by the fitting? | No; mocks with equal gravity show no trend. Cause unknown | Ch. 14 |
 | …or by template mismatch, or the random-motion correction? | Not mismatch; only a correction about twice too small could remove it, and the trend follows light, not dispersion | Ch. 14 |
 | …or by disk thickness or anisotropy? | Not with the same physics for both disks; only at the physical extreme for the brighter disk in every ring | Ch. 14 |
+| Does the ionized gas point to a correction error? | No: it suggests corrections, if anything, too large; the light-tied pattern survives against the gas (8 galaxies, diagnostic) | Ch. 14 |
 | Can a direction-free twist (bitorsion) explain counter-rotation? | No single strength: two-disk galaxies and counter-rotating gas need opposite signs; no angle shape fits | Ch. 14 |
 
 - **What is established:** a MOND-like extra pull, sourced by every mass, gas included, fits galaxies, dwarfs, the Milky Way and the Solar System. It scales with visible mass and switches off in strong gravity. It holds point by point.
@@ -1839,6 +1858,6 @@ One useful result came out of it: the two-disk speed trend is not made by the fi
 | Ch. 11 | `phase13-reafference-angle/`, `phase13b-exploratory-sin/`, `phase14-8d-light/PHASE14-8D-LIGHT-REPORT.md` (motor model, held-out shapes), `decisive-tests/DECISIVE-TESTS-REPORT.md` (Test 2) |
 | Ch. 12 | `russell-tests/` (`TEST4-PREREGISTRATION.md`, `TEST4-REPORT.md`, `TEST2-PREREGISTRATION.md`, `TEST2-REPORT.md`, `TEST3-PREREGISTRATION.md`, `TEST3-REPORT.md`) |
 | Ch. 13 | `torsion-tests/` (`A-`, `B-`, `C-PREREGISTRATION.md` and `-REPORT.md`; `tegr_weak_field.py`), `docs/hft_lagrangian_current.png` |
-| Ch. 14 | `bitorsion-tests/` (`STEP1–3-PREREGISTRATION.md` and `-REPORT.md`, `CAUSES-PREREGISTRATION.md`, `CAUSES-REPORT.md`, `THICKNESS-PREREGISTRATION.md`, `THICKNESS-REPORT.md`, mock fits in `mock_results/`) |
+| Ch. 14 | `bitorsion-tests/` (`STEP1–3-PREREGISTRATION.md` and `-REPORT.md`, `CAUSES-PREREGISTRATION.md`, `CAUSES-REPORT.md`, `THICKNESS-PREREGISTRATION.md`, `THICKNESS-REPORT.md`, `GAS-ANCHOR-PREREGISTRATION.md`, `GAS-ANCHOR-REPORT.md`, mock fits in `mock_results/`) |
 | Whole study in one document | `HFT-STUDY-COMPLETE-OVERVIEW.md` (with every formula), `HFT-STUDY-DATA-APPENDIX.md` (data sources; written 10 November) |
 | Results we have not checked | `external/2026-11-06-simulations-handoff/` |
