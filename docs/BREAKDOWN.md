@@ -1,0 +1,349 @@
+# Helix Field Theory, tested against the sky: breakdown by Lagrangian term
+
+*Theory: Helix Field Theory (HFT), by Clinton Desveaux. Testing and analysis: [author]. The current Lagrangian, with every fix and addition marked, is in `hft_lagrangian_v2.png` beside this file. The original is `hft_lagrangian.webp`.*
+
+## How to read this
+
+Each section takes one part of the Lagrangian and lists, in the order the tests were run:
+
+- **Looking for:** which part of the equation the test was probing, and what that part predicts.
+- **Found:** what the data showed, with the key numbers.
+- **Changed:** what, if anything, the test changed in the equation or in what is known about it.
+
+**How every test was run:**
+- **Rules first.** Predictions and pass/fail rules were written down and committed before the data were compared (pre-registration).
+- **Unseen galaxies.** Constants fitted on some galaxies were scored on galaxies the model had never seen.
+- **A standard benchmark.** Every model was compared with MOND, the simplest existing formula that describes galaxy rotation without dark matter.
+- **Labels.** Ideas tried after seeing the data are labelled exploratory.
+- **No detection from small samples.** No detection is claimed from fewer than 20 galaxies.
+
+**Main data:**
+- **SPARC:** 153 nearby disk galaxies with rotation curves.
+- **MaNGA:** velocity maps of about 10,000 galaxies.
+- **LITTLE THINGS:** gas-rich dwarf galaxies.
+- **ATLAS3D:** early-type galaxies with radio maps.
+- **Polar-ring galaxies.**
+- **The Milky Way:** Gaia and APOGEE.
+- **Local Group dwarf galaxies.**
+
+## Summary
+
+| Part of the Lagrangian | What the tests established |
+|---|---|
+| The rotation law the whole action must produce | The original helix laws fail. A rebuilt law fits every galaxy, dwarf and the Solar System, but behaves like MOND. |
+| Gauge sector, −¼Z(φ)F_μνF^μν | Its speed-dependent "worldline" force is not seen. It does not apply to galaxy rotation. |
+| Scalar kinetic term, ½∂φ∂φ | **Replaced** by a nonlinear kinetic function of (∂φ)²/a₀². |
+| Matter coupling, ℒ_matter | **Added:** the field is sourced by all visible mass, gas included. |
+| Switch-off, ℒ_EW with W(x) | **Defined and measured**, and **rewritten in torsion**: W = 1/[1 + (√\|T_μT^μ\|/T_c)²]. |
+| Chiral term, (λ/M_Pl)·φ·R·R̃, and handedness | Not detected anywhere. Cosmic limit below 0.07, local range −0.51 to +0.18. Does not apply to galaxy rotation. |
+| Eight-well potential, V₈(φ), and the 8D model | No preference for eight steps. The 8D model needs a plane-coupling rule. The Bott statement is corrected. |
+| Torsion and topology, ½T_μT^μ and ℒ_top | No role in rotation curves. **ℒ_top is unproven:** it waits on the LMC wake test with new data. |
+| **Not yet in any term** | **A replicated two-disk effect:** in galaxies with two counter-rotating star disks, the brighter disk rotates more slowly, in proportion to how unequal the disks are. |
+
+---
+
+## 1. The rotation law the whole action must produce
+
+The Lagrangian has to reproduce how fast stars and gas orbit in galaxies. These tests checked the original rotation laws, then what any working law must look like.
+
+**Constant-pitch helix law ("H-01")**
+- **Looking for:** an extra pull from a helix of fixed pitch, giving a rise-then-fall peak in each galaxy's extra speed.
+- **Found:** it fits galaxies only because it has two free constants per galaxy. Its distinctive peak appears in none of the 153 galaxies.
+- **Changed:** the constant-pitch law was retired.
+
+**Worldline law ("H-01W"): the always-on inner boost**
+- **Looking for:** the helix as each star's path through spacetime. This predicts a boost of about v₀/2 that never switches off, even in galaxy centres.
+- **Found:** in galaxy centres, speeds match visible matter to 2 ± 5 km/s, where the law predicts 66 km/s. That rules it out at 14σ. On unseen galaxies it scores 138 against MOND's 60.
+- **Changed:** the worldline force was retired as the main extra pull. Any extra pull must switch off where visible matter is dense.
+
+**Mass–speed (Tully–Fisher) scaling**
+- **Looking for:** the scaling the laws rely on, v₀ = (G·M_b·a₀)^¼.
+- **Found:** correct. Flat speeds are predicted to about 17%.
+- **Changed:** kept as a requirement for any working law.
+
+**The Milky Way's rotation curve**
+- **Looking for:** whether a helix law fits our own galaxy.
+- **Found:** the constant-pitch fit is best, with its peak near where Clinton expected. But it can equally be read as a modest dark-matter halo.
+- **Changed:** nothing. The Milky Way alone cannot single out HFT.
+
+**The Milky Way's steep outer drop**
+- **Looking for:** whether the drop is real, and whether it is a universal "edge" at the escape-point radius, a galaxy-type effect or an environment effect.
+- **Found:**
+  - The drop is real and steeper than in 91–99% of comparison galaxies.
+  - A universal edge at the escape-point radius fits the Milky Way but worsens every other galaxy.
+  - Galaxy type and surroundings do not explain it.
+- **Changed:** no change. It remains the main unexplained observation; a Milky-Way-specific cause such as the LMC is the leading candidate (see section 8).
+
+**Three repairs to the worldline force; comparison with MOG**
+- **Looking for:** a fix that keeps the speed-dependent (handed) force.
+- **Found:**
+  - Switching the pull off near dense centres is needed.
+  - A force tied to each star's speed puts the extra pull in the wrong places.
+  - MOG, HFT's closest existing relative, gets right what HFT's first version got wrong, and the other way round.
+- **Changed:** the target became an extra pull sourced by every mass, scaling with visible mass and switching off in strong gravity, with any handedness as a separate, smaller part.
+
+## 2. Gauge sector: −¼Z(φ)F_μνF^μν
+
+- **Looking for:** this term could carry the speed-dependent worldline force.
+- **Found:** that force's signature, the always-on central boost, is absent (section 1).
+- **Changed:** marked as **not applying to galaxy rotation.**
+
+## 3. Scalar kinetic term: ½∂_μφ∂^μφ → replaced
+
+**The proposed scalar–torsion "bridge", as written**
+- **Looking for:** a scalar field coupled to torsion through a "witness" term, producing the extra pull.
+- **Found:** as written, it boosts outer speeds by only 0.1%. A field with an ordinary kinetic term falls off too fast to keep rotation curves flat, and runs away if made stronger.
+- **Changed:** **½∂φ∂φ crossed out.** The every-mass field needs a kinetic term that is a function of (∂φ)²/a₀², which gives a pull of √(g_N·a₀) falling as 1/r.
+
+**The "switched bridge"** (nonlinear field, every-mass source, switch-off)
+- **Looking for:** whether the corrected structure passes every rotation test.
+- **Found:** it passes them all:
+  - unseen galaxies: 60.1, against MOND's 59.6;
+  - inner speeds: +1 ± 6 km/s;
+  - dwarf galaxies;
+  - the Solar System: negligible extra pull at Saturn.
+- **One apparent failure:** a counter-rotating galaxy (NGC 4550). It disappears with realistic dwarf mass-to-light ratios.
+- **Changed:** this became the working weak-field law,
+
+  g = g_N + (1 + h·ε_h)·W·√(g_N·a₀), W = 1/(1 + (g_N/g_c)²),
+
+  with a₀(1 + ε_h)² = 8.35×10⁻¹¹ m/s² and g_c = 2.30×10⁻¹⁰ m/s².
+
+**Pitch as a property of the field** (exploratory)
+- **Looking for:** whether a helix pitch that varies with place can reproduce rotation.
+- **Found:**
+  - A constant pitch angle fails (score 496), and a pitch set by local gravity fails (335).
+  - A pitch set by the enclosed mass works (64 against MOND's 60): tan ψ ≈ √(G·M_enc·a₀)/Γ.
+  - The exponent 0.512 and an acceleration scale near the standard a₀ emerged without being imposed.
+- **Changed:** added as a description the action should be able to derive. Without handedness, it cannot be told apart from MOND.
+
+**Solving each equation for each variable, point by point**
+- **Looking for:** whether quantities meant to be constant come out constant at every one of 3,168 data points.
+- **Found:**
+  - The pitch-field exponent is constant: 0.509, varying 0.04 dex between galaxies.
+  - The working law shows no surviving drift.
+  - The original laws fail through steady drift.
+  - Three exact degeneracies, including a₀·(1 + ε_h)²: handedness cannot be measured in ordinary galaxies at all.
+  - A group of very slow dwarfs shows too little extra pull, unexplained.
+- **Changed:** confirmed the working law, and showed handedness can only be measured where something rotates the other way.
+
+**Predicted against observed speeds**
+- **Looking for:** whether the law gets the actual speeds right, not only its average misfit.
+- **Found:** every range of pull matches to within −2.9% to +3.5%. Without the switch-off, the law is 8–29 km/s too fast in dense regions.
+- **Changed:** nothing; confirmation.
+
+**The galaxies with the largest misfits; other ways of graphing**
+- **Looking for:** whether the worst galaxies or the spread hide a different law.
+- **Found:**
+  - The three worst galaxies are explained by tiny error bars and distances and tilts within their stated uncertainties.
+  - Plotted as observed pull against visible pull, all galaxies fall on one relation (scatter 0.13 dex).
+- **Changed:** nothing; confirmation.
+
+**Do bumps in the visible matter show up in the rotation?**
+- **Looking for:** a point-by-point law predicts that every bump in the visible matter appears in the rotation at full height.
+- **Found:**
+  - Bumps appear in the right places: 45% matched, against 12% by chance.
+  - They are weaker than predicted, and half are missing. A second pass with fitted mass-to-light ratios and blurring gives "cannot tell".
+  - Rotation curves rebuilt from public radio maps (THINGS) gave too few features to test further.
+- **Changed:** nothing yet. It is an open question whether the extra pull smooths small features or the mass models are too lumpy.
+
+## 4. Matter coupling: ℒ_matter → source added, −ρ_b·φ
+
+**Does the field come from rotation or from mass?**
+- **Looking for:** whether rotation sources the field.
+- **Found:** non-rotating dwarf galaxies show the largest extra pull of all.
+- **Changed:** the field must be sourced by every mass, not only by rotation.
+
+**Starlight alone or all visible mass?** (rotation curves)
+- **Looking for:** whether only stars source the extra pull, with gas contributing just ordinary gravity.
+- **Found:** on gas-rich galaxies, starlight alone fails: misfit 11.50 against 9.03, and speeds 7% too low.
+- **Changed:** the source includes gas.
+
+**Independent star masses in gas-dominated dwarfs**
+- **Looking for:** the gas weight, using star masses measured without reference to rotation.
+- **Found:** starlight alone predicts speeds about one-third too low. Gas weight 1.1 (95% range 0.49–2.5). Stars-only is excluded.
+- **Changed:** **source added as ρ_b = ρ★ + ρ_gas**, with gas counting about fully.
+
+## 5. Switch-off: ℒ_EW = λ·W(x)·φ·T_μT^μ → defined, measured, written in torsion
+
+**The switch-off in the working law**
+- **Looking for:** a factor that turns the extra pull off where visible matter is dense, such as galaxy centres and the Solar System.
+- **Found:** needed and measured: W = 1/(1 + (g_N/g_c)²), g_c = 2.30×10⁻¹⁰ m/s².
+- **Changed:** W(x) defined.
+
+**Is the switch-off tied to the right quantity?**
+- **Looking for:** whether the switch responds to the helix pitch, the share of non-rotating matter, orbital frequency or density, instead of the pull.
+- **Found:** no alternative does better on unseen galaxies. One apparent gain came from two galaxies.
+- **Changed:** nothing; the pull of visible matter stands as the key.
+
+**Do the model's local failures sit at the switch-off?**
+- **Looking for:** if the switch's shape were wrong, failures would cluster where it acts.
+- **Found:** no clustering (21% against 17% by chance). Classifying where each galaxy fails turns out to be diagnostic (p = 0.0001).
+- **Changed:** the switch-off's shape is supported.
+
+**Do galaxy disks settle at the switch-off's balance point?** (an idea from Walter Russell's writings)
+- **Looking for:** disk densities gathering at g_c.
+- **Found:** no. Disks split into a faint group below g_c and a dense group above it.
+- **Changed:** nothing.
+
+**The switch-off written in torsion**
+- **Looking for:** the switch expressed in the theory's own terms.
+- **Found:**
+  - In a weak field, the torsion of spacetime is (pull)²/c⁴. So W = 1/[1 + (√|T_μT^μ|/T_c)²] is **exactly** the fitted switch-off, with T_c = g_c/c² ≈ 2.6×10⁻²⁷ m⁻¹.
+  - A torsion-squared form fits worse (64.75 against 60.13).
+  - Torsion of the total field works equally well.
+- **Changed:** **W rewritten in torsion.** Still needed: the covariant (spin-connection) form, to make it frame-independent.
+
+## 6. Chiral term and handedness: (λ/M_Pl)·φ·R·R̃
+
+Handedness is HFT's distinctive prediction: matter rotating with the field is pulled more than matter rotating against it, by a factor (1 ± ε_h).
+
+**Gas rotating against its galaxy**
+- **Looking for:** counter-rotating gas rotating slower.
+- **Found:** it is 0.074 dex slower, but the slowdown peaks for gas at 90° (0.28 dex) and tracks turbulence.
+- **Changed:** nothing. This is unsettled captured gas, not a handed force.
+
+**Two star disks rotating opposite ways in the same galaxy**
+- **Looking for:** the disk rotating with the field moving faster.
+- **Found:** ε_h = −0.25 ± 0.18 (95% range −0.51 to +0.18), after correcting a sign error in the random-motion correction. Not detected.
+- **Changed:** local handedness is limited.
+
+**Galaxies spinning with or against one cosmic direction**
+- **Looking for:** one preferred direction in the universe.
+- **Found:** no direction stands out. |ε_h| < 0.073 for any direction.
+- **Changed:** cosmic handedness is essentially ruled out.
+
+**Settled cold gas as a clean test**
+- **Looking for:** resolved maps of settled gas at large angles.
+- **Found:** none exist in any reachable survey for the MaNGA galaxies.
+- **Changed:** nothing; blocked.
+
+**Sin or cos shape against angle; held-out tests; a motor-control analogy**
+- **Looking for:** whether gas speed depends on the gas–star angle in a shape that peaks at 90° (sin) or grows to 180° (cos, handed).
+- **Found:**
+  - After correcting for gas turbulence, no shape predicts unseen galaxies better than no angle effect.
+  - The analogy's own shape is a sine, which the data reject.
+- **Changed:** no angle term.
+
+**Settled gas at 90°: polar-ring galaxies and early-type galaxies**
+- **Looking for:** a slowdown of settled gas orbiting at right angles to the stars.
+- **Found:**
+  - Polar rings rotate at the normal speed; any slowdown is under 0.07 dex.
+  - Settled polar gas in two early-type galaxies is slightly faster.
+  - Counter-rotating settled gas is not slower (−0.026 ± 0.029 dex).
+- **Changed:** **any angle effect is below about 0.07 dex.**
+
+**Handedness only in growing or decaying galaxies** (an idea from Walter Russell's writings)
+- **Looking for:** handedness cancelling in "balanced" galaxies.
+- **Found:** not detected. Below 0.09 in star-forming galaxies.
+- **Changed:** nothing.
+
+**A coupling between the field's gradient and rotation**
+- **Looking for:** a term that lets the field "point" relative to each galaxy's rotation without a cosmic direction.
+- **Found:**
+  - The simplest form changes no orbital speeds. It pushes co- and counter-rotating material to opposite sides of the disk, which is untestable with these data.
+  - The exact relativistic form, ε^μνρσ·∂_μφ·T_ν·Ω_ρσ, is identically zero for steady disks.
+- **Changed:** no term added. The chiral term is marked as **not applying to galaxy rotation.**
+
+## 7. The two-disk effect: a measured pattern no term produces yet
+
+**The pattern in the first 17 two-disk galaxies**
+- **Looking for:** whether handedness cancels when two opposite disks are equally bright.
+- **Found:** instead, the speed gap between the disks trends with how unequal they are (correlation −0.74).
+- **Changed:** recorded as a lead.
+
+**A direction-free "bitorsion"** (each disk feels the extra pull scaled by the share of mass rotating against it)
+- **Looking for:** one strength explaining the two-disk pattern and counter-rotating gas.
+- **Found:** the stars need opposed matter to strengthen the pull; the gas needs it to weaken or do nothing (4.4–4.9σ apart). No angle shape fits.
+- **Changed:** no single bitorsion term.
+
+**Ordinary causes checked**
+- **Found:**
+  - **Fitting method:** mock galaxies with equal gravity show no trend.
+  - **Stellar template mismatch:** none, with two other stellar libraries.
+  - **Random-motion correction:** a sign error was found and fixed, and the trend survives it. The correction would have to be about twice the standard to erase the trend.
+  - **Disk thickness and anisotropy:** with the same physics for both disks, the trend survives every setting.
+  - **Calmer ionized gas as an independent speed** (8 galaxies): the gas suggests the corrections are, if anything, too large, and the light-tied pattern survives against it.
+- **Changed:** no ordinary cause found.
+
+**Replication on new galaxies, with the prediction fixed in advance**
+- **Found:** in **104 new galaxies** the pattern repeats (correlation −0.48, p ≈ 10⁻⁷), passing the replication rule written before any new galaxy was fitted.
+  - **The brighter disk rotates more slowly than the fainter one,** by an amount roughly proportional to how unequal they are: ε_eff ≈ −1.3 × (light share difference).
+  - **The original suggestion of a sign flip in nearly equal pairs did not replicate.** Only 7 of 17 such new galaxies show it.
+- **Changed:** recorded as a **measured effect that no current term produces.**
+  - Standard handedness predicts the opposite sign.
+  - Its cause, ordinary or new, is not known.
+  - It is the strongest lead for any HFT term that depends on counter-rotation.
+
+## 8. Eight-well potential V₈(φ), Bott periodicity and the 8D model
+
+**The Bott statement**
+- **Looking for:** a correct mathematical statement.
+- **Found:** as written it was incorrect.
+- **Changed:** **KO(X) ≅ KO(X × S⁸) crossed out**, replaced by KO(X) ≅ KO(S⁸ ∧ X).
+
+**Eight discrete steps in the switch-off**
+- **Looking for:** a preference for eight classes.
+- **Found:** a stepped switch helps slightly, but 4 steps does best and 8 is in the middle.
+- **Changed:** no preference for eight. Marked as **not applying to galaxy rotation.**
+
+**The 8D motor model and plane coupling**
+- **Looking for:** whether extending a motor-control model to 8 dimensions, or coupling its four planes with a "pitch inside a pitch", adds anything.
+- **Found:**
+  - Taken literally, the extra dimensions add exactly nothing.
+  - Coupling the planes makes all eight dimensions matter, but cannot produce a left/right preference: reversing the coupling gives the same result.
+  - Eight dimensions decompose into four paired rotation planes, the same structure as "four mirrored pairs around a rest point".
+- **Changed:** any 8D coupling rule must include something tied to the primary spin's direction to produce handedness.
+
+## 9. Torsion and topology: ½T_μT^μ and ℒ_top (unproven); wakes, memory and timing
+
+**Does the field remember past mergers and neighbours?**
+- **Looking for:** a field with memory, giving lasting extra pull after mergers.
+- **Found:** no detectable memory (at most 1–2% in speed).
+- **Changed:** nothing.
+
+**The Bullet Cluster**
+- **Looking for:** whether the working law explains this collision of two galaxy clusters.
+- **Found:** it puts the extra pull in the wrong place and gives too little of it (preliminary).
+- **Changed:** nothing. Cluster scales need the full field equation.
+
+**The Large Magellanic Cloud's wake**
+- **Looking for:** a corkscrew or helical flow in the trail of stars the LMC gathers behind it.
+- **Found:** the wake is real, but has no corkscrew and no helical flow. One slight lopsidedness (about 2σ) is worth watching.
+- **Changed:** nothing.
+
+**The Milky Way's rotation toward and away from the LMC** (the test that bears on ℒ_top)
+- **Looking for:** a difference tied to the LMC's disturbance beyond about 15 kpc, where Clinton places the topological term's threshold.
+- **Found:**
+  - Blocked: it needs the star distances behind the Ou et al. 2024 rotation curve.
+  - A substitute distance catalogue failed its check: 63% of points matched, against 90% required.
+  - A simpler version shows a side-to-side difference that is not tied to the LMC.
+- **Changed:** **ℒ_top marked unproven.** It waits on the LMC wake test with the new data.
+
+**Timing of gravitational and light signals**
+- **Looking for:** a difference in arrival time.
+- **Found:** blocked. It needs a value for the signal-speed factor f from the theory.
+- **Changed:** nothing.
+
+**½T_μT^μ**
+- **Looking for:** a role in rotation curves.
+- **Found:** this torsion couples to intrinsic spin, which stars and gas do not carry in bulk.
+- **Changed:** marked as **not applying to galaxy rotation.**
+
+---
+
+## What is still needed
+
+- **A term for the two-disk effect** (section 7), and a rule for which way the field points.
+- **The teleparallel gravity term f(T, φ),** and the covariant form that makes W(T) frame-independent.
+- **The 8D plane-coupling rule.**
+- **The LMC wake test with the new star distances,** for ℒ_top.
+- **A value for f,** for timing tests.
+- **Values of λ, Θ₈ and Z(φ).**
+
+**Data that would settle the open questions:**
+- two-disk galaxies with resolved cold gas;
+- disk-only galaxies with well-sampled rotation features;
+- gas turbulence and tilt measurements for the slow dwarfs.
+
+*Where results are reported as "not detected", that limits the size of an effect; it does not disprove it. All numbers come from the project's test reports.*
