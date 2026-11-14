@@ -1,0 +1,1073 @@
+[
+ {
+  "mangaid": "1-109056",
+  "plateifu": "8077-6103",
+  "ifu_fibers": 61,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-109275",
+  "plateifu": "9192-3703",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-113520",
+  "plateifu": "7815-1901",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-113698",
+  "plateifu": "8618-1901",
+  "ifu_fibers": 19,
+  "in_A": false,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-121837",
+  "plateifu": "9485-3702",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-121871",
+  "plateifu": "9485-3703",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-1243",
+  "plateifu": "11836-1902",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-134361",
+  "plateifu": "8487-1902",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-134737",
+  "plateifu": "8600-3701",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-135190",
+  "plateifu": "11942-3702",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-135767",
+  "plateifu": "11946-12703",
+  "ifu_fibers": 127,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-135772",
+  "plateifu": "12667-3703",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-13736",
+  "plateifu": "11834-1902",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-137890",
+  "plateifu": "8249-1901",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-139814",
+  "plateifu": "12489-3703",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-145871",
+  "plateifu": "8148-3702",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-145913",
+  "plateifu": "8149-1901",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-148987",
+  "plateifu": "8999-6102",
+  "ifu_fibers": 61,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-149172",
+  "plateifu": "8997-3702",
+  "ifu_fibers": 37,
+  "in_A": false,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-149871",
+  "plateifu": "8992-3704",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-151874",
+  "plateifu": "11019-1901",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-153127",
+  "plateifu": "10220-1901",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-163594",
+  "plateifu": "8726-1901",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-166613",
+  "plateifu": "8461-3701",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-167044",
+  "plateifu": "8459-6104",
+  "ifu_fibers": 61,
+  "in_A": false,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-167555",
+  "plateifu": "8453-3703",
+  "ifu_fibers": 37,
+  "in_A": false,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-178027",
+  "plateifu": "9186-3704",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-179561",
+  "plateifu": "8615-1902",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-182730",
+  "plateifu": "10519-3704",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-188165",
+  "plateifu": "8995-3704",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-188530",
+  "plateifu": "8995-3703",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-196580",
+  "plateifu": "8309-6102",
+  "ifu_fibers": 61,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-199775",
+  "plateifu": "8314-3702",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-210611",
+  "plateifu": "8979-3703",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-210728",
+  "plateifu": "8604-3701",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-210962",
+  "plateifu": "8550-12701",
+  "ifu_fibers": 127,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-22347",
+  "plateifu": "7992-3701",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-232087",
+  "plateifu": "8152-3703",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-234115",
+  "plateifu": "8465-1901",
+  "ifu_fibers": 19,
+  "in_A": false,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-234243",
+  "plateifu": "11830-3702",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-235983",
+  "plateifu": "8980-3701",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-236144",
+  "plateifu": "8980-12703",
+  "ifu_fibers": 127,
+  "in_A": false,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-24279",
+  "plateifu": "8626-6102",
+  "ifu_fibers": 61,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-244115",
+  "plateifu": "11020-1901",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-245176",
+  "plateifu": "11013-1902",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-245235",
+  "plateifu": "11012-3702",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-245301",
+  "plateifu": "11012-6104",
+  "ifu_fibers": 61,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-246175",
+  "plateifu": "8547-6104",
+  "ifu_fibers": 61,
+  "in_A": false,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-246484",
+  "plateifu": "9865-1902",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-248410",
+  "plateifu": "8979-3701",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-250784",
+  "plateifu": "8327-1902",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-251067",
+  "plateifu": "8332-3703",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-251198",
+  "plateifu": "8332-3704",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-251783",
+  "plateifu": "8335-1901",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-255220",
+  "plateifu": "8253-1902",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-25632",
+  "plateifu": "8611-9101",
+  "ifu_fibers": 91,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-259068",
+  "plateifu": "8341-6102",
+  "ifu_fibers": 61,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-260458",
+  "plateifu": "8447-9101",
+  "ifu_fibers": 91,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-260823",
+  "plateifu": "8447-3703",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-26197",
+  "plateifu": "8652-6102",
+  "ifu_fibers": 61,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-266244",
+  "plateifu": "8333-1902",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-269003",
+  "plateifu": "9032-1902",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-274440",
+  "plateifu": "8455-1902",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-274545",
+  "plateifu": "8455-3704",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-275185",
+  "plateifu": "8455-6104",
+  "ifu_fibers": 61,
+  "in_A": false,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-277289",
+  "plateifu": "8255-3704",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-278079",
+  "plateifu": "8993-3704",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-279554",
+  "plateifu": "8945-3701",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-280716",
+  "plateifu": "10507-3703",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-282035",
+  "plateifu": "8262-1902",
+  "ifu_fibers": 19,
+  "in_A": false,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-283130",
+  "plateifu": "11953-3701",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-284335",
+  "plateifu": "8318-6103",
+  "ifu_fibers": 61,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-2880",
+  "plateifu": "12518-3704",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-294016",
+  "plateifu": "11981-1901",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-295542",
+  "plateifu": "9048-1902",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-295839",
+  "plateifu": "9047-3703",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-297822",
+  "plateifu": "9492-1902",
+  "ifu_fibers": 19,
+  "in_A": false,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-297863",
+  "plateifu": "10216-1902",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-298940",
+  "plateifu": "9508-6102",
+  "ifu_fibers": 61,
+  "in_A": false,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-299176",
+  "plateifu": "9507-6103",
+  "ifu_fibers": 61,
+  "in_A": false,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-314719",
+  "plateifu": "9045-12701",
+  "ifu_fibers": 127,
+  "in_A": false,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-316773",
+  "plateifu": "9888-3702",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-317315",
+  "plateifu": "9888-1902",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-318513",
+  "plateifu": "9048-6101",
+  "ifu_fibers": 61,
+  "in_A": false,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-320459",
+  "plateifu": "11016-6102",
+  "ifu_fibers": 61,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-322291",
+  "plateifu": "9870-3701",
+  "ifu_fibers": 37,
+  "in_A": false,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-323764",
+  "plateifu": "9027-3703",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-323766",
+  "plateifu": "9027-1902",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-323886",
+  "plateifu": "9027-3702",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-333770",
+  "plateifu": "11962-6103",
+  "ifu_fibers": 61,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-37155",
+  "plateifu": "8154-6103",
+  "ifu_fibers": 61,
+  "in_A": true,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-37478",
+  "plateifu": "8154-1902",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-37494",
+  "plateifu": "8154-3703",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-379008",
+  "plateifu": "8711-1902",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-382889",
+  "plateifu": "9496-3701",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-38347",
+  "plateifu": "8083-1902",
+  "ifu_fibers": 19,
+  "in_A": false,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-386322",
+  "plateifu": "9506-3703",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-386932",
+  "plateifu": "12487-1902",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-387045",
+  "plateifu": "9505-1902",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-389466",
+  "plateifu": "10838-1902",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-39396",
+  "plateifu": "8091-6102",
+  "ifu_fibers": 61,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-407465",
+  "plateifu": "11826-6104",
+  "ifu_fibers": 61,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-40771",
+  "plateifu": "12093-3701",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-4109",
+  "plateifu": "12491-1901",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-41258",
+  "plateifu": "8093-3703",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-418023",
+  "plateifu": "8446-1901",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-418253",
+  "plateifu": "8446-1902",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-42082",
+  "plateifu": "9514-3701",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-42247",
+  "plateifu": "9514-1902",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-42660",
+  "plateifu": "9195-3704",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-44113",
+  "plateifu": "8718-3701",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-44183",
+  "plateifu": "8138-3704",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-44312",
+  "plateifu": "8718-1902",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-44722",
+  "plateifu": "8714-9102",
+  "ifu_fibers": 91,
+  "in_A": false,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-45016",
+  "plateifu": "8718-6103",
+  "ifu_fibers": 61,
+  "in_A": false,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-45520",
+  "plateifu": "8725-3701",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-456645",
+  "plateifu": "11009-12703",
+  "ifu_fibers": 127,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-456672",
+  "plateifu": "9874-12705",
+  "ifu_fibers": 127,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-456884",
+  "plateifu": "9875-9101",
+  "ifu_fibers": 91,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-456904",
+  "plateifu": "8933-3703",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-457547",
+  "plateifu": "8982-1902",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-50956",
+  "plateifu": "9188-3702",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-516580",
+  "plateifu": "8310-1902",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-519907",
+  "plateifu": "8310-1901",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-52701",
+  "plateifu": "8158-6102",
+  "ifu_fibers": 61,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-537081",
+  "plateifu": "9882-3702",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-546819",
+  "plateifu": "8614-3703",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-556514",
+  "plateifu": "8146-3704",
+  "ifu_fibers": 37,
+  "in_A": false,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-559761",
+  "plateifu": "11022-3701",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-566335",
+  "plateifu": "11962-3701",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-586725",
+  "plateifu": "11838-3704",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-591742",
+  "plateifu": "12620-1901",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-593972",
+  "plateifu": "9042-3703",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-603965",
+  "plateifu": "9194-3701",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-623416",
+  "plateifu": "9873-12703",
+  "ifu_fibers": 127,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-624035",
+  "plateifu": "8949-3703",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-632581",
+  "plateifu": "11967-3701",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-633000",
+  "plateifu": "9872-3701",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-634718",
+  "plateifu": "8610-3704",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-635506",
+  "plateifu": "8618-6102",
+  "ifu_fibers": 61,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-71956",
+  "plateifu": "8713-3704",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-72795",
+  "plateifu": "8240-3701",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-762",
+  "plateifu": "10843-3704",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-76425",
+  "plateifu": "10511-3704",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-77006",
+  "plateifu": "10512-1902",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-78294",
+  "plateifu": "11753-6104",
+  "ifu_fibers": 61,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-78381",
+  "plateifu": "10515-12702",
+  "ifu_fibers": 127,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-83002",
+  "plateifu": "11835-9102",
+  "ifu_fibers": 91,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-90192",
+  "plateifu": "8553-6102",
+  "ifu_fibers": 61,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-94773",
+  "plateifu": "9026-1902",
+  "ifu_fibers": 19,
+  "in_A": true,
+  "in_B": true
+ },
+ {
+  "mangaid": "1-95120",
+  "plateifu": "8601-9102",
+  "ifu_fibers": 91,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "1-97176",
+  "plateifu": "12679-3701",
+  "ifu_fibers": 37,
+  "in_A": true,
+  "in_B": false
+ },
+ {
+  "mangaid": "12-84617",
+  "plateifu": "7443-3704",
+  "ifu_fibers": 37,
+  "in_A": false,
+  "in_B": true
+ }
+]
