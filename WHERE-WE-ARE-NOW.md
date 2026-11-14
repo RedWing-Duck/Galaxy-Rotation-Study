@@ -1,6 +1,6 @@
 # Where We Are Right Now: Testing Helix Field Theory Against the Sky
 
-*Status as of 13 November 2026 (first edition 8 November; Chapters 8–11 added 12 November; Chapters 12–14 added 13 November; replication and updated Lagrangian 14 November). Prepared for John Holder. Theory by Clinton Desveaux.*
+*Status as of 14 November 2026 (first edition 8 November; Chapters 8–11 added 12 November; Chapters 12–14 added 13 November; replication and updated Lagrangian 14 November). Prepared for John Holder. Theory by Clinton Desveaux.*
 
 ## The short version
 
@@ -456,7 +456,8 @@ No data; a review of the theory pieces Clinton added.
 - **Nonsymmetric tensor.** Its antisymmetric part has the six-component structure of an electromagnetic field, so it could supply the velocity-dependent "magnetic-style" force H-01W needs. Still needed: how ordinary matter couples to it, and the strong-gravity switch-off. Early nonsymmetric theories were shown unstable (Damour, Deser & McCarthy 1993), so an HFT version must avoid that.
 - **Clinton's Lagrangian terms** (the terms in the master equation from which the theory's laws follow):
   - The parity-odd (mirror-asymmetric) φRR̃ term is suppressed by 1/M_Pl (one over the Planck mass, a tiny factor) unless its coupling is enormous.
-  - Torsion-squared terms couple to intrinsic spin, which stars and gas don't carry in aggregate.
+  - Torsion-squared terms: in Einstein–Cartan-type theories they couple to intrinsic spin, which stars and gas don't carry in aggregate. In the teleparallel reading, the one the switch-off later used (Chapter 13), ½T_μT^μ is built from ordinary gravity and would modify gravity itself; it has not been tested separately.
+  - The topological term ℒ_top, with constant Θ₈ = 8πn, is a total derivative, so as written it changes nothing in the field equations. It would act only if Θ₈ depended on φ. Clinton's link between it and the LMC's disturbance beyond about 15 kpc ("de-braiding") is therefore an idea still to be formulated and tested (Chapter 6).
   - The "Bott periodicity" statement as written was incorrect; the correct form is KO(X) ≅ KO(S⁸∧X).
 
 **What it means.**
@@ -1879,7 +1880,7 @@ One useful result came out of it: the two-disk speed trend is not made by the fi
 | Ch. 11 | `phase13-reafference-angle/`, `phase13b-exploratory-sin/`, `phase14-8d-light/PHASE14-8D-LIGHT-REPORT.md` (motor model, held-out shapes), `decisive-tests/DECISIVE-TESTS-REPORT.md` (Test 2) |
 | Ch. 12 | `russell-tests/` (`TEST4-PREREGISTRATION.md`, `TEST4-REPORT.md`, `TEST2-PREREGISTRATION.md`, `TEST2-REPORT.md`, `TEST3-PREREGISTRATION.md`, `TEST3-REPORT.md`) |
 | Ch. 13 | `torsion-tests/` (`A-`, `B-`, `C-PREREGISTRATION.md` and `-REPORT.md`; `tegr_weak_field.py`), `docs/hft_lagrangian_current.png` |
-| Lagrangian and breakdown | `docs/hft_lagrangian_v2.png` (current; red = crossed out, amber = not galaxy rotation or unproven, purple = measured effect without a term), `docs/BREAKDOWN.md` (every test grouped by Lagrangian term) |
+| Lagrangian and breakdown | `docs/hft_lagrangian_v2.png` (current, checked by an independent review against the data files; red = crossed out, amber = not galaxy rotation or unproven, purple = measured effect without a term), `docs/BREAKDOWN.md` (every test grouped by Lagrangian term) |
 | Ch. 14 | `bitorsion-tests/` (`REPLICATION-PREREGISTRATION.md`, `REPLICATION-REPORT.md`, `STEP1–3-PREREGISTRATION.md` and `-REPORT.md`, `CAUSES-PREREGISTRATION.md`, `CAUSES-REPORT.md`, `THICKNESS-PREREGISTRATION.md`, `THICKNESS-REPORT.md`, `GAS-ANCHOR-PREREGISTRATION.md`, `GAS-ANCHOR-REPORT.md`, mock fits in `mock_results/`) |
 | Whole study in one document | `HFT-STUDY-COMPLETE-OVERVIEW.md` (with every formula), `HFT-STUDY-DATA-APPENDIX.md` (data sources; written 10 November) |
 | Results we have not checked | `external/2026-11-06-simulations-handoff/` |
