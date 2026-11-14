@@ -148,3 +148,6 @@
 {"plateifu": "11835-9102", "status": "fitted", "n_wedges": 24, "n_fitted": 16, "n_separated": 12, "seconds": 689}
 {"plateifu": "8553-6102", "status": "fitted", "n_wedges": 14, "n_fitted": 11, "n_separated": 4, "seconds": 208}
 {"plateifu": "9026-1902", "status": "fitted", "n_wedges": 24, "n_fitted": 10, "n_separated": 0, "seconds": 68}
+{"plateifu": "8601-9102", "status": "fitted", "n_wedges": 15, "n_fitted": 12, "n_separated": 3, "seconds": 168}
+{"plateifu": "12679-3701", "status": "fitted", "n_wedges": 20, "n_fitted": 14, "n_separated": 8, "seconds": 616}
+{"plateifu": "7443-3704", "status": "fitted", "n_wedges": 24, "n_fitted": 6, "n_separated": 5, "seconds": 225}
