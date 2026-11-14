@@ -20,3 +20,4 @@ phase14-8d-light/*.npz
 data/atlas3d/*.zip
 data/atlas3d/maps/
 phase11-handedness/data/templates_alt/
+bitorsion-tests/replication_run.log
