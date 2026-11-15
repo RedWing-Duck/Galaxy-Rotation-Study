@@ -290,6 +290,13 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
   - The exact relativistic form, ε^μνρσ·∂_μφ·T_ν·Ω_ρσ, is identically zero for steady, axisymmetric disks at leading order.
 - **Changed:** no term added. The chiral term is marked as **not applying to galaxy rotation.** Its curvature R vanishes in teleparallel gravity if R is that connection's curvature, which the theory should specify, and the 1/M_Pl factor makes it negligible.
 
+**Do prograde and retrograde Milky Way stars sit at different heights?** (once-over check of the gradient–rotation term)
+- **Looking for:** the vertical offset the gradient–rotation term predicts.
+- **Found:**
+  - none (−57 ± 78 pc, APOGEE, 44 suitable retrograde stars);
+  - the handed vertical push is below 0.16 a₀.
+- **Changed:** a strong term of this kind is excluded; a weak one is allowed.
+
 ## 7. The two-disk effect: a measured pattern no term produces yet
 
 **The pattern in the first 17 two-disk galaxies**

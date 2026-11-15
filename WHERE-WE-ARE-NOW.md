@@ -1881,6 +1881,19 @@ Adopted (`docs/SYMBOLIC-GATE.md`). Before any proposed term is run on data, it m
   - But that +3 is itself overstated (item 1). At the reduced strength the cleaned data suggest (about +0.75), stars-only bitorsion is no longer excluded.
 - **Lever-arm share:** slightly better than the light split on the cleaned data (p = 0.007 against p = 0.050), but the two variables correlate at 0.975. A hint, not a result.
 
+### Do prograde and retrograde stars sit at different heights? (item 6)
+
+**What we did.**
+- **The prediction:** Chapter 13's only surviving handedness mechanism predicts that stars orbiting in opposite directions are pushed to opposite heights.
+- **The measurement:** we compared their mean heights in APOGEE with Gaia-based distances, matched in sky position, metallicity and speed. Pre-registered.
+
+**What we found.**
+- **No offset:** −57 ± 78 pc for disk-like orbits.
+- **The bound:** the handed vertical push is below 1.9×10⁻¹¹ m/s² (about 0.16 a₀).
+- **Weak:** only 44 suitable retrograde stars.
+
+**What it means.** A strong handed vertical term is excluded; a weak one is allowed. A tighter test needs many more counter-rotating disk stars.
+
 ## Where things stand
 
 | Question | Answer | Where |
@@ -1916,6 +1929,7 @@ Adopted (`docs/SYMBOLIC-GATE.md`). Before any proposed term is run on data, it m
 | Is the point-by-point preference structural (per galaxy)? | No: it does not follow the predicted difference between the laws (p ≥ 0.58); it is global, through the fitted a₀ | Ch. 15 |
 | Does pressure support explain the slow dwarfs? | No (2 of 7); three curves were already corrected. With the external field too, 3 of 7. UGC 7577 and CamB remain far off | Ch. 15 |
 | Does Phase 4 survive matched controls? | Yes (3.5σ below +3), but the +3 target is overstated; at the cleaned strength stars-only bitorsion is not excluded | Ch. 15 |
+| Do prograde and retrograde stars sit at different heights? | No offset (−57 ± 78 pc); handed vertical push < 0.16 a₀ (weak bound, 44 stars) | Ch. 15 |
 | Can one teleparallel F(T) be the working law? | Yes in weak, spherical fields. But the cosmic background torsion exceeds the threshold, so it needs a rest-frame (spatial) projection | Ch. 13 |
 | Do "reversed" Born–Infeld or log forms work? | No: one fits galaxies worse, the other breaks the Solar System; the working law is the reversed-log shape plus the switch-off | Ch. 13 |
 | Does the surroundings' external field explain the slow dwarfs? | No (2 of 7); but including it improves all galaxies' fit by 2.3% | Ch. 13 |
@@ -1950,7 +1964,7 @@ Adopted (`docs/SYMBOLIC-GATE.md`). Before any proposed term is run on data, it m
   - **A small angle effect (about 0.03 dex):** settled gas at large angles is needed, about 20 galaxies per angle range with resolved radio or millimetre maps. No current survey has them.
   - **Feature heights:** disk-only galaxies with well-sampled features, or visible-matter models rebuilt at higher resolution, would show whether the weak features are the data or the physics.
   - **The slow dwarfs:** now narrowed to UGC 7577 and CamB. Pressure support and the external field together explain at most 3 of 7 (Chapter 15). The next step is distance, tilt and non-circular-motion checks for those two.
-  - **A gradient–rotation handedness term (Chapter 13):** vertical offsets between co- and counter-rotating material: edge-on counter-rotating galaxies, or prograde against retrograde stars in the Milky Way (Gaia).
+  - **A gradient–rotation handedness term (Chapter 13):** vertical offsets between co- and counter-rotating material. APOGEE gives only a weak bound (below 0.16 a₀; Chapter 15). Edge-on counter-rotating galaxies, or Gaia DR4, would tighten it.
   - **The two-disk speed difference against the light split (Chapters 12, 14):**
     - neither the separation fitting nor template mismatch makes it;
     - it would need the random-motion correction to be about twice too small;
