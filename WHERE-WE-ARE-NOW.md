@@ -1,6 +1,6 @@
 # Where We Are Right Now: Testing Helix Field Theory Against the Sky
 
-*Status as of 15 November 2026, including Phase 3a (first edition 8 November; Chapters 8–11 added 12 November; Chapters 12–14 added 13 November; replication and updated Lagrangian 14 November). Prepared for John Holder. Theory by Clinton Desveaux.*
+*Status as of 15 November 2026, including Phases 3a and 1d (first edition 8 November; Chapters 8–11 added 12 November; Chapters 12–14 added 13 November; replication and updated Lagrangian 14 November). Prepared for John Holder. Theory by Clinton Desveaux.*
 
 ## The short version
 
@@ -1750,6 +1750,23 @@ In plain terms: the ordinary explanations offered do not account for it, and the
 
 **Independent check.** No published per-component tables exist for the MaNGA samples, so galaxies decomposed by other teams were used instead: IC 719, NGC 3593, and SDSS J0748+4441, which is our 8138-6102, modelled there with three methods including orbit modelling. In all three unbalanced cases the brighter disk rotates more slowly, as in our data. Balanced cases (NGC 4138, NGC 4550) are neutral. One caution: for 8138-6102 the independent study finds the two disks' dispersions comparable, while ours makes the fainter disk much hotter. Our decomposition may inflate the weaker disk's dispersion, which weakens the "brighter disk is colder" result but not the speed pattern.
 
+### Is the brighter disk simply the older one? (Phase 1d, star ages)
+
+**What we did.**
+- **The fit:** refitted all 121 two-disk galaxies with the unchanged pipeline, now recording each disk's star age. The refit reproduces every stored speed exactly.
+- **The question:** whether the speed effect follows the age difference rather than the light split.
+- **A pre-registered check on the ages:** the gas should rotate with the younger disk in at least 60% of galaxies.
+
+**What we found.**
+- **The age check failed:** 53% (46 of 87). With our coarse four-age templates, the ages are not reliable enough, so **the verdict is inconclusive** by the rule.
+- **Descriptively:**
+  - the brighter disk is usually older (88 of 121, p = 6×10⁻⁷), as the standard formation picture expects;
+  - holding age fixed leaves the light-split effect almost unchanged (ρ = −0.46, p = 2×10⁻⁷);
+  - holding the light split fixed removes the age effect (−0.12, p = 0.18).
+- **Exploratory:** the ages behave sensibly where the two disks differ by more than 0.1 dex (about 60% pass). The failure comes from near-equal ages.
+
+**What it means.** "The brighter disk is just older and hotter" is not confirmed, but it cannot be ruled out with these ages. Finer, regularized age fits would settle it.
+
 **Chapter verdict:** A direction-free twist is a clean idea and fits the cosmic null, but the data do not support it as one effect. The two-disk galaxies and the counter-rotating gas need it with opposite signs, and no angle shape fits the gas.
 
 One useful result came out of it: the two-disk speed trend is not made by the fitting method, nor by template mismatch. It would need the random-motion correction to be about twice too small. It is now the best remaining lead for anything that depends on counter-rotation, but no model yet fits it.
@@ -1789,6 +1806,7 @@ One useful result came out of it: the two-disk speed trend is not made by the fi
 | Do "reversed" Born–Infeld or log forms work? | No: one fits galaxies worse, the other breaks the Solar System; the working law is the reversed-log shape plus the switch-off | Ch. 13 |
 | Does the surroundings' external field explain the slow dwarfs? | No (2 of 7); but including it improves all galaxies' fit by 2.3% | Ch. 13 |
 | Is it ordinary disk physics (thickness, heating, lopsidedness)? | No: independent of inclination; the brighter disk is usually colder, not hotter; not lopsidedness. Already present in raw speeds | Ch. 14 |
+| Is the brighter disk just the older one (star ages)? | Inconclusive: the age check failed (53% < 60%). Descriptively, the brighter disk is usually older, but the light split keeps its effect with age held fixed (p = 2×10⁻⁷) | Ch. 14 |
 | Can a direction-free twist (bitorsion) explain counter-rotation? | No single strength: two-disk galaxies and counter-rotating gas need opposite signs; no angle shape fits | Ch. 14 |
 
 - **What is established:** a MOND-like extra pull, sourced by every mass, gas included, fits galaxies, dwarfs, the Milky Way and the Solar System. It scales with visible mass and switches off in strong gravity. It holds point by point.
@@ -1950,6 +1968,6 @@ One useful result came out of it: the two-disk speed trend is not made by the fi
 | Ch. 13 (external field, slow dwarfs) | `phase3a-efe/` (`PHASE3A-PREREGISTRATION.md`, `PHASE3A-REPORT.md`, `phase3a_efe.py`, Chae et al. 2020 table in `data/chae2020/`) |
 | Ch. 13 | `torsion-tests/` (`A-`, `B-`, `C-PREREGISTRATION.md` and `-REPORT.md`; `tegr_weak_field.py`), `docs/hft_lagrangian_current.png` |
 | Lagrangian and breakdown | `docs/hft_lagrangian_v3.png` (current: v2 plus the f(T) candidate in teal and the external field result; source `docs/hft_lagrangian_v3_source.html`), `docs/hft_lagrangian_v2.png` (checked by an independent review against the data files; red = crossed out, amber = not galaxy rotation or unproven, purple = measured effect without a term), `docs/BREAKDOWN.md` (every test grouped by Lagrangian term) |
-| Ch. 14 | `bitorsion-tests/` (`REPLICATION-PREREGISTRATION.md`, `REPLICATION-REPORT.md`, `PHASE1-ORDINARY-PHYSICS-PREREGISTRATION.md`, `PHASE1-ORDINARY-PHYSICS-REPORT.md`, `STEP1–3-PREREGISTRATION.md` and `-REPORT.md`, `CAUSES-PREREGISTRATION.md`, `CAUSES-REPORT.md`, `THICKNESS-PREREGISTRATION.md`, `THICKNESS-REPORT.md`, `GAS-ANCHOR-PREREGISTRATION.md`, `GAS-ANCHOR-REPORT.md`, mock fits in `mock_results/`) |
+| Ch. 14 | `bitorsion-tests/` (`REPLICATION-PREREGISTRATION.md`, `REPLICATION-REPORT.md`, `PHASE1-ORDINARY-PHYSICS-PREREGISTRATION.md`, `PHASE1-ORDINARY-PHYSICS-REPORT.md`, `PHASE1D-AGES-PREREGISTRATION.md`, `PHASE1D-AGES-REPORT.md`, `STEP1–3-PREREGISTRATION.md` and `-REPORT.md`, `CAUSES-PREREGISTRATION.md`, `CAUSES-REPORT.md`, `THICKNESS-PREREGISTRATION.md`, `THICKNESS-REPORT.md`, `GAS-ANCHOR-PREREGISTRATION.md`, `GAS-ANCHOR-REPORT.md`, mock fits in `mock_results/`) |
 | Whole study in one document | `HFT-STUDY-COMPLETE-OVERVIEW.md` (with every formula), `HFT-STUDY-DATA-APPENDIX.md` (data sources; written 10 November) |
 | Results we have not checked | `external/2026-11-06-simulations-handoff/` |

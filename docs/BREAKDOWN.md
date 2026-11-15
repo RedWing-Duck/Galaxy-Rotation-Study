@@ -317,6 +317,13 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
 - **Found:** in all three unbalanced cases available (IC 719, NGC 3593, and one of our own galaxies independently modelled with three methods, including orbit modelling), the brighter disk rotates more slowly. Balanced cases show no consistent sign.
   - Our pipeline may overstate the weaker disk's dispersion, so the "brighter disk is colder" detail is uncertain.
 - **Changed:** the speed pattern is confirmed as independent of our analysis pipeline.
+**Is the brighter disk simply the older one?** (star ages, all 121 galaxies)
+- **Looking for:** whether the speed effect follows the age difference between the disks rather than their light split. An older disk is dynamically hotter and lags more.
+- **Found:**
+  - the pre-registered check on the ages failed: the gas rotates with the younger disk in only 53% of galaxies, against 60% required. So the result is **inconclusive**;
+  - descriptively, the brighter disk is usually older (88 of 121), and the light-split effect stays with age held fixed (ρ = −0.46, p = 2×10⁻⁷), while age adds nothing once the light split is fixed.
+- **Changed:** nothing; the ordinary "older and hotter" explanation is neither confirmed nor ruled out. Finer age fits are needed.
+
 - **Changed:** recorded as a **measured effect that no current term produces.**
   - Standard handedness predicts the opposite sign.
   - Its cause, ordinary or new, is not known.
