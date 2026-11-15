@@ -1,6 +1,6 @@
 # Where We Are Right Now: Testing Helix Field Theory Against the Sky
 
-*Status as of 15 November 2026, including Phases 3a and 1d (first edition 8 November; Chapters 8–11 added 12 November; Chapters 12–14 added 13 November; replication and updated Lagrangian 14 November). Prepared for John Holder. Theory by Clinton Desveaux.*
+*Status as of 15 November 2026, including Phases 3a, 1d and 3b (first edition 8 November; Chapters 8–11 added 12 November; Chapters 12–14 added 13 November; replication and updated Lagrangian 14 November). Prepared for John Holder. Theory by Clinton Desveaux.*
 
 ## The short version
 
@@ -1583,6 +1583,21 @@ In plain terms: the extra pull need not be a separate field. It can be gravity i
 
 **What it means.** The slow dwarfs remain open; turbulence and tilt are the leading explanations. The external field effect itself is favoured by the data and comes automatically with the f(T) form.
 
+### Solving the full field equation for disk galaxies (Phase 3b)
+
+**What we did.**
+- **The solver:** wrote and checked a solver for the f(T) candidate's field equation in disk galaxies. It matches exact test cases within 0.3%, and halving its grid changes results by under 0.5%.
+- **The fit:** solved 134 SPARC galaxies on a grid of the two constants and refitted them. 19 galaxies were excluded because the mass model differed from SPARC's disk curve by more than 5%.
+- **Pre-registered.**
+
+**What we found.**
+- **Fit: slightly worse than point-by-point.** Held-out misfit 64.45, against 63.07.
+  - **The cause:** near a disk, the field strength includes the disk's own vertical pull, so the switch-off removes more extra pull in the inner disk.
+  - The refit needs a larger a₀, 1.12×10⁻¹⁰ m/s².
+- **Features: not explained.** The full equation makes the visible-matter bumps slightly stronger, not weaker; 20 of 35 predicted features have no counterpart.
+
+**What it means.** The f(T) candidate survives but is slightly less successful than the point-by-point law. Its switch-off probably needs to respond to the in-plane field rather than the total field; that is a question for the theory. The weak features most likely come from the mass models.
+
 ## 14. Bitorsion: a twist that does not care about direction
 
 Test B showed that tipping the 8D planes into each other produces an effect that depends only on whether two rotations are with or against each other, not on which way either one turns. John asked whether such a direction-free "bitorsion" could explain galaxies with two counter-rotating components without having to pick a direction.
@@ -1765,7 +1780,12 @@ In plain terms: the ordinary explanations offered do not account for it, and the
   - holding the light split fixed removes the age effect (−0.12, p = 0.18).
 - **Exploratory:** the ages behave sensibly where the two disks differ by more than 0.1 dex (about 60% pass). The failure comes from near-equal ages.
 
-**What it means.** "The brighter disk is just older and hotter" is not confirmed, but it cannot be ruled out with these ages. Finer, regularized age fits would settle it.
+**Part 2 (closes 1d): finer, regularized ages.** All 121 galaxies were refitted with the full template grid (24 ages × 6 metallicities) and smoothed weights. The disk speeds were held fixed.
+- **The age check improved but still failed:** 56% (49 of 87). **Phase 1d closes as inconclusive.**
+- **The light-split effect is unchanged:** ρ = −0.46, p = 1×10⁻⁷ with age held fixed.
+- **With the finer ages, age adds a separate, smaller effect:** the older disk is slower (−0.34, p = 0.0002), the sign ordinary physics expects. It cannot be confirmed, because the ages failed the check.
+
+**What it means.** Age does not explain the two-disk effect. It may add a smaller ordinary part. The pattern tied to the light split stands at full strength.
 
 **Chapter verdict:** A direction-free twist is a clean idea and fits the cosmic null, but the data do not support it as one effect. The two-disk galaxies and the counter-rotating gas need it with opposite signs, and no angle shape fits the gas.
 
@@ -1806,7 +1826,8 @@ One useful result came out of it: the two-disk speed trend is not made by the fi
 | Do "reversed" Born–Infeld or log forms work? | No: one fits galaxies worse, the other breaks the Solar System; the working law is the reversed-log shape plus the switch-off | Ch. 13 |
 | Does the surroundings' external field explain the slow dwarfs? | No (2 of 7); but including it improves all galaxies' fit by 2.3% | Ch. 13 |
 | Is it ordinary disk physics (thickness, heating, lopsidedness)? | No: independent of inclination; the brighter disk is usually colder, not hotter; not lopsidedness. Already present in raw speeds | Ch. 14 |
-| Is the brighter disk just the older one (star ages)? | Inconclusive: the age check failed (53% < 60%). Descriptively, the brighter disk is usually older, but the light split keeps its effect with age held fixed (p = 2×10⁻⁷) | Ch. 14 |
+| Is the brighter disk just the older one (star ages)? | Inconclusive (age check 56% < 60%, after a finer refit). The light split keeps its full effect with age held fixed (p = 1×10⁻⁷); age may add a smaller ordinary part | Ch. 14 |
+| Does solving the full field equation change the fit, or explain the weak features? | Fits slightly worse (+2.2% held-out misfit): near disks the switch-off reacts to the disk's vertical pull. Features become slightly stronger, not weaker | Ch. 13 |
 | Can a direction-free twist (bitorsion) explain counter-rotation? | No single strength: two-disk galaxies and counter-rotating gas need opposite signs; no angle shape fits | Ch. 14 |
 
 - **What is established:** a MOND-like extra pull, sourced by every mass, gas included, fits galaxies, dwarfs, the Milky Way and the Solar System. It scales with visible mass and switches off in strong gravity. It holds point by point.
@@ -1816,7 +1837,7 @@ One useful result came out of it: the two-disk speed trend is not made by the fi
   - an angle effect below about 0.07 dex is still allowed;
   - several tests are blocked on inputs only the theory can supply.
 - **The Milky Way's steep outer decline** remains the one unexplained observation that first drew attention to the theory, with no cause yet identified.
-- **Two smaller open observations:** the slow dwarfs that show too little extra pull (the surroundings' external field explains only 2 of 7), and the visible-matter features that appear weaker in the rotation than a point-by-point law predicts.
+- **Two smaller open observations:** the slow dwarfs that show too little extra pull (the surroundings' external field explains only 2 of 7), and the visible-matter features that appear weaker in the rotation than a point-by-point law predicts (the full field equation does not explain them; it makes them slightly stronger).
 
 ## What is still open
 
@@ -1965,9 +1986,10 @@ One useful result came out of it: the two-disk speed trend is not made by the fi
 | Ch. 11 | `phase13-reafference-angle/`, `phase13b-exploratory-sin/`, `phase14-8d-light/PHASE14-8D-LIGHT-REPORT.md` (motor model, held-out shapes), `decisive-tests/DECISIVE-TESTS-REPORT.md` (Test 2) |
 | Ch. 12 | `russell-tests/` (`TEST4-PREREGISTRATION.md`, `TEST4-REPORT.md`, `TEST2-PREREGISTRATION.md`, `TEST2-REPORT.md`, `TEST3-PREREGISTRATION.md`, `TEST3-REPORT.md`) |
 | Ch. 13 (f(T) derivation) | `phase2-fT/` (`PHASE2-PLAN.md`, `PHASE2-REPORT.md`, `fT_numeric.py`, `torsion_scalar_check.py`, `REVERSED-FORMS-EXPLORATORY.md`), `torsion-tests/ERRATUM-SCALAR-T.md` |
+| Ch. 13 (full field equation) | `phase3b-solver/` (`PHASE3B-PREREGISTRATION.md`, `PHASE3B-REPORT.md`, `aqual.py`, `massmodel.py`, `phase3b_run.py`, `phase3b_analyse.py`) |
 | Ch. 13 (external field, slow dwarfs) | `phase3a-efe/` (`PHASE3A-PREREGISTRATION.md`, `PHASE3A-REPORT.md`, `phase3a_efe.py`, Chae et al. 2020 table in `data/chae2020/`) |
 | Ch. 13 | `torsion-tests/` (`A-`, `B-`, `C-PREREGISTRATION.md` and `-REPORT.md`; `tegr_weak_field.py`), `docs/hft_lagrangian_current.png` |
 | Lagrangian and breakdown | `docs/hft_lagrangian_v3.png` (current: v2 plus the f(T) candidate in teal and the external field result; source `docs/hft_lagrangian_v3_source.html`), `docs/hft_lagrangian_v2.png` (checked by an independent review against the data files; red = crossed out, amber = not galaxy rotation or unproven, purple = measured effect without a term), `docs/BREAKDOWN.md` (every test grouped by Lagrangian term) |
-| Ch. 14 | `bitorsion-tests/` (`REPLICATION-PREREGISTRATION.md`, `REPLICATION-REPORT.md`, `PHASE1-ORDINARY-PHYSICS-PREREGISTRATION.md`, `PHASE1-ORDINARY-PHYSICS-REPORT.md`, `PHASE1D-AGES-PREREGISTRATION.md`, `PHASE1D-AGES-REPORT.md`, `STEP1–3-PREREGISTRATION.md` and `-REPORT.md`, `CAUSES-PREREGISTRATION.md`, `CAUSES-REPORT.md`, `THICKNESS-PREREGISTRATION.md`, `THICKNESS-REPORT.md`, `GAS-ANCHOR-PREREGISTRATION.md`, `GAS-ANCHOR-REPORT.md`, mock fits in `mock_results/`) |
+| Ch. 14 | `bitorsion-tests/` (`REPLICATION-PREREGISTRATION.md`, `REPLICATION-REPORT.md`, `PHASE1-ORDINARY-PHYSICS-PREREGISTRATION.md`, `PHASE1-ORDINARY-PHYSICS-REPORT.md`, `PHASE1D-AGES-PREREGISTRATION.md`, `PHASE1D-AGES-REPORT.md`, `PHASE1D-FINE-PREREGISTRATION.md`, `PHASE1D-FINE-REPORT.md`, `STEP1–3-PREREGISTRATION.md` and `-REPORT.md`, `CAUSES-PREREGISTRATION.md`, `CAUSES-REPORT.md`, `THICKNESS-PREREGISTRATION.md`, `THICKNESS-REPORT.md`, `GAS-ANCHOR-PREREGISTRATION.md`, `GAS-ANCHOR-REPORT.md`, mock fits in `mock_results/`) |
 | Whole study in one document | `HFT-STUDY-COMPLETE-OVERVIEW.md` (with every formula), `HFT-STUDY-DATA-APPENDIX.md` (data sources; written 10 November) |
 | Results we have not checked | `external/2026-11-06-simulations-handoff/` |

@@ -158,6 +158,15 @@ The Lagrangian has to reproduce how fast stars and gas orbit in galaxies. These 
   - Rotation curves rebuilt from public radio maps (THINGS) gave too few features to test further.
 - **Changed:** nothing yet. It is an open question whether the extra pull smooths small features or the mass models are too lumpy.
 
+**Does solving the full field equation smooth the features, or change the fit?** (Phase 3b)
+- **Looking for:** whether the f(T) candidate's field equation, solved properly for disks instead of applied point by point, accounts for the missing features and fits as well.
+- **Found:**
+  - it fits slightly worse (held-out misfit +2.2%), because near a disk the switch-off reacts to the disk's own vertical pull;
+  - it makes the features slightly stronger, not weaker.
+- **Changed:**
+  - the weak features are most likely a mass-model limit, not a field-equation effect;
+  - the f(T) candidate's switch-off probably needs to key to the in-plane field, a question for the theory.
+
 ## 4. Matter coupling: ℒ_matter → source added, −ρ_b·φ
 
 **Does the field come from rotation or from mass?**
@@ -322,7 +331,11 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
 - **Found:**
   - the pre-registered check on the ages failed: the gas rotates with the younger disk in only 53% of galaxies, against 60% required. So the result is **inconclusive**;
   - descriptively, the brighter disk is usually older (88 of 121), and the light-split effect stays with age held fixed (ρ = −0.46, p = 2×10⁻⁷), while age adds nothing once the light split is fixed.
-- **Changed:** nothing; the ordinary "older and hotter" explanation is neither confirmed nor ruled out. Finer age fits are needed.
+- **Refit with finer, regularized ages (closes the question):**
+  - the check improved to 56% but still failed, so the result is **inconclusive**;
+  - the light-split effect stays at full strength with age held fixed (ρ = −0.46, p = 1×10⁻⁷);
+  - age adds a smaller, ordinary-looking effect (the older disk is slower, −0.34), unconfirmed.
+- **Changed:** nothing. Age does not explain the light-split pattern.
 
 - **Changed:** recorded as a **measured effect that no current term produces.**
   - Standard handedness predicts the opposite sign.
