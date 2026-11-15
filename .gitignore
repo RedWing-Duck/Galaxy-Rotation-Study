@@ -21,3 +21,4 @@ data/atlas3d/*.zip
 data/atlas3d/maps/
 phase11-handedness/data/templates_alt/
 bitorsion-tests/replication_run.log
+bitorsion-tests/phase1d_run.log
