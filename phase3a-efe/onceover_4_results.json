@@ -1,0 +1,87 @@
+{
+ "dwarfs": {
+  "UGC07577": {
+   "before_dex": -2.0700000000000003,
+   "before_at_grid_edge": false,
+   "already_corrected": false,
+   "after_sigma6_dex": -2.2024999999999997,
+   "after_sigma6_edge": false,
+   "after_sigma8_dex": -2.3725,
+   "after_sigma8_edge": false,
+   "max_correction_kms": 1.1796021739842342,
+   "last_point_correction_kms": -1.7836977550370179,
+   "after_sigma8_with_efe_dex": -1.675,
+   "after_sigma10_dex": -2.455,
+   "after_sigma10_edge": false,
+   "explained": false
+  },
+  "CamB": {
+   "before_dex": -3.3725,
+   "before_at_grid_edge": false,
+   "already_corrected": true,
+   "explained": false,
+   "with_efe_dex": -3.255
+  },
+  "KK98-251": {
+   "before_dex": -0.8199999999999998,
+   "before_at_grid_edge": false,
+   "already_corrected": true,
+   "explained": false,
+   "with_efe_dex": -0.5499999999999998
+  },
+  "D564-8": {
+   "before_dex": -0.5375000000000001,
+   "before_at_grid_edge": false,
+   "already_corrected": false,
+   "after_sigma6_dex": -0.395,
+   "after_sigma6_edge": false,
+   "after_sigma8_dex": -0.2875000000000001,
+   "after_sigma8_edge": false,
+   "max_correction_kms": 4.0377176621605315,
+   "last_point_correction_kms": 4.0377176621605315,
+   "after_sigma8_with_efe_dex": -0.004999999999999893,
+   "after_sigma10_dex": -0.16500000000000004,
+   "after_sigma10_edge": false,
+   "explained": true
+  },
+  "UGC08837": {
+   "before_dex": -0.9550000000000001,
+   "before_at_grid_edge": false,
+   "already_corrected": false,
+   "after_sigma6_dex": -0.9249999999999998,
+   "after_sigma6_edge": false,
+   "after_sigma8_dex": -0.9100000000000001,
+   "after_sigma8_edge": false,
+   "max_correction_kms": 2.38900398606728,
+   "last_point_correction_kms": 2.38900398606728,
+   "after_sigma8_with_efe_dex": -0.5975000000000001,
+   "after_sigma10_dex": -0.8925000000000001,
+   "after_sigma10_edge": false,
+   "explained": false
+  },
+  "UGC04483": {
+   "before_dex": -0.4874999999999998,
+   "before_at_grid_edge": false,
+   "already_corrected": true,
+   "explained": true,
+   "with_efe_dex": -0.2974999999999999
+  },
+  "UGC07559": {
+   "before_dex": -0.7650000000000001,
+   "before_at_grid_edge": false,
+   "already_corrected": false,
+   "after_sigma6_dex": -0.7050000000000001,
+   "after_sigma6_edge": false,
+   "after_sigma8_dex": -0.6625000000000001,
+   "after_sigma8_edge": false,
+   "max_correction_kms": 2.2293864152344653,
+   "last_point_correction_kms": 2.2293864152344653,
+   "after_sigma8_with_efe_dex": -0.41000000000000014,
+   "after_sigma10_dex": -0.6124999999999998,
+   "after_sigma10_edge": false,
+   "explained": false
+  }
+ },
+ "n_explained": 2,
+ "verdict": "NOT EXPLAINED"
+}

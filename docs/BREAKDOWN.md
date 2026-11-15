@@ -136,6 +136,15 @@ The Lagrangian has to reproduce how fast stars and gas orbit in galaxies. These 
   - **nothing in the law for isolated galaxies;**
   - the external field effect is favoured by the data and is automatic in an f(T) form;
   - the slow dwarfs stay open (turbulence, tilt).
+
+**Does gas pressure support explain the slow dwarfs?** (once-over check)
+- **Looking for:** whether correcting the slow dwarfs' gas speeds for random motions removes their deficit.
+- **Found:**
+  - three of the seven curves were already corrected in their sources;
+  - correcting the other four helps only D564-8;
+  - **2 of 7 explained** (3 of 7 with the external field as well);
+  - UGC 7577 and CamB remain far off (2.1 and 3.4 dex).
+- **Changed:** nothing in the law; the slow-dwarf problem narrows to two galaxies.
 - **Changed:** confirmed the working law, and showed handedness can only be measured where something rotates the other way.
 
 **Predicted against observed speeds**

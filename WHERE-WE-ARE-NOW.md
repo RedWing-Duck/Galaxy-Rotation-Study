@@ -1856,6 +1856,20 @@ Adopted (`docs/SYMBOLIC-GATE.md`). Before any proposed term is run on data, it m
 - The preference is real but global. The field equation's inner-disk loss forces a larger a₀ that slightly hurts every galaxy.
 - The motion-versus-field reading stays "mildly favoured", for that reason, not as a clean disk-shape signature.
 
+### Does pressure support explain the slow dwarfs? (item 4)
+
+**What we did.**
+- **Source check first:** read each slow dwarf's source paper. Three of the seven SPARC curves (CamB, KK98-251, UGC 4483) were already corrected for gas pressure support.
+- **The correction:** applied a correction with σ = 8 km/s (bracket 6–10) to the other four. Pre-registered.
+
+**What we found.**
+- **Not explained:** 2 of 7 are within 0.5 dex of the global a₀ (D564-8 after correction; UGC 4483 already).
+- **The corrections are small** (≤ 4 km/s).
+- **Two extreme cases remain:** UGC 7577 (2.1 dex low) and CamB (3.4 dex low).
+- **Exploratory:** with the measured external field added as well, 3 of 7 pass and two more come close.
+
+**What it means.** The slow-dwarf problem narrows to two galaxies, UGC 7577 and CamB, which need galaxy-by-galaxy checks of distance, tilt and non-circular motions.
+
 ## Where things stand
 
 | Question | Answer | Where |
@@ -1889,6 +1903,7 @@ Adopted (`docs/SYMBOLIC-GATE.md`). Before any proposed term is run on data, it m
 | Does the two-disk trend replicate in new galaxies? | **Yes:** 104 new galaxies, correlation −0.48 (p ≈ 10⁻⁷). The brighter disk is slower in proportion to the imbalance | Ch. 14 |
 | Is the two-disk effect inflated by bad decompositions? | **Yes:** 25% of separated wedges held an unphysical broad component. Without them: ρ = −0.32, p = 0.002; about 4× smaller | Ch. 15 |
 | Is the point-by-point preference structural (per galaxy)? | No: it does not follow the predicted difference between the laws (p ≥ 0.58); it is global, through the fitted a₀ | Ch. 15 |
+| Does pressure support explain the slow dwarfs? | No (2 of 7); three curves were already corrected. With the external field too, 3 of 7. UGC 7577 and CamB remain far off | Ch. 15 |
 | Can one teleparallel F(T) be the working law? | Yes in weak, spherical fields. But the cosmic background torsion exceeds the threshold, so it needs a rest-frame (spatial) projection | Ch. 13 |
 | Do "reversed" Born–Infeld or log forms work? | No: one fits galaxies worse, the other breaks the Solar System; the working law is the reversed-log shape plus the switch-off | Ch. 13 |
 | Does the surroundings' external field explain the slow dwarfs? | No (2 of 7); but including it improves all galaxies' fit by 2.3% | Ch. 13 |
@@ -1922,7 +1937,7 @@ Adopted (`docs/SYMBOLIC-GATE.md`). Before any proposed term is run on data, it m
 - **Data:**
   - **A small angle effect (about 0.03 dex):** settled gas at large angles is needed, about 20 galaxies per angle range with resolved radio or millimetre maps. No current survey has them.
   - **Feature heights:** disk-only galaxies with well-sampled features, or visible-matter models rebuilt at higher resolution, would show whether the weak features are the data or the physics.
-  - **The slow dwarfs:** published gas turbulence and independent tilt measurements for those galaxies.
+  - **The slow dwarfs:** now narrowed to UGC 7577 and CamB. Pressure support and the external field together explain at most 3 of 7 (Chapter 15). The next step is distance, tilt and non-circular-motion checks for those two.
   - **A gradient–rotation handedness term (Chapter 13):** vertical offsets between co- and counter-rotating material: edge-on counter-rotating galaxies, or prograde against retrograde stars in the Milky Way (Gaia).
   - **The two-disk speed difference against the light split (Chapters 12, 14):**
     - neither the separation fitting nor template mismatch makes it;
