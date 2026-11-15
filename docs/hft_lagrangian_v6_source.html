@@ -1,0 +1,118 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="katex.min.css">
+<script src="katex.min.js"></script>
+<style>
+  :root { --ink:#16181d; --fix:#0a5fc2; --red:#c62828; --amb:#b26a00; --ambbg:#fff6e5; --pur:#6a1b9a; --purbg:#f6effb; --note:#6b7280; --rule:#e3e6ea; --fixbg:#eef5fd; }
+  body { margin:0; background:#fff; color:var(--ink); font-family:"Helvetica Neue", Arial, sans-serif; }
+  .page { width:1560px; padding:44px 56px 40px; box-sizing:border-box; }
+  h1 { font-size:34px; margin:0 0 6px; }
+  .sub { font-size:16px; color:var(--note); margin-bottom:18px; }
+  .legend { display:grid; grid-template-columns: repeat(3, auto); gap:10px 34px; font-size:15px; margin-bottom:24px; padding:12px 16px; border:1px solid var(--rule); border-radius:8px; }
+  .legend b { display:inline-block; width:14px; height:14px; border-radius:3px; margin-right:8px; vertical-align:-2px; }
+  .legend .dash { background:var(--ambbg); border:2px solid var(--amb); width:12px; height:12px; }
+  .full { font-size:23px; text-align:center; padding:18px 0 22px; border-top:2px solid var(--ink); border-bottom:1px solid var(--rule); margin-bottom:18px; line-height:2.1; }
+  table { width:100%; border-collapse:collapse; }
+  td { vertical-align:middle; padding:10px 10px; border-bottom:1px solid var(--rule); }
+  td.m { width:43%; font-size:20px; } td.s { width:15%; font-size:15px; font-weight:600; } td.n { font-size:14.5px; line-height:1.38; }
+  tr.na td { background:var(--ambbg); } tr.na td.s { color:var(--amb); }
+  .fix { color:var(--fix); } .note { color:var(--note); } .amb { color:var(--amb); } .pur { color:var(--pur); } .red { color:var(--red); }
+  h2 { font-size:19px; margin:26px 0 10px; }
+  .defs div { font-size:19px; padding:6px 0; }
+  .box { border-radius:10px; padding:14px 22px; }
+  .blue { background:var(--fixbg); border:2px solid var(--fix); color:var(--fix); }
+  .teal { background:#e8f5f3; border:2px solid #00796b; color:#00796b; margin-top:16px; }
+  .purple { background:var(--purbg); border:2px solid var(--pur); color:var(--pur); margin-top:16px; }
+  .box .row { display:flex; align-items:center; gap:26px; font-size:20px; padding:5px 0; }
+  .box .lab { font-size:15px; width:250px; flex:none; font-weight:600; }
+  .box p { font-size:15px; margin:6px 0; line-height:1.45; }
+  .missing { font-size:15px; color:var(--note); line-height:1.6; columns:2; column-gap:40px; }
+  .foot { margin-top:20px; font-size:13px; color:var(--note); border-top:1px solid var(--rule); padding-top:10px; }
+</style></head>
+<body><div class="page">
+<h1>Helix Field Theory: the Lagrangian, updated</h1>
+<div class="sub">Clinton Desveaux's Lagrangian, with every fix, addition and finding from testing it against galaxies. Version 6: adds the Phase 12b sweep (switch steepness, a₀ spread) to version 5, which adds the f(T) candidate, the full field-equation tests, and the once-over checks (cleaned two-disk data; distance, tilt and mass-to-light allowed to vary).</div>
+<div class="legend">
+  <span><b style="background:#16181d"></b>Clinton's original terms</span>
+  <span><b style="background:#0a5fc2"></b>Fixes and additions from the tests</span>
+  <span><b style="background:#c62828"></b>Crossed out: replaced or corrected</span>
+  <span><b class="dash"></b>Does not apply to, or not tested in, galaxy rotation</span>
+  <span><b style="background:#b26a00"></b>Unproven yet: waits on the LMC wake test with new data</span>
+  <span><b style="background:#6a1b9a"></b>Measured effect no term produces yet</span>
+  <span><b style="background:#00796b"></b>Derived candidate: one term for the whole working law</span>
+</div>
+
+<div class="full" data-tex="\mathcal{L}_{\rm HFT} = \fcolorbox{#b26a00}{#fff6e5}{$-\tfrac14 Z(\varphi)F_{\mu\nu}F^{\mu\nu}$} + {\color{#c62828}\cancel{\color{#16181d}\tfrac12\partial_\mu\varphi\,\partial^\mu\varphi}} {\color{#0a5fc2}\;-\;\frac{a_0^2}{8\pi G}\,\mathcal{F}\!\left(\frac{-\partial_\mu\varphi\,\partial^\mu\varphi}{a_0^2}\right)} - \fcolorbox{#b26a00}{#fff6e5}{$V_8(\varphi)$} + \mathcal{L}_{\rm matter}[\psi,A_\mu,\varphi] {\color{#0a5fc2}\;-\;\rho_b\,\varphi} + \mathcal{L}_{\rm EW}{\color{#0a5fc2}\big[W(T)\big]} + \fcolorbox{#b26a00}{#fff6e5}{$\frac{\lambda}{M_{\rm Pl}}\varphi R_{\mu\nu\rho\sigma}\tilde R^{\mu\nu\rho\sigma}$} + \fcolorbox{#b26a00}{#fff6e5}{$\tfrac12 T_\mu T^\mu$} + \fcolorbox{#b26a00}{#ffe0a8}{${\color{#b26a00}\mathcal{L}_{\rm top}}$}"></div>
+
+<table>
+<tr><td class="m" data-tex="{\color{#c62828}\cancel{\color{#16181d}\tfrac12\partial_\mu\varphi\,\partial^\mu\varphi}}\;{\color{#0a5fc2}\longrightarrow\; -\frac{a_0^2}{8\pi G}\,\mathcal{F}\!\left(\frac{-\partial_\mu\varphi\,\partial^\mu\varphi}{a_0^2}\right),\ \ \mathcal{F}(y)\to\tfrac23 y^{3/2}}"></td><td class="s fix">Scalar kinetic term: replaced</td>
+<td class="n fix">The ordinary kinetic term gives a pull that fades too fast; written as a bridge it changed outer speeds by only 0.1%. A kinetic function of the field's gradient squared over a₀² gives the long-range pull √(g<sub>N</sub>·a₀) that keeps rotation curves flat. With the original's sign convention (+,−,−,−), −∂<sub>μ</sub>φ∂<sup>μ</sup>φ = |∇φ|² for a static field.</td></tr>
+<tr><td class="m" data-tex="+\,\mathcal{L}_{\rm matter}[\psi,A_\mu,\varphi]\;{\color{#0a5fc2}-\;\rho_b\,\varphi,\ \ \rho_b=\rho_\star+\rho_{\rm gas}}"></td><td class="s fix">Matter source: added</td>
+<td class="n fix">Every visible mass sources the field, gas included. Rotation alone fails, since non-rotating dwarfs are among the objects most dominated by extra pull. Starlight alone fails, since gas-rich galaxies rotate too fast for it. Gas weight is 1.1 (95% range 0.49–2.5), from independent star masses.</td></tr>
+<tr><td class="m" data-tex="+\,\mathcal{L}_{\rm EW}=\lambda W(x)\varphi T_\mu T^\mu,\ \ {\color{#0a5fc2}W=\frac{1}{1+\big(\sqrt{|T_\mu T^\mu|}/T_c\big)^2}}"></td><td class="s fix">Switch-off: defined, in torsion</td>
+<td class="n fix">In a weak field (Φ = Ψ, as in General Relativity) √|T<sub>μ</sub>T<sup>μ</sup>| = g/c², so this is exactly the fitted switch-off, with T<sub>c</sub> = g<sub>c</sub>/c² ≈ 2.6×10⁻²⁷ m⁻¹ (g<sub>c</sub> = 2.30×10⁻¹⁰ m/s²). Phase 12b (distance, tilt and mass-to-light free; full grid): galaxies prefer a <b>gentler</b> switch, W = 1/(1+(√|T<sub>μ</sub>T<sup>μ</sup>|/T<sub>c</sub>)<sup>n</sup>) with n ≈ 1.0–1.25 and g<sub>c</sub> ≈ 1.9×10⁻¹⁰ m/s²; n = 2 is excluded there. The Solar System requires n ≳ 1.2 (extra pull at Saturn ≪ 10⁻¹³ m/s²), so the allowed best is n ≈ 1.25. The switch must act on the every-mass pull: coupled only to torsion, as written, it has no visible effect.</td></tr>
+<tr class="na"><td class="m" data-tex="-\tfrac14 Z(\varphi)F_{\mu\nu}F^{\mu\nu}"></td><td class="s">Gauge sector: not in galaxy rotation</td>
+<td class="n">Would carry the original speed-dependent ("worldline") force. Its always-on boost in galaxy centres is not seen: 2 ± 5 km/s where 66 km/s was predicted (14σ).</td></tr>
+<tr class="na"><td class="m" data-tex="-\,V_8(\varphi)"></td><td class="s">Eight-well potential: not in galaxy rotation</td>
+<td class="n">No preference for eight steps in rotation data. Reading the eight as four mirrored pairs remains open; it is a candidate structure for the 8D plane coupling.</td></tr>
+<tr class="na"><td class="m" data-tex="+\,\frac{\lambda}{M_{\rm Pl}}\,\varphi\,R_{\mu\nu\rho\sigma}\tilde R^{\mu\nu\rho\sigma}"></td><td class="s">Chiral term: not in galaxy rotation</td>
+<td class="n">R vanishes in teleparallel gravity if it is that connection's curvature, which the theory should specify, and 1/M<sub>Pl</sub> makes the term negligible. No handedness is detected: cosmic |ε<sub>h</sub>| &lt; 0.073; local −0.51 to +0.18 (corrected).</td></tr>
+<tr class="na"><td class="m" data-tex="+\,\tfrac12 T_\mu T^\mu"></td><td class="s">Torsion term: not tested in galaxy rotation</td>
+<td class="n">In Einstein–Cartan-type theories this torsion couples to intrinsic spin, which stars and gas lack in bulk. In teleparallel gravity, which W(T) uses, it is built from the same torsion as the Newtonian field, so it would modify gravity itself. Not tested separately.</td></tr>
+<tr class="na"><td class="m" data-tex="+\,{\color{#b26a00}\mathcal{L}_{\rm top}}"></td><td class="s amb">Topological term: UNPROVEN YET</td>
+<td class="n amb"><b>Unproven.</b> As written, with constant Θ<sub>8</sub>, it is a total derivative and changes nothing; it acts only if Θ<sub>8</sub> depends on φ. Clinton ties it to a "de-braiding" threshold such as the LMC's disturbance beyond about 15 kpc. The LMC wake is real, but shows no corkscrew (one 2σ lopsidedness to watch). The decisive test, the Milky Way's rotation toward and away from the LMC, waits on the new star-distance data (Ou et al. 2024).</td></tr>
+</table>
+
+<h2>Sector definitions</h2>
+<div class="defs">
+  <div data-tex="V_8(\varphi)=V_0\Big[1-\cos\!\Big(\frac{2\pi\varphi}{8\,\varphi_0}\Big)\Big]+\sum_{k=1}^{8}\Lambda_k\Big(\frac{\varphi}{\varphi_0}\Big)^{2k},\qquad KO(X)\cong KO({\color{#c62828}\cancel{\color{#16181d}X\times S^8}}\;{\color{#0a5fc2}S^8\wedge X})\ \ {\color{#0a5fc2}\text{(reduced KO-theory)}}"></div>
+  <div data-tex="{\color{#b26a00}\mathcal{L}_{\rm top}=\frac{\Theta_8}{32\pi^2}\,\epsilon^{\mu\nu\rho\sigma}\,T^{\alpha}{}_{\mu\nu}\,T_{\alpha\rho\sigma},\qquad \Theta_8 = 8\pi n}"></div>
+</div>
+
+<h2 class="fix">What the full action must reduce to in galaxies (all measured)</h2>
+<div class="box blue">
+  <div class="row"><span class="lab">Weak-field law</span><span data-tex="g = g_N + (1 + h\,\epsilon_h)\,W\sqrt{g_N\,a_0},\quad W=\frac{1}{1+(g_N/g_c)^2}=\frac{1}{1+\big(\sqrt{|T_\mu T^\mu|}/T_c\big)^2},\quad v=\sqrt{g\,r}"></span></div>
+  <div class="row"><span class="lab">Fitted constants</span><span data-tex="a_0(1+\epsilon_h)^2 = 8.35\times10^{-11}\ {\rm m/s^2},\quad g_c = 2.30\times10^{-10}\ {\rm m/s^2},\quad T_c=g_c/c^2\approx2.6\times10^{-27}\ {\rm m^{-1}}"></span></div>
+  <div class="row"><span class="lab">With D, i, Υ free (priors)</span><span data-tex="a_0 \approx 1.0\times10^{-10}\ {\rm m/s^2},\quad g_c \approx 4.0\times10^{-10}\ {\rm m/s^2}\quad(\chi^2/{\rm pt}: 60\to5);\ \ \text{best shape: } n\approx1.25,\ g_c\approx1.9\times10^{-10};\ \ \sigma(\log a_0)\approx0.4\ \text{dex between galaxies}"></span></div>
+  <div class="row"><span class="lab">Handedness (measured)</span><span data-tex="|\epsilon_h| < 0.073\ \text{(cosmic)},\qquad -0.51 < \epsilon_h < +0.18\ \text{(local, corrected)},\qquad |a_{h,z}| < 0.16\,a_0\ \text{(vertical, Milky Way)}"></span></div>
+  <div class="row"><span class="lab">Pitch as a field property</span><span data-tex="\frac{\eta}{1+\eta^2} = W\Big(\frac{M_{\rm enc}}{M_x}\Big)^{\beta}\Rightarrow \tan\psi \approx \frac{\sqrt{G\,M_{\rm enc}\,a_0}}{\Gamma}\ (\beta\approx\tfrac12,\ \text{small }\eta),\quad \beta_{\rm fit}=0.512"></span></div>
+  <div class="row"><span class="lab">Gas–star angle</span><span data-tex="\text{no angle-dependent term: slowdown of settled gas at } 90^\circ \lesssim 0.07\ \text{dex (one-sided 95\%)}"></span></div>
+</div>
+
+
+<h2 style="color:#00796b">Candidate: one teleparallel term can carry the whole working law (derived, not yet adopted; mildly disfavoured for disks)</h2>
+<div class="box teal">
+  <div class="row"><span class="lab">The term</span><span data-tex="\mathcal{L}_{\rm grav}=\frac{c^4}{16\pi G}\,e\,F(T)\quad\text{in place of TEGR's } T,\ \text{the kinetic function } \mathcal{F},\ -\rho_b\varphi \text{ and } W"></span></div>
+  <div class="row"><span class="lab">Weak field (Φ = Ψ, spherical)</span><span data-tex="T=\frac{2|\nabla\Phi|^2}{c^4},\qquad \nabla\!\cdot\!\big[F'(T)\,\nabla\Phi\big]=4\pi G\rho,\qquad F'(T)=\mu(g)=\frac{g_N(g)}{g}"></span></div>
+  <div class="row"><span class="lab">Its limits</span><span data-tex="F\to T\ \ (g\gtrsim10^{-9}\,{\rm m/s^2}:\ \text{GR, Solar System}),\qquad F\approx\frac{2}{3}\,\frac{c^2\,T^{3/2}}{\sqrt2\,a_0}\ \ (\text{deep: flat rotation curves})"></span></div>
+  <div class="row"><span class="lab">Required: a rest frame</span><span data-tex="T_{\rm FRW}=\frac{6H^2}{c^2}\approx26\,T_{c,\rm scalar},\quad |T_\mu T^\mu|_{\rm FRW}^{1/2}\approx 9\,T_c\ \Rightarrow\ \text{key to } h^{\mu\nu}T_\mu T_\nu,\ \ h^{\mu\nu}=g^{\mu\nu}+u^\mu u^\nu"></span></div>
+  <p><b>What it does.</b> One function F reproduces g = g<sub>N</sub> + W√(g<sub>N</sub>a₀) exactly for spherical systems (F′ rises monotonically from 0 to 1; checked numerically). The switch-off is no longer a separate factor: it is where F′ reaches 1. The suggested Born–Infeld and logarithmic forms go the wrong way; reversed, one fits galaxies worse (misfit 71.8 vs 60.1) and the other breaks the Solar System by about 1000×.</p>
+  <p><b>What it needs from the theory.</b> The expanding universe's own torsion is above the switch threshold, so a function of the total torsion would switch the extra pull off everywhere. The argument must be the spatial part relative to a rest-frame vector field u<sup>μ</sup>, which removes the cosmic part (T<sub>μ</sub> = (−3H, 0, 0, 0)) exactly. This is the same ingredient relativistic MOND theories use. Still to check: that Φ = Ψ holds (no gravitational slip), and the covariant (spin-connection) form [UNVERIFIED: known f(T) issues, from memory].</p>
+  <p><b>Solved in full for disk galaxies (Phase 3b).</b> Solving the field equation itself, instead of applying the law point by point, fits unseen SPARC galaxies slightly worse: held-out misfit 64.45 against 62.89 on the same 134 galaxies and mass models (a₀ → 1.12×10⁻¹⁰ m/s²). Near a disk the extra pull and the switch-off respond to the total field, including the disk's own vertical pull. Keying the switch to the in-plane field, or using the QUMOND form instead, does not fix it (+2.7% to +3.0%). The total-misfit difference is not significant, but most galaxies (81–87 of 134) prefer the point-by-point law (sign test p = 0.0007–0.02). It does not explain the weak features either: it makes them slightly stronger. <b>With distance, tilt and mass-to-light allowed to vary,</b> the field equation is clearly worse (+48%, 2.6σ): the clearest result favouring a law that acts on the matter's motion.</p>
+  <p><b>What it predicts, and the first check.</b> An AQUAL-type equation brings an external field effect automatically. With independently estimated external fields (Chae et al. 2020), the working law's held-out misfit improves by 2.3% (a₀ → 1.05×10⁻¹⁰ m/s²), but that gain disappears once distance, tilt and mass-to-light are allowed to vary, and galaxy by galaxy the required field does not follow the measured environment (p = 0.84). The surroundings plus pressure support explain at most 3 of the 7 slow dwarfs; UGC 7577 and CamB remain far off.</p>
+</div>
+
+<div class="box purple">
+  <div class="row"><span class="lab">Measured, no term yet</span><span data-tex="\text{two counter-rotating disks:}\quad \epsilon_{\rm eff}\approx -0.6\times I\ \ (\text{cleaned; was }-1.3),\qquad I = f_{\rm bright}-f_{\rm faint}\ \ (\text{light split})"></span></div>
+  <p><b>The brighter disk rotates more slowly than the fainter one, by an amount that grows with how unequal they are.</b> It was found in 17 galaxies and replicated in 104 new ones, with the prediction fixed in advance: correlation −0.48, p ≈ 10⁻⁷. <b>Once-over check:</b> 25% of the separated measurements held an unphysical broad component; without them the trend is weaker but remains (ρ = −0.32, p = 0.002, 89 galaxies; about 4× smaller). Other teams still see the brighter disk slower in three galaxies. It is not made by the fitting, by stellar-template mismatch, by the corrected random-motion formula, or by any common choice of disk thickness. Choices shared by the whole pipeline, such as inclinations, are not yet excluded.</p>
+  <p><b>No term in the Lagrangian produces it.</b> Handedness predicts the opposite sign. A direction-free "bitorsion" matches its sign in stars, but counter-rotating gas needs the opposite sign, and stars in counter-rotating-gas galaxies are not faster. On the cleaned data the estimates no longer conflict (two-disk +1.9 ± 1.5, gas −0.25 and −0.54, stars −1.8): not detected rather than inconsistent. The light split alone drives the effect; age, dispersion, inclination, pull and bulge add nothing. The exact gradient–rotation term ε·∂φ·T·Ω is identically zero for steady, axisymmetric disks at leading order.</p>
+</div>
+
+<h2 class="note">Still missing before the action can be varied</h2>
+<div class="missing">
+  • f(T): a candidate is above; it still needs the rest-frame field u<sup>μ</sup>. Disks mildly prefer the point-by-point law, which a term acting on the matter's motion (rotation or pitch) gives exactly and a field equation gives only approximately<br>
+  • The covariant (spin-connection) form, so W(T) is frame-independent<br>
+  • A term for the two-disk effect above, and which way the field points<br>
+  • How matter couples to the tetrad, φ and A<sub>μ</sub><br>
+  • The 8D plane-coupling rule. Pure plane rotations give no handedness, so it needs something tied to the primary spin<br>
+  • Values of λ, Θ<sub>8</sub> (n), Z(φ), and the signal-speed factor f<br>
+  • For ℒ<sub>top</sub>: a form that can act (Θ<sub>8</sub>(φ)), and the LMC wake test with the new star distances
+</div>
+
+<div class="foot">Blue terms are the weak-field requirements found from the data. The teal box is a derivation (phase2-fT/PHASE2-REPORT.md), not a data fit; it replaces the blue scalar-sector terms only if the theory adopts it. The kinetic function and source term are the standard form that produces the measured law, as in Bekenstein and Milgrom's 1984 formulation, written from memory; they are not yet derived from the full theory. A breakdown of every test, by Lagrangian term, is in BREAKDOWN.md alongside this image.</div>
+</div>
+<script>
+document.querySelectorAll('[data-tex]').forEach(el => katex.render(el.getAttribute('data-tex'), el, {displayMode:false, throwOnError:true, trust:true, strict:false}));
+document.body.setAttribute('data-done','1');
+</script>
+</body></html>
