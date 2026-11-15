@@ -1537,6 +1537,25 @@ The formulas in the original suggestion had been lost from the pasted text, so A
   - It could act only in bars, spiral arms, warps or mergers, or through relativistic corrections about a thousand times smaller.
   - The vertical offset found above belongs to the simpler reading tested in C.
 
+### Can one teleparallel term be the whole working law? (a derivation)
+
+**What we did.**
+Worked out whether a single modification of teleparallel gravity, F(T), can replace the separate scalar field, its kinetic term and the switch-off.
+
+**What we found.**
+
+- **Yes, in the weak-field, spherical case.** In a weak field F(T) gravity obeys a MOND-type equation, and one F reproduces the working law exactly:
+  - ordinary gravity above about 10⁻⁹ m/s²;
+  - deep-MOND behaviour below.
+  - The switch-off becomes simply where F′ reaches 1.
+- **The Born–Infeld and logarithmic forms suggested by an external search go the wrong way.** Their F′ falls with torsion, where the law needs it to rise.
+- **An obstacle:** the expanding universe's own torsion is about 9–26 times the switch threshold. A function of the total torsion would switch the extra pull off everywhere.
+  - **The fix:** use only the spatial part of the vector torsion, relative to a rest frame. That removes the cosmic part exactly, but needs a rest-frame vector field, as relativistic MOND theories do.
+- **An erratum found on the way:** the torsion scalar T is 2(pull)²/c⁴, not (pull)²/c⁴. The switch-off uses the vector form, which was correct, so nothing above changes.
+
+**What it means.**
+In plain terms: the extra pull need not be a separate field. It can be gravity itself, modified as a function of torsion. But the theory then needs a preferred rest frame to keep the expanding universe from switching it off. That is a concrete question for Clinton.
+
 **Chapter verdict:** One gap is closed: the switch-off is "linear in torsion", matching the data exactly. Pure rotations of the 8D planes cannot produce handedness. A gradient–rotation term can, but it would show up as a vertical offset between oppositely rotating material, not as a speed difference. That points the handedness search to a new kind of observation.
 
 ## 14. Bitorsion: a twist that does not care about direction
@@ -1741,6 +1760,7 @@ One useful result came out of it: the two-disk speed trend is not made by the fi
 | …or by disk thickness or anisotropy? | Not with the same physics for both disks; only at the physical extreme for the brighter disk in every ring | Ch. 14 |
 | Does the ionized gas point to a correction error? | No: it suggests corrections, if anything, too large; the light-tied pattern survives against the gas (8 galaxies, diagnostic) | Ch. 14 |
 | Does the two-disk trend replicate in new galaxies? | **Yes:** 104 new galaxies, correlation −0.48 (p ≈ 10⁻⁷). The brighter disk is slower in proportion to the imbalance | Ch. 14 |
+| Can one teleparallel F(T) be the working law? | Yes in weak, spherical fields. But the cosmic background torsion exceeds the threshold, so it needs a rest-frame (spatial) projection | Ch. 13 |
 | Is it ordinary disk physics (thickness, heating, lopsidedness)? | No: independent of inclination; the brighter disk is usually colder, not hotter; not lopsidedness. Already present in raw speeds | Ch. 14 |
 | Can a direction-free twist (bitorsion) explain counter-rotation? | No single strength: two-disk galaxies and counter-rotating gas need opposite signs; no angle shape fits | Ch. 14 |
 
@@ -1899,6 +1919,7 @@ One useful result came out of it: the two-disk speed trend is not made by the fi
 | Ch. 10 | `phase14-8d-light/PHASE14-8D-LIGHT-REPORT.md` (light against mass), `decisive-tests/DECISIVE-TESTS-REPORT.md` (Test 1) |
 | Ch. 11 | `phase13-reafference-angle/`, `phase13b-exploratory-sin/`, `phase14-8d-light/PHASE14-8D-LIGHT-REPORT.md` (motor model, held-out shapes), `decisive-tests/DECISIVE-TESTS-REPORT.md` (Test 2) |
 | Ch. 12 | `russell-tests/` (`TEST4-PREREGISTRATION.md`, `TEST4-REPORT.md`, `TEST2-PREREGISTRATION.md`, `TEST2-REPORT.md`, `TEST3-PREREGISTRATION.md`, `TEST3-REPORT.md`) |
+| Ch. 13 (f(T) derivation) | `phase2-fT/` (`PHASE2-PLAN.md`, `PHASE2-REPORT.md`, `fT_numeric.py`, `torsion_scalar_check.py`), `torsion-tests/ERRATUM-SCALAR-T.md` |
 | Ch. 13 | `torsion-tests/` (`A-`, `B-`, `C-PREREGISTRATION.md` and `-REPORT.md`; `tegr_weak_field.py`), `docs/hft_lagrangian_current.png` |
 | Lagrangian and breakdown | `docs/hft_lagrangian_v2.png` (current, checked by an independent review against the data files; red = crossed out, amber = not galaxy rotation or unproven, purple = measured effect without a term), `docs/BREAKDOWN.md` (every test grouped by Lagrangian term) |
 | Ch. 14 | `bitorsion-tests/` (`REPLICATION-PREREGISTRATION.md`, `REPLICATION-REPORT.md`, `PHASE1-ORDINARY-PHYSICS-PREREGISTRATION.md`, `PHASE1-ORDINARY-PHYSICS-REPORT.md`, `STEP1–3-PREREGISTRATION.md` and `-REPORT.md`, `CAUSES-PREREGISTRATION.md`, `CAUSES-REPORT.md`, `THICKNESS-PREREGISTRATION.md`, `THICKNESS-REPORT.md`, `GAS-ANCHOR-PREREGISTRATION.md`, `GAS-ANCHOR-REPORT.md`, mock fits in `mock_results/`) |

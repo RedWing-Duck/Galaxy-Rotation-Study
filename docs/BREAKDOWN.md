@@ -199,6 +199,16 @@ The Lagrangian has to reproduce how fast stars and gas orbit in galaxies. These 
   - Torsion of the total field works equally well.
 - **Changed:** **W rewritten in torsion.** Still needed: the covariant (spin-connection) form, to make it frame-independent.
 
+**One teleparallel term for the whole working law** (a derivation)
+- **Looking for:** whether a single function F(T) of torsion can replace the scalar field, its kinetic term and the switch-off together.
+- **Found:**
+  - In weak, spherical fields, yes: F(T) gravity obeys a MOND-type equation, and one F reproduces the working law exactly. It is ordinary gravity above about 10⁻⁹ m/s² and deep-MOND below.
+  - Born–Infeld and logarithmic forms go the wrong way.
+  - The expanding universe's own torsion is 9–26 times the switch threshold. A function of the total torsion would switch the extra pull off everywhere.
+  - Using only the spatial part of the vector torsion, relative to a rest frame, removes the cosmic part exactly.
+  - (Erratum on the way: the torsion scalar T is 2(pull)²/c⁴; the vector form used for W was correct.)
+- **Changed:** a candidate for the missing teleparallel term, F(h^{μν}T_μT_ν). It needs a rest-frame vector field from the theory. The sheet is not yet changed.
+
 ## 6. Chiral term and handedness: (λ/M_Pl)·φ·R·R̃
 
 Handedness is HFT's distinctive prediction: matter rotating with the field is pulled more than matter rotating against it, by a factor (1 ± ε_h).
