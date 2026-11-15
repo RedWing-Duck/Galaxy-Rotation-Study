@@ -167,6 +167,7 @@ The Lagrangian has to reproduce how fast stars and gas orbit in galaxies. These 
   - the weak features are most likely a mass-model limit, not a field-equation effect;
   - **Exploratory follow-up:** keying the switch to the in-plane field, or using the QUMOND form, does not fix the fit (+2.7% to +3.0%). The cause is the extra pull itself responding to the total field near a disk. Most galaxies (81–87 of 134) prefer the point-by-point law (p ≤ 0.02);
   - so the data mildly favour a law acting on the matter's motion over a field equation such as f(T), a question for the theory.
+  - **A once-over check** found the preference is not tied, galaxy by galaxy, to how differently the laws predict (p ≥ 0.58). It is global: the field equation needs a larger a₀ that slightly hurts every galaxy.
 
 ## 4. Matter coupling: ℒ_matter → source added, −ρ_b·φ
 

@@ -1841,6 +1841,21 @@ Adopted (`docs/SYMBOLIC-GATE.md`). Before any proposed term is run on data, it m
 
 **What it means.** The two-disk effect is real but modest, not the strong effect reported in Chapter 14. All earlier two-disk sizes (including bitorsion's κ_b ≈ +3) are overstated. The pipeline's separation rules need a plausibility limit.
 
+### Is Phase 3b's point-by-point preference structural? (item 3)
+
+**What we did.**
+- **The test:** checked whether galaxies where the field equation and point-by-point predict the most different curves prefer point-by-point most. Pre-registered.
+- **Also:** fitted point-by-point on the same coarse grid as the field equation, for fairness.
+
+**What we found.**
+- **Not structural:** no correlation (p ≥ 0.58) in any version.
+- **Even galaxies where the two laws nearly agree prefer point-by-point** (56–68%).
+- **The grid is not the cause:** point-by-point fitted on the same grid still wins.
+
+**What it means.**
+- The preference is real but global. The field equation's inner-disk loss forces a larger a₀ that slightly hurts every galaxy.
+- The motion-versus-field reading stays "mildly favoured", for that reason, not as a clean disk-shape signature.
+
 ## Where things stand
 
 | Question | Answer | Where |
@@ -1873,6 +1888,7 @@ Adopted (`docs/SYMBOLIC-GATE.md`). Before any proposed term is run on data, it m
 | Does the ionized gas point to a correction error? | No: it suggests corrections, if anything, too large; the light-tied pattern survives against the gas (8 galaxies, diagnostic) | Ch. 14 |
 | Does the two-disk trend replicate in new galaxies? | **Yes:** 104 new galaxies, correlation −0.48 (p ≈ 10⁻⁷). The brighter disk is slower in proportion to the imbalance | Ch. 14 |
 | Is the two-disk effect inflated by bad decompositions? | **Yes:** 25% of separated wedges held an unphysical broad component. Without them: ρ = −0.32, p = 0.002; about 4× smaller | Ch. 15 |
+| Is the point-by-point preference structural (per galaxy)? | No: it does not follow the predicted difference between the laws (p ≥ 0.58); it is global, through the fitted a₀ | Ch. 15 |
 | Can one teleparallel F(T) be the working law? | Yes in weak, spherical fields. But the cosmic background torsion exceeds the threshold, so it needs a rest-frame (spatial) projection | Ch. 13 |
 | Do "reversed" Born–Infeld or log forms work? | No: one fits galaxies worse, the other breaks the Solar System; the working law is the reversed-log shape plus the switch-off | Ch. 13 |
 | Does the surroundings' external field explain the slow dwarfs? | No (2 of 7); but including it improves all galaxies' fit by 2.3% | Ch. 13 |
@@ -2044,6 +2060,6 @@ Adopted (`docs/SYMBOLIC-GATE.md`). Before any proposed term is run on data, it m
 | Ch. 13 | `torsion-tests/` (`A-`, `B-`, `C-PREREGISTRATION.md` and `-REPORT.md`; `tegr_weak_field.py`), `docs/hft_lagrangian_current.png` |
 | Lagrangian and breakdown | `docs/hft_lagrangian_v4.png` (current: v3 plus the full field-equation test; source `docs/hft_lagrangian_v4_source.html`), `docs/hft_lagrangian_v3.png` (v2 plus the f(T) candidate in teal and the external field result), `docs/hft_lagrangian_v2.png` (checked by an independent review against the data files; red = crossed out, amber = not galaxy rotation or unproven, purple = measured effect without a term), `docs/BREAKDOWN.md` (every test grouped by Lagrangian term) |
 | Ch. 14 | `bitorsion-tests/` (`REPLICATION-PREREGISTRATION.md`, `REPLICATION-REPORT.md`, `PHASE1-ORDINARY-PHYSICS-PREREGISTRATION.md`, `PHASE1-ORDINARY-PHYSICS-REPORT.md`, `PHASE1D-AGES-PREREGISTRATION.md`, `PHASE1D-AGES-REPORT.md`, `PHASE1D-FINE-PREREGISTRATION.md`, `PHASE1D-FINE-REPORT.md`, `PHASE4-PREREGISTRATION.md`, `PHASE4-REPORT.md`, `STEP1–3-PREREGISTRATION.md` and `-REPORT.md`, `CAUSES-PREREGISTRATION.md`, `CAUSES-REPORT.md`, `THICKNESS-PREREGISTRATION.md`, `THICKNESS-REPORT.md`, `GAS-ANCHOR-PREREGISTRATION.md`, `GAS-ANCHOR-REPORT.md`, mock fits in `mock_results/`) |
-| Ch. 15 | `docs/STUDY-ONCE-OVER-REVIEW-AND-PLAN.md`, `docs/SYMBOLIC-GATE.md`, `bitorsion-tests/ONCEOVER-1A-PREREGISTRATION.md`, `ONCEOVER-1B-PREREGISTRATION.md`, `ONCEOVER-1-REPORT.md` |
+| Ch. 15 | `docs/STUDY-ONCE-OVER-REVIEW-AND-PLAN.md`, `docs/SYMBOLIC-GATE.md`, `bitorsion-tests/ONCEOVER-1A-PREREGISTRATION.md`, `ONCEOVER-1B-PREREGISTRATION.md`, `ONCEOVER-1-REPORT.md`; `phase3b-solver/ONCEOVER-3-PREREGISTRATION.md`, `ONCEOVER-3-REPORT.md` |
 | Whole study in one document | `HFT-STUDY-COMPLETE-OVERVIEW.md` (with every formula), `HFT-STUDY-DATA-APPENDIX.md` (data sources; written 10 November) |
 | Results we have not checked | `external/2026-11-06-simulations-handoff/` |

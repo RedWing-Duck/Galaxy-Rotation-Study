@@ -1,0 +1,24 @@
+{
+ "pointwise_continuous": 62.89120915032981,
+ "pointwise_grid_interp": 62.66191194261013,
+ "A": {
+  "heldout": 64.4507175345127,
+  "galaxies_full_better": "48/134",
+  "sign_p": 0.0013037586710986505
+ },
+ "B": {
+  "heldout": 64.62337952475731,
+  "galaxies_full_better": "53/134",
+  "sign_p": 0.019336848213766508
+ },
+ "C": {
+  "heldout": 64.5914280960864,
+  "galaxies_full_better": "47/134",
+  "sign_p": 0.0006952100793318219
+ },
+ "D": {
+  "heldout": 64.7936185727934,
+  "galaxies_full_better": "50/134",
+  "sign_p": 0.004187533834532414
+ }
+}
