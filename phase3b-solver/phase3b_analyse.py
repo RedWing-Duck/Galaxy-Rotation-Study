@@ -13,8 +13,10 @@ from hft9.analysis import GB_INNER                       # noqa: E402
 from hft9.core import UPS_D, UPS_B                       # noqa: E402
 SI = 1e6 / 3.0856775814913673e19; A0, GC = 8.354e-11, 2.2951e-10
 rng = np.random.default_rng(33)
+VAR = os.environ.get("VARIANT", "A"); RESDIR = "results" if VAR == "A" else f"results_{VAR}"
+OUTF = "phase3b_results.json" if VAR == "A" else f"switch_fix_results_{VAR}.json"
 gals = iso.gals; NG = len(gals); r, vo, er, gid = iso.r, iso.vo, iso.er, iso.gid
-R = {g.name: json.load(open(os.path.join(HERE, "results", f"{g.name}.json"))) for g in gals}
+R = {g.name: json.load(open(os.path.join(HERE, RESDIR, f"{g.name}.json"))) for g in gals}
 keys = sorted(R[gals[0].name]["grid"]); AMS = sorted({float(k.split("_")[0]) for k in keys}); GMS = sorted({float(k.split("_")[1]) for k in keys})
 for g in gals:
     assert all(f"{a}_{b}" in R[g.name]["grid"] for a in AMS for b in GMS), g.name
@@ -51,14 +53,14 @@ gN_pt = np.clip(Gd["gN"], 1e-9, None); INNER = (gN_pt > GB_INNER) & mk
 rel = (h_full - h_pp) / h_pp; q1 = "better" if rel < -0.01 else ("worse" if rel > 0.01 else "equivalent")
 pf_SI = [float(np.exp(pall[0]) * A0), float(np.exp(pall[1]) * GC)]
 pp_all = Gd["fit"](Gd["g_M0"], ST, mk)
-ratio_pts = V[:, 2, 2] / np.sqrt(np.clip(Gd["g_M0"]([A0 / SI * 1.04, GC / SI * 1.41], np.ones_like(vo, bool)) * r, 1e-9, None))
+ratio_pts = V[:, AMS.index(1.04), GMS.index(1.41)] / np.sqrt(np.clip(Gd["g_M0"]([A0 / SI * 1.04, GC / SI * 1.41], np.ones_like(vo, bool)) * r, 1e-9, None))
 Q1 = dict(n_galaxies=int(keep.sum()), v1_failed=v1_fail, heldout_full=h_full, heldout_pointwise_same_subset=h_pp, rel_change=rel, verdict=q1,
           full_best_SI=pf_SI, full_best_at_edge=edge, pointwise_best_SI=[float(pp_all[0] * SI), float(pp_all[1] * SI)],
           inner_median_full=float(np.nanmedian((vo - pred)[INNER])), inner_median_pointwise=float(np.nanmedian((vo - predp)[INNER])),
           ratio_full_to_pointwise_same_constants=dict(median=float(np.median(ratio_pts)), p5=float(np.percentile(ratio_pts, 5)), p95=float(np.percentile(ratio_pts, 95))))
 print(json.dumps(Q1, indent=1), flush=True)
 if any(edge.values()):
-    print("BEST FIT ON GRID EDGE: extend grid per the rules, then rerun."); json.dump(dict(Q1=Q1), open(os.path.join(HERE, "phase3b_results.json"), "w"), indent=1); sys.exit()
+    print("BEST FIT ON GRID EDGE: extend grid per the rules, then rerun."); json.dump(dict(Q1=Q1), open(os.path.join(HERE, OUTF), "w"), indent=1); sys.exit()
 
 # ---------------- Q2: features ----------------
 FC = os.path.join(ROOT, "failure-set-classes"); sys.path.insert(0, FC)
@@ -74,7 +76,9 @@ def analyse(g, vobs, vpred):
 preds = {}
 for g in GALS:
     ud, ub = NS["fit_ml"](g, g.vobs); b = MM.build(g.name); rho = ud * b["rd"] + ub * b["rb"] + b["rg"]
-    _, gr, _ = Q.solve(b["grid"], rho, muF); vf = Q.vcirc(b["grid"], gr, g.r)
+    if VAR == "A": _, gr, _ = Q.solve(b["grid"], rho, muF); vf = Q.vcirc(b["grid"], gr, g.r)
+    else:
+        import switch_fix_run as SF; vf, _ = SF.vel(VAR, b["grid"], rho, pf_SI[0] / SI, pf_SI[1] / SI, g.r)
     vp = law_pp(NS["vb2f"](g, ud, ub), g.r); preds[g.name] = dict(full=vf, pp=vp)
 def count(which, vobs_of):
     n_abs = n_pred = 0; rows = {}
@@ -103,4 +107,4 @@ Q2 = dict(n_galaxies=len(GALS), real_pointwise=dict(n_absent=npp, n_pred=real["p
           ch9_prominence_ratio_full_over_pointwise=dict(absent_median=float(np.median(ratios["absent"])), found_median=float(np.median(ratios["found"])),
                                                          n_absent=len(ratios["absent"]), n_found=len(ratios["found"])))
 print(json.dumps(Q2, indent=1))
-json.dump(dict(Q1=Q1, Q2=Q2), open(os.path.join(HERE, "phase3b_results.json"), "w"), indent=1, default=float)
+json.dump(dict(Q1=Q1, Q2=Q2), open(os.path.join(HERE, OUTF), "w"), indent=1, default=float)
