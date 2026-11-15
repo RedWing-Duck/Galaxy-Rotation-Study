@@ -239,6 +239,18 @@ The Lagrangian has to reproduce how fast stars and gas orbit in galaxies. These 
   - (Erratum on the way: the torsion scalar T is 2(pull)²/c⁴; the vector form used for W was correct.)
 - **Changed:** a candidate for the missing teleparallel term, F(h^{μν}T_μT_ν). It needs a rest-frame vector field from the theory. The sheet is not yet changed.
 
+**Re-scored with distance, tilt and mass-to-light allowed to vary** (once-over check, all laws alike)
+- **Looking for:** whether the earlier law comparisons survive when each galaxy's catalogue uncertainties are allowed for.
+- **Found:**
+  - misfits fall about twelvefold;
+  - the switch-off steepness is no longer pinned (n ≈ 2–4 consistent; free fit 3.3);
+  - the external field no longer improves the fit;
+  - the full field equation is clearly worse than point-by-point (+48%, 2.6σ);
+  - constants: a₀ = 1.0×10⁻¹⁰, g_c = 4.0×10⁻¹⁰ m/s².
+- **Changed:**
+  - "linear in torsion" stays allowed but is no longer preferred;
+  - the switch-off itself is still required for the Solar System.
+
 ## 6. Chiral term and handedness: (λ/M_Pl)·φ·R·R̃
 
 Handedness is HFT's distinctive prediction: matter rotating with the field is pulled more than matter rotating against it, by a factor (1 ± ε_h).

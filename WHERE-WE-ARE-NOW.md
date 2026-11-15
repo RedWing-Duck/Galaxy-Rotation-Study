@@ -1894,6 +1894,24 @@ Adopted (`docs/SYMBOLIC-GATE.md`). Before any proposed term is run on data, it m
 
 **What it means.** A strong handed vertical term is excluded; a weak one is allowed. A tighter test needs many more counter-rotating disk stars.
 
+### Comparing laws with distance, tilt and mass-to-light allowed to vary (item 5)
+
+**What we did.**
+- **The method:** each galaxy's distance, inclination and mass-to-light ratios were allowed to move within their published uncertainties (Gaussian priors), for every law alike. All key comparisons were re-scored on unseen galaxies. Pre-registered.
+- **A check:** with them fixed, the code reproduces every earlier score.
+
+**What we found.**
+- **Misfits fall about twelvefold,** from about 60 to about 5 χ²/point. The median galaxy is now at 1.8.
+- **Full field equation against point-by-point:** clearly worse, +48% (2.6σ, sign test p = 0.012), sharper than before.
+- **External field:** its improvement disappears (+4.7%, 1.4σ); it was absorbing distance and tilt errors.
+- **Switch-off steepness:** no longer pinned to n = 2; n ≈ 2–4 are all consistent, with the free fit at 3.3. "Linear in torsion" is allowed, not preferred.
+- **MOND's RAR form:** 7.7% better in total (1.6σ), but more galaxies prefer the working law. Equivalent.
+- **Best-fit constants (working law):** a₀ = 1.0×10⁻¹⁰ m/s², g_c = 4.0×10⁻¹⁰ m/s².
+
+**What it means.** The clearest structural result is now the point-by-point preference, which favours a law acting on motion over a field equation of the f(T) kind. Two earlier positive results soften:
+- the external-field improvement;
+- the "linear in torsion" switch.
+
 ## Where things stand
 
 | Question | Answer | Where |
@@ -1930,6 +1948,7 @@ Adopted (`docs/SYMBOLIC-GATE.md`). Before any proposed term is run on data, it m
 | Does pressure support explain the slow dwarfs? | No (2 of 7); three curves were already corrected. With the external field too, 3 of 7. UGC 7577 and CamB remain far off | Ch. 15 |
 | Does Phase 4 survive matched controls? | Yes (3.5σ below +3), but the +3 target is overstated; at the cleaned strength stars-only bitorsion is not excluded | Ch. 15 |
 | Do prograde and retrograde stars sit at different heights? | No offset (−57 ± 78 pc); handed vertical push < 0.16 a₀ (weak bound, 44 stars) | Ch. 15 |
+| With distance, tilt and mass-to-light free, what changes? | Field equation clearly worse (+48%, 2.6σ); external-field gain disappears; switch steepness n ≈ 2–4 all allowed; working law ≈ MOND | Ch. 15 |
 | Can one teleparallel F(T) be the working law? | Yes in weak, spherical fields. But the cosmic background torsion exceeds the threshold, so it needs a rest-frame (spatial) projection | Ch. 13 |
 | Do "reversed" Born–Infeld or log forms work? | No: one fits galaxies worse, the other breaks the Solar System; the working law is the reversed-log shape plus the switch-off | Ch. 13 |
 | Does the surroundings' external field explain the slow dwarfs? | No (2 of 7); but including it improves all galaxies' fit by 2.3% | Ch. 13 |
