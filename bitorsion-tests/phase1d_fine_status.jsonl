@@ -19,3 +19,12 @@
 {"plateifu": "10220-1901", "status": "fitted", "n_wedges": 2, "max_dV": 0.0, "maps_error": null, "seconds": 19}
 {"plateifu": "10507-3703", "status": "fitted", "n_wedges": 2, "max_dV": 0.0, "maps_error": null, "seconds": 16}
 {"plateifu": "10511-3704", "status": "fitted", "n_wedges": 4, "max_dV": 0.0, "maps_error": null, "seconds": 27}
+{"plateifu": "10515-12702", "status": "fitted", "n_wedges": 6, "max_dV": 0.0, "maps_error": null, "seconds": 56}
+{"plateifu": "10519-3704", "status": "fitted", "n_wedges": 2, "max_dV": 0.0, "maps_error": null, "seconds": 22}
+{"plateifu": "10843-3704", "status": "fitted", "n_wedges": 4, "max_dV": 0.0, "maps_error": null, "seconds": 26}
+{"plateifu": "11009-12703", "status": "fitted", "n_wedges": 8, "max_dV": 0.0, "maps_error": null, "seconds": 74}
+{"plateifu": "11012-3702", "status": "fitted", "n_wedges": 1, "max_dV": 0.0, "maps_error": null, "seconds": 57}
+{"plateifu": "11012-6104", "status": "fitted", "n_wedges": 9, "max_dV": 0.0, "maps_error": null, "seconds": 67}
+{"plateifu": "11016-6102", "status": "fitted", "n_wedges": 2, "max_dV": 0.0, "maps_error": null, "seconds": 20}
+{"plateifu": "11019-1901", "status": "fitted", "n_wedges": 5, "max_dV": 0.0, "maps_error": null, "seconds": 34}
+{"plateifu": "11020-1901", "status": "fitted", "n_wedges": 8, "max_dV": 0.0, "maps_error": null, "seconds": 59}
