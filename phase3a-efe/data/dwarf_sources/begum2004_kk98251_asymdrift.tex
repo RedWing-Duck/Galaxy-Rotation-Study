@@ -1,0 +1,41 @@
+
+As mentioned earlier, if one wishes to use the rotation curves to estimate the
+total dynamical mass, then one needs to account for the pressure support of the
+HI disk; this correction (generally called  the ``asymmetric drift'' correction) 
+is given by:
+
+\begin{equation}
+\rm{ v^2_c=v^2_o - r}\times{\sigma}^2\bigl[\frac{\rm d}{\rm dr}(\ln{\Sigma_{\rm{HI}}})+\frac{\rm d}{\rm dr}(\ln{\sigma}^2)-\frac{\rm d}{\rm dr}(\ln{2\rm{h_z}})\bigr],
+%\label{eqn:adrift1}
+\label{eqn:ad}
+\end{equation}
+
+where $\rm{v_c}$ is the corrected circular velocity, $\rm{v_o}$ is the observed rotation velocity,
+$\sigma$ is the velocity dispersion, and $\rm{h_z}$ is the scale height of the disk. Strictly 
+speaking, ``asymmetric drift" corrections are applicable to collisionless stellar systems 
+for which the magnitude of the random motions is much smaller than that of the rotation
+velocity. However, it is often used even for gaseous disks, where the assumption
+being made is that the pressure support can be approximated as the gas density times the
+square of the random velocity. The observed profile width can be used as an estimator
+of the velocity dispersion, after correcting for instrumental broadening and the finite
+size of the synthesized beam. This procedure doesn't work for very inclined galaxies,
+so, as discussed in Sect.~\ref{sec:obs} for KK98 250 we assume a constant velocity 
+dispersion of 8~\kms. For KK98 251 we find that,  after putting in these corrections, the
+estimated velocity  dispersion is also $\approx 8$~\kms. Further, in the absence of 
+any measurement for $\rm{h_z}$, we assumed $\rm{d}(\ln(\rm{h_z}))/\rm{dr}=0$ (i.e. that the scale height 
+does not change with radius). Substituting these values back in the Eqn.~(\ref{eqn:ad})
+and using the fitted Gaussian profile to the radial surface density distribution, 
+the ``asymmetric drift" correction was calculated and applied to the observed 
+rotation velocities. For KK98 250 this correction is found to be small (less than 2.5~\kms),
+compared to the errorbars on the rotation curve. On the other hand, the correction 
+for KK98 251 is significant in the outer regions.  The ``asymmetric drift" corrected 
+curve for KK98 251 is shown in Fig.~\ref{fig:vrot2}[B]. 
+
+\subsection{Mass Model}
+\label{ssec:massmodel}
+
+
+\begin{figure*}[t!]
+\rotatebox{-90}{\epsfig{file=1210fig9.eps,width=2.3in}}
+\caption{{\bf[A]}Mass models for KK98 250 using the corrected rotation curve.
+         The points are the observed data. The total mass of gaseous disk (dashed line)

@@ -1,0 +1,61 @@
+curve is shown in Fig.~\ref{fig:corr_curve} as a dotted line. As can 
+be seen, this agrees very well with the observed rotation curve. This 
+suggests that beam smearing has only a small effect for this data set.
+
+           Since for Cam~B the maximum rotation velocity obtained is 
+comparable to the velocity dispersion, random motions provide significant 
+dynamical support to the disk. Equivalently, the observed circular velocity
+significantly underestimates the centripetal force and hence the implied
+dynamical mass. The observed rotation velocities hence need to be corrected
+before trying to estimate the dynamical mass. This correction, generally 
+termed an ``asymmetric drift'' correction is given by 
+(eg. Muere et al. 1996; note that the formula below is slightly different
+from the one in Muere et al. 1996 since we have used a sech$^2$ profile
+in the vertical direction instead of an exponential one)
+
+$v^2_c=v^2_o - r\times{\sigma}^2\bigl[\frac{d}{dr}(\ln{\Sigma_{HI}})+\frac{d}{dr}(\ln{\sigma}^2)-\frac{d}{dr}(\ln{2h_z})\bigr]$,
+
+	where $v_c$ is the true circular velocity, $v_o$ is the observed
+rotation velocity, $\sigma$ is the velocity dispersion, and $h_z$ is the
+scale height of the disk. Strictly speaking, asymmetric drift corrections
+are applicable to collisionless stellar systems for which the magnitude 
+of the random motions is much smaller than that of the rotation velocity. 
+However, it is often used even for gaseous disks, where the assumption 
+being made is that the pressure support can be approximated as the gas
+density times the square of the random velocity.  For the case of Cam~B, in 
+the absence of any direct measurement of $h_z$ we  assume $d(\ln(h_z))/dr=0$,
+(i.e. that the scale height does not change with radius) and also use the 
+fact that $\sigma^2$ is constant across the galaxy, to get:
+\begin{equation}
+v^2_c=v^2_o - r\times{\sigma}^2\bigl[\frac{d}{dr}(\ln{\Sigma_{HI}})\bigr].
+\label{eqn:adrift}
+\end{equation}
+Using the fitted Gaussian profile to the radial surface density distribution,
+(see eqn~\ref{eqn:hisb}) we obtain
+\begin{equation}
+v^2_c=v^2_o + r^2\sigma^2/r^2_0.
+\label{eqn:corr_curve}
+\end{equation}
+   Finally, the observed $\sigma_{obs}$ of 7.3~km$^2$ sec$^{-2}$ (see 
+section~\ref{ssec:hi_flux}) needs to be corrected for the finite velocity 
+resolution of the observations as well as the contribution of the rotation
+velocity gradient over the finite size of the beam. The correction is:
+
+$\sigma_{true}^{2}=\sigma_{obs}^2-\Delta v^2-
+	\frac{1}{2}{b}^2{({\nabla}v_o)}^2$,
+
+    where  $\sigma_{true}$ is the true velocity dispersion, $\Delta v$
+is the channel width, $b$ characterizes the beam width (i.e. the beam is
+assumed to be of form $e^{-x^2/b^2}$) and $v_o$ is the observed 
+rotation velocity. This correction turns out to be small; after putting
+in the appropriate values in the above equation we get $\sigma^2_{true} 
+\approx 49.0$~km$^2$~sec$^{-2}$.  Substituting this value back into 
+Eqn.~(\ref{eqn:corr_curve}) to get the final ``asymmetric drift'' 
+corrected rotation curve, which is shown as the dash dot line in 
+Fig.~\ref{fig:corr_curve}.
+
+\begin{figure}[h!]
+\begin{center}
+\rotatebox{-90}{\epsfig{file=correct_vrot_paper.ps,width=3.5in}}
+\end{center}
+\caption{ The final adopted rotation curve (dashes), the rotation curve
