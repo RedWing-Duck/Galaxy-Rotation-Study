@@ -1,0 +1,77 @@
+{
+ "Q1": {
+  "n_galaxies": 134,
+  "v1_failed": [
+   "D512-2",
+   "ESO444-G084",
+   "F571-8",
+   "NGC0801",
+   "NGC2998",
+   "NGC3769",
+   "NGC3949",
+   "NGC3953",
+   "NGC3992",
+   "NGC4013",
+   "NGC4138",
+   "NGC7331",
+   "UGC00191",
+   "UGC00634",
+   "UGC04483",
+   "UGC05005",
+   "UGC07232",
+   "UGC09992",
+   "UGC11820"
+  ],
+  "heldout_full": 64.5914280960864,
+  "heldout_pointwise_same_subset": 63.07170845571156,
+  "rel_change": 0.024095108212297434,
+  "verdict": "worse",
+  "full_best_SI": [
+   1.133454323472038e-10,
+   2.599378363820476e-10
+  ],
+  "full_best_at_edge": {
+   "a0": false,
+   "gc": false
+  },
+  "pointwise_best_SI": [
+   8.526830269612069e-11,
+   2.3097794073097102e-10
+  ],
+  "inner_median_full": 1.052981681799821,
+  "inner_median_pointwise": 1.407973093872215,
+  "ratio_full_to_pointwise_same_constants": {
+   "median": 0.9619433639730859,
+   "p5": 0.8042236117789363,
+   "p95": 1.0109319556936194
+  }
+ },
+ "Q2": {
+  "n_galaxies": 45,
+  "real_pointwise": {
+   "n_absent": 16,
+   "n_pred": 32,
+   "sim95": [
+    0.0,
+    6.0
+   ],
+   "sim_median": 3.0
+  },
+  "real_full": {
+   "n_absent": 21,
+   "n_pred": 36,
+   "sim95": [
+    0.0,
+    6.0
+   ],
+   "sim_median": 3.0
+  },
+  "verdict": "full equation does not account for them",
+  "ch9_prominence_ratio_full_over_pointwise": {
+   "absent_median": 1.2557108500935423,
+   "found_median": 1.0650828519915763,
+   "n_absent": 16,
+   "n_found": 16
+  }
+ }
+}

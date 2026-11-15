@@ -1,0 +1,43 @@
+{
+ "vNewton_rec_over_sparc": {
+  "median": 1.0043164627859458,
+  "p5": 0.957292419009401,
+  "p95": 1.0298827305811185
+ },
+ "heldout_pointwise_sparc_newton": 63.07170845571156,
+ "heldout_pointwise_reconstructed_newton": 62.89120915032981,
+ "paired_bootstrap_vs_pointwise_reconstructed": {
+  "A": {
+   "diff_chi2pt": 1.5595083841829125,
+   "ci95": [
+    -11.316975430548574,
+    14.423371232306534
+   ],
+   "galaxies_better_with_field_eq": "48/134"
+  },
+  "B": {
+   "diff_chi2pt": 1.732170374427517,
+   "ci95": [
+    -10.226934503767657,
+    13.08880265319175
+   ],
+   "galaxies_better_with_field_eq": "53/134"
+  },
+  "C": {
+   "diff_chi2pt": 1.70021894575659,
+   "ci95": [
+    -11.495214421025965,
+    14.242978412696644
+   ],
+   "galaxies_better_with_field_eq": "47/134"
+  },
+  "D": {
+   "diff_chi2pt": 1.902409422463602,
+   "ci95": [
+    -10.152950334449416,
+    13.370878110017042
+   ],
+   "galaxies_better_with_field_eq": "50/134"
+  }
+ }
+}
