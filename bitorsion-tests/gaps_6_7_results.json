@@ -1,0 +1,215 @@
+{
+ "gap7": {
+  "s200_v350": {
+   "n_flagged": 239,
+   "n_galaxies": 79,
+   "rho": -0.1924698161649812,
+   "p": 0.08924943826919458,
+   "eps_h": -0.095,
+   "ci95": [
+    -0.66,
+    1.1051249999999992
+   ]
+  },
+  "s250_v400": {
+   "n_flagged": 197,
+   "n_galaxies": 84,
+   "rho": -0.21895049652963,
+   "p": 0.0453927889672298,
+   "eps_h": -0.275,
+   "ci95": [
+    -0.785,
+    0.5551249999999993
+   ]
+  },
+  "s300_v450": {
+   "n_flagged": 165,
+   "n_galaxies": 89,
+   "rho": -0.31869740473229546,
+   "p": 0.002335547980253316,
+   "eps_h": -0.59,
+   "ci95": [
+    -1.005,
+    -0.014875000000000681
+   ]
+  },
+  "s350_v500": {
+   "n_flagged": 149,
+   "n_galaxies": 89,
+   "rho": -0.3419554608528215,
+   "p": 0.0010385673289677146,
+   "eps_h": -0.605,
+   "ci95": [
+    -1.0351249999999999,
+    0.030124999999999316
+   ]
+  },
+  "s400_v600": {
+   "n_flagged": 139,
+   "n_galaxies": 89,
+   "rho": -0.2542307444314653,
+   "p": 0.01621029078006863,
+   "eps_h": -0.585,
+   "ci95": [
+    -1.0151249999999998,
+    0.010124999999999319
+   ]
+  },
+  "s9999_v9999": {
+   "n_flagged": 0,
+   "n_galaxies": 121,
+   "rho": -0.5270805581790303,
+   "p": 5.273715412099433e-10,
+   "eps_h": -1.33,
+   "ci95": [
+    -2.15,
+    -1.1498750000000006
+   ]
+  },
+  "reading": "BORDERLINE"
+ },
+ "a_local_handedness": {
+  "original17_cleaned": {
+   "eps_h": -0.155,
+   "err": 0.1823907102726178,
+   "ci95": [
+    -0.42,
+    0.25524999999999864
+   ],
+   "n_systems": 17,
+   "n_points": 82
+  },
+  "all_cleaned": {
+   "eps_h": -0.1,
+   "err": 0.12800221187053762,
+   "ci95": [
+    -0.315,
+    0.18
+   ],
+   "n_systems": 89,
+   "n_points": 303
+  },
+  "original_value": {
+   "eps_h": -0.25,
+   "err": 0.18,
+   "ci95": [
+    -0.51,
+    0.18
+   ]
+  }
+ },
+ "b_replication_new_only": {
+  "n": 72,
+  "rho": -0.2568394592100336,
+  "p_one_sided": 0.014707120708537039,
+  "eps_h": -0.33,
+  "ci95": [
+   -0.825125,
+   0.20012499999999933
+  ],
+  "reading": "partly"
+ },
+ "c_cancel_test": {
+  "reading": "not supported",
+  "rho_I_abs_eps": {
+   "rho": -0.08485557111137264,
+   "p": 0.4291560618457636
+  },
+  "eps_h": -0.595,
+  "ci95": [
+   -1.025,
+   0.07012499999999933
+  ],
+  "n": 89,
+  "original17": {
+   "reading": "not supported",
+   "rho": {
+    "rho": -0.6303214681549929,
+    "p": 0.006680356192856069
+   },
+   "n": 17
+  }
+ },
+ "d_phase1": {
+  "1a": {
+   "reading": "cannot tell",
+   "ci95_c": [
+    -3.561014090874214,
+    1.4943718548617795
+   ],
+   "halves": {
+    "low_inclination": {
+     "n": 45,
+     "rho": -0.3815098405421495,
+     "p": 0.009713944425941484
+    },
+    "high_inclination": {
+     "n": 44,
+     "rho": -0.2700282432120834,
+     "p": 0.07627942723011173
+    }
+   }
+  },
+  "1b": {
+   "rho_I_dsig": 0.1918283963227784,
+   "p_I_dsig": 0.07172069996732311,
+   "rho_I_dD": -0.07909431392577461,
+   "partial_eps_I_given_dsig": -0.3271561330569802,
+   "partial_eps_dsig_given_I": 0.076480997625547,
+   "partial_eps_I_given_dD": -0.3176458307788459,
+   "partial_eps_dD_given_I": 0.4388757234105361,
+   "median_dsig": 7.682019473295966,
+   "frac_bright_hotter": 0.550561797752809,
+   "reading": "the effect follows light, not heating"
+  },
+  "1c": {
+   "n_with_two_sided": 58,
+   "n_excluded": 31,
+   "rho_I_L": -0.1743824786982067,
+   "p_I_L": 0.19046514167337977,
+   "partial_eps_I_given_L": -0.2508656556664055,
+   "partial_eps_L_given_I": -0.10242575913043932,
+   "median_L": 0.19825155391716393,
+   "reading": "mixed"
+  },
+  "n_galaxies": 89
+ },
+ "e_gas_anchor": {
+  "primary_sigma60": {
+   "n_galaxies": 8,
+   "n_points": 16,
+   "rho_d_a": 0.6647058823529411,
+   "rho_d_L": -0.21176470588235297,
+   "partial_d_a_given_L": 0.8021884016568444,
+   "partial_d_L_given_a": -0.6244628723531691,
+   "median_d_co": 0.1149407644144105,
+   "median_d_ctr": 0.10572571111611184,
+   "median_frac_between": 0.0,
+   "reading": "cannot tell"
+  },
+  "variant_sigma70": {
+   "n_galaxies": 10,
+   "n_points": 20,
+   "rho_d_a": 0.5022556390977443,
+   "rho_d_L": -0.35187969924812035,
+   "partial_d_a_given_L": 0.6595839117707197,
+   "partial_d_L_given_a": -0.5813845127761053,
+   "median_d_co": 0.08629948684398914,
+   "median_d_ctr": 0.10572571111611184,
+   "median_frac_between": 0.1875,
+   "reading": "cannot tell"
+  },
+  "variant_no_gas_pressure": {
+   "n_galaxies": 8,
+   "n_points": 16,
+   "rho_d_a": 0.5823529411764706,
+   "rho_d_L": -0.19117647058823528,
+   "partial_d_a_given_L": 0.7180191963498151,
+   "partial_d_L_given_a": -0.5419777948371005,
+   "median_d_co": 0.180568148262073,
+   "median_d_ctr": 0.1928217936517221,
+   "median_frac_between": 0.0,
+   "reading": "cannot tell"
+  }
+ }
+}
