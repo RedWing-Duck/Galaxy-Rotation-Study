@@ -282,6 +282,15 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
   - **The brighter disk rotates more slowly than the fainter one,** by an amount roughly proportional to how unequal they are: ε_eff ≈ −1.3 × (light share difference).
   - **The original suggestion of a sign flip in nearly equal pairs did not replicate.** Only 7 of 17 such new galaxies show it.
   - **Not yet excluded:** choices shared by the whole analysis pipeline, such as inclinations.
+
+**Ordinary disk physics, tested on all 121 galaxies**
+- **Looking for:** three ordinary explanations proposed from other areas of physics: a correction error tied to disk thickness, a heated bright disk, and one-sided distortions.
+- **Found:**
+  - the effect does not depend on how tilted the galaxy is;
+  - the brighter disk is usually the **colder** one, the opposite of a heated host;
+  - one-sided distortions are unrelated to the effect.
+  - The effect is already present in the raw speeds, before any correction. The brighter, colder disk is slower in 81% of galaxies, while ordinary physics makes a hotter disk lag.
+- **Changed:** those ordinary explanations are disfavoured. The next check is against the published per-component measurements for the same galaxies.
 - **Changed:** recorded as a **measured effect that no current term produces.**
   - Standard handedness predicts the opposite sign.
   - Its cause, ordinary or new, is not known.
