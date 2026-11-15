@@ -27,3 +27,4 @@ phase3b-solver/*.log
 torsion-tests/onceover_5_run.log
 phase12b-sweep/run.log
 bitorsion-tests/bounded_run.log
+phase12b-sweep/*.log
