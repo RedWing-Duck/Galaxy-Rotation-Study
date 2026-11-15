@@ -38,9 +38,14 @@ def job(args):
 if __name__ == "__main__":
     LAWS = ["2.0", "1.5", "1.25", "1.0", "free", "RAR"]; FOLDS = [list(map(int, f)) for f in folds(NG)]
     res = {l: dict(per={}, params=[]) for l in LAWS}
+    CF = os.path.join(HERE, "gaps_3_4_cache.json"); C = json.load(open(CF)) if os.path.exists(CF) else {}
+    todo = [(l, f) for l in LAWS for i, f in enumerate(FOLDS) if f"{l}|{f[0]}" not in C]
     with Pool(4) as pool:
-        for law, p, per in pool.imap_unordered(job, [(l, f) for l in LAWS for f in FOLDS]):
-            res[law]["per"].update(per); res[law]["params"].append(p); print(law, [round(x * SI, 13) if x > 50 else round(x, 3) for x in p], flush=True)
+        for law, p, per in pool.imap_unordered(job, todo):
+            C[f"{law}|{min(M.GD.index(g) for g in M.GD if g['name'] in per)}"] = [p, per]; json.dump(C, open(CF, "w"))
+            print(law, [round(x * SI, 13) if x > 50 else round(x, 3) for x in p], flush=True)
+    for key, (p, per) in C.items():
+        law = key.split("|")[0]; res[law]["per"].update(per); res[law]["params"].append(p)
     out = {}; rng = np.random.default_rng(34)
     for l in LAWS:
         P = res[l]["per"]; out[l] = dict(heldout=sum(x["chi2"] for x in P.values()) / sum(x["n"] for x in P.values()), fold_params=res[l]["params"])

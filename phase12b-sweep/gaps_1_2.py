@@ -25,12 +25,16 @@ def mock(args):
     G["vo"] = np.clip(vt * np.sin(np.radians(inc)) / np.sin(np.radians(G["inc"])) + rng.normal(0, G["er"]), 0.5, None)
     return S.fit_gal(G)
 
+CACHEF = os.path.join(HERE, "gaps_1_2_mock_cache.json"); CACHE = json.load(open(CACHEF)) if os.path.exists(CACHEF) else {}
 def scat(xx, ee, m): return S.ml_scatter(xx[m], ee[m])[1]
 def run_mocks(pool, s_ups, s_a0, nreal, tag):
     full, gas, st = [], [], []
     for r in range(nreal):
-        R = pool.map(mock, [(k, s_ups, s_a0, 7_000_000 + 10_000 * r + k + int(1000 * s_ups) * 100_000 + int(1000 * s_a0)) for k in range(NG)])
-        xs = np.array([q["la0"] for q in R]); es = np.array([q["err"] for q in R])
+        ck = f"{s_ups}_{s_a0}_{r}"
+        if ck not in CACHE:
+            R = pool.map(mock, [(k, s_ups, s_a0, 7_000_000 + 10_000 * r + k + int(1000 * s_ups) * 100_000 + int(1000 * s_a0)) for k in range(NG)])
+            CACHE[ck] = [[q["la0"] for q in R], [q["err"] for q in R]]; json.dump(CACHE, open(CACHEF, "w"))
+        xs, es = (np.array(v) for v in CACHE[ck])
         full.append(S.ml_scatter(xs, es)[1]); gas.append(scat(xs, es, rich)); st.append(scat(xs, es, star))
     d = dict(full_mean=float(np.mean(full)), gas_mean=float(np.mean(gas)), star_mean=float(np.mean(st)),
              gas_range95=[float(np.percentile(gas, 2.5)), float(np.percentile(gas, 97.5))], n=nreal)
