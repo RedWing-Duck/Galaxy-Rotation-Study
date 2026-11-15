@@ -1,6 +1,6 @@
 # Helix Field Theory, tested against the sky: breakdown by Lagrangian term
 
-*Theory: Helix Field Theory (HFT), by Clinton Desveaux. Testing and analysis: [author]. The current Lagrangian, with every fix and addition marked, is in `hft_lagrangian_v3.png` beside this file (v3 adds the derived f(T) candidate in teal; v2 is the reviewed version without it). The original is `hft_lagrangian.webp`.*
+*Theory: Helix Field Theory (HFT), by Clinton Desveaux. Testing and analysis: [author]. The current Lagrangian, with every fix and addition marked, is in `hft_lagrangian_v4.png` beside this file (v3 added the derived f(T) candidate in teal; v4 adds the full field-equation test; v2 is the reviewed version without them). The original is `hft_lagrangian.webp`.*
 
 ## How to read this
 
@@ -165,7 +165,8 @@ The Lagrangian has to reproduce how fast stars and gas orbit in galaxies. These 
   - it makes the features slightly stronger, not weaker.
 - **Changed:**
   - the weak features are most likely a mass-model limit, not a field-equation effect;
-  - the f(T) candidate's switch-off probably needs to key to the in-plane field, a question for the theory.
+  - **Exploratory follow-up:** keying the switch to the in-plane field, or using the QUMOND form, does not fix the fit (+2.7% to +3.0%). The cause is the extra pull itself responding to the total field near a disk. Most galaxies (81–87 of 134) prefer the point-by-point law (p ≤ 0.02);
+  - so the data mildly favour a law acting on the matter's motion over a field equation such as f(T), a question for the theory.
 
 ## 4. Matter coupling: ℒ_matter → source added, −ρ_b·φ
 

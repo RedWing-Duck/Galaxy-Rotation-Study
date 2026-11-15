@@ -1596,7 +1596,18 @@ In plain terms: the extra pull need not be a separate field. It can be gravity i
   - The refit needs a larger a₀, 1.12×10⁻¹⁰ m/s².
 - **Features: not explained.** The full equation makes the visible-matter bumps slightly stronger, not weaker; 20 of 35 predicted features have no counterpart.
 
-**What it means.** The f(T) candidate survives but is slightly less successful than the point-by-point law. Its switch-off probably needs to respond to the in-plane field rather than the total field; that is a question for the theory. The weak features most likely come from the mass models.
+**What it means.** The f(T) candidate survives but is slightly less successful than the point-by-point law. The weak features most likely come from the mass models.
+
+**Exploratory follow-up: can a different switch-off fix it?** Three variants were tried:
+- the switch keyed to the in-plane field;
+- QUMOND, a different field-equation form;
+- QUMOND with the in-plane switch.
+
+**None fixes it.** All fit 2.7–3.0% worse than the point-by-point law on the same mass models (62.89).
+- **Not the mass models:** our reconstructed mass models agree with SPARC's.
+- **The cause** is mainly the extra pull itself: in any field equation, it responds to the total field near a disk.
+- **How significant:** the total-misfit difference is not significant, but most galaxies (81–87 of 134) prefer the point-by-point law (sign test p = 0.0007–0.02).
+- **The implication:** the data mildly favour a law that acts on the matter's motion, which gives the point-by-point relation exactly, over a field equation such as f(T). That is a question for Clinton.
 
 ## 14. Bitorsion: a twist that does not care about direction
 
@@ -1828,6 +1839,7 @@ One useful result came out of it: the two-disk speed trend is not made by the fi
 | Is it ordinary disk physics (thickness, heating, lopsidedness)? | No: independent of inclination; the brighter disk is usually colder, not hotter; not lopsidedness. Already present in raw speeds | Ch. 14 |
 | Is the brighter disk just the older one (star ages)? | Inconclusive (age check 56% < 60%, after a finer refit). The light split keeps its full effect with age held fixed (p = 1×10⁻⁷); age may add a smaller ordinary part | Ch. 14 |
 | Does solving the full field equation change the fit, or explain the weak features? | Fits slightly worse (+2.2% held-out misfit): near disks the switch-off reacts to the disk's vertical pull. Features become slightly stronger, not weaker | Ch. 13 |
+| Does keying the switch to the in-plane field, or using QUMOND, fix it? | No (exploratory): all field-equation versions fit 2.7–3.0% worse; most galaxies prefer the point-by-point law (p ≤ 0.02) | Ch. 13 |
 | Can a direction-free twist (bitorsion) explain counter-rotation? | No single strength: two-disk galaxies and counter-rotating gas need opposite signs; no angle shape fits | Ch. 14 |
 
 - **What is established:** a MOND-like extra pull, sourced by every mass, gas included, fits galaxies, dwarfs, the Milky Way and the Solar System. It scales with visible mass and switches off in strong gravity. It holds point by point.
@@ -1986,10 +1998,10 @@ One useful result came out of it: the two-disk speed trend is not made by the fi
 | Ch. 11 | `phase13-reafference-angle/`, `phase13b-exploratory-sin/`, `phase14-8d-light/PHASE14-8D-LIGHT-REPORT.md` (motor model, held-out shapes), `decisive-tests/DECISIVE-TESTS-REPORT.md` (Test 2) |
 | Ch. 12 | `russell-tests/` (`TEST4-PREREGISTRATION.md`, `TEST4-REPORT.md`, `TEST2-PREREGISTRATION.md`, `TEST2-REPORT.md`, `TEST3-PREREGISTRATION.md`, `TEST3-REPORT.md`) |
 | Ch. 13 (f(T) derivation) | `phase2-fT/` (`PHASE2-PLAN.md`, `PHASE2-REPORT.md`, `fT_numeric.py`, `torsion_scalar_check.py`, `REVERSED-FORMS-EXPLORATORY.md`), `torsion-tests/ERRATUM-SCALAR-T.md` |
-| Ch. 13 (full field equation) | `phase3b-solver/` (`PHASE3B-PREREGISTRATION.md`, `PHASE3B-REPORT.md`, `aqual.py`, `massmodel.py`, `phase3b_run.py`, `phase3b_analyse.py`) |
+| Ch. 13 (full field equation) | `phase3b-solver/` (`PHASE3B-PREREGISTRATION.md`, `PHASE3B-REPORT.md`, `aqual.py`, `massmodel.py`, `phase3b_run.py`, `phase3b_analyse.py`; exploratory switch variants: `SWITCH-FIX-EXPLORATORY-PLAN.md`, `SWITCH-FIX-EXPLORATORY-REPORT.md`, `aqual_variants.py`, `diag_massmodel.py`) |
 | Ch. 13 (external field, slow dwarfs) | `phase3a-efe/` (`PHASE3A-PREREGISTRATION.md`, `PHASE3A-REPORT.md`, `phase3a_efe.py`, Chae et al. 2020 table in `data/chae2020/`) |
 | Ch. 13 | `torsion-tests/` (`A-`, `B-`, `C-PREREGISTRATION.md` and `-REPORT.md`; `tegr_weak_field.py`), `docs/hft_lagrangian_current.png` |
-| Lagrangian and breakdown | `docs/hft_lagrangian_v3.png` (current: v2 plus the f(T) candidate in teal and the external field result; source `docs/hft_lagrangian_v3_source.html`), `docs/hft_lagrangian_v2.png` (checked by an independent review against the data files; red = crossed out, amber = not galaxy rotation or unproven, purple = measured effect without a term), `docs/BREAKDOWN.md` (every test grouped by Lagrangian term) |
+| Lagrangian and breakdown | `docs/hft_lagrangian_v4.png` (current: v3 plus the full field-equation test; source `docs/hft_lagrangian_v4_source.html`), `docs/hft_lagrangian_v3.png` (v2 plus the f(T) candidate in teal and the external field result), `docs/hft_lagrangian_v2.png` (checked by an independent review against the data files; red = crossed out, amber = not galaxy rotation or unproven, purple = measured effect without a term), `docs/BREAKDOWN.md` (every test grouped by Lagrangian term) |
 | Ch. 14 | `bitorsion-tests/` (`REPLICATION-PREREGISTRATION.md`, `REPLICATION-REPORT.md`, `PHASE1-ORDINARY-PHYSICS-PREREGISTRATION.md`, `PHASE1-ORDINARY-PHYSICS-REPORT.md`, `PHASE1D-AGES-PREREGISTRATION.md`, `PHASE1D-AGES-REPORT.md`, `PHASE1D-FINE-PREREGISTRATION.md`, `PHASE1D-FINE-REPORT.md`, `STEP1–3-PREREGISTRATION.md` and `-REPORT.md`, `CAUSES-PREREGISTRATION.md`, `CAUSES-REPORT.md`, `THICKNESS-PREREGISTRATION.md`, `THICKNESS-REPORT.md`, `GAS-ANCHOR-PREREGISTRATION.md`, `GAS-ANCHOR-REPORT.md`, mock fits in `mock_results/`) |
 | Whole study in one document | `HFT-STUDY-COMPLETE-OVERVIEW.md` (with every formula), `HFT-STUDY-DATA-APPENDIX.md` (data sources; written 10 November) |
 | Results we have not checked | `external/2026-11-06-simulations-handoff/` |
