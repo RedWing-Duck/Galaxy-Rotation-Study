@@ -348,6 +348,16 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
   - Its cause, ordinary or new, is not known.
   - It is the strongest lead for any HFT term that depends on counter-rotation.
 
+**Were some two-disk measurements not two disks?** (once-over check)
+- **Looking for:** whether a hidden non-rotating (bulge) component blended into the decomposition makes the effect.
+- **Found:**
+  - a direct three-component refit is not identifiable in this pipeline;
+  - **25% of the separated measurements (165 of 647) already contained an unphysical broad component** (dispersion > 300 km/s or speed > 450 km/s);
+  - without them, the trend weakens to ρ = −0.32 (p = 0.002), about 4× smaller, with no radial structure.
+- **Changed:**
+  - **the two-disk effect is real but modest**;
+  - earlier sizes, including bitorsion's κ_b ≈ +3, are overstated.
+
 ## 8. Eight-well potential V₈(φ), Bott periodicity and the 8D model
 
 **The Bott statement**

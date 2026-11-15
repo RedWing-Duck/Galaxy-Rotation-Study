@@ -1,6 +1,6 @@
 # Where We Are Right Now: Testing Helix Field Theory Against the Sky
 
-*Status as of 15 November 2026, including Phases 3a, 1d, 3b and 4 (first edition 8 November; Chapters 8–11 added 12 November; Chapters 12–14 added 13 November; replication and updated Lagrangian 14 November). Prepared for John Holder. Theory by Clinton Desveaux.*
+*Status as of 15 November 2026, including Phases 3a, 1d, 3b and 4 and the once-over checks (first edition 8 November; Chapters 8–11 added 12 November; Chapters 12–14 added 13 November; replication and updated Lagrangian 14 November). Prepared for John Holder. Theory by Clinton Desveaux.*
 
 ## The short version
 
@@ -21,6 +21,9 @@
 - **A handedness term that fits every null:** a simple gradient–rotation coupling would leave speeds untouched and push co- and counter-rotating material vertically apart. Not yet testable here. The exact relativistic form proposed vanishes for steady disks altogether (Chapter 13).
 - **Evenly matched opposite disks do not cancel.** A third idea, that handedness cancels when two counter-rotating disks are equal, is not seen. The speed gap trends with the light split the opposite way. Mock spectra show the fitting does not create that trend, so its cause is unknown (Chapters 12 and 14).
 - **A replicated two-disk effect that no term produces.** In galaxies with two counter-rotating star disks, the brighter disk rotates more slowly, in proportion to how unequal the disks are. Found in 17 galaxies and replicated in 104 new ones with the prediction fixed in advance (p ≈ 10⁻⁷). No ordinary cause found so far. Standard handedness predicts the opposite sign (Chapter 14).
+  - **Update (Chapter 15): smaller than reported.** A quarter of the separated measurements (165 of 647 wedges) contained an unphysical broad component.
+  - **With them removed:** the trend weakens to ρ = −0.32 (p = 0.002, 89 galaxies), and its size per unit of imbalance falls about fourfold.
+  - **Still there:** it is real but modest, and independent teams still see the brighter disk slower in three galaxies.
 - **A direction-free twist (bitorsion) does not fit as one effect.** Two-disk galaxies and counter-rotating gas would need it with opposite signs (Chapter 14).
 - **Handedness does not hide in growing or decaying galaxies.** An idea taken from Walter Russell's writings says handedness might cancel in balanced galaxies and show only in growing (star-forming) or decaying (quenched) ones. Tested separately in each group, it is not detected. In growing galaxies the limit is below 0.09 (Chapter 12).
 - **The 8-dimensional extension of John's motor model adds nothing** until the theory says how the extra planes couple.
@@ -1814,6 +1817,30 @@ In plain terms: the ordinary explanations offered do not account for it, and the
 
 One useful result came out of it: the two-disk speed trend is not made by the fitting method, nor by template mismatch. It would need the random-motion correction to be about twice too small. It is now the best remaining lead for anything that depends on counter-rotation, but no model yet fits it.
 
+## 15. Checks from an independent once-over of the study
+
+A review of the whole study ("Study once-over", reviewed in `docs/STUDY-ONCE-OVER-REVIEW-AND-PLAN.md`) suggested seven changes. Each was fact-checked first, then pre-registered and run as approved.
+
+### A symbolic gate before testing new terms
+
+Adopted (`docs/SYMBOLIC-GATE.md`). Before any proposed term is run on data, it must be shown to act (non-zero field-equation contribution), to be new (not just a rescaled a₀), and to have its constants fixed or bounded.
+
+### Is the two-disk effect a blending artefact? (items 1a, 1b)
+
+**What we did.**
+- **Radial profile:** the two-disk gap was profiled with radius over all 121 galaxies.
+- **Three-component refit:** we tried to refit every measurement with a third, non-rotating (bulge) component.
+
+**What we found.**
+- **The three-component refit is not identifiable:** a free third component always runs to the broadest allowed dispersion.
+- **The original fits had the same problem.** In **165 of 647 separated wedges (25%), in 65 of 121 galaxies**, one "disk" has a dispersion above 300 km/s or a speed above 450 km/s. These are not disks.
+- **Removing them weakens the two-disk trend:**
+  - ρ = −0.32, p = 0.002 (89 galaxies), against −0.52 before;
+  - its size falls about fourfold;
+  - the apparent concentration in the inner rings disappears.
+
+**What it means.** The two-disk effect is real but modest, not the strong effect reported in Chapter 14. All earlier two-disk sizes (including bitorsion's κ_b ≈ +3) are overstated. The pipeline's separation rules need a plausibility limit.
+
 ## Where things stand
 
 | Question | Answer | Where |
@@ -1845,6 +1872,7 @@ One useful result came out of it: the two-disk speed trend is not made by the fi
 | …or by disk thickness or anisotropy? | Not with the same physics for both disks; only at the physical extreme for the brighter disk in every ring | Ch. 14 |
 | Does the ionized gas point to a correction error? | No: it suggests corrections, if anything, too large; the light-tied pattern survives against the gas (8 galaxies, diagnostic) | Ch. 14 |
 | Does the two-disk trend replicate in new galaxies? | **Yes:** 104 new galaxies, correlation −0.48 (p ≈ 10⁻⁷). The brighter disk is slower in proportion to the imbalance | Ch. 14 |
+| Is the two-disk effect inflated by bad decompositions? | **Yes:** 25% of separated wedges held an unphysical broad component. Without them: ρ = −0.32, p = 0.002; about 4× smaller | Ch. 15 |
 | Can one teleparallel F(T) be the working law? | Yes in weak, spherical fields. But the cosmic background torsion exceeds the threshold, so it needs a rest-frame (spatial) projection | Ch. 13 |
 | Do "reversed" Born–Infeld or log forms work? | No: one fits galaxies worse, the other breaks the Solar System; the working law is the reversed-log shape plus the switch-off | Ch. 13 |
 | Does the surroundings' external field explain the slow dwarfs? | No (2 of 7); but including it improves all galaxies' fit by 2.3% | Ch. 13 |
@@ -2016,5 +2044,6 @@ One useful result came out of it: the two-disk speed trend is not made by the fi
 | Ch. 13 | `torsion-tests/` (`A-`, `B-`, `C-PREREGISTRATION.md` and `-REPORT.md`; `tegr_weak_field.py`), `docs/hft_lagrangian_current.png` |
 | Lagrangian and breakdown | `docs/hft_lagrangian_v4.png` (current: v3 plus the full field-equation test; source `docs/hft_lagrangian_v4_source.html`), `docs/hft_lagrangian_v3.png` (v2 plus the f(T) candidate in teal and the external field result), `docs/hft_lagrangian_v2.png` (checked by an independent review against the data files; red = crossed out, amber = not galaxy rotation or unproven, purple = measured effect without a term), `docs/BREAKDOWN.md` (every test grouped by Lagrangian term) |
 | Ch. 14 | `bitorsion-tests/` (`REPLICATION-PREREGISTRATION.md`, `REPLICATION-REPORT.md`, `PHASE1-ORDINARY-PHYSICS-PREREGISTRATION.md`, `PHASE1-ORDINARY-PHYSICS-REPORT.md`, `PHASE1D-AGES-PREREGISTRATION.md`, `PHASE1D-AGES-REPORT.md`, `PHASE1D-FINE-PREREGISTRATION.md`, `PHASE1D-FINE-REPORT.md`, `PHASE4-PREREGISTRATION.md`, `PHASE4-REPORT.md`, `STEP1–3-PREREGISTRATION.md` and `-REPORT.md`, `CAUSES-PREREGISTRATION.md`, `CAUSES-REPORT.md`, `THICKNESS-PREREGISTRATION.md`, `THICKNESS-REPORT.md`, `GAS-ANCHOR-PREREGISTRATION.md`, `GAS-ANCHOR-REPORT.md`, mock fits in `mock_results/`) |
+| Ch. 15 | `docs/STUDY-ONCE-OVER-REVIEW-AND-PLAN.md`, `docs/SYMBOLIC-GATE.md`, `bitorsion-tests/ONCEOVER-1A-PREREGISTRATION.md`, `ONCEOVER-1B-PREREGISTRATION.md`, `ONCEOVER-1-REPORT.md` |
 | Whole study in one document | `HFT-STUDY-COMPLETE-OVERVIEW.md` (with every formula), `HFT-STUDY-DATA-APPENDIX.md` (data sources; written 10 November) |
 | Results we have not checked | `external/2026-11-06-simulations-handoff/` |
