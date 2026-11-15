@@ -24,3 +24,4 @@ bitorsion-tests/replication_run.log
 bitorsion-tests/phase1d_run.log
 bitorsion-tests/phase1d_fine_run.log
 phase3b-solver/*.log
+torsion-tests/onceover_5_run.log
