@@ -30,3 +30,5 @@ bitorsion-tests/bounded_run.log
 phase12b-sweep/*.log
 bitorsion-tests/gaps_6_7_clean/
 bitorsion-tests/bounded_refit_final/
+phase12b-sweep/gaps_1_2_mock_cache.json
+phase12b-sweep/gaps_3_4_cache.json
