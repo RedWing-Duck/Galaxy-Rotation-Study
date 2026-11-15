@@ -1,0 +1,33 @@
+{
+ "working law (switched bridge)": {
+  "chi2_pt": 60.13351483510655,
+  "median_gal": 10.693013389373034,
+  "inner_median": 1.405021591122562,
+  "inner_se": 5.435366342211427,
+  "params_all": [
+   2577.8118558839797,
+   7081.990559342149
+  ],
+  "saturn_extra_acc_SI": 9.277240121181757e-19
+ },
+ "reversed Born-Infeld = MOND standard mu": {
+  "chi2_pt": 71.82293765915216,
+  "median_gal": 11.132052312895272,
+  "inner_median": 1.3798037321985248,
+  "inner_se": 5.591437695242751,
+  "params_all": [
+   5358.308008997657
+  ],
+  "saturn_extra_acc_SI": 2.33461564545786e-16
+ },
+ "reversed log = MOND simple mu": {
+  "chi2_pt": 59.32976294131421,
+  "median_gal": 10.550881777604701,
+  "inner_median": -5.099966048982964,
+  "inner_se": 6.228427141647074,
+  "params_all": [
+   3612.68371280405
+  ],
+  "saturn_extra_acc_SI": 1.170788932971733e-10
+ }
+}
