@@ -1,13 +1,18 @@
-"""Phase 1d analysis. Rules: PHASE1D-AGES-PREREGISTRATION.md."""
+"""Phase 1d analysis. Rules: PHASE1D-AGES-PREREGISTRATION.md (part 1, default) and PHASE1D-FINE-PREREGISTRATION.md
+(part 2: python3 phase1d_analyse.py fine)."""
 import contextlib, io, json, os, sys
 import numpy as np
 from scipy import stats
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); P11 = os.path.join(ROOT, "phase11-handedness")
 sys.path.insert(0, P11)
 import step1_analyse as S1               # noqa: E402
+TAG = sys.argv[1] if len(sys.argv) > 1 else ""
+AGEDIR = "phase1d_fine" if TAG == "fine" else "phase1d_ages"
+STATUS = "phase1d_fine_status.jsonl" if TAG == "fine" else "phase1d_status.jsonl"
+RESOUT = "phase1d_fine_results.json" if TAG == "fine" else "phase1d_results.json"
 rep = json.load(open(os.path.join(HERE, "replication_results.json")))["pooled_corrected"]["per_galaxy"]
 orig17 = {c["plateifu"] for c in json.load(open(os.path.join(P11, "logcube_sizes.json")))["cubes"]}
-status = [json.loads(l) for l in open(os.path.join(HERE, "phase1d_status.jsonl"))]
+status = [json.loads(l) for l in open(os.path.join(HERE, STATUS))]
 
 def partial(x, y, z):
     rx, ry, rz = (stats.rankdata(v) for v in (x, y, z))
@@ -17,7 +22,7 @@ def partial(x, y, z):
 
 rows, dv = [], []
 for g in rep:
-    pid = g["name"]; fn = os.path.join(HERE, "phase1d_ages", f"{pid}.json")
+    pid = g["name"]; fn = os.path.join(HERE, AGEDIR, f"{pid}.json")
     if not os.path.exists(fn): continue
     d = json.load(open(fn)); dv += [w["dV_check"] for w in d["wedges"]]
     stored = os.path.join(P11, "results", f"{pid}.json")
@@ -65,4 +70,4 @@ out = dict(n_status=len(status), failures=[x for x in status if x["status"] != "
            all=allb, original=block([r for r in rows if r["sample"] == "original"]),
            replication=block([r for r in rows if r["sample"] == "replication"]), verdict=v, rows=rows)
 print(json.dumps({k: out[k] for k in out if k != "rows"}, indent=1, default=float))
-json.dump(out, open(os.path.join(HERE, "phase1d_results.json"), "w"), indent=1, default=float)
+json.dump(out, open(os.path.join(HERE, RESOUT), "w"), indent=1, default=float)
