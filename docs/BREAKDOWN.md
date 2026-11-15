@@ -126,6 +126,16 @@ The Lagrangian has to reproduce how fast stars and gas orbit in galaxies. These 
   - The original laws fail through steady drift.
   - Three exact degeneracies, including a₀·(1 + ε_h)²: handedness cannot be measured in ordinary galaxies at all.
   - A group of very slow dwarfs shows too little extra pull, unexplained.
+
+**Does the surroundings' field explain the slow dwarfs?** (external field effect)
+- **Looking for:** whether the gravitational field of each galaxy's neighbours, which in a theory of this type reduces the extra pull, accounts for the slow dwarfs. External fields taken from an independent galaxy-survey estimate (Chae et al. 2020).
+- **Found:**
+  - it explains only 2 of 7 dwarfs, while the other five would need fields 6–56 times stronger;
+  - including each galaxy's external field improves the fit of all 153 galaxies by 2.3%, with a₀ rising to 1.05×10⁻¹⁰ m/s².
+- **Changed:**
+  - **nothing in the law for isolated galaxies;**
+  - the external field effect is favoured by the data and is automatic in an f(T) form;
+  - the slow dwarfs stay open (turbulence, tilt).
 - **Changed:** confirmed the working law, and showed handedness can only be measured where something rotates the other way.
 
 **Predicted against observed speeds**
@@ -203,7 +213,7 @@ The Lagrangian has to reproduce how fast stars and gas orbit in galaxies. These 
 - **Looking for:** whether a single function F(T) of torsion can replace the scalar field, its kinetic term and the switch-off together.
 - **Found:**
   - In weak, spherical fields, yes: F(T) gravity obeys a MOND-type equation, and one F reproduces the working law exactly. It is ordinary gravity above about 10⁻⁹ m/s² and deep-MOND below.
-  - Born–Infeld and logarithmic forms go the wrong way.
+  - Born–Infeld and logarithmic forms go the wrong way. Reversing them (exploratory) gives MOND’s "standard" function, which fits galaxies worse, and its "simple" function, which fits as well but breaks the Solar System; the working law is the reversed-log shape plus the switch-off.
   - The expanding universe's own torsion is 9–26 times the switch threshold. A function of the total torsion would switch the extra pull off everywhere.
   - Using only the spatial part of the vector torsion, relative to a rest frame, removes the cosmic part exactly.
   - (Erratum on the way: the torsion scalar T is 2(pull)²/c⁴; the vector form used for W was correct.)
@@ -389,6 +399,6 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
 **Data that would settle the open questions:**
 - two-disk galaxies with resolved cold gas;
 - disk-only galaxies with well-sampled rotation features;
-- gas turbulence and tilt measurements for the slow dwarfs.
+- gas turbulence and tilt measurements for the slow dwarfs (their surroundings' field has been checked and explains only 2 of 7).
 
 *Where results are reported as "not detected", that limits the size of an effect; it does not disprove it. All numbers come from the project's test reports.*

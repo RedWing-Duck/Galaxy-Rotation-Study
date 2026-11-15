@@ -1,6 +1,6 @@
 # Where We Are Right Now: Testing Helix Field Theory Against the Sky
 
-*Status as of 15 November 2026 (first edition 8 November; Chapters 8–11 added 12 November; Chapters 12–14 added 13 November; replication and updated Lagrangian 14 November). Prepared for John Holder. Theory by Clinton Desveaux.*
+*Status as of 15 November 2026, including Phase 3a (first edition 8 November; Chapters 8–11 added 12 November; Chapters 12–14 added 13 November; replication and updated Lagrangian 14 November). Prepared for John Holder. Theory by Clinton Desveaux.*
 
 ## The short version
 
@@ -1558,6 +1558,31 @@ In plain terms: the extra pull need not be a separate field. It can be gravity i
 
 **Chapter verdict:** One gap is closed: the switch-off is "linear in torsion", matching the data exactly. Pure rotations of the 8D planes cannot produce handedness. A gradient–rotation term can, but it would show up as a vertical offset between oppositely rotating material, not as a speed difference. That points the handedness search to a new kind of observation.
 
+### Do "reversed" Born–Infeld and logarithmic forms work? (exploratory, John's question)
+
+**What we did.** Took the complement of each suggested form's slope so that it rises with torsion, as the law needs. This turns Born–Infeld into MOND's "standard" function and the logarithmic form into MOND's "simple" function. Each was scored on unseen SPARC galaxies.
+
+**What we found.**
+- **Reversed Born–Infeld:** passes the Solar System but fits galaxies clearly worse (held-out misfit 71.8 against 60.1).
+- **Reversed logarithmic:** fits galaxies as well (59.3), but leaves an extra pull at Saturn about 1000 times the limit.
+- **The working law is essentially the reversed-log shape plus the switch-off.**
+
+**What it means.** Reversal gives the right direction but neither form works alone. The F(T) derived above stays the candidate.
+
+### Does the field of a galaxy's surroundings explain the slow dwarfs? (Phase 3a)
+
+**What we did.**
+- **The idea:** in a theory of this type (and the f(T) candidate is one), a galaxy sitting in its neighbours' gravitational field loses some of its extra pull. This is the "external field effect".
+- **The data:** we took each SPARC galaxy's external field as published by Chae et al. 2020, computed from a galaxy survey without using rotation curves.
+- **The test:** whether those fields explain the seven slow dwarfs from Chapter 8.
+- **Pre-registered.** Disclosed in advance: Chae et al.'s own fits for these dwarfs had already been seen.
+
+**What we found.**
+- **The surroundings help every dwarf, but are too weak for most.** Only 2 of 7 dwarfs are explained (D564-8, UGC 4483). The other five would need fields 6–56 times stronger than their surroundings supply. **Verdict: not supported as the explanation.**
+- **Across all 153 galaxies, including each galaxy's external field improves the working law:** held-out misfit 60.13 → 58.73 (−2.3%), with a₀ rising to 1.05×10⁻¹⁰ m/s².
+
+**What it means.** The slow dwarfs remain open; turbulence and tilt are the leading explanations. The external field effect itself is favoured by the data and comes automatically with the f(T) form.
+
 ## 14. Bitorsion: a twist that does not care about direction
 
 Test B showed that tipping the 8D planes into each other produces an effect that depends only on whether two rotations are with or against each other, not on which way either one turns. John asked whether such a direction-free "bitorsion" could explain galaxies with two counter-rotating components without having to pick a direction.
@@ -1761,6 +1786,8 @@ One useful result came out of it: the two-disk speed trend is not made by the fi
 | Does the ionized gas point to a correction error? | No: it suggests corrections, if anything, too large; the light-tied pattern survives against the gas (8 galaxies, diagnostic) | Ch. 14 |
 | Does the two-disk trend replicate in new galaxies? | **Yes:** 104 new galaxies, correlation −0.48 (p ≈ 10⁻⁷). The brighter disk is slower in proportion to the imbalance | Ch. 14 |
 | Can one teleparallel F(T) be the working law? | Yes in weak, spherical fields. But the cosmic background torsion exceeds the threshold, so it needs a rest-frame (spatial) projection | Ch. 13 |
+| Do "reversed" Born–Infeld or log forms work? | No: one fits galaxies worse, the other breaks the Solar System; the working law is the reversed-log shape plus the switch-off | Ch. 13 |
+| Does the surroundings' external field explain the slow dwarfs? | No (2 of 7); but including it improves all galaxies' fit by 2.3% | Ch. 13 |
 | Is it ordinary disk physics (thickness, heating, lopsidedness)? | No: independent of inclination; the brighter disk is usually colder, not hotter; not lopsidedness. Already present in raw speeds | Ch. 14 |
 | Can a direction-free twist (bitorsion) explain counter-rotation? | No single strength: two-disk galaxies and counter-rotating gas need opposite signs; no angle shape fits | Ch. 14 |
 
@@ -1771,7 +1798,7 @@ One useful result came out of it: the two-disk speed trend is not made by the fi
   - an angle effect below about 0.07 dex is still allowed;
   - several tests are blocked on inputs only the theory can supply.
 - **The Milky Way's steep outer decline** remains the one unexplained observation that first drew attention to the theory, with no cause yet identified.
-- **Two smaller open observations:** the slow dwarfs that show too little extra pull, and the visible-matter features that appear weaker in the rotation than a point-by-point law predicts.
+- **Two smaller open observations:** the slow dwarfs that show too little extra pull (the surroundings' external field explains only 2 of 7), and the visible-matter features that appear weaker in the rotation than a point-by-point law predicts.
 
 ## What is still open
 
@@ -1919,7 +1946,8 @@ One useful result came out of it: the two-disk speed trend is not made by the fi
 | Ch. 10 | `phase14-8d-light/PHASE14-8D-LIGHT-REPORT.md` (light against mass), `decisive-tests/DECISIVE-TESTS-REPORT.md` (Test 1) |
 | Ch. 11 | `phase13-reafference-angle/`, `phase13b-exploratory-sin/`, `phase14-8d-light/PHASE14-8D-LIGHT-REPORT.md` (motor model, held-out shapes), `decisive-tests/DECISIVE-TESTS-REPORT.md` (Test 2) |
 | Ch. 12 | `russell-tests/` (`TEST4-PREREGISTRATION.md`, `TEST4-REPORT.md`, `TEST2-PREREGISTRATION.md`, `TEST2-REPORT.md`, `TEST3-PREREGISTRATION.md`, `TEST3-REPORT.md`) |
-| Ch. 13 (f(T) derivation) | `phase2-fT/` (`PHASE2-PLAN.md`, `PHASE2-REPORT.md`, `fT_numeric.py`, `torsion_scalar_check.py`), `torsion-tests/ERRATUM-SCALAR-T.md` |
+| Ch. 13 (f(T) derivation) | `phase2-fT/` (`PHASE2-PLAN.md`, `PHASE2-REPORT.md`, `fT_numeric.py`, `torsion_scalar_check.py`, `REVERSED-FORMS-EXPLORATORY.md`), `torsion-tests/ERRATUM-SCALAR-T.md` |
+| Ch. 13 (external field, slow dwarfs) | `phase3a-efe/` (`PHASE3A-PREREGISTRATION.md`, `PHASE3A-REPORT.md`, `phase3a_efe.py`, Chae et al. 2020 table in `data/chae2020/`) |
 | Ch. 13 | `torsion-tests/` (`A-`, `B-`, `C-PREREGISTRATION.md` and `-REPORT.md`; `tegr_weak_field.py`), `docs/hft_lagrangian_current.png` |
 | Lagrangian and breakdown | `docs/hft_lagrangian_v2.png` (current, checked by an independent review against the data files; red = crossed out, amber = not galaxy rotation or unproven, purple = measured effect without a term), `docs/BREAKDOWN.md` (every test grouped by Lagrangian term) |
 | Ch. 14 | `bitorsion-tests/` (`REPLICATION-PREREGISTRATION.md`, `REPLICATION-REPORT.md`, `PHASE1-ORDINARY-PHYSICS-PREREGISTRATION.md`, `PHASE1-ORDINARY-PHYSICS-REPORT.md`, `STEP1–3-PREREGISTRATION.md` and `-REPORT.md`, `CAUSES-PREREGISTRATION.md`, `CAUSES-REPORT.md`, `THICKNESS-PREREGISTRATION.md`, `THICKNESS-REPORT.md`, `GAS-ANCHOR-PREREGISTRATION.md`, `GAS-ANCHOR-REPORT.md`, mock fits in `mock_results/`) |
