@@ -23,3 +23,4 @@ phase11-handedness/data/templates_alt/
 bitorsion-tests/replication_run.log
 bitorsion-tests/phase1d_run.log
 bitorsion-tests/phase1d_fine_run.log
+phase3b-solver/*.log
