@@ -136,6 +136,7 @@ The Lagrangian has to reproduce how fast stars and gas orbit in galaxies. These 
   - **nothing in the law for isolated galaxies;**
   - the external field effect is favoured by the data and is automatic in an f(T) form;
   - the slow dwarfs stay open (turbulence, tilt).
+  - **Galaxy by galaxy** (Phase 12b), the required external field does not correlate with the measured environment (p = 0.84). No evidence remains.
 
 **Does gas pressure support explain the slow dwarfs?** (once-over check)
 - **Looking for:** whether correcting the slow dwarfs' gas speeds for random motions removes their deficit.
@@ -250,6 +251,16 @@ The Lagrangian has to reproduce how fast stars and gas orbit in galaxies. These 
 - **Changed:**
   - "linear in torsion" stays allowed but is no longer preferred;
   - the switch-off itself is still required for the Solar System.
+
+**A new variable sweep with distance, tilt and mass-to-light free** (Phase 12b)
+- **Looking for:** whether a₀ is universal, and whether the switch-off's g_c and steepness can be measured.
+- **Found:**
+  - a₀ still varies by about 0.42 dex between galaxies (mock-validated); in weak fields this is degenerate with mass-to-light;
+  - galaxies prefer a gentler switch, steepness n ≈ 1.0–1.25 at g_c ≈ 1.9×10⁻¹⁰ m/s², with n = 2 excluded;
+  - the Solar System requires n ≳ 1.2.
+- **Changed:**
+  - the switch-off steepness is about 1.25, not 2: a non-linear function of torsion, W = 1/(1 + (√|T_μT^μ|/T_c)^1.25);
+  - a₀'s universality is open.
 
 ## 6. Chiral term and handedness: (λ/M_Pl)·φ·R·R̃
 

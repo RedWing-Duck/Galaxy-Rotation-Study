@@ -1912,6 +1912,33 @@ Adopted (`docs/SYMBOLIC-GATE.md`). Before any proposed term is run on data, it m
 - the external-field improvement;
 - the "linear in torsion" switch.
 
+### A new variable sweep, and three quick candidates (Phase 12b)
+
+**What we did.**
+- **The sweep:** re-ran the Phase 12 variable sweep for the working law, with each galaxy's distance, tilt and mass-to-light allowed to vary within their uncertainties.
+- **The calibration:** mock galaxies were used to make sure real scatter is neither hidden nor invented.
+- **Three quick candidates:**
+  - the external field galaxy by galaxy;
+  - what drives the cleaned two-disk effect;
+  - whether a single bitorsion strength fits.
+- **Pre-registered.**
+
+**What we found.**
+- **a₀ is not the same in every galaxy, or the catalogue uncertainties are underestimated.**
+  - The spread stays at about 0.4 dex (95%: 0.31–0.52), and the method was shown to recover known spreads.
+  - It tracks no galaxy property.
+  - In weak fields this is degenerate with mass-to-light, so the data cannot say which.
+- **The switch-off is gentler than "linear in torsion".**
+  - Galaxies prefer steepness n ≈ 1.0–1.25 at g_c ≈ 1.9×10⁻¹⁰ m/s². n = 2 is excluded in this fit.
+  - The Solar System excludes n ≤ 1.0. So the allowed best, n ≈ 1.25, is about the gentlest switch the Solar System permits.
+- **External field galaxy by galaxy:** no correlation with the measured environment (p = 0.84). With item 5, there is no remaining evidence for it.
+- **Two-disk drivers:** the light split suffices; dispersion, age, inclination, pull, bulge and mass add nothing.
+- **Bitorsion:** on the cleaned data the estimates no longer conflict (two-disk +1.9 ± 1.5, gas −0.25 and −0.54, stars −1.8). Not detected rather than inconsistent.
+
+**What it means.**
+- **For Clinton,** two concrete numbers: a switch-off steepness near 1.25 (not 2), and an a₀ that is either not universal or masked by mass-to-light uncertainty.
+- The external field and bitorsion both drop to "not detected".
+
 ## Where things stand
 
 | Question | Answer | Where |
@@ -1949,6 +1976,9 @@ Adopted (`docs/SYMBOLIC-GATE.md`). Before any proposed term is run on data, it m
 | Does Phase 4 survive matched controls? | Yes (3.5σ below +3), but the +3 target is overstated; at the cleaned strength stars-only bitorsion is not excluded | Ch. 15 |
 | Do prograde and retrograde stars sit at different heights? | No offset (−57 ± 78 pc); handed vertical push < 0.16 a₀ (weak bound, 44 stars) | Ch. 15 |
 | With distance, tilt and mass-to-light free, what changes? | Field equation clearly worse (+48%, 2.6σ); external-field gain disappears; switch steepness n ≈ 2–4 all allowed; working law ≈ MOND | Ch. 15 |
+| Is a₀ universal (with distance, tilt, mass-to-light free)? | No, or mass-to-light varies more than assumed: 0.42 dex spread (mock-validated), no driver | Ch. 15 |
+| How steep is the switch-off? | Galaxies prefer n ≈ 1.0–1.25 (not 2); the Solar System requires n ≳ 1.2, so about 1.25 | Ch. 15 |
+| External field galaxy by galaxy? | No correlation with measured environment (p = 0.84) | Ch. 15 |
 | Can one teleparallel F(T) be the working law? | Yes in weak, spherical fields. But the cosmic background torsion exceeds the threshold, so it needs a rest-frame (spatial) projection | Ch. 13 |
 | Do "reversed" Born–Infeld or log forms work? | No: one fits galaxies worse, the other breaks the Solar System; the working law is the reversed-log shape plus the switch-off | Ch. 13 |
 | Does the surroundings' external field explain the slow dwarfs? | No (2 of 7); but including it improves all galaxies' fit by 2.3% | Ch. 13 |
