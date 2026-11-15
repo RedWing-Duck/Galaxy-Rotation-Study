@@ -3,6 +3,7 @@ with each component's kinematics FIXED at the stored best fit. Rules: PHASE1D-FI
 Replication cubes are downloaded one at a time and deleted after fitting; DAP MAPS files are kept (gitignored) for the gas direction.
 Resumable. Usage: python3 phase1d_ages.py [plateifu ...]"""
 import json, os, subprocess, sys, time
+for _v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"): os.environ[_v] = "1"   # one BLAS thread per worker (speed only)
 from multiprocessing import Pool
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); P11 = os.path.join(ROOT, "phase11-handedness")
