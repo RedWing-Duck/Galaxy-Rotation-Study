@@ -103,3 +103,5 @@
 {"plateifu": "9047-3703", "status": "fitted", "n_wedges": 1, "max_dV": 0.0, "maps_error": null, "seconds": 23}
 {"plateifu": "9048-1902", "status": "fitted", "n_wedges": 9, "max_dV": 0.0, "maps_error": null, "seconds": 44}
 {"plateifu": "9186-3704", "status": "fitted", "n_wedges": 5, "max_dV": 0.0, "maps_error": null, "seconds": 25}
+{"plateifu": "9192-3703", "status": "fitted", "n_wedges": 1, "max_dV": 0.0, "maps_error": null, "seconds": 22}
+{"plateifu": "9194-3701", "status": "fitted", "n_wedges": 4, "max_dV": 0.0, "maps_error": null, "seconds": 24}
