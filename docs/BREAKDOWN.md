@@ -308,6 +308,9 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
 - **Looking for:** the one escape left, bitorsion coupling to stars but not gas. At the strength the two-disk galaxies need, stars in galaxies with counter-rotating gas should rotate faster in proportion to the gas share (about 14% for a typical gas-rich case).
 - **Found:** they do not. Strength −2.6 ± 1.2 against the +3 needed (4.0σ; every variant beyond 3σ). If anything they are slightly slower, as in the gas tests.
 - **Changed:** **bitorsion is ruled out as the explanation of the two-disk effect.**
+- **Once-over update:**
+  - with type-matched controls, the result stands (3.5σ below +3);
+  - but the cleaned two-disk data (25% unphysical wedges removed) need only about a quarter of that strength. **At that reduced strength, stars-only bitorsion is not excluded.**
 
 **Ordinary causes checked**
 - **Found:**

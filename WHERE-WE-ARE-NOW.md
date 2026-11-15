@@ -1870,6 +1870,17 @@ Adopted (`docs/SYMBOLIC-GATE.md`). Before any proposed term is run on data, it m
 
 **What it means.** The slow-dwarf problem narrows to two galaxies, UGC 7577 and CamB, which need galaxy-by-galaxy checks of distance, tilt and non-circular motions.
 
+### Robustness of the bitorsion tests (item 2)
+
+**What we did.**
+- **Phase 4 again:** reran Phase 4 with control galaxies matched in mass, colour, concentration and size.
+- **A lever-arm share:** tested whether the two-disk effect follows each disk's light weighted by radius (its angular-momentum share at a common speed) rather than the plain light split. Pre-registered.
+
+**What we found.**
+- **Phase 4 stands:** −1.8 ± 1.2, 3.5σ below the +3 needed.
+  - But that +3 is itself overstated (item 1). At the reduced strength the cleaned data suggest (about +0.75), stars-only bitorsion is no longer excluded.
+- **Lever-arm share:** slightly better than the light split on the cleaned data (p = 0.007 against p = 0.050), but the two variables correlate at 0.975. A hint, not a result.
+
 ## Where things stand
 
 | Question | Answer | Where |
@@ -1904,6 +1915,7 @@ Adopted (`docs/SYMBOLIC-GATE.md`). Before any proposed term is run on data, it m
 | Is the two-disk effect inflated by bad decompositions? | **Yes:** 25% of separated wedges held an unphysical broad component. Without them: ρ = −0.32, p = 0.002; about 4× smaller | Ch. 15 |
 | Is the point-by-point preference structural (per galaxy)? | No: it does not follow the predicted difference between the laws (p ≥ 0.58); it is global, through the fitted a₀ | Ch. 15 |
 | Does pressure support explain the slow dwarfs? | No (2 of 7); three curves were already corrected. With the external field too, 3 of 7. UGC 7577 and CamB remain far off | Ch. 15 |
+| Does Phase 4 survive matched controls? | Yes (3.5σ below +3), but the +3 target is overstated; at the cleaned strength stars-only bitorsion is not excluded | Ch. 15 |
 | Can one teleparallel F(T) be the working law? | Yes in weak, spherical fields. But the cosmic background torsion exceeds the threshold, so it needs a rest-frame (spatial) projection | Ch. 13 |
 | Do "reversed" Born–Infeld or log forms work? | No: one fits galaxies worse, the other breaks the Solar System; the working law is the reversed-log shape plus the switch-off | Ch. 13 |
 | Does the surroundings' external field explain the slow dwarfs? | No (2 of 7); but including it improves all galaxies' fit by 2.3% | Ch. 13 |
