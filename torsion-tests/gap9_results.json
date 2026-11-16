@@ -1,0 +1,67 @@
+{
+ "n_retro_candidates": 104955,
+ "n_control": 254175,
+ "n_retro_base": 17102,
+ "n_retro_low_inclination": 5552,
+ "n_prograde_base": 236467,
+ "n_prograde_low_inclination": 222894,
+ "primary_low_inclination": {
+  "dz_kpc": -0.0158648738932748,
+  "err_kpc": 0.0077677383281662595,
+  "n_units": 380,
+  "n_cells": 312,
+  "n_retro_used": 4104
+ },
+ "secondary_all_orbits": {
+  "dz_kpc": -0.029103334663338122,
+  "err_kpc": 0.017715933003177496,
+  "n_units": 823,
+  "n_cells": 501,
+  "n_retro_used": 15301
+ },
+ "secondary_with_metallicity_bins": {
+  "dz_kpc": -0.016239375033883435,
+  "err_kpc": 0.025689277177775163,
+  "n_units": 130,
+  "n_cells": 102,
+  "n_retro_used": 631
+ },
+ "symmetry": {
+  "north": {
+   "dz_kpc": -0.030689428689335368,
+   "err_kpc": 0.01099673456551597,
+   "n_units": 178,
+   "n_cells": 152,
+   "n_retro_used": 1948
+  },
+  "south": {
+   "dz_kpc": -0.002470517333568867,
+   "err_kpc": 0.01054175493617376,
+   "n_units": 202,
+   "n_cells": 160,
+   "n_retro_used": 2156
+  },
+  "l_0_180": {
+   "dz_kpc": -0.015250394225632638,
+   "err_kpc": 0.01125545036942275,
+   "n_units": 191,
+   "n_cells": 161,
+   "n_retro_used": 2020
+  },
+  "l_180_360": {
+   "dz_kpc": -0.016460482784175553,
+   "err_kpc": 0.010507309502658968,
+   "n_units": 189,
+   "n_cells": 151,
+   "n_retro_used": 2084
+  }
+ },
+ "bound": {
+  "significance": 2.0424058101632836,
+  "dz95_kpc": 0.03140035054960732,
+  "a_h_max_SI": 2.786232765228565e-12,
+  "a_h_over_a0": 0.023218606376904708,
+  "apogee_bound_SI": 1.9e-11
+ },
+ "verdict": "BOUND SET"
+}

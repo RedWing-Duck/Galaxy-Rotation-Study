@@ -75,4 +75,29 @@ Done 2026-11-16. Each part follows a pre-registration (with its symbolic-gate ch
 
 ## Gap 9. Height offset between prograde and retrograde stars (Gaia DR3)
 
-*(Added when the download finishes.)*
+**Verdict: BOUND SET** (no offset detected; a 2σ hint noted)
+
+**Data:**
+- **Retrograde candidates:** 104,955 Gaia DR3 stars with total speed above 250 km/s (complete for retrograde orbits within 4 kpc).
+- **Control:** a 1% random sample of 254,175 stars.
+- **Download:** 144 archive queries, all completed (`gap9_fetch_log.json`). The archive now aborts anonymous jobs after about 60 seconds and returns partial results, so slices were kept small and each job's completion was checked.
+
+| Sample | Δz = median z (prograde) − median z (retrograde), footprint-matched | Retrograde stars used |
+|---|---|---|
+| **Primary: low-inclination orbits** | **−16 ± 8 pc** (2.0σ) | 4,104 in 312 sky cells (APOGEE had 44) |
+| All orbits | −29 ± 18 pc | 15,301 |
+| With metallicity bins | −16 ± 26 pc | 631 |
+| Northern cells / southern cells | −31 ± 11 / −2 ± 11 pc | 1,948 / 2,156 |
+| Longitude 0–180° / 180–360° | −15 ± 11 / −16 ± 11 pc | 2,020 / 2,084 |
+
+**The bound:**
+- |Δz| < 31 pc at 95%.
+- The handed vertical push is below **2.8×10⁻¹² m/s² (0.023 a₀)**, about seven times tighter than the APOGEE bound (0.16 a₀). This uses ν_z = 74 km/s/kpc [UNVERIFIED local value].
+
+**The 2σ hint, read with caution:**
+- The offset has the same sign in every split (retrograde stars sit slightly higher).
+- It is carried by the northern sky (−31 ± 11 pc); the south shows nothing.
+- A real handed term should appear equally in both hemispheres. A north-only signal points instead to the disk's known north–south asymmetries, or to footprint effects.
+- By the pre-registered rule this is a bound, not a detection.
+
+**What this means for Chapter 13's gradient–rotation term:** any handed vertical push on disk orbits is below about 2% of a₀. A term of this kind, if present, is very weak.

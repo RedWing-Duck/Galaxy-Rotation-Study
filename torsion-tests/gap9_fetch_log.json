@@ -1,0 +1,866 @@
+{
+ "retro_0.0000_5.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/30b43b2b-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 2473,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 0.0 AND l < 5.0"
+ },
+ "retro_5.0000_10.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/35ab49f3-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 2598,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 5.0 AND l < 10.0"
+ },
+ "retro_10.0000_15.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/4080451c-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 2527,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 10.0 AND l < 15.0"
+ },
+ "retro_15.0000_20.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/4523b5a7-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 2361,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 15.0 AND l < 20.0"
+ },
+ "retro_20.0000_25.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/4ca8e973-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 2371,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 20.0 AND l < 25.0"
+ },
+ "retro_25.0000_30.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/54be2842-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 2369,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 25.0 AND l < 30.0"
+ },
+ "retro_30.0000_35.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/59f12ea3-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 2141,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 30.0 AND l < 35.0"
+ },
+ "retro_35.0000_40.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/6160b78a-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 2151,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 35.0 AND l < 40.0"
+ },
+ "retro_40.0000_45.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/65fa15f9-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 2090,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 40.0 AND l < 45.0"
+ },
+ "retro_45.0000_50.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/6dd0c532-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 1991,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 45.0 AND l < 50.0"
+ },
+ "retro_50.0000_55.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/742f535c-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 1818,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 50.0 AND l < 55.0"
+ },
+ "retro_55.0000_60.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/7a953482-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 1714,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 55.0 AND l < 60.0"
+ },
+ "retro_60.0000_65.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/7f308ec8-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 1569,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 60.0 AND l < 65.0"
+ },
+ "retro_65.0000_70.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/83b4b792-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 1470,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 65.0 AND l < 70.0"
+ },
+ "retro_70.0000_75.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/88b0332b-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 1413,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 70.0 AND l < 75.0"
+ },
+ "retro_75.0000_80.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/8e32e032-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 1285,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 75.0 AND l < 80.0"
+ },
+ "retro_80.0000_85.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/948894ac-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 1205,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 80.0 AND l < 85.0"
+ },
+ "retro_85.0000_90.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/9a67b9aa-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 1156,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 85.0 AND l < 90.0"
+ },
+ "retro_90.0000_95.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/a1f15a50-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 1068,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 90.0 AND l < 95.0"
+ },
+ "retro_95.0000_100.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/a7d3da95-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 1007,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 95.0 AND l < 100.0"
+ },
+ "retro_100.0000_105.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/acce1dbc-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 912,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 100.0 AND l < 105.0"
+ },
+ "retro_105.0000_110.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/b22ec3dd-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 944,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 105.0 AND l < 110.0"
+ },
+ "retro_110.0000_115.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/b6793ef2-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 853,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 110.0 AND l < 115.0"
+ },
+ "retro_115.0000_120.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/bb01ad6c-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 866,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 115.0 AND l < 120.0"
+ },
+ "retro_120.0000_125.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/bfae45ba-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 850,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 120.0 AND l < 125.0"
+ },
+ "retro_125.0000_130.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/c3de33f5-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 788,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 125.0 AND l < 130.0"
+ },
+ "retro_130.0000_135.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/c8023b59-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 725,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 130.0 AND l < 135.0"
+ },
+ "retro_135.0000_140.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/cc2160a2-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 712,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 135.0 AND l < 140.0"
+ },
+ "retro_140.0000_145.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/d06a5520-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 742,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 140.0 AND l < 145.0"
+ },
+ "retro_145.0000_150.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/d512cec1-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 740,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 145.0 AND l < 150.0"
+ },
+ "retro_150.0000_155.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/da6d5a54-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 721,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 150.0 AND l < 155.0"
+ },
+ "retro_155.0000_160.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/dfb966fd-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 704,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 155.0 AND l < 160.0"
+ },
+ "retro_160.0000_165.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/e5c456e0-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 695,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 160.0 AND l < 165.0"
+ },
+ "retro_165.0000_170.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/eadbe612-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 706,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 165.0 AND l < 170.0"
+ },
+ "retro_170.0000_175.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/f022e9b6-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 669,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 170.0 AND l < 175.0"
+ },
+ "retro_175.0000_180.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/f50dc393-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 645,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 175.0 AND l < 180.0"
+ },
+ "retro_180.0000_185.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/fa294a55-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 689,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 180.0 AND l < 185.0"
+ },
+ "retro_185.0000_190.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/ff755704-e1db-11f1-87a2-bc97e148b76b-O",
+  "rows": 738,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 185.0 AND l < 190.0"
+ },
+ "retro_190.0000_195.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/04ae50fe-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 751,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 190.0 AND l < 195.0"
+ },
+ "retro_195.0000_200.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/099be9fb-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 756,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 195.0 AND l < 200.0"
+ },
+ "retro_200.0000_205.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/0e432b29-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 793,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 200.0 AND l < 205.0"
+ },
+ "retro_205.0000_210.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/139b93e7-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 800,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 205.0 AND l < 210.0"
+ },
+ "retro_210.0000_215.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/193858a0-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 824,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 210.0 AND l < 215.0"
+ },
+ "retro_215.0000_220.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/1f71ab7a-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 815,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 215.0 AND l < 220.0"
+ },
+ "retro_220.0000_225.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/24a3ee9d-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 851,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 220.0 AND l < 225.0"
+ },
+ "retro_225.0000_230.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/296128b8-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 870,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 225.0 AND l < 230.0"
+ },
+ "retro_230.0000_235.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/2e797b16-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 927,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 230.0 AND l < 235.0"
+ },
+ "retro_235.0000_240.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/33f12b86-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 914,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 235.0 AND l < 240.0"
+ },
+ "retro_240.0000_245.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/38ef3f30-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 966,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 240.0 AND l < 245.0"
+ },
+ "retro_245.0000_250.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/3e6b5c92-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 936,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 245.0 AND l < 250.0"
+ },
+ "retro_250.0000_255.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/48145b38-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 972,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 250.0 AND l < 255.0"
+ },
+ "retro_255.0000_260.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/4dd040c0-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 1055,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 255.0 AND l < 260.0"
+ },
+ "retro_260.0000_265.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/527ed4d7-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 1083,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 260.0 AND l < 265.0"
+ },
+ "retro_265.0000_270.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/586acb50-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 1048,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 265.0 AND l < 270.0"
+ },
+ "retro_270.0000_275.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/5d0d2ae6-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 1284,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 270.0 AND l < 275.0"
+ },
+ "retro_275.0000_280.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/62ec774c-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 1378,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 275.0 AND l < 280.0"
+ },
+ "retro_280.0000_285.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/693d2329-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 1556,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 280.0 AND l < 285.0"
+ },
+ "retro_285.0000_290.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/6e5af435-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 1669,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 285.0 AND l < 290.0"
+ },
+ "retro_290.0000_295.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/754dd361-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 1771,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 290.0 AND l < 295.0"
+ },
+ "retro_295.0000_300.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/7d9482cf-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 1999,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 295.0 AND l < 300.0"
+ },
+ "retro_300.0000_305.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/82a6e1e3-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 2084,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 300.0 AND l < 305.0"
+ },
+ "retro_305.0000_310.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/8b7f97f3-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 2312,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 305.0 AND l < 310.0"
+ },
+ "retro_310.0000_315.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/93deb136-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 2276,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 310.0 AND l < 315.0"
+ },
+ "retro_315.0000_320.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/9d93e491-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 2529,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 315.0 AND l < 320.0"
+ },
+ "retro_320.0000_325.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/a8474df9-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 2570,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 320.0 AND l < 325.0"
+ },
+ "retro_325.0000_330.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/b1648710-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 2673,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 325.0 AND l < 330.0"
+ },
+ "retro_330.0000_335.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/ba09d108-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 2646,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 330.0 AND l < 335.0"
+ },
+ "retro_335.0000_340.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/c1df6ee9-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 2575,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 335.0 AND l < 340.0"
+ },
+ "retro_340.0000_345.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/caea5886-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 2650,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 340.0 AND l < 345.0"
+ },
+ "retro_345.0000_350.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/d398ca35-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 2747,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 345.0 AND l < 350.0"
+ },
+ "retro_350.0000_355.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/dce74c79-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 2761,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 350.0 AND l < 355.0"
+ },
+ "retro_355.0000_360.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/e6ddf58c-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 2638,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND (POWER(4.74047*SQRT(pmra*pmra+pmdec*pmdec)/parallax,2) + POWER(radial_velocity,2)) > 62500 AND l >= 355.0 AND l < 360.0"
+ },
+ "control_0.0000_5.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/f37fc1a4-e1dc-11f1-87a2-bc97e148b76b-O",
+  "rows": 4328,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 0.0 AND l < 5.0"
+ },
+ "control_5.0000_10.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/027e90a7-e1dd-11f1-87a2-bc97e148b76b-O",
+  "rows": 4592,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 5.0 AND l < 10.0"
+ },
+ "control_10.0000_15.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/0f0fbaec-e1dd-11f1-87a2-bc97e148b76b-O",
+  "rows": 4462,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 10.0 AND l < 15.0"
+ },
+ "control_15.0000_20.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/1b99e064-e1dd-11f1-87a2-bc97e148b76b-O",
+  "rows": 4252,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 15.0 AND l < 20.0"
+ },
+ "control_20.0000_25.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/25cbe4e9-e1dd-11f1-87a2-bc97e148b76b-O",
+  "rows": 4023,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 20.0 AND l < 25.0"
+ },
+ "control_25.0000_30.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/322cd786-e1dd-11f1-87a2-bc97e148b76b-O",
+  "rows": 4326,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 25.0 AND l < 30.0"
+ },
+ "control_30.0000_35.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/3ffc7598-e1dd-11f1-87a2-bc97e148b76b-O",
+  "rows": 3783,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 30.0 AND l < 35.0"
+ },
+ "control_35.0000_40.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/496f7000-e1dd-11f1-87a2-bc97e148b76b-O",
+  "rows": 3996,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 35.0 AND l < 40.0"
+ },
+ "control_40.0000_45.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/5258a100-e1dd-11f1-87a2-bc97e148b76b-O",
+  "rows": 4142,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 40.0 AND l < 45.0"
+ },
+ "control_45.0000_50.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/5aad8147-e1dd-11f1-87a2-bc97e148b76b-O",
+  "rows": 4152,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 45.0 AND l < 50.0"
+ },
+ "control_50.0000_55.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/63a88cab-e1dd-11f1-87a2-bc97e148b76b-O",
+  "rows": 3930,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 50.0 AND l < 55.0"
+ },
+ "control_55.0000_60.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/6befb14e-e1dd-11f1-87a2-bc97e148b76b-O",
+  "rows": 4171,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 55.0 AND l < 60.0"
+ },
+ "control_60.0000_65.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/7703638f-e1dd-11f1-87a2-bc97e148b76b-O",
+  "rows": 4129,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 60.0 AND l < 65.0"
+ },
+ "control_65.0000_70.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/7f9db12e-e1dd-11f1-87a2-bc97e148b76b-O",
+  "rows": 4162,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 65.0 AND l < 70.0"
+ },
+ "control_70.0000_75.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/85db981b-e1dd-11f1-87a2-bc97e148b76b-O",
+  "rows": 3975,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 70.0 AND l < 75.0"
+ },
+ "control_75.0000_80.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/8c04be7e-e1dd-11f1-87a2-bc97e148b76b-O",
+  "rows": 3794,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 75.0 AND l < 80.0"
+ },
+ "control_80.0000_85.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/9267446f-e1dd-11f1-87a2-bc97e148b76b-O",
+  "rows": 3688,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 80.0 AND l < 85.0"
+ },
+ "control_85.0000_90.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/98910723-e1dd-11f1-87a2-bc97e148b76b-O",
+  "rows": 3709,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 85.0 AND l < 90.0"
+ },
+ "control_90.0000_95.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/9e833f0e-e1dd-11f1-87a2-bc97e148b76b-O",
+  "rows": 3238,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 90.0 AND l < 95.0"
+ },
+ "control_95.0000_100.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/a54f352b-e1dd-11f1-87a2-bc97e148b76b-O",
+  "rows": 3461,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 95.0 AND l < 100.0"
+ },
+ "control_100.0000_105.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/b16f4e86-e1dd-11f1-87a2-bc97e148b76b-O",
+  "rows": 3336,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 100.0 AND l < 105.0"
+ },
+ "control_105.0000_110.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/bdda2cae-e1dd-11f1-87a2-bc97e148b76b-O",
+  "rows": 3093,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 105.0 AND l < 110.0"
+ },
+ "control_110.0000_115.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/c72f17e8-e1dd-11f1-87a2-bc97e148b76b-O",
+  "rows": 2884,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 110.0 AND l < 115.0"
+ },
+ "control_115.0000_120.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/d18e4726-e1dd-11f1-87a2-bc97e148b76b-O",
+  "rows": 2917,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 115.0 AND l < 120.0"
+ },
+ "control_120.0000_125.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/d7cd3f9e-e1dd-11f1-87a2-bc97e148b76b-O",
+  "rows": 2829,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 120.0 AND l < 125.0"
+ },
+ "control_125.0000_130.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/de312524-e1dd-11f1-87a2-bc97e148b76b-O",
+  "rows": 2605,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 125.0 AND l < 130.0"
+ },
+ "control_130.0000_135.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/e30d8039-e1dd-11f1-87a2-bc97e148b76b-O",
+  "rows": 2719,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 130.0 AND l < 135.0"
+ },
+ "control_135.0000_140.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/e9f27ca7-e1dd-11f1-87a2-bc97e148b76b-O",
+  "rows": 2638,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 135.0 AND l < 140.0"
+ },
+ "control_140.0000_145.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/f11bfc25-e1dd-11f1-87a2-bc97e148b76b-O",
+  "rows": 2526,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 140.0 AND l < 145.0"
+ },
+ "control_145.0000_150.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/fa371290-e1dd-11f1-87a2-bc97e148b76b-O",
+  "rows": 2423,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 145.0 AND l < 150.0"
+ },
+ "control_150.0000_155.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/00b759b4-e1de-11f1-87a2-bc97e148b76b-O",
+  "rows": 2295,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 150.0 AND l < 155.0"
+ },
+ "control_155.0000_160.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/07ae0929-e1de-11f1-87a2-bc97e148b76b-O",
+  "rows": 2215,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 155.0 AND l < 160.0"
+ },
+ "control_160.0000_165.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/0ea83b15-e1de-11f1-87a2-bc97e148b76b-O",
+  "rows": 2335,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 160.0 AND l < 165.0"
+ },
+ "control_165.0000_170.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/1563682f-e1de-11f1-87a2-bc97e148b76b-O",
+  "rows": 2343,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 165.0 AND l < 170.0"
+ },
+ "control_170.0000_175.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/1b8eb14d-e1de-11f1-87a2-bc97e148b76b-O",
+  "rows": 2220,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 170.0 AND l < 175.0"
+ },
+ "control_175.0000_180.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/220ab281-e1de-11f1-87a2-bc97e148b76b-O",
+  "rows": 2275,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 175.0 AND l < 180.0"
+ },
+ "control_180.0000_185.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/27d58c1f-e1de-11f1-87a2-bc97e148b76b-O",
+  "rows": 2271,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 180.0 AND l < 185.0"
+ },
+ "control_185.0000_190.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/2dae486e-e1de-11f1-87a2-bc97e148b76b-O",
+  "rows": 2449,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 185.0 AND l < 190.0"
+ },
+ "control_190.0000_195.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/33be4163-e1de-11f1-87a2-bc97e148b76b-O",
+  "rows": 2473,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 190.0 AND l < 195.0"
+ },
+ "control_195.0000_200.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/3ca13093-e1de-11f1-87a2-bc97e148b76b-O",
+  "rows": 2555,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 195.0 AND l < 200.0"
+ },
+ "control_200.0000_205.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/431d31c2-e1de-11f1-87a2-bc97e148b76b-O",
+  "rows": 2599,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 200.0 AND l < 205.0"
+ },
+ "control_205.0000_210.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/497e7efd-e1de-11f1-87a2-bc97e148b76b-O",
+  "rows": 2494,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 205.0 AND l < 210.0"
+ },
+ "control_210.0000_215.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/5084e5df-e1de-11f1-87a2-bc97e148b76b-O",
+  "rows": 2551,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 210.0 AND l < 215.0"
+ },
+ "control_215.0000_220.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/5828c550-e1de-11f1-87a2-bc97e148b76b-O",
+  "rows": 2793,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 215.0 AND l < 220.0"
+ },
+ "control_220.0000_225.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/6237d874-e1de-11f1-87a2-bc97e148b76b-O",
+  "rows": 2836,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 220.0 AND l < 225.0"
+ },
+ "control_225.0000_230.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/68981448-e1de-11f1-87a2-bc97e148b76b-O",
+  "rows": 2836,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 225.0 AND l < 230.0"
+ },
+ "control_230.0000_235.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/6f128ed7-e1de-11f1-87a2-bc97e148b76b-O",
+  "rows": 3069,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 230.0 AND l < 235.0"
+ },
+ "control_235.0000_240.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/797fee8d-e1de-11f1-87a2-bc97e148b76b-O",
+  "rows": 3204,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 235.0 AND l < 240.0"
+ },
+ "control_240.0000_245.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/80a4d9ed-e1de-11f1-87a2-bc97e148b76b-O",
+  "rows": 3224,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 240.0 AND l < 245.0"
+ },
+ "control_245.0000_250.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/8b8bfda2-e1de-11f1-87a2-bc97e148b76b-O",
+  "rows": 3065,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 245.0 AND l < 250.0"
+ },
+ "control_250.0000_255.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/94ffbb21-e1de-11f1-87a2-bc97e148b76b-O",
+  "rows": 3029,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 250.0 AND l < 255.0"
+ },
+ "control_255.0000_260.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/9f51caeb-e1de-11f1-87a2-bc97e148b76b-O",
+  "rows": 3029,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 255.0 AND l < 260.0"
+ },
+ "control_260.0000_265.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/a9815e61-e1de-11f1-87a2-bc97e148b76b-O",
+  "rows": 3085,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 260.0 AND l < 265.0"
+ },
+ "control_265.0000_270.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/b30632fb-e1de-11f1-87a2-bc97e148b76b-O",
+  "rows": 2933,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 265.0 AND l < 270.0"
+ },
+ "control_270.0000_275.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/ba06a686-e1de-11f1-87a2-bc97e148b76b-O",
+  "rows": 3235,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 270.0 AND l < 275.0"
+ },
+ "control_275.0000_280.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/c45756a8-e1de-11f1-87a2-bc97e148b76b-O",
+  "rows": 3619,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 275.0 AND l < 280.0"
+ },
+ "control_280.0000_285.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/d4fa8711-e1de-11f1-87a2-bc97e148b76b-O",
+  "rows": 3805,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 280.0 AND l < 285.0"
+ },
+ "control_285.0000_290.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/e83ec84b-e1de-11f1-87a2-bc97e148b76b-O",
+  "rows": 4191,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 285.0 AND l < 290.0"
+ },
+ "control_290.0000_295.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/fc9b095e-e1de-11f1-87a2-bc97e148b76b-O",
+  "rows": 4081,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 290.0 AND l < 295.0"
+ },
+ "control_295.0000_300.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/14c039c6-e1df-11f1-87a2-bc97e148b76b-O",
+  "rows": 4290,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 295.0 AND l < 300.0"
+ },
+ "control_300.0000_305.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/329b355e-e1df-11f1-87a2-bc97e148b76b-O",
+  "rows": 4298,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 300.0 AND l < 305.0"
+ },
+ "control_305.0000_310.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/599f781b-e1df-11f1-87a2-bc97e148b76b-O",
+  "rows": 4637,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 305.0 AND l < 310.0"
+ },
+ "control_310.0000_315.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/769d5a0d-e1df-11f1-87a2-bc97e148b76b-O",
+  "rows": 4802,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 310.0 AND l < 315.0"
+ },
+ "control_315.0000_320.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/86b4ec1a-e1df-11f1-87a2-bc97e148b76b-O",
+  "rows": 4799,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 315.0 AND l < 320.0"
+ },
+ "control_320.0000_325.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/919a3b19-e1df-11f1-87a2-bc97e148b76b-O",
+  "rows": 4892,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 320.0 AND l < 325.0"
+ },
+ "control_325.0000_330.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/9ea8367a-e1df-11f1-87a2-bc97e148b76b-O",
+  "rows": 5442,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 325.0 AND l < 330.0"
+ },
+ "control_330.0000_335.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/ae84943b-e1df-11f1-87a2-bc97e148b76b-O",
+  "rows": 5244,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 330.0 AND l < 335.0"
+ },
+ "control_335.0000_340.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/bffe4eb1-e1df-11f1-87a2-bc97e148b76b-O",
+  "rows": 4993,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 335.0 AND l < 340.0"
+ },
+ "control_340.0000_345.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/d6db6e4e-e1df-11f1-87a2-bc97e148b76b-O",
+  "rows": 4982,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 340.0 AND l < 345.0"
+ },
+ "control_345.0000_350.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/e0c5bb90-e1df-11f1-87a2-bc97e148b76b-O",
+  "rows": 5029,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 345.0 AND l < 350.0"
+ },
+ "control_350.0000_355.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/f1344820-e1df-11f1-87a2-bc97e148b76b-O",
+  "rows": 4837,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 350.0 AND l < 355.0"
+ },
+ "control_355.0000_360.0000": {
+  "status": "ok",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/fe2e6e23-e1df-11f1-87a2-bc97e148b76b-O",
+  "rows": 4538,
+  "query": "SELECT source_id, l, b, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, radial_velocity_error, phot_g_mean_mag, bp_rp, mh_gspphot FROM gaiadr3.gaia_source WHERE radial_velocity IS NOT NULL AND parallax_over_error > 5 AND parallax > 0.25 AND MOD(random_index, 100) = 0 AND l >= 355.0 AND l < 360.0"
+ }
+}
