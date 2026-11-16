@@ -2053,6 +2053,24 @@ Each was pre-registered, with a symbolic-gate check first (Chapter 15).
 - Yet star pairs inside the Milky Way cannot follow the law on their own pull alone.
 - The theory must say how a small system inside a larger one behaves. Either the extra pull acts only on galaxy-scale rotation, or an external field effect exists that our galaxy tests could not see.
 
+### Does light bend like matter falls? (exploratory, John's question)
+
+**What we did.**
+- **The lensing efficiency:** measured how much of the law's extra pull light feels, using the lensing data with rotation-curve constants fixed.
+- **Two follow-ups, assuming the answer is yes:** whether the early-type excess also appears in rotation curves, and whether lensing can test the external field effect. Pre-registered.
+
+**What we found.**
+- **For disk galaxies, light feels the full extra pull:** η = 0.96 ± 0.10 (1 = light bends like matter falls; 0 = light feels only visible matter).
+  - This answers question 3 with data, for disks.
+  - Early types show *more* lensing than predicted (η ≈ 1.45), the 2.2× excess.
+- **Rotation curves show the same early-type excess** (+0.33 ± 0.11 dex, against +0.37 in lensing), but only with each galaxy's distance, tilt and mass-to-light free. With them fixed, there is none. Fragile.
+- **Lensing cannot test the external field effect:** galaxies near neighbours show more lensing (+0.14 dex at low pull), because of the neighbours' own mass.
+
+**What it means.**
+- Whatever makes the extra pull must also bend light. A pure "modified inertia" (a force on matter only) is excluded for disks.
+- The remaining candidates are field theories that reproduce the point-by-point relation more closely than the field equations tested so far.
+- The galaxy-type question is open on both fronts; the wide-binary tension is unchanged.
+
 ## Where things stand
 
 | Question | Answer | Where |
@@ -2101,6 +2119,7 @@ Each was pre-registered, with a symbolic-gate check first (Chapter 15).
 | Vertical handedness, Gaia DR3 (4,104 retrograde stars)? | No offset (−16 ± 8 pc, north only); handed vertical push < 0.023 a₀ | Ch. 17 |
 | Does the law predict weak lensing? | Yes for disk galaxies, with nothing adjusted (a₀ 8.4 against 8.35×10⁻¹¹); no for the whole sample: early types need about 2.2× more | Ch. 17 |
 | Wide binary stars? | "Own pull only" is excluded by all published results (predicts 40–65% faster orbits); the law needs a rule for systems inside larger ones | Ch. 17 |
+| Does light bend like matter falls? | Yes for disks: lensing efficiency 0.96 ± 0.10 (1 = yes, 0 = no); pure modified inertia excluded | Ch. 17 |
 | Can one teleparallel F(T) be the working law? | Yes in weak, spherical fields. But the cosmic background torsion exceeds the threshold, so it needs a rest-frame (spatial) projection | Ch. 13 |
 | Do "reversed" Born–Infeld or log forms work? | No: one fits galaxies worse, the other breaks the Solar System; the working law is the reversed-log shape plus the switch-off | Ch. 13 |
 | Does the surroundings' external field explain the slow dwarfs? | No (2 of 7); but including it improves all galaxies' fit by 2.3% | Ch. 13 |
@@ -2271,10 +2290,10 @@ Each was pre-registered, with a symbolic-gate check first (Chapter 15).
 | Ch. 13 (full field equation) | `phase3b-solver/` (`PHASE3B-PREREGISTRATION.md`, `PHASE3B-REPORT.md`, `aqual.py`, `massmodel.py`, `phase3b_run.py`, `phase3b_analyse.py`; exploratory switch variants: `SWITCH-FIX-EXPLORATORY-PLAN.md`, `SWITCH-FIX-EXPLORATORY-REPORT.md`, `aqual_variants.py`, `diag_massmodel.py`) |
 | Ch. 13 (external field, slow dwarfs) | `phase3a-efe/` (`PHASE3A-PREREGISTRATION.md`, `PHASE3A-REPORT.md`, `phase3a_efe.py`, Chae et al. 2020 table in `data/chae2020/`) |
 | Ch. 13 | `torsion-tests/` (`A-`, `B-`, `C-PREREGISTRATION.md` and `-REPORT.md`; `tegr_weak_field.py`), `docs/hft_lagrangian_current.png` |
-| Lagrangian and breakdown | `docs/hft_lagrangian_v8.png` (current: v7 plus the Chapter 17 tests; source `docs/hft_lagrangian_v8_source.html`), `docs/hft_lagrangian_v7.png` (v6 corrected and extended with the Chapter 16 gap checks), `docs/hft_lagrangian_v6.png` (v5 plus the Phase 12b sweep; its "n ≈ 1.25" switch claim is superseded), `docs/hft_lagrangian_v5.png` (v4 plus the once-over checks), `docs/hft_lagrangian_v4.png` (v3 plus the full field-equation test), `docs/hft_lagrangian_v3.png` (v2 plus the f(T) candidate in teal and the external field result), `docs/hft_lagrangian_v2.png` (checked by an independent review against the data files; red = crossed out, amber = not galaxy rotation or unproven, purple = measured effect without a term), `docs/BREAKDOWN.md` (every test grouped by Lagrangian term) |
+| Lagrangian and breakdown | `docs/hft_lagrangian_v9.png` (current: v8 plus the light-bending test; source `docs/hft_lagrangian_v9_source.html`), `docs/hft_lagrangian_v8.png` (v7 plus the Chapter 17 tests), `docs/hft_lagrangian_v7.png` (v6 corrected and extended with the Chapter 16 gap checks), `docs/hft_lagrangian_v6.png` (v5 plus the Phase 12b sweep; its "n ≈ 1.25" switch claim is superseded), `docs/hft_lagrangian_v5.png` (v4 plus the once-over checks), `docs/hft_lagrangian_v4.png` (v3 plus the full field-equation test), `docs/hft_lagrangian_v3.png` (v2 plus the f(T) candidate in teal and the external field result), `docs/hft_lagrangian_v2.png` (checked by an independent review against the data files; red = crossed out, amber = not galaxy rotation or unproven, purple = measured effect without a term), `docs/BREAKDOWN.md` (every test grouped by Lagrangian term) |
 | Ch. 14 | `bitorsion-tests/` (`REPLICATION-PREREGISTRATION.md`, `REPLICATION-REPORT.md`, `PHASE1-ORDINARY-PHYSICS-PREREGISTRATION.md`, `PHASE1-ORDINARY-PHYSICS-REPORT.md`, `PHASE1D-AGES-PREREGISTRATION.md`, `PHASE1D-AGES-REPORT.md`, `PHASE1D-FINE-PREREGISTRATION.md`, `PHASE1D-FINE-REPORT.md`, `PHASE4-PREREGISTRATION.md`, `PHASE4-REPORT.md`, `STEP1–3-PREREGISTRATION.md` and `-REPORT.md`, `CAUSES-PREREGISTRATION.md`, `CAUSES-REPORT.md`, `THICKNESS-PREREGISTRATION.md`, `THICKNESS-REPORT.md`, `GAS-ANCHOR-PREREGISTRATION.md`, `GAS-ANCHOR-REPORT.md`, mock fits in `mock_results/`) |
 | Ch. 15 | `docs/STUDY-ONCE-OVER-REVIEW-AND-PLAN.md`, `docs/SYMBOLIC-GATE.md`, `bitorsion-tests/ONCEOVER-1A-PREREGISTRATION.md`, `ONCEOVER-1B-PREREGISTRATION.md`, `ONCEOVER-1-REPORT.md`; `phase3b-solver/ONCEOVER-3-PREREGISTRATION.md`, `ONCEOVER-3-REPORT.md` |
 | Ch. 16 | `phase12b-sweep/GAPS-REPORT.md` (gaps 1–5, with `GAPS-1-2-` and `GAPS-3-4-PREREGISTRATION.md`, `phase3b-solver/GAP5-PREREGISTRATION.md`), `bitorsion-tests/GAPS-6-7-REPORT.md`, `BOUNDED-REFIT-REPORT.md` (and their pre-registrations) |
-| Ch. 17 | `torsion-tests/GAPS-9-11-REPORT.md`, `GAP9-PREREGISTRATION.md`; `phase12b-sweep/GAP10-PREREGISTRATION.md`, `GAP11-PREREGISTRATION.md`; `data/lensing/brouwer2021/` |
+| Ch. 17 | `torsion-tests/GAPS-9-11-REPORT.md`, `GAP9-PREREGISTRATION.md`; `phase12b-sweep/GAP10-PREREGISTRATION.md`, `GAP11-PREREGISTRATION.md`, `LIGHT-PREREGISTRATION.md`, `LIGHT-REPORT.md`; `data/lensing/brouwer2021/` |
 | Whole study in one document | `HFT-STUDY-COMPLETE-OVERVIEW.md` (with every formula), `HFT-STUDY-DATA-APPENDIX.md` (data sources; written 10 November) |
 | Results we have not checked | `external/2026-11-06-simulations-handoff/` |

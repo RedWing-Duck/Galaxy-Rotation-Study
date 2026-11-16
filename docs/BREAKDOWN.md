@@ -1,6 +1,6 @@
 # Helix Field Theory, tested against the sky: breakdown by Lagrangian term
 
-*Theory: Helix Field Theory (HFT), by Clinton Desveaux. Testing and analysis: [author]. The current Lagrangian, with every fix and addition marked, is in `hft_lagrangian_v8.png` beside this file (v8 adds the Chapter 17 tests; earlier: v3 added the derived f(T) candidate in teal; v4 the full field-equation test; v5 the once-over checks; v6 the Phase 12b sweep; v7 the Chapter 16 gap checks, which correct v6's switch-steepness claim; v2 is the reviewed version without them). The original is `hft_lagrangian.webp`.*
+*Theory: Helix Field Theory (HFT), by Clinton Desveaux. Testing and analysis: [author]. The current Lagrangian, with every fix and addition marked, is in `hft_lagrangian_v9.png` beside this file (v9 adds the light-bending test; v8 the Chapter 17 tests; earlier: v3 added the derived f(T) candidate in teal; v4 the full field-equation test; v5 the once-over checks; v6 the Phase 12b sweep; v7 the Chapter 16 gap checks, which correct v6's switch-steepness claim; v2 is the reviewed version without them). The original is `hft_lagrangian.webp`.*
 
 ## How to read this
 
@@ -94,6 +94,18 @@ The Lagrangian has to reproduce how fast stars and gas orbit in galaxies. These 
   - the law is confirmed for disks in a regime it was never fitted to;
   - **it needs a stated rule for a small system inside a larger one**;
   - a possible dependence on galaxy type is open.
+
+**Does light bend like matter falls?** (exploratory, Chapter 17)
+- **Looking for:** how much of the extra pull light feels (lensing efficiency η), with rotation-curve constants fixed.
+- **Found:**
+  - disks: η = 0.96 ± 0.10, the full extra pull;
+  - early types: η ≈ 1.45 (the excess);
+  - rotation curves show a matching early-type excess only with nuisance profiled;
+  - lensing cannot test the external field effect, because neighbour mass dominates.
+- **Changed:**
+  - **the extra pull must bend light as it moves matter** (Φ = Ψ, empirically, for disks);
+  - a pure modified-inertia reading is excluded;
+  - the favoured direction is a field theory closer to the point-by-point relation than AQUAL or QUMOND.
 
 ## 2. Gauge sector: −¼Z(φ)F_μνF^μν
 
