@@ -1,6 +1,6 @@
 # Where We Are Right Now: Testing Helix Field Theory Against the Sky
 
-*Status as of 16 November 2026, including Phases 3a, 1d, 3b and 4, the once-over checks and the Chapter 16 gap checks (first edition 8 November; Chapters 8–11 added 12 November; Chapters 12–14 added 13 November; replication and updated Lagrangian 14 November). Prepared for John Holder. Theory by Clinton Desveaux.*
+*Status as of 16 November 2026, including Phases 3a, 1d, 3b and 4, the once-over checks, the Chapter 16 gap checks and the Chapter 17 new-territory tests (first edition 8 November; Chapters 8–11 added 12 November; Chapters 12–14 added 13 November; replication and updated Lagrangian 14 November). Prepared for John Holder. Theory by Clinton Desveaux.*
 
 ## The short version
 
@@ -2009,6 +2009,50 @@ The point-by-point preference has now held for every field-equation form and eve
 
 **What it means.** The two-disk effect is real in the best-resolved galaxies and unconfirmed elsewhere. It needs well-resolved two-disk galaxies outside the original 17 to be settled.
 
+## 17. Three tests in new territory: star heights, weak lensing, wide binaries
+
+Each was pre-registered, with a symbolic-gate check first (Chapter 15).
+
+### Do prograde and retrograde stars sit at different heights? (Gaia DR3)
+
+**What we did.** Repeated the Chapter 15 height test with Gaia's own radial velocities: 4,104 disk-like retrograde stars, where APOGEE had 44.
+
+**What we found.**
+- **No detected offset:** −16 ± 8 pc (2σ). It is carried by the northern sky only, which points to the disk's known asymmetries, not a handed force.
+- **The bound is seven times tighter:** any handed vertical push is below 2.8×10⁻¹² m/s², about 2% of a₀.
+
+**What it means.** The only handedness mechanism that survived every speed test (Chapter 13) is now limited to a very weak effect.
+
+### Does the law predict weak lensing, far beyond rotation curves?
+
+**What we did.**
+- **The data:** published weak-lensing measurements (Brouwer et al. 2021) trace the pull around galaxies at 10 to 1,000 times weaker accelerations than rotation curves reach.
+- **The test:** the working law was compared with them using its rotation-curve constants, with nothing adjusted.
+- **The assumption:** light bends in the same potential that moves matter.
+
+**What we found.**
+- **For disk galaxies it works with no adjustment.**
+  - The law matches the lensing signal (p = 0.60).
+  - Lensing gives a₀ = 8.4×10⁻¹¹ m/s², against 8.35×10⁻¹¹ from rotation curves.
+- **For the whole isolated sample it fails** ("inconsistent" by the rule). Bulge-dominated and red galaxies need about 2.2 times more pull (a 4–4.5σ difference).
+
+**What it means.**
+- This is the first confirmation of the law in a regime it was never fitted to, for the kind of galaxy it was built on.
+- The early-type excess is either unseen hot gas, or underestimated stellar masses, or a real dependence on galaxy type that the law lacks.
+
+### What does the law predict for wide binary stars?
+
+**What we did.** Worked out the law's prediction for pairs of stars thousands of astronomical units apart, under three readings of which pull the law responds to. The predictions were compared with published measurements. Those measurements disagree with each other: one group finds orbits about 20% faster than Newton, another finds none.
+
+**What we found.**
+- **"The pair's own pull only" is excluded by every published result.** It predicts orbits 40–65% faster than Newton.
+- **No reading matches either group completely.**
+
+**What it means.** A real tension inside the law.
+- Galaxies show no evidence that their surroundings' field matters (Chapters 15–16).
+- Yet star pairs inside the Milky Way cannot follow the law on their own pull alone.
+- The theory must say how a small system inside a larger one behaves. Either the extra pull acts only on galaxy-scale rotation, or an external field effect exists that our galaxy tests could not see.
+
 ## Where things stand
 
 | Question | Answer | Where |
@@ -2054,6 +2098,9 @@ The point-by-point preference has now held for every field-equation form and eve
 | Does a gentler switch rescue the field equation? | No: still +3% (fixed) and +56% (free nuisance) worse; most galaxies prefer point-by-point | Ch. 16 |
 | Does the two-disk effect survive a clean refit? | Partly: strong in the original 17 (ρ = −0.75), weak in 78 new (−0.20); pooled −0.26 (p = 0.010) | Ch. 16 |
 | Local handedness (clean refit, 95 galaxies)? | Not detected: −0.33 to +0.15 | Ch. 16 |
+| Vertical handedness, Gaia DR3 (4,104 retrograde stars)? | No offset (−16 ± 8 pc, north only); handed vertical push < 0.023 a₀ | Ch. 17 |
+| Does the law predict weak lensing? | Yes for disk galaxies, with nothing adjusted (a₀ 8.4 against 8.35×10⁻¹¹); no for the whole sample: early types need about 2.2× more | Ch. 17 |
+| Wide binary stars? | "Own pull only" is excluded by all published results (predicts 40–65% faster orbits); the law needs a rule for systems inside larger ones | Ch. 17 |
 | Can one teleparallel F(T) be the working law? | Yes in weak, spherical fields. But the cosmic background torsion exceeds the threshold, so it needs a rest-frame (spatial) projection | Ch. 13 |
 | Do "reversed" Born–Infeld or log forms work? | No: one fits galaxies worse, the other breaks the Solar System; the working law is the reversed-log shape plus the switch-off | Ch. 13 |
 | Does the surroundings' external field explain the slow dwarfs? | No (2 of 7); but including it improves all galaxies' fit by 2.3% | Ch. 13 |
@@ -2065,6 +2112,7 @@ The point-by-point preference has now held for every field-equation form and eve
 | Could bitorsion act on stars only? | No: stars in counter-rotating-gas galaxies are not faster with more opposed gas (−2.6 ± 1.2 against the +3 needed; 4.0σ) | Ch. 14 |
 
 - **What is established:** a MOND-like extra pull, sourced by every mass, gas included, fits galaxies, dwarfs, the Milky Way and the Solar System. It scales with visible mass and switches off in strong gravity. It holds point by point.
+- **A rule for a small system inside a larger one** (Chapter 17): star pairs inside the Milky Way cannot follow the law on their own pull alone, while galaxies show no external field effect. Needs a statement from the theory.
 - **What is not established:** anything that makes HFT different from MOND. Handedness, corkscrew wakes, memory, discrete classes, timing effects, angle effects and the 8D extension have all come back not detected, not supported or blocked.
 - **"Not detected" is not "disproved":**
   - the local handedness range is still open;
@@ -2088,7 +2136,7 @@ The point-by-point preference has now held for every field-equation form and eve
   - **A small angle effect (about 0.03 dex):** settled gas at large angles is needed, about 20 galaxies per angle range with resolved radio or millimetre maps. No current survey has them.
   - **Feature heights:** disk-only galaxies with well-sampled features, or visible-matter models rebuilt at higher resolution, would show whether the weak features are the data or the physics.
   - **The slow dwarfs:** now narrowed to UGC 7577 and CamB. Pressure support and the external field together explain at most 3 of 7 (Chapter 15). The next step is distance, tilt and non-circular-motion checks for those two.
-  - **A gradient–rotation handedness term (Chapter 13):** vertical offsets between co- and counter-rotating material. APOGEE gives only a weak bound (below 0.16 a₀; Chapter 15). Edge-on counter-rotating galaxies, or Gaia DR4, would tighten it.
+  - **A gradient–rotation handedness term (Chapter 13):** now bounded below 0.023 a₀ by Gaia DR3 (Chapter 17). Edge-on counter-rotating galaxies would be an independent check.
   - **The two-disk speed difference against the light split (Chapters 12, 14):**
     - neither the separation fitting nor template mismatch makes it;
     - it would need the random-motion correction to be about twice too small;
@@ -2223,9 +2271,10 @@ The point-by-point preference has now held for every field-equation form and eve
 | Ch. 13 (full field equation) | `phase3b-solver/` (`PHASE3B-PREREGISTRATION.md`, `PHASE3B-REPORT.md`, `aqual.py`, `massmodel.py`, `phase3b_run.py`, `phase3b_analyse.py`; exploratory switch variants: `SWITCH-FIX-EXPLORATORY-PLAN.md`, `SWITCH-FIX-EXPLORATORY-REPORT.md`, `aqual_variants.py`, `diag_massmodel.py`) |
 | Ch. 13 (external field, slow dwarfs) | `phase3a-efe/` (`PHASE3A-PREREGISTRATION.md`, `PHASE3A-REPORT.md`, `phase3a_efe.py`, Chae et al. 2020 table in `data/chae2020/`) |
 | Ch. 13 | `torsion-tests/` (`A-`, `B-`, `C-PREREGISTRATION.md` and `-REPORT.md`; `tegr_weak_field.py`), `docs/hft_lagrangian_current.png` |
-| Lagrangian and breakdown | `docs/hft_lagrangian_v7.png` (current: v6 corrected and extended with the Chapter 16 gap checks; source `docs/hft_lagrangian_v7_source.html`), `docs/hft_lagrangian_v6.png` (v5 plus the Phase 12b sweep; its "n ≈ 1.25" switch claim is superseded), `docs/hft_lagrangian_v5.png` (v4 plus the once-over checks), `docs/hft_lagrangian_v4.png` (v3 plus the full field-equation test), `docs/hft_lagrangian_v3.png` (v2 plus the f(T) candidate in teal and the external field result), `docs/hft_lagrangian_v2.png` (checked by an independent review against the data files; red = crossed out, amber = not galaxy rotation or unproven, purple = measured effect without a term), `docs/BREAKDOWN.md` (every test grouped by Lagrangian term) |
+| Lagrangian and breakdown | `docs/hft_lagrangian_v8.png` (current: v7 plus the Chapter 17 tests; source `docs/hft_lagrangian_v8_source.html`), `docs/hft_lagrangian_v7.png` (v6 corrected and extended with the Chapter 16 gap checks), `docs/hft_lagrangian_v6.png` (v5 plus the Phase 12b sweep; its "n ≈ 1.25" switch claim is superseded), `docs/hft_lagrangian_v5.png` (v4 plus the once-over checks), `docs/hft_lagrangian_v4.png` (v3 plus the full field-equation test), `docs/hft_lagrangian_v3.png` (v2 plus the f(T) candidate in teal and the external field result), `docs/hft_lagrangian_v2.png` (checked by an independent review against the data files; red = crossed out, amber = not galaxy rotation or unproven, purple = measured effect without a term), `docs/BREAKDOWN.md` (every test grouped by Lagrangian term) |
 | Ch. 14 | `bitorsion-tests/` (`REPLICATION-PREREGISTRATION.md`, `REPLICATION-REPORT.md`, `PHASE1-ORDINARY-PHYSICS-PREREGISTRATION.md`, `PHASE1-ORDINARY-PHYSICS-REPORT.md`, `PHASE1D-AGES-PREREGISTRATION.md`, `PHASE1D-AGES-REPORT.md`, `PHASE1D-FINE-PREREGISTRATION.md`, `PHASE1D-FINE-REPORT.md`, `PHASE4-PREREGISTRATION.md`, `PHASE4-REPORT.md`, `STEP1–3-PREREGISTRATION.md` and `-REPORT.md`, `CAUSES-PREREGISTRATION.md`, `CAUSES-REPORT.md`, `THICKNESS-PREREGISTRATION.md`, `THICKNESS-REPORT.md`, `GAS-ANCHOR-PREREGISTRATION.md`, `GAS-ANCHOR-REPORT.md`, mock fits in `mock_results/`) |
 | Ch. 15 | `docs/STUDY-ONCE-OVER-REVIEW-AND-PLAN.md`, `docs/SYMBOLIC-GATE.md`, `bitorsion-tests/ONCEOVER-1A-PREREGISTRATION.md`, `ONCEOVER-1B-PREREGISTRATION.md`, `ONCEOVER-1-REPORT.md`; `phase3b-solver/ONCEOVER-3-PREREGISTRATION.md`, `ONCEOVER-3-REPORT.md` |
 | Ch. 16 | `phase12b-sweep/GAPS-REPORT.md` (gaps 1–5, with `GAPS-1-2-` and `GAPS-3-4-PREREGISTRATION.md`, `phase3b-solver/GAP5-PREREGISTRATION.md`), `bitorsion-tests/GAPS-6-7-REPORT.md`, `BOUNDED-REFIT-REPORT.md` (and their pre-registrations) |
+| Ch. 17 | `torsion-tests/GAPS-9-11-REPORT.md`, `GAP9-PREREGISTRATION.md`; `phase12b-sweep/GAP10-PREREGISTRATION.md`, `GAP11-PREREGISTRATION.md`; `data/lensing/brouwer2021/` |
 | Whole study in one document | `HFT-STUDY-COMPLETE-OVERVIEW.md` (with every formula), `HFT-STUDY-DATA-APPENDIX.md` (data sources; written 10 November) |
 | Results we have not checked | `external/2026-11-06-simulations-handoff/` |

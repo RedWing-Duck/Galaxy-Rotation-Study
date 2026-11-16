@@ -1,6 +1,6 @@
 # Helix Field Theory, tested against the sky: breakdown by Lagrangian term
 
-*Theory: Helix Field Theory (HFT), by Clinton Desveaux. Testing and analysis: [author]. The current Lagrangian, with every fix and addition marked, is in `hft_lagrangian_v7.png` beside this file (v3 added the derived f(T) candidate in teal; v4 the full field-equation test; v5 the once-over checks; v6 the Phase 12b sweep; v7 the Chapter 16 gap checks, which correct v6's switch-steepness claim; v2 is the reviewed version without them). The original is `hft_lagrangian.webp`.*
+*Theory: Helix Field Theory (HFT), by Clinton Desveaux. Testing and analysis: [author]. The current Lagrangian, with every fix and addition marked, is in `hft_lagrangian_v8.png` beside this file (v8 adds the Chapter 17 tests; earlier: v3 added the derived f(T) candidate in teal; v4 the full field-equation test; v5 the once-over checks; v6 the Phase 12b sweep; v7 the Chapter 16 gap checks, which correct v6's switch-steepness claim; v2 is the reviewed version without them). The original is `hft_lagrangian.webp`.*
 
 ## How to read this
 
@@ -81,6 +81,19 @@ The Lagrangian has to reproduce how fast stars and gas orbit in galaxies. These 
   - A force tied to each star's speed puts the extra pull in the wrong places.
   - MOG, HFT's closest existing relative, gets right what HFT's first version got wrong, and the other way round.
 - **Changed:** the target became an extra pull sourced by every mass, scaling with visible mass and switching off in strong gravity, with any handedness as a separate, smaller part.
+
+**The law in new territory: weak lensing and wide binaries** (Chapter 17)
+- **Looking for:** whether the working law, with constants fixed from rotation curves, holds:
+  - at pulls 10–1,000 times weaker (weak lensing, Brouwer et al. 2021), assuming light bends in the same potential that moves matter;
+  - for star pairs thousands of astronomical units apart, compared with published measurements.
+- **Found:**
+  - **lensing, disk galaxies:** predicted with nothing adjusted (a₀ = 8.4×10⁻¹¹ from lensing, against 8.35×10⁻¹¹ from rotation curves);
+  - **lensing, whole sample:** fails; bulge-dominated and red galaxies need about 2.2× more pull;
+  - **wide binaries:** applying the law to a pair's own pull predicts orbits 40–65% faster than Newton, excluded by every published result.
+- **Changed:**
+  - the law is confirmed for disks in a regime it was never fitted to;
+  - **it needs a stated rule for a small system inside a larger one**;
+  - a possible dependence on galaxy type is open.
 
 ## 2. Gauge sector: −¼Z(φ)F_μνF^μν
 
@@ -333,6 +346,7 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
   - none (−57 ± 78 pc, APOGEE, 44 suitable retrograde stars);
   - the handed vertical push is below 0.16 a₀.
 - **Changed:** a strong term of this kind is excluded; a weak one is allowed.
+- **With Gaia DR3** (4,104 retrograde stars): still no offset (−16 ± 8 pc, northern sky only); the handed vertical push is below 0.023 a₀, seven times tighter.
 
 ## 7. The two-disk effect: a measured pattern no term produces yet
 
