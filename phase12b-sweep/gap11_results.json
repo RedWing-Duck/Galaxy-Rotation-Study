@@ -1,0 +1,240 @@
+{
+ "milky_way": {
+  "R0_kpc": 8.2,
+  "v0_kms": 232.8,
+  "g_ext_SI": 2.1419116566590307e-10,
+  "gN_baryons_SI": 1.1653558108631926e-10
+ },
+ "predictions": {
+  "A|published": {
+   "1e-8.91": 1.0087638156779004,
+   "1e-10.15": 1.9919154895397277,
+   "1e-10.5": 2.595069835289851
+  },
+  "B|published": {
+   "1e-8.91": 0.9434124600466914,
+   "1e-10.15": 0.9116344637431201,
+   "1e-10.5": 0.9474331750966265
+  },
+  "C|published": {
+   "1e-8.91": 1.0073537565909632,
+   "1e-10.15": 1.6519541976978946,
+   "1e-10.5": 2.1472599058206123
+  },
+  "A|profiled": {
+   "1e-8.91": 1.0270483167351634,
+   "1e-10.15": 2.149653787311572,
+   "1e-10.5": 2.7632754333388476
+  },
+  "B|profiled": {
+   "1e-8.91": 0.9436494262112725,
+   "1e-10.15": 1.182178441293499,
+   "1e-10.5": 1.240747137802902
+  },
+  "C|profiled": {
+   "1e-8.91": 1.0229309735982675,
+   "1e-10.15": 1.9715096950463307,
+   "1e-10.5": 2.559157216677947
+  }
+ },
+ "comparison": {
+  "A|published": {
+   "Chae 2023 @1e-8.91": {
+    "pred": 1.0087638156779004,
+    "published": 1.117077388655146,
+    "sigma": 4.253739544473626,
+    "compatible": false
+   },
+   "Chae 2023 @1e-10.15": {
+    "pred": 1.9919154895397277,
+    "published": 1.43,
+    "sigma": 9.365258158995465,
+    "compatible": false
+   },
+   "Chae 2024a (<~1e-10)": {
+    "pred": 2.595069835289851,
+    "published": 1.49,
+    "sigma": 5.2622373109040534,
+    "compatible": false
+   },
+   "Chae 2024b (s>~5 kAU)": {
+    "pred": 2.595069835289851,
+    "published": 1.37,
+    "sigma": 6.492857141334913,
+    "compatible": false
+   },
+   "Banik 2024 (alpha_grav)": {
+    "pred_alpha": 3.0546102253458716,
+    "pred_velocity_excess": 0.6109220450691744,
+    "published": -0.021,
+    "sigma": 47.317080389936486,
+    "compatible": false
+   }
+  },
+  "B|published": {
+   "Chae 2023 @1e-8.91": {
+    "pred": 0.9434124600466914,
+    "published": 1.117077388655146,
+    "sigma": 6.820247490729192,
+    "compatible": false
+   },
+   "Chae 2023 @1e-10.15": {
+    "pred": 0.9116344637431201,
+    "published": 1.43,
+    "sigma": 8.639425604281332,
+    "compatible": false
+   },
+   "Chae 2024a (<~1e-10)": {
+    "pred": 0.9474331750966265,
+    "published": 1.49,
+    "sigma": 2.855614867912492,
+    "compatible": false
+   },
+   "Chae 2024b (s>~5 kAU)": {
+    "pred": 0.9474331750966265,
+    "published": 1.37,
+    "sigma": 3.319998526596044,
+    "compatible": false
+   },
+   "Banik 2024 (alpha_grav)": {
+    "pred_alpha": -0.13319104777928803,
+    "pred_velocity_excess": -0.026638209555857606,
+    "published": -0.021,
+    "sigma": 2.4931343950952893,
+    "compatible": false
+   }
+  },
+  "C|published": {
+   "Chae 2023 @1e-8.91": {
+    "pred": 1.0073537565909632,
+    "published": 1.117077388655146,
+    "sigma": 4.3091160216156865,
+    "compatible": false
+   },
+   "Chae 2023 @1e-10.15": {
+    "pred": 1.6519541976978946,
+    "published": 1.43,
+    "sigma": 3.6992366282982454,
+    "compatible": false
+   },
+   "Chae 2024a (<~1e-10)": {
+    "pred": 2.1472599058206123,
+    "published": 1.49,
+    "sigma": 3.1298090753362495,
+    "compatible": false
+   },
+   "Chae 2024b (s>~5 kAU)": {
+    "pred": 2.1472599058206123,
+    "published": 1.37,
+    "sigma": 4.11946926191896,
+    "compatible": false
+   },
+   "Banik 2024 (alpha_grav)": {
+    "pred_alpha": 2.326765838043093,
+    "pred_velocity_excess": 0.46535316760861867,
+    "published": -0.021,
+    "sigma": 36.1194744314322,
+    "compatible": false
+   }
+  },
+  "A|profiled": {
+   "Chae 2023 @1e-8.91": {
+    "pred": 1.0270483167351634,
+    "published": 1.117077388655146,
+    "sigma": 3.535662363005438,
+    "compatible": false
+   },
+   "Chae 2023 @1e-10.15": {
+    "pred": 2.149653787311572,
+    "published": 1.43,
+    "sigma": 11.994229788526205,
+    "compatible": false
+   },
+   "Chae 2024a (<~1e-10)": {
+    "pred": 2.7632754333388476,
+    "published": 1.49,
+    "sigma": 6.063216349232608,
+    "compatible": false
+   },
+   "Chae 2024b (s>~5 kAU)": {
+    "pred": 2.7632754333388476,
+    "published": 1.37,
+    "sigma": 7.384345028020604,
+    "compatible": false
+   },
+   "Banik 2024 (alpha_grav)": {
+    "pred_alpha": 3.3115513493854554,
+    "pred_velocity_excess": 0.6623102698770911,
+    "published": -0.021,
+    "sigma": 51.27002075977623,
+    "compatible": false
+   }
+  },
+  "B|profiled": {
+   "Chae 2023 @1e-8.91": {
+    "pred": 0.9436494262112725,
+    "published": 1.117077388655146,
+    "sigma": 6.810941248517126,
+    "compatible": false
+   },
+   "Chae 2023 @1e-10.15": {
+    "pred": 1.182178441293499,
+    "published": 1.43,
+    "sigma": 4.130359311775015,
+    "compatible": false
+   },
+   "Chae 2024a (<~1e-10)": {
+    "pred": 1.240747137802902,
+    "published": 1.49,
+    "sigma": 1.3118571694584102,
+    "compatible": true
+   },
+   "Chae 2024b (s>~5 kAU)": {
+    "pred": 1.240747137802902,
+    "published": 1.37,
+    "sigma": 1.0155063927482046,
+    "compatible": true
+   },
+   "Banik 2024 (alpha_grav)": {
+    "pred_alpha": 0.5694414841232109,
+    "pred_velocity_excess": 0.11388829682464219,
+    "published": -0.021,
+    "sigma": 9.083715140357091,
+    "compatible": false
+   }
+  },
+  "C|profiled": {
+   "Chae 2023 @1e-8.91": {
+    "pred": 1.0229309735982675,
+    "published": 1.117077388655146,
+    "sigma": 3.6973605217695353,
+    "compatible": false
+   },
+   "Chae 2023 @1e-10.15": {
+    "pred": 1.9715096950463307,
+    "published": 1.43,
+    "sigma": 9.025161584105513,
+    "compatible": false
+   },
+   "Chae 2024a (<~1e-10)": {
+    "pred": 2.559157216677947,
+    "published": 1.49,
+    "sigma": 5.091224841323558,
+    "compatible": false
+   },
+   "Chae 2024b (s>~5 kAU)": {
+    "pred": 2.559157216677947,
+    "published": 1.37,
+    "sigma": 6.302520643364437,
+    "compatible": false
+   },
+   "Banik 2024 (alpha_grav)": {
+    "pred_alpha": 2.9986830426607525,
+    "pred_velocity_excess": 0.5997366085321505,
+    "published": -0.021,
+    "sigma": 46.456662194780804,
+    "compatible": false
+   }
+  }
+ }
+}
