@@ -1,6 +1,6 @@
 # Where We Are Right Now: Testing Helix Field Theory Against the Sky
 
-*Status as of 15 November 2026, including Phases 3a, 1d, 3b and 4 and the once-over checks (first edition 8 November; Chapters 8–11 added 12 November; Chapters 12–14 added 13 November; replication and updated Lagrangian 14 November). Prepared for John Holder. Theory by Clinton Desveaux.*
+*Status as of 16 November 2026, including Phases 3a, 1d, 3b and 4, the once-over checks and the Chapter 16 gap checks (first edition 8 November; Chapters 8–11 added 12 November; Chapters 12–14 added 13 November; replication and updated Lagrangian 14 November). Prepared for John Holder. Theory by Clinton Desveaux.*
 
 ## The short version
 
@@ -24,6 +24,10 @@
   - **Update (Chapter 15): smaller than reported.** A quarter of the separated measurements (165 of 647 wedges) contained an unphysical broad component.
   - **With them removed:** the trend weakens to ρ = −0.32 (p = 0.002, 89 galaxies), and its size per unit of imbalance falls about fourfold.
   - **Still there:** it is real but modest, and independent teams still see the brighter disk slower in three galaxies.
+  - **Final (Chapter 16):** a full refit with physical limits built in gives the same picture.
+    - Strong in the 17 well-resolved original galaxies (ρ = −0.75).
+    - Weak in 78 new ones (ρ = −0.20), so the replication now reads "partly".
+    - Modest overall (ρ = −0.26, p = 0.010).
 - **A direction-free twist (bitorsion) does not fit as one effect.** Two-disk galaxies and counter-rotating gas would need it with opposite signs (Chapter 14).
 - **Handedness does not hide in growing or decaying galaxies.** An idea taken from Walter Russell's writings says handedness might cancel in balanced galaxies and show only in growing (star-forming) or decaying (quenched) ones. Tested separately in each group, it is not detected. In growing galaxies the limit is below 0.09 (Chapter 12).
 - **The 8-dimensional extension of John's motor model adds nothing** until the theory says how the extra planes couple.
@@ -1939,6 +1943,72 @@ Adopted (`docs/SYMBOLIC-GATE.md`). Before any proposed term is run on data, it m
 - **For Clinton,** two concrete numbers: a switch-off steepness near 1.25 (not 2), and an a₀ that is either not universal or masked by mass-to-light uncertainty.
 - The external field and bitorsion both drop to "not detected".
 
+## 16. Closing the gaps left by Chapters 12–15
+
+A sweep of Chapters 12–15 found eight things not yet tried. All eight were pre-registered and run.
+
+### Is the a₀ spread really mass-to-light? And what drives it? (gaps 1, 2)
+
+**What we found.**
+- **Not mass-to-light.**
+  - The spread is just as large in the 35 gas-dominated galaxies (0.42 dex), where the stars hardly matter.
+  - Mock galaxies show mass-to-light would need to scatter by a factor of 4 to produce the full-sample spread. Even then it would give only half the spread seen in gas-rich galaxies.
+- **The one significant driver is a data property.**
+  - Galaxies with more measured points have higher a₀ (p = 0.0001).
+  - Quality flag, galaxy type and inclination lean the same way without passing the threshold.
+  - Environment, gas fraction, distance and sky direction show nothing.
+
+**What it means.** The a₀ spread is most likely in the data: distances and tilts worse than stated, or resolution effects. It is not likely a real variation of a₀, though that is not proven.
+
+### How steep is the switch-off, really? (gaps 3, 4, 5A)
+
+**What we found.**
+- **On unseen galaxies,** gentler switches score 6–8% better than n = 2. Every training fold picks n between 0.95 and 1.34. But galaxy by galaxy the difference is not significant. **Suggestive, not confirmed.**
+- **A sourced Solar System limit** (Iorio 2010): extra pull below about 10⁻¹⁴ m/s² at Saturn and 10⁻¹⁵ at Mars. This is tighter than the figure used until now.
+  - n = 1.0 is excluded;
+  - n = 1.25 is marginal;
+  - n ≥ 1.5 is safely allowed.
+- **The Milky Way,** which was in none of the fits, prefers n = 2 with the higher g_c.
+  - χ²/point is 0.95 with the constants a₀ = 1.0×10⁻¹⁰ and g_c = 4.0×10⁻¹⁰ m/s², with nothing refitted.
+  - Every gentle, low-g_c version scores 6–10.
+
+**What it means.**
+- The "n ≈ 1.25" result of Chapter 15 is withdrawn as a preference.
+- Steepness from about 1.5 to 3 is allowed.
+- "Linear in torsion" (n = 2) with a₀ ≈ 1.0×10⁻¹⁰ and g_c ≈ 4.0×10⁻¹⁰ m/s² is fully acceptable. It is the only version tested that also fits the Milky Way well.
+- No version reproduces the Milky Way's steep outer decline.
+
+### Does a gentler switch rescue the full field equation? (gap 5B)
+
+**No.** With n = 1.25 the field equation is still worse than point-by-point:
+- +3.1% with catalogue values fixed;
+- +56% with distance, tilt and mass-to-light free;
+- 85–90 of 134 galaxies prefer point-by-point (p = 0.002 and 0.00009).
+
+The point-by-point preference has now held for every field-equation form and every switch shape tested.
+
+### The two-disk results, redone cleanly (gaps 6, 7, 8)
+
+**What we did.**
+- **Recomputed on cleaned measurements:** every earlier two-disk result.
+- **Tested the cleaning cut-offs:** how the trend depends on them.
+- **Refitted all 170 candidate galaxies** with physical limits built into the fit.
+
+**What we found.**
+- **The refit agrees with the cleaning.** The unphysical wedges do not become clean two-disk fits; they pin at the limits and are excluded.
+- **The two-disk effect:**
+  - strong in the original 17 well-resolved galaxies (ρ = −0.75, p = 0.0005);
+  - weak in the 78 new ones (ρ = −0.20). The pre-registered replication rule now reads **"partly"**, not "replicated".
+  - Pooled: ρ = −0.26 (p = 0.010).
+- **It fades as the cleaning tightens:** ρ from −0.32 at the cut-offs used to −0.19 (p = 0.09) at the strictest.
+- **Local handedness tightens** to **−0.33 to +0.15** (95 galaxies). Not detected.
+- **Withdrawn:** "the brighter disk is usually colder". It came from the bad wedges.
+- **Downgraded:**
+  - "independent of inclination" is now "cannot tell";
+  - "not explained by lopsidedness" is now "mixed".
+
+**What it means.** The two-disk effect is real in the best-resolved galaxies and unconfirmed elsewhere. It needs well-resolved two-disk galaxies outside the original 17 to be settled.
+
 ## Where things stand
 
 | Question | Answer | Where |
@@ -1951,7 +2021,7 @@ Adopted (`docs/SYMBOLIC-GATE.md`). Before any proposed term is run on data, it m
 | Eight discrete classes? | No preference for eight found (preliminary) | Ch. 4 |
 | Does the field remember a galaxy's history? | No detectable memory (≤ 1–2% in speed) | Ch. 5 |
 | Does the LMC's wake twist like a corkscrew? | No; one ~2σ lopsidedness to watch | Ch. 6 |
-| Is there handedness? | Not detected anywhere: local −0.5 to +0.2 (corrected); cosmic below 0.07 | Ch. 5, 7 |
+| Is there handedness? | Not detected anywhere: local −0.33 to +0.15 (clean refit, Ch. 16); cosmic below 0.07 | Ch. 5, 7, 16 |
 | Does the working law hold point by point? | Yes: speeds match to a few per cent in every range of pull; worst galaxies explained by their data; slow dwarfs unexplained | Ch. 8 |
 | Is the switch-off keyed to pitch or to inert matter? | No; the pull of visible matter is as good a key as any | Ch. 8 |
 | Does the shape of a model's failure diagnose the problem? | Yes (p = 0.0001); failures do not sit at the switch-off | Ch. 9 |
@@ -1977,8 +2047,13 @@ Adopted (`docs/SYMBOLIC-GATE.md`). Before any proposed term is run on data, it m
 | Do prograde and retrograde stars sit at different heights? | No offset (−57 ± 78 pc); handed vertical push < 0.16 a₀ (weak bound, 44 stars) | Ch. 15 |
 | With distance, tilt and mass-to-light free, what changes? | Field equation clearly worse (+48%, 2.6σ); external-field gain disappears; switch steepness n ≈ 2–4 all allowed; working law ≈ MOND | Ch. 15 |
 | Is a₀ universal (with distance, tilt, mass-to-light free)? | No, or mass-to-light varies more than assumed: 0.42 dex spread (mock-validated), no driver | Ch. 15 |
-| How steep is the switch-off? | Galaxies prefer n ≈ 1.0–1.25 (not 2); the Solar System requires n ≳ 1.2, so about 1.25 | Ch. 15 |
+| How steep is the switch-off? (in-sample, superseded by Ch. 16) | In-sample fit preferred n ≈ 1.0–1.25; not confirmed on unseen galaxies or the Milky Way | Ch. 15 |
 | External field galaxy by galaxy? | No correlation with measured environment (p = 0.84) | Ch. 15 |
+| Is the a₀ spread mass-to-light? | No: as large in gas-dominated galaxies (0.42 dex). Its one significant driver is the number of data points, a data property | Ch. 16 |
+| How steep is the switch-off? (final) | n ≈ 1.5–3 allowed. Unseen galaxies lean gentle (not significant); Solar System excludes n ≤ 1.0; the Milky Way prefers n = 2 with g_c ≈ 4×10⁻¹⁰ | Ch. 16 |
+| Does a gentler switch rescue the field equation? | No: still +3% (fixed) and +56% (free nuisance) worse; most galaxies prefer point-by-point | Ch. 16 |
+| Does the two-disk effect survive a clean refit? | Partly: strong in the original 17 (ρ = −0.75), weak in 78 new (−0.20); pooled −0.26 (p = 0.010) | Ch. 16 |
+| Local handedness (clean refit, 95 galaxies)? | Not detected: −0.33 to +0.15 | Ch. 16 |
 | Can one teleparallel F(T) be the working law? | Yes in weak, spherical fields. But the cosmic background torsion exceeds the threshold, so it needs a rest-frame (spatial) projection | Ch. 13 |
 | Do "reversed" Born–Infeld or log forms work? | No: one fits galaxies worse, the other breaks the Solar System; the working law is the reversed-log shape plus the switch-off | Ch. 13 |
 | Does the surroundings' external field explain the slow dwarfs? | No (2 of 7); but including it improves all galaxies' fit by 2.3% | Ch. 13 |
@@ -2148,8 +2223,9 @@ Adopted (`docs/SYMBOLIC-GATE.md`). Before any proposed term is run on data, it m
 | Ch. 13 (full field equation) | `phase3b-solver/` (`PHASE3B-PREREGISTRATION.md`, `PHASE3B-REPORT.md`, `aqual.py`, `massmodel.py`, `phase3b_run.py`, `phase3b_analyse.py`; exploratory switch variants: `SWITCH-FIX-EXPLORATORY-PLAN.md`, `SWITCH-FIX-EXPLORATORY-REPORT.md`, `aqual_variants.py`, `diag_massmodel.py`) |
 | Ch. 13 (external field, slow dwarfs) | `phase3a-efe/` (`PHASE3A-PREREGISTRATION.md`, `PHASE3A-REPORT.md`, `phase3a_efe.py`, Chae et al. 2020 table in `data/chae2020/`) |
 | Ch. 13 | `torsion-tests/` (`A-`, `B-`, `C-PREREGISTRATION.md` and `-REPORT.md`; `tegr_weak_field.py`), `docs/hft_lagrangian_current.png` |
-| Lagrangian and breakdown | `docs/hft_lagrangian_v6.png` (current: v5 plus the Phase 12b sweep; source `docs/hft_lagrangian_v6_source.html`), `docs/hft_lagrangian_v5.png` (v4 plus the once-over checks), `docs/hft_lagrangian_v4.png` (v3 plus the full field-equation test), `docs/hft_lagrangian_v3.png` (v2 plus the f(T) candidate in teal and the external field result), `docs/hft_lagrangian_v2.png` (checked by an independent review against the data files; red = crossed out, amber = not galaxy rotation or unproven, purple = measured effect without a term), `docs/BREAKDOWN.md` (every test grouped by Lagrangian term) |
+| Lagrangian and breakdown | `docs/hft_lagrangian_v7.png` (current: v6 corrected and extended with the Chapter 16 gap checks; source `docs/hft_lagrangian_v7_source.html`), `docs/hft_lagrangian_v6.png` (v5 plus the Phase 12b sweep; its "n ≈ 1.25" switch claim is superseded), `docs/hft_lagrangian_v5.png` (v4 plus the once-over checks), `docs/hft_lagrangian_v4.png` (v3 plus the full field-equation test), `docs/hft_lagrangian_v3.png` (v2 plus the f(T) candidate in teal and the external field result), `docs/hft_lagrangian_v2.png` (checked by an independent review against the data files; red = crossed out, amber = not galaxy rotation or unproven, purple = measured effect without a term), `docs/BREAKDOWN.md` (every test grouped by Lagrangian term) |
 | Ch. 14 | `bitorsion-tests/` (`REPLICATION-PREREGISTRATION.md`, `REPLICATION-REPORT.md`, `PHASE1-ORDINARY-PHYSICS-PREREGISTRATION.md`, `PHASE1-ORDINARY-PHYSICS-REPORT.md`, `PHASE1D-AGES-PREREGISTRATION.md`, `PHASE1D-AGES-REPORT.md`, `PHASE1D-FINE-PREREGISTRATION.md`, `PHASE1D-FINE-REPORT.md`, `PHASE4-PREREGISTRATION.md`, `PHASE4-REPORT.md`, `STEP1–3-PREREGISTRATION.md` and `-REPORT.md`, `CAUSES-PREREGISTRATION.md`, `CAUSES-REPORT.md`, `THICKNESS-PREREGISTRATION.md`, `THICKNESS-REPORT.md`, `GAS-ANCHOR-PREREGISTRATION.md`, `GAS-ANCHOR-REPORT.md`, mock fits in `mock_results/`) |
 | Ch. 15 | `docs/STUDY-ONCE-OVER-REVIEW-AND-PLAN.md`, `docs/SYMBOLIC-GATE.md`, `bitorsion-tests/ONCEOVER-1A-PREREGISTRATION.md`, `ONCEOVER-1B-PREREGISTRATION.md`, `ONCEOVER-1-REPORT.md`; `phase3b-solver/ONCEOVER-3-PREREGISTRATION.md`, `ONCEOVER-3-REPORT.md` |
+| Ch. 16 | `phase12b-sweep/GAPS-REPORT.md` (gaps 1–5, with `GAPS-1-2-` and `GAPS-3-4-PREREGISTRATION.md`, `phase3b-solver/GAP5-PREREGISTRATION.md`), `bitorsion-tests/GAPS-6-7-REPORT.md`, `BOUNDED-REFIT-REPORT.md` (and their pre-registrations) |
 | Whole study in one document | `HFT-STUDY-COMPLETE-OVERVIEW.md` (with every formula), `HFT-STUDY-DATA-APPENDIX.md` (data sources; written 10 November) |
 | Results we have not checked | `external/2026-11-06-simulations-handoff/` |

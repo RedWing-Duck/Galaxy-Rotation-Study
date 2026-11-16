@@ -1,6 +1,6 @@
 # Helix Field Theory, tested against the sky: breakdown by Lagrangian term
 
-*Theory: Helix Field Theory (HFT), by Clinton Desveaux. Testing and analysis: [author]. The current Lagrangian, with every fix and addition marked, is in `hft_lagrangian_v6.png` beside this file (v3 added the derived f(T) candidate in teal; v4 the full field-equation test; v5 the once-over checks; v6 the Phase 12b sweep; v2 is the reviewed version without them). The original is `hft_lagrangian.webp`.*
+*Theory: Helix Field Theory (HFT), by Clinton Desveaux. Testing and analysis: [author]. The current Lagrangian, with every fix and addition marked, is in `hft_lagrangian_v7.png` beside this file (v3 added the derived f(T) candidate in teal; v4 the full field-equation test; v5 the once-over checks; v6 the Phase 12b sweep; v7 the Chapter 16 gap checks, which correct v6's switch-steepness claim; v2 is the reviewed version without them). The original is `hft_lagrangian.webp`.*
 
 ## How to read this
 
@@ -259,8 +259,22 @@ The Lagrangian has to reproduce how fast stars and gas orbit in galaxies. These 
   - galaxies prefer a gentler switch, steepness n ≈ 1.0–1.25 at g_c ≈ 1.9×10⁻¹⁰ m/s², with n = 2 excluded;
   - the Solar System requires n ≳ 1.2.
 - **Changed:**
-  - the switch-off steepness is about 1.25, not 2: a non-linear function of torsion, W = 1/(1 + (√|T_μT^μ|/T_c)^1.25);
-  - a₀'s universality is open.
+  - a₀'s universality was left open;
+  - the steepness result was provisional (see the next entry).
+
+**Closing the gaps on a₀ and the switch-off** (Chapter 16)
+- **Looking for:**
+  - whether the a₀ spread is mass-to-light;
+  - whether the gentle switch holds on unseen galaxies, under a sourced Solar System limit, and for the Milky Way.
+- **Found:**
+  - the a₀ spread is as large in gas-dominated galaxies, so it is not mass-to-light; its one significant driver is the number of data points, a data property;
+  - gentler switches score 6–8% better on unseen galaxies, but not significantly;
+  - the Solar System (Iorio 2010 limits) excludes n ≤ 1.0 and makes 1.25 marginal;
+  - the Milky Way prefers n = 2 with g_c ≈ 4×10⁻¹⁰ m/s² (χ²/point 0.95, nothing refitted);
+  - a gentler switch does not rescue the full field equation (+3% and +56% worse than point-by-point).
+- **Changed:**
+  - **the "n ≈ 1.25" preference is withdrawn**;
+  - steepness 1.5–3 is allowed, and "linear in torsion" (n = 2) with a₀ ≈ 1.0×10⁻¹⁰ and g_c ≈ 4.0×10⁻¹⁰ m/s² is the version that also fits the Milky Way.
 
 ## 6. Chiral term and handedness: (λ/M_Pl)·φ·R·R̃
 
@@ -400,6 +414,18 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
 - **Changed:**
   - **the two-disk effect is real but modest**;
   - earlier sizes, including bitorsion's κ_b ≈ +3, are overstated.
+
+**A clean refit of all two-disk candidates** (Chapter 16)
+- **Looking for:** the two-disk effect with unphysical solutions forbidden inside the fit (170 galaxies), and every earlier two-disk result recomputed.
+- **Found:**
+  - the refit agrees with the after-the-fact cleaning;
+  - strong in the original 17 well-resolved galaxies (ρ = −0.75);
+  - weak in 78 new ones (ρ = −0.20), so the replication now reads "partly";
+  - pooled ρ = −0.26 (p = 0.010); it fades as cleaning tightens;
+  - local handedness: −0.33 to +0.15, not detected.
+- **Changed:**
+  - the two-disk effect is **real in the best-resolved galaxies and unconfirmed elsewhere**;
+  - "the brighter disk is usually colder" is withdrawn.
 
 ## 8. Eight-well potential V₈(φ), Bott periodicity and the 8D model
 
