@@ -98,7 +98,18 @@ Held-out χ²/point, with distance, tilt and mass-to-light profiled:
 
 ## Gap 5, part B. The full field equation with n = 1.25
 
-*(Added when the run finishes; see below.)*
+**Combined reading: THE DISADVANTAGE REMAINS.** The pre-registered rule reads "worse" in both comparisons.
+
+Held-out χ²/point, 134 galaxies, both laws with n = 1.25 on the same mass models:
+
+| Nuisance | Full field equation | Point-by-point | Difference | Galaxies preferring the field equation |
+|---|---|---|---|---|
+| Fixed | 64.16 | 62.22 | **+3.1%** (not significant in total) | 49 of 134 (sign test p = 0.002) |
+| Profiled | 7.67 | 4.91 | **+56%** (95% of the difference: +1.1 to +4.8 per point) | 44 of 134 (p = 0.00009) |
+
+- **The gentler switch does not help the field equation.** The gap is as large as with n = 2 (+2.5% and +48%), and the galaxy-by-galaxy preference for point-by-point is, if anything, stronger.
+- **Caveat on the profiled comparison:** the field equation's fitted g_c ran to about 9.9×10⁻¹⁰ m/s² in four of five folds. That is above the top of the solved grid (7.6×10⁻¹⁰), so its curves there are extrapolated. The fixed-nuisance best fit is interior (a₀ = 1.17×10⁻¹⁰, g_c = 3.2×10⁻¹⁰).
+- **Conclusion:** the point-by-point preference is not an artefact of the switch shape. It has held for every field-equation version and switch tested.
 
 ## Combined reading on the switch-off shape (gaps 3, 4 and 5A)
 
