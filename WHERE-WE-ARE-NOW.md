@@ -2225,6 +2225,24 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 
 **What it means.** The change from "extra pull on" to "off" cannot happen at the bound-region edge. If it happens at all, it is further out, gradual, or not set by the expansion locally. Step 4c's picture needs this extra condition.
 
+## 19. Theory exploration: the Planck scale as reference, or as one step in time
+
+> **THEORY EXPLORATION.** Not a pre-registered test; no data compared. `planck-exploration/PLANCK-EXPLORATION.md`.
+
+**John's question.** Could the Planck length be HFT's frame of reference, or the Planck time one step in time, or both?
+
+**What we found.**
+- **The Planck scale alone is about 61 orders of magnitude too large to set a₀.**
+  - Combined with the size or age of the universe, it gives exactly c·H₀, and the Planck quantities cancel.
+  - So, as a reference, it leads back to the cosmic reference already tested (Chapter 18).
+- **As a step in time it does nothing to galaxies:** one tick is 10⁻⁶⁰ of an orbit.
+- **Its only measurable form is a slight energy dependence of the speed of light.**
+  - The simplest version, linear and at the Planck scale, would delay a 31 GeV photon from the burst GRB 090510 by about 1.2 s. Fermi's published timing excludes that unless the effect is at least 7.6× weaker.
+  - The quadratic version is far too small to test this way.
+- **One genuinely new combination:** √(Planck length × cosmic radius) ≈ 0.05 mm, which laboratory gravity experiments reach. Speculative: nothing in HFT produces it yet.
+
+**What it means.** Neither reading changes anything for galaxies. Testing either needs a formula from the theory for how the Planck tick, or the Planck-unit helix, enters. It may connect to Phase 10's still-missing "flattening factor".
+
 ## Where things stand
 
 | Question | Answer | Where |
@@ -2284,6 +2302,7 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 | Does "lining up" (motion, rotation) set the strength of the extra pull? | **No:** excluded by dwarf spheroidals (8.8× too slow) and wide binaries. Only a phenomenological "needs many bodies" rule survives, and only if Chae's wide-binary results are right (N₀ ≈ 7–18; excluded if Banik's are) | Ch. 18 |
 | Does motion relative to the CMB affect a₀? | Not detected: dipole 73° from the CMB direction (p = 0.32); no correlation with peculiar velocity (p = 0.71, 107 galaxies). Weak: a plausible effect would fit inside the errors | Ch. 18 |
 | Does the extra pull switch off at a galaxy's bound-region edge (≈ 0.35–1.2 Mpc)? | **No:** lensing beyond 0.3 Mpc is 13–17σ above an edge (even allowing 50% satellites); GAMA excludes both versions (Δχ² 12–17). Any switch-off lies beyond ≈ 2 Mpc | Ch. 18 |
+| Could the Planck length or Planck time be HFT's reference or time step? *(theory exploration)* | Not for galaxies: alone it is 61 orders too large; with the cosmic scale it gives exactly c·H₀ (already tested). As a time step, its only measurable trace is light dispersion; the simple linear Planck-scale version is disfavoured by Fermi burst timing. Needs a formula from the theory | Ch. 19 |
 | Can one teleparallel F(T) be the working law? | Yes in weak, spherical fields. But the cosmic background torsion exceeds the threshold, so it needs a rest-frame (spatial) projection | Ch. 13 |
 | Do "reversed" Born–Infeld or log forms work? | No: one fits galaxies worse, the other breaks the Solar System; the working law is the reversed-log shape plus the switch-off | Ch. 13 |
 | Does the surroundings' external field explain the slow dwarfs? | No (2 of 7); but including it improves all galaxies' fit by 2.3% | Ch. 13 |
@@ -2460,5 +2479,6 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 | Ch. 16 | `phase12b-sweep/GAPS-REPORT.md` (gaps 1–5, with `GAPS-1-2-` and `GAPS-3-4-PREREGISTRATION.md`, `phase3b-solver/GAP5-PREREGISTRATION.md`), `bitorsion-tests/GAPS-6-7-REPORT.md`, `BOUNDED-REFIT-REPORT.md` (and their pre-registrations) |
 | Ch. 17 | `torsion-tests/GAPS-9-11-REPORT.md`, `GAP9-PREREGISTRATION.md`; `phase12b-sweep/GAP10-PREREGISTRATION.md`, `GAP11-PREREGISTRATION.md`, `LIGHT-PREREGISTRATION.md`, `LIGHT-REPORT.md`; `data/lensing/brouwer2021/` |
 | Ch. 18 | `docs/MAGNETIC-TORSION-PLAN.md`, `docs/COSMIC-FRAME-PLAN.md`, `docs/COMBINED-PLAN-MAGNETIC-AND-COSMIC-FRAME.md`, `phase2-fT/STEPS-1-3-PREREGISTRATION.md`, `STEPS-1-3-REPORT.md`, `steps_1_3.py`, `STEP4-PREREGISTRATION.md`, `STEP4-REPORT.md`, `step4_highz.py`, `step4_sensitivity.py`, `step4_trend_only.py`, `STEP4B-PREREGISTRATION.md`, `STEP4B-REPORT.md`, `step4b_lambda.py`, `STEP4C-PREREGISTRATION.md`, `STEP4C-REPORT.md`, `step4c_tetrad.py`, `STEPS-5-8-PREREGISTRATION.md`, `STEP5-REPORT.md`, `step5_alignment.py`, `STEPS-6-7-PREREGISTRATION.md`, `STEPS-6-7-REPORT.md`, `steps_6_7.py`, `STEP8-REPORT.md`, `step8_cmbframe.py`, `EDGE-LENSING-PREREGISTRATION.md`, `EDGE-LENSING-REPORT.md`, `edge_lensing.py`, `edge_lensing_binavg.py`; `data/cf4/` (Cosmicflows-4); `data/highz/` (RC100 Table 3, `SOURCE.md`) |
+| Ch. 19 (exploration) | `planck-exploration/` (`PLANCK-EXPLORATION.md`, `planck_numbers.py`, `planck_numbers.json`) |
 | Whole study in one document | `HFT-STUDY-COMPLETE-OVERVIEW.md` (with every formula), `HFT-STUDY-DATA-APPENDIX.md` (data sources; written 10 November) |
 | Results we have not checked | `external/2026-11-06-simulations-handoff/` |

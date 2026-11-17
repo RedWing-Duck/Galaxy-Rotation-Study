@@ -607,6 +607,15 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
 
 ---
 
+
+**The Planck scale as reference, or as one step in time** (Chapter 19; **theory exploration, not a test**)
+- **Looking for:** whether the Planck length or time could set HFT's reference, or act as a discrete time step.
+- **Found:**
+  - alone, the Planck scale is 61 orders above a₀; combined with the cosmic scale it gives exactly c·H₀ (ħ cancels), so it adds nothing beyond Chapter 18;
+  - a Planck time step is 10⁻⁶⁰ of an orbit;
+  - its one observable trace is light dispersion. A linear Planck-scale version is disfavoured by Fermi GRB timing (E_QG,1 > 7.6 E_P, arXiv:1305.3463); the quadratic version cannot be tested this way.
+- **Changed:** nothing in the Lagrangian. A formula for how a Planck tick or a Planck-unit helix enters is needed before any test; it may be what Phase 10's flattening factor f is meant to supply.
+
 ## What is still needed
 
 - **A term for the two-disk effect** (section 7), and a rule for which way the field points.
