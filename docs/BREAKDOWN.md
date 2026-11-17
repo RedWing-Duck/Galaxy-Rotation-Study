@@ -1,6 +1,6 @@
 # Helix Field Theory, tested against the sky: breakdown by Lagrangian term
 
-*Theory: Helix Field Theory (HFT), by Clinton Desveaux. Testing and analysis: [author]. The current Lagrangian, with every fix and addition marked, is in `hft_lagrangian_v12.png` beside this file (v12 adds the time-independent Λ reference, step 4b; v11 adds the step-4 redshift test: the constants do not grow with H(z); v10 adds Chapter 18; v9 the light-bending test; v8 the Chapter 17 tests; earlier: v3 added the derived f(T) candidate in teal; v4 the full field-equation test; v5 the once-over checks; v6 the Phase 12b sweep; v7 the Chapter 16 gap checks, which correct v6's switch-steepness claim; v2 is the reviewed version without them). The original is `hft_lagrangian.webp`.*
+*Theory: Helix Field Theory (HFT), by Clinton Desveaux. Testing and analysis: [author]. The current Lagrangian, with every fix and addition marked, is in `hft_lagrangian_v13.png` beside this file (v13 adds the tetrad check, step 4c, which withdraws v12's Λ reference and removes the rest-frame requirement inside bound systems; v12 adds the time-independent Λ reference, step 4b; v11 adds the step-4 redshift test: the constants do not grow with H(z); v10 adds Chapter 18; v9 the light-bending test; v8 the Chapter 17 tests; earlier: v3 added the derived f(T) candidate in teal; v4 the full field-equation test; v5 the once-over checks; v6 the Phase 12b sweep; v7 the Chapter 16 gap checks, which correct v6's switch-steepness claim; v2 is the reviewed version without them). The original is `hft_lagrangian.webp`.*
 
 ## How to read this
 
@@ -34,7 +34,7 @@ Each section takes one part of the Lagrangian and lists, in the order the tests 
 | Gauge sector, −¼Z(φ)F_μνF^μν | Its speed-dependent "worldline" force is not seen. It does not apply to galaxy rotation. |
 | Scalar kinetic term, ½∂φ∂φ | **Replaced** by a nonlinear kinetic function of (∂φ)²/a₀². |
 | Matter coupling, ℒ_matter | **Added:** the field is sourced by all visible mass, gas included. |
-| Switch-off, ℒ_EW with W(x) | **Defined and measured**, and **rewritten in torsion**: W = 1/[1 + (√\|T_μT^μ\|/T_c)²]. **Fixed in time:** a₀ and g_c do not grow with H(z) out to z = 2.5 (step 4). |
+| Switch-off, ℒ_EW with W(x) | **Defined and measured**, and **rewritten in torsion**: W = 1/[1 + (√\|T_μT^μ\|/T_c)²]. **Fixed in time:** a₀ and g_c do not grow with H(z) out to z = 2.5 (step 4). **No rest frame needed inside bound systems:** the f(T) field equations select a static tetrad with no cosmic torsion (step 4c). |
 | Chiral term, (λ/M_Pl)·φ·R·R̃, and handedness | Not detected anywhere. Cosmic limit below 0.073, local range −0.51 to +0.18. Does not apply to galaxy rotation. |
 | Eight-well potential, V₈(φ), and the 8D model | No preference for eight steps. The 8D model needs a plane-coupling rule. The Bott statement is corrected. |
 | Torsion and topology, ½T_μT^μ and ℒ_top | ½T_μT^μ is not yet tested as a gravity term. **ℒ_top has no effect as written:** with a constant Θ₈ it changes nothing in the field equations. **Clinton's LMC "de-braiding" idea is unproven:** it waits on the LMC wake test with new data. |
@@ -341,6 +341,19 @@ The Lagrangian has to reproduce how fast stars and gas orbit in galaxies. These 
   - the cosmic reference survives as **W(x), x = g/(3cH_Λ)**, identical to fixed constants inside galaxies;
   - open assumptions: a bound region feels only Λ (Einstein–Straus), and the f(T) field equations select the expanding tetrad (unchecked);
   - predicts no CMB-dipole effect (step 8).
+
+**Does the f(T) field equation allow the expanding tetrad?** (Chapter 18, step 4c; pre-registered)
+- **Looking for:** whether the antisymmetric (local-Lorentz) part of the f(T) field equations allows the expanding tetrad that step 4b needs.
+- **Found:**
+  - **expanding tetrad violated** at the full size of its own terms (both switch-argument forms, both test functions). The failure is structural, proportional to H·∂_R𝒢′;
+  - **static tetrad satisfied** (10⁻¹⁶), with T_t = 0 and T_μT^μ = (g/c²)²(1 + O(10⁻⁵));
+  - the pure expanding universe is allowed.
+- **Changed:**
+  - **step 4b's reference is withdrawn as formulated;**
+  - inside bound systems the field equations select a tetrad with no cosmic torsion, so the switch-off is W(√|T_μT^μ|/T_c) as in Chapter 13, with no rest-frame field;
+  - the constants are plain constants;
+  - the cosmic background switches the extra pull off on cosmic scales (expanding tetrad, 3cH ≫ g_c);
+  - open: the static-to-expanding transition and whether the extra pull switches off beyond about 1 Mpc.
 
 ## 6. Chiral term and handedness: (λ/M_Pl)·φ·R·R̃
 

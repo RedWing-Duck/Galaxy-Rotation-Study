@@ -2149,6 +2149,26 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
   - possibly larger effective constants beyond a galaxy's bound region (about 1 Mpc), which weak lensing could probe, though neighbouring galaxies make that hard.
 - **The remaining theory question:** whether the field equations select the expanding tetrad.
 
+### Does the field equation allow that "expanding" tetrad? (step 4c)
+
+`phase2-fT/STEP4C-REPORT.md`; pre-registered.
+
+**The check.** In teleparallel f(T) gravity, extra equations decide which tetrads (sets of reference directions) are allowed. We tested both tetrad types around a mass in a Λ universe, with self-checks of the method first.
+
+**What we found.**
+- **The expanding tetrad is not allowed.** The extra equations fail by the full size of their own terms, whatever function is used. The failure is structural: it comes from space expanding while the galaxy's own field changes with radius.
+- **The static tetrad is allowed,** and it carries no cosmic term. In it, the twist quantity is simply the galaxy's own pull, (g/c²)², with Λ corrections of about 10⁻⁵.
+
+**What it means.**
+- **Step 4b's time-independent reference is not what the equations do.**
+- **They solve the original problem more simply.** Around a bound mass, the cosmic twist that switched the extra pull off everywhere in Phase 2 is simply absent from the allowed tetrad.
+  - No rest-frame field and no cosmic reference are needed. Chapter 13's torsion form of the switch-off works as written.
+  - The constants are plain constants, which agrees with step 4.
+- **John's cosmic-frame idea survives in a different role.** On cosmic scales the expanding tetrad is allowed, and there the cosmic twist switches the extra pull off. So the cosmic background decides *where* the extra pull operates (inside bound systems), not how strong it is. This is close to John's picture: small bound systems don't feel the cosmic background; the universe at large does.
+- **Open:**
+  - how the tetrad changes from static to expanding between a galaxy and the cosmic flow;
+  - whether that switches the extra pull off beyond a galaxy's bound region (about 1 Mpc), which is a possible lensing test.
+
 ## Where things stand
 
 | Question | Answer | Where |
@@ -2203,6 +2223,7 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 | Are a₀ and g_c at the cosmic scale c·H₀? | Yes: a₀ ≈ 0.12–0.15·cH₀; g_c ≈ 0.2–0.6·cH₀ | Ch. 18 |
 | Do a₀ and g_c grow with the expansion rate H(z)? | **No:** RC100 at z = 0.6–2.5 gives p = 0.07 ± 0.08 in a₀, g_c ∝ E(z)^p; p = 1 excluded at 11.6σ (3.8σ trend-only). Today's constants fit the high-z dark-matter fractions with nothing adjusted | Ch. 18 |
 | Can the cosmic reference be time-independent (the Λ part, H₀√Ω_Λ)? | Yes, exactly for a mass in a Λ universe: torsion invariant = −9H_Λ² + local pull. Same as fixed constants inside galaxies; two open assumptions (bound regions feel only Λ; the expanding tetrad). The a₀ ≈ cH_Λ/2π match is not evidence (59% chance) | Ch. 18 |
+| Does the f(T) field equation allow the expanding tetrad around a bound mass? | **No** (antisymmetric equations violated at full size). The static tetrad is allowed and has no cosmic torsion, so inside bound systems no reference or rest frame is needed and the constants are plain constants; the cosmic background switches the extra pull off only on cosmic scales | Ch. 18 |
 | Can one teleparallel F(T) be the working law? | Yes in weak, spherical fields. But the cosmic background torsion exceeds the threshold, so it needs a rest-frame (spatial) projection | Ch. 13 |
 | Do "reversed" Born–Infeld or log forms work? | No: one fits galaxies worse, the other breaks the Solar System; the working law is the reversed-log shape plus the switch-off | Ch. 13 |
 | Does the surroundings' external field explain the slow dwarfs? | No (2 of 7); but including it improves all galaxies' fit by 2.3% | Ch. 13 |
@@ -2378,6 +2399,6 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 | Ch. 15 | `docs/STUDY-ONCE-OVER-REVIEW-AND-PLAN.md`, `docs/SYMBOLIC-GATE.md`, `bitorsion-tests/ONCEOVER-1A-PREREGISTRATION.md`, `ONCEOVER-1B-PREREGISTRATION.md`, `ONCEOVER-1-REPORT.md`; `phase3b-solver/ONCEOVER-3-PREREGISTRATION.md`, `ONCEOVER-3-REPORT.md` |
 | Ch. 16 | `phase12b-sweep/GAPS-REPORT.md` (gaps 1–5, with `GAPS-1-2-` and `GAPS-3-4-PREREGISTRATION.md`, `phase3b-solver/GAP5-PREREGISTRATION.md`), `bitorsion-tests/GAPS-6-7-REPORT.md`, `BOUNDED-REFIT-REPORT.md` (and their pre-registrations) |
 | Ch. 17 | `torsion-tests/GAPS-9-11-REPORT.md`, `GAP9-PREREGISTRATION.md`; `phase12b-sweep/GAP10-PREREGISTRATION.md`, `GAP11-PREREGISTRATION.md`, `LIGHT-PREREGISTRATION.md`, `LIGHT-REPORT.md`; `data/lensing/brouwer2021/` |
-| Ch. 18 | `docs/MAGNETIC-TORSION-PLAN.md`, `docs/COSMIC-FRAME-PLAN.md`, `docs/COMBINED-PLAN-MAGNETIC-AND-COSMIC-FRAME.md`, `phase2-fT/STEPS-1-3-PREREGISTRATION.md`, `STEPS-1-3-REPORT.md`, `steps_1_3.py`, `STEP4-PREREGISTRATION.md`, `STEP4-REPORT.md`, `step4_highz.py`, `step4_sensitivity.py`, `step4_trend_only.py`, `STEP4B-PREREGISTRATION.md`, `STEP4B-REPORT.md`, `step4b_lambda.py`; `data/highz/` (RC100 Table 3, `SOURCE.md`) |
+| Ch. 18 | `docs/MAGNETIC-TORSION-PLAN.md`, `docs/COSMIC-FRAME-PLAN.md`, `docs/COMBINED-PLAN-MAGNETIC-AND-COSMIC-FRAME.md`, `phase2-fT/STEPS-1-3-PREREGISTRATION.md`, `STEPS-1-3-REPORT.md`, `steps_1_3.py`, `STEP4-PREREGISTRATION.md`, `STEP4-REPORT.md`, `step4_highz.py`, `step4_sensitivity.py`, `step4_trend_only.py`, `STEP4B-PREREGISTRATION.md`, `STEP4B-REPORT.md`, `step4b_lambda.py`, `STEP4C-PREREGISTRATION.md`, `STEP4C-REPORT.md`, `step4c_tetrad.py`; `data/highz/` (RC100 Table 3, `SOURCE.md`) |
 | Whole study in one document | `HFT-STUDY-COMPLETE-OVERVIEW.md` (with every formula), `HFT-STUDY-DATA-APPENDIX.md` (data sources; written 10 November) |
 | Results we have not checked | `external/2026-11-06-simulations-handoff/` |
