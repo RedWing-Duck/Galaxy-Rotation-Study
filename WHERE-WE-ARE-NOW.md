@@ -2206,6 +2206,25 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 - **This agrees with step 4c's prediction.**
 - **But the test is weak.** An alternative in which each galaxy's own motion acts like an external field would shift a₀ by only about −0.16 dex per 1000 km/s, inside the measured range (−0.43 to +0.77).
 
+### Does the extra pull switch off at the edge of a galaxy's bound region? (lensing, 1 Mpc test)
+
+`phase2-fT/EDGE-LENSING-REPORT.md`; pre-registered.
+
+**The question.** Step 4c implies the extra pull is on inside bound systems and off in the cosmic expansion. The natural place for the switch is the edge of each galaxy's bound region: 0.35–0.65 Mpc using the cosmic matter density, or 0.65–1.2 Mpc using the baryon density. Beyond that edge, the lensing signal would fall about 100× to the visible mass alone.
+
+**The data.** Lensing around isolated galaxies (Brouwer et al. 2021) at radii from 0.035 to 2.6 Mpc, in four mass bins, plus the spectroscopic GAMA sample.
+
+**What we found.**
+- **No edge.**
+  - Beyond 0.3 Mpc the signal is 150–200× above what an edge allows. That holds at 13–17σ even if half of it came from neighbouring galaxies.
+  - GAMA excludes both edge versions (Δχ² = 12–17).
+  - **Any switch-off must lie beyond about 2 Mpc** for a 6×10¹⁰ M☉ galaxy.
+- **Inside 0.3 Mpc the test could not tell either way,** as the pre-registered power check found beforehand.
+- **A sharp edge causes a numerical artefact** (a spike just inside the edge). A disclosed robustness check that averages over each radial bin gives the same readings.
+- **The signal beyond 0.3 Mpc is about 30–35% above the law,** which is the satellite contamination the authors estimated.
+
+**What it means.** The change from "extra pull on" to "off" cannot happen at the bound-region edge. If it happens at all, it is further out, gradual, or not set by the expansion locally. Step 4c's picture needs this extra condition.
+
 ## Where things stand
 
 | Question | Answer | Where |
@@ -2264,6 +2283,7 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 | Must the f(T) switch-off use the torsion scalar T or T_μT^μ? | **T:** built from T, light bends fully (η = 1, no slip); built from T_μT^μ, light sees none of the extra pull (η = 0, excluded) | Ch. 18 |
 | Does "lining up" (motion, rotation) set the strength of the extra pull? | **No:** excluded by dwarf spheroidals (8.8× too slow) and wide binaries. Only a phenomenological "needs many bodies" rule survives, and only if Chae's wide-binary results are right (N₀ ≈ 7–18; excluded if Banik's are) | Ch. 18 |
 | Does motion relative to the CMB affect a₀? | Not detected: dipole 73° from the CMB direction (p = 0.32); no correlation with peculiar velocity (p = 0.71, 107 galaxies). Weak: a plausible effect would fit inside the errors | Ch. 18 |
+| Does the extra pull switch off at a galaxy's bound-region edge (≈ 0.35–1.2 Mpc)? | **No:** lensing beyond 0.3 Mpc is 13–17σ above an edge (even allowing 50% satellites); GAMA excludes both versions (Δχ² 12–17). Any switch-off lies beyond ≈ 2 Mpc | Ch. 18 |
 | Can one teleparallel F(T) be the working law? | Yes in weak, spherical fields. But the cosmic background torsion exceeds the threshold, so it needs a rest-frame (spatial) projection | Ch. 13 |
 | Do "reversed" Born–Infeld or log forms work? | No: one fits galaxies worse, the other breaks the Solar System; the working law is the reversed-log shape plus the switch-off | Ch. 13 |
 | Does the surroundings' external field explain the slow dwarfs? | No (2 of 7); but including it improves all galaxies' fit by 2.3% | Ch. 13 |
@@ -2439,6 +2459,6 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 | Ch. 15 | `docs/STUDY-ONCE-OVER-REVIEW-AND-PLAN.md`, `docs/SYMBOLIC-GATE.md`, `bitorsion-tests/ONCEOVER-1A-PREREGISTRATION.md`, `ONCEOVER-1B-PREREGISTRATION.md`, `ONCEOVER-1-REPORT.md`; `phase3b-solver/ONCEOVER-3-PREREGISTRATION.md`, `ONCEOVER-3-REPORT.md` |
 | Ch. 16 | `phase12b-sweep/GAPS-REPORT.md` (gaps 1–5, with `GAPS-1-2-` and `GAPS-3-4-PREREGISTRATION.md`, `phase3b-solver/GAP5-PREREGISTRATION.md`), `bitorsion-tests/GAPS-6-7-REPORT.md`, `BOUNDED-REFIT-REPORT.md` (and their pre-registrations) |
 | Ch. 17 | `torsion-tests/GAPS-9-11-REPORT.md`, `GAP9-PREREGISTRATION.md`; `phase12b-sweep/GAP10-PREREGISTRATION.md`, `GAP11-PREREGISTRATION.md`, `LIGHT-PREREGISTRATION.md`, `LIGHT-REPORT.md`; `data/lensing/brouwer2021/` |
-| Ch. 18 | `docs/MAGNETIC-TORSION-PLAN.md`, `docs/COSMIC-FRAME-PLAN.md`, `docs/COMBINED-PLAN-MAGNETIC-AND-COSMIC-FRAME.md`, `phase2-fT/STEPS-1-3-PREREGISTRATION.md`, `STEPS-1-3-REPORT.md`, `steps_1_3.py`, `STEP4-PREREGISTRATION.md`, `STEP4-REPORT.md`, `step4_highz.py`, `step4_sensitivity.py`, `step4_trend_only.py`, `STEP4B-PREREGISTRATION.md`, `STEP4B-REPORT.md`, `step4b_lambda.py`, `STEP4C-PREREGISTRATION.md`, `STEP4C-REPORT.md`, `step4c_tetrad.py`, `STEPS-5-8-PREREGISTRATION.md`, `STEP5-REPORT.md`, `step5_alignment.py`, `STEPS-6-7-PREREGISTRATION.md`, `STEPS-6-7-REPORT.md`, `steps_6_7.py`, `STEP8-REPORT.md`, `step8_cmbframe.py`; `data/cf4/` (Cosmicflows-4); `data/highz/` (RC100 Table 3, `SOURCE.md`) |
+| Ch. 18 | `docs/MAGNETIC-TORSION-PLAN.md`, `docs/COSMIC-FRAME-PLAN.md`, `docs/COMBINED-PLAN-MAGNETIC-AND-COSMIC-FRAME.md`, `phase2-fT/STEPS-1-3-PREREGISTRATION.md`, `STEPS-1-3-REPORT.md`, `steps_1_3.py`, `STEP4-PREREGISTRATION.md`, `STEP4-REPORT.md`, `step4_highz.py`, `step4_sensitivity.py`, `step4_trend_only.py`, `STEP4B-PREREGISTRATION.md`, `STEP4B-REPORT.md`, `step4b_lambda.py`, `STEP4C-PREREGISTRATION.md`, `STEP4C-REPORT.md`, `step4c_tetrad.py`, `STEPS-5-8-PREREGISTRATION.md`, `STEP5-REPORT.md`, `step5_alignment.py`, `STEPS-6-7-PREREGISTRATION.md`, `STEPS-6-7-REPORT.md`, `steps_6_7.py`, `STEP8-REPORT.md`, `step8_cmbframe.py`, `EDGE-LENSING-PREREGISTRATION.md`, `EDGE-LENSING-REPORT.md`, `edge_lensing.py`, `edge_lensing_binavg.py`; `data/cf4/` (Cosmicflows-4); `data/highz/` (RC100 Table 3, `SOURCE.md`) |
 | Whole study in one document | `HFT-STUDY-COMPLETE-OVERVIEW.md` (with every formula), `HFT-STUDY-DATA-APPENDIX.md` (data sources; written 10 November) |
 | Results we have not checked | `external/2026-11-06-simulations-handoff/` |

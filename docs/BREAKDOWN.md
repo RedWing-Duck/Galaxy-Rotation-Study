@@ -1,6 +1,6 @@
 # Helix Field Theory, tested against the sky: breakdown by Lagrangian term
 
-*Theory: Helix Field Theory (HFT), by Clinton Desveaux. Testing and analysis: [author]. The current Lagrangian, with every fix and addition marked, is in `hft_lagrangian_v14.png` beside this file (v14 adds steps 5–8 and writes the switch-off with the torsion scalar T, which step 5 showed is required for light bending; v13 adds the tetrad check, step 4c, which withdraws v12's Λ reference and removes the rest-frame requirement inside bound systems; v12 adds the time-independent Λ reference, step 4b; v11 adds the step-4 redshift test: the constants do not grow with H(z); v10 adds Chapter 18; v9 the light-bending test; v8 the Chapter 17 tests; earlier: v3 added the derived f(T) candidate in teal; v4 the full field-equation test; v5 the once-over checks; v6 the Phase 12b sweep; v7 the Chapter 16 gap checks, which correct v6's switch-steepness claim; v2 is the reviewed version without them). The original is `hft_lagrangian.webp`.*
+*Theory: Helix Field Theory (HFT), by Clinton Desveaux. Testing and analysis: [author]. The current Lagrangian, with every fix and addition marked, is in `hft_lagrangian_v15.png` beside this file (v15 adds the bound-region-edge lensing test: no switch-off at the edge; v14 adds steps 5–8 and writes the switch-off with the torsion scalar T, which step 5 showed is required for light bending; v13 adds the tetrad check, step 4c, which withdraws v12's Λ reference and removes the rest-frame requirement inside bound systems; v12 adds the time-independent Λ reference, step 4b; v11 adds the step-4 redshift test: the constants do not grow with H(z); v10 adds Chapter 18; v9 the light-bending test; v8 the Chapter 17 tests; earlier: v3 added the derived f(T) candidate in teal; v4 the full field-equation test; v5 the once-over checks; v6 the Phase 12b sweep; v7 the Chapter 16 gap checks, which correct v6's switch-steepness claim; v2 is the reviewed version without them). The original is `hft_lagrangian.webp`.*
 
 ## How to read this
 
@@ -379,6 +379,16 @@ The Lagrangian has to reproduce how fast stars and gas orbit in galaxies. These 
   - ρ(a₀, |Vpec|) = 0.04 (p = 0.71, n = 107);
   - a galaxy-frame alternative (−0.16 dex per 1000 km/s) is not excluded.
 - **Changed:** nothing. This is consistent with no preferred-frame effect inside bound systems (step 4c).
+
+**Does the extra pull switch off at the bound-region edge?** (Chapter 18, lensing test; pre-registered)
+- **Looking for:** a collapse of the lensing signal to the visible mass alone beyond the Einstein–Straus radius (0.35–0.65 Mpc with matter density, 0.65–1.2 Mpc with baryon density), from the f(T) flux argument.
+- **Found:**
+  - Brouwer+21 isolated KiDS beyond 0.3 Mpc: 13–17σ above the edge prediction, even with a 50% satellite allowance;
+  - GAMA: both versions excluded (Δχ² 12–17);
+  - free-radius 95% lower bound ≈ 2 Mpc for 10¹⁰·⁸ M☉;
+  - inside 0.3 Mpc the test has no power;
+  - a sharp-edge projection artefact was checked by bin-averaging, and the readings hold.
+- **Changed:** the static-to-expanding tetrad transition **cannot sit at the bound-region edge**. It must lie beyond about 2 Mpc, be gradual, or not be set locally by the expansion.
 
 ## 6. Chiral term and handedness: (λ/M_Pl)·φ·R·R̃
 
