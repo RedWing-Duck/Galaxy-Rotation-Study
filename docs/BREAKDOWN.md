@@ -1,6 +1,6 @@
 # Helix Field Theory, tested against the sky: breakdown by Lagrangian term
 
-*Theory: Helix Field Theory (HFT), by Clinton Desveaux. Testing and analysis: [author]. The current Lagrangian, with every fix and addition marked, is in `hft_lagrangian_v11.png` beside this file (v11 adds the step-4 redshift test: the constants do not grow with H(z); v10 adds Chapter 18; v9 the light-bending test; v8 the Chapter 17 tests; earlier: v3 added the derived f(T) candidate in teal; v4 the full field-equation test; v5 the once-over checks; v6 the Phase 12b sweep; v7 the Chapter 16 gap checks, which correct v6's switch-steepness claim; v2 is the reviewed version without them). The original is `hft_lagrangian.webp`.*
+*Theory: Helix Field Theory (HFT), by Clinton Desveaux. Testing and analysis: [author]. The current Lagrangian, with every fix and addition marked, is in `hft_lagrangian_v12.png` beside this file (v12 adds the time-independent Λ reference, step 4b; v11 adds the step-4 redshift test: the constants do not grow with H(z); v10 adds Chapter 18; v9 the light-bending test; v8 the Chapter 17 tests; earlier: v3 added the derived f(T) candidate in teal; v4 the full field-equation test; v5 the once-over checks; v6 the Phase 12b sweep; v7 the Chapter 16 gap checks, which correct v6's switch-steepness claim; v2 is the reviewed version without them). The original is `hft_lagrangian.webp`.*
 
 ## How to read this
 
@@ -328,6 +328,19 @@ The Lagrangian has to reproduce how fast stars and gas orbit in galaxies. These 
   - **the constants are fixed; the link to the changing H(z) is excluded**, so the cosmic-torsion reference x² = 1 + c²T_μT^μ/(9H²), taken literally, fails;
   - the reference frame is again an ingredient (plain f(T));
   - a time-independent cosmic reference (the Λ part, H₀√Ω_Λ) remains possible but untested; a₀ ≈ 0.154·cH₀√Ω_Λ is a coincidence found after the fact.
+
+**Can the cosmic reference be time-independent?** (Chapter 18, step 4b; pre-registered)
+- **Looking for:** a reference set by the cosmological constant (H_Λ = H₀√Ω_Λ), not by the changing H(z).
+- **Found:**
+  - **exact for a mass in a Λ universe** (Schwarzschild–de Sitter, expanding tetrad): T_t = −3H_Λ·N, so T_μT^μ = −9H_Λ²/c² + (g/c²)²(1 + O(GM/Rc²));
+  - x = g/(3cH_Λ), constant in time; no 2Φ/c² term for bound objects;
+  - a static tetrad gives no reference;
+  - the invariant takes whatever local expansion rate the spacetime has;
+  - a₀ = 0.14–0.18·cH_Λ, but the 1/2π match has a 59% chance of arising at random.
+- **Changed:**
+  - the cosmic reference survives as **W(x), x = g/(3cH_Λ)**, identical to fixed constants inside galaxies;
+  - open assumptions: a bound region feels only Λ (Einstein–Straus), and the f(T) field equations select the expanding tetrad (unchecked);
+  - predicts no CMB-dipole effect (step 8).
 
 ## 6. Chiral term and handedness: (λ/M_Pl)·φ·R·R̃
 

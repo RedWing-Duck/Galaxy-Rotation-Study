@@ -2125,6 +2125,30 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
   - a₀ is 0.154 of c·H₀√Ω_Λ, close to 1/2π = 0.159. That was noticed after the result, so it is a coincidence, not evidence.
 - **The working law passed a new regime:** the high-redshift dark-matter fractions, with nothing adjusted.
 
+### A cosmic reference that does not change with time (step 4b)
+
+`phase2-fT/STEP4B-REPORT.md`; pre-registered. John asked to look at this first.
+
+**The idea.** A bound galaxy does not take part in the expansion driven by the universe's matter. It does still feel the cosmological constant Λ, which is present everywhere. So the reference would be the Λ part of the expansion, H_Λ = H₀√Ω_Λ, which never changes.
+
+**What we found.**
+- **The exact calculation works cleanly.** For a single mass in a universe with Λ (the Schwarzschild–de Sitter spacetime), the torsion invariant is exactly the cosmic term −9H_Λ² plus the local pull, and nothing else.
+  - The switch-off therefore compares each system's pull with 3cH_Λ ≈ 1.6×10⁻⁹ m/s². That reproduces today's law and leaves the Solar System unchanged.
+  - Nothing changes with time, which agrees with step 4.
+  - It also removes a small term (2Φ/c²) that step 2's approximate form contained, for any bound object.
+- **The torsion itself does not choose the reference.** For a mass in an expanding universe, the invariant takes whatever expansion rate the local spacetime has, and that choice depends on two assumptions:
+  1. **A bound region feels Λ but not the matter-driven expansion.** This is the Einstein–Straus picture in GR, an idealisation.
+  2. **The field equations select the "expanding" tetrad (the freely falling family).** A static one gives no reference at all. Not yet checked.
+- **The 1/2π match is not evidence.** a₀ = 0.142–0.184 × c·H_Λ, which includes 1/2π = 0.159. But a band as wide as our measured spread would contain some "simple number" 59% of the time by chance.
+
+**What it means.**
+- **John's cosmic-reference idea survives in this form,** and it is cleaner than the H(z) version.
+- **It predicts nothing new inside galaxies:** there it is the same as fixed constants.
+- **Its testable consequences:**
+  - no effect of motion relative to the CMB (step 8 should find nothing);
+  - possibly larger effective constants beyond a galaxy's bound region (about 1 Mpc), which weak lensing could probe, though neighbouring galaxies make that hard.
+- **The remaining theory question:** whether the field equations select the expanding tetrad.
+
 ## Where things stand
 
 | Question | Answer | Where |
@@ -2178,6 +2202,7 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 | Does the f(T) rest frame break relativity? | Not necessarily: the cosmic background can be the reference through the invariant T_μT^μ (one open assumption) | Ch. 18 |
 | Are a₀ and g_c at the cosmic scale c·H₀? | Yes: a₀ ≈ 0.12–0.15·cH₀; g_c ≈ 0.2–0.6·cH₀ | Ch. 18 |
 | Do a₀ and g_c grow with the expansion rate H(z)? | **No:** RC100 at z = 0.6–2.5 gives p = 0.07 ± 0.08 in a₀, g_c ∝ E(z)^p; p = 1 excluded at 11.6σ (3.8σ trend-only). Today's constants fit the high-z dark-matter fractions with nothing adjusted | Ch. 18 |
+| Can the cosmic reference be time-independent (the Λ part, H₀√Ω_Λ)? | Yes, exactly for a mass in a Λ universe: torsion invariant = −9H_Λ² + local pull. Same as fixed constants inside galaxies; two open assumptions (bound regions feel only Λ; the expanding tetrad). The a₀ ≈ cH_Λ/2π match is not evidence (59% chance) | Ch. 18 |
 | Can one teleparallel F(T) be the working law? | Yes in weak, spherical fields. But the cosmic background torsion exceeds the threshold, so it needs a rest-frame (spatial) projection | Ch. 13 |
 | Do "reversed" Born–Infeld or log forms work? | No: one fits galaxies worse, the other breaks the Solar System; the working law is the reversed-log shape plus the switch-off | Ch. 13 |
 | Does the surroundings' external field explain the slow dwarfs? | No (2 of 7); but including it improves all galaxies' fit by 2.3% | Ch. 13 |
@@ -2353,6 +2378,6 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 | Ch. 15 | `docs/STUDY-ONCE-OVER-REVIEW-AND-PLAN.md`, `docs/SYMBOLIC-GATE.md`, `bitorsion-tests/ONCEOVER-1A-PREREGISTRATION.md`, `ONCEOVER-1B-PREREGISTRATION.md`, `ONCEOVER-1-REPORT.md`; `phase3b-solver/ONCEOVER-3-PREREGISTRATION.md`, `ONCEOVER-3-REPORT.md` |
 | Ch. 16 | `phase12b-sweep/GAPS-REPORT.md` (gaps 1–5, with `GAPS-1-2-` and `GAPS-3-4-PREREGISTRATION.md`, `phase3b-solver/GAP5-PREREGISTRATION.md`), `bitorsion-tests/GAPS-6-7-REPORT.md`, `BOUNDED-REFIT-REPORT.md` (and their pre-registrations) |
 | Ch. 17 | `torsion-tests/GAPS-9-11-REPORT.md`, `GAP9-PREREGISTRATION.md`; `phase12b-sweep/GAP10-PREREGISTRATION.md`, `GAP11-PREREGISTRATION.md`, `LIGHT-PREREGISTRATION.md`, `LIGHT-REPORT.md`; `data/lensing/brouwer2021/` |
-| Ch. 18 | `docs/MAGNETIC-TORSION-PLAN.md`, `docs/COSMIC-FRAME-PLAN.md`, `docs/COMBINED-PLAN-MAGNETIC-AND-COSMIC-FRAME.md`, `phase2-fT/STEPS-1-3-PREREGISTRATION.md`, `STEPS-1-3-REPORT.md`, `steps_1_3.py`, `STEP4-PREREGISTRATION.md`, `STEP4-REPORT.md`, `step4_highz.py`, `step4_sensitivity.py`, `step4_trend_only.py`; `data/highz/` (RC100 Table 3, `SOURCE.md`) |
+| Ch. 18 | `docs/MAGNETIC-TORSION-PLAN.md`, `docs/COSMIC-FRAME-PLAN.md`, `docs/COMBINED-PLAN-MAGNETIC-AND-COSMIC-FRAME.md`, `phase2-fT/STEPS-1-3-PREREGISTRATION.md`, `STEPS-1-3-REPORT.md`, `steps_1_3.py`, `STEP4-PREREGISTRATION.md`, `STEP4-REPORT.md`, `step4_highz.py`, `step4_sensitivity.py`, `step4_trend_only.py`, `STEP4B-PREREGISTRATION.md`, `STEP4B-REPORT.md`, `step4b_lambda.py`; `data/highz/` (RC100 Table 3, `SOURCE.md`) |
 | Whole study in one document | `HFT-STUDY-COMPLETE-OVERVIEW.md` (with every formula), `HFT-STUDY-DATA-APPENDIX.md` (data sources; written 10 November) |
 | Results we have not checked | `external/2026-11-06-simulations-handoff/` |
