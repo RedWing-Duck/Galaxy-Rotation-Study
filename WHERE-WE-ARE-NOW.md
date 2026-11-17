@@ -1,6 +1,6 @@
 # Where We Are Right Now: Testing Helix Field Theory Against the Sky
 
-*Status as of 16 November 2026, including Phases 3a, 1d, 3b and 4, the once-over checks, the Chapter 16 gap checks and the Chapter 17 new-territory tests (first edition 8 November; Chapters 8–11 added 12 November; Chapters 12–14 added 13 November; replication and updated Lagrangian 14 November). Prepared for John Holder. Theory by Clinton Desveaux.*
+*Status as of 17 November 2026, including Chapter 18 steps 1–3, Phases 3a, 1d, 3b and 4, the once-over checks, the Chapter 16 gap checks and the Chapter 17 new-territory tests (first edition 8 November; Chapters 8–11 added 12 November; Chapters 12–14 added 13 November; replication and updated Lagrangian 14 November). Prepared for John Holder. Theory by Clinton Desveaux.*
 
 ## The short version
 
@@ -2071,6 +2071,29 @@ Each was pre-registered, with a symbolic-gate check first (Chapter 15).
 - The remaining candidates are field theories that reproduce the point-by-point relation more closely than the field equations tested so far.
 - The galaxy-type question is open on both fronts; the wide-binary tension is unchanged.
 
+## 18. The helix field as geometry, and the cosmic background as its reference
+
+Two ideas from John, planned together (`docs/COMBINED-PLAN-MAGNETIC-AND-COSMIC-FRAME.md`):
+- the helix field as a "magnetic" field matter lines up with and light does not;
+- the rest frame not as a break of relativity, but as what makes teleparallel gravity matter.
+
+Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
+
+**What we found.**
+- **A field that acts only on matter cannot produce the measured lensing.**
+  - The gravity of the field's own energy bends light at most a millionth as much as observed.
+  - Its coupling to the electromagnetic field bends no light at all.
+  - So HFT's extra pull must be part of spacetime's geometry (as in the f(T) candidate), or couple to light directly.
+- **The cosmic background can be the reference without any extra field.**
+  - For an expanding universe containing a galaxy, the frame-independent twist quantity T_μT^μ contains both the cosmic expansion (9H²) and the galaxy's own pull.
+  - Measuring the local twist against the cosmic part compares the galaxy's pull with the universe's own scale, 3cH.
+  - This rests on one open assumption: that the cosmic background term persists inside bound galaxies.
+- **The constants sit at that scale:**
+  - a₀ is 0.12–0.15 of c·H₀ (close to the often-quoted 1/2π);
+  - g_c is 0.2–0.6 of it.
+
+**What it means.** John's reading removes the "relativity break" the f(T) candidate seemed to need. And it makes a prediction with no free parameter: galaxies at redshift 1–2 should rotate faster at the same visible mass (log v higher by 0.06 at z = 1, 0.12 at z = 2). That is the next step.
+
 ## Where things stand
 
 | Question | Answer | Where |
@@ -2120,6 +2143,9 @@ Each was pre-registered, with a symbolic-gate check first (Chapter 15).
 | Does the law predict weak lensing? | Yes for disk galaxies, with nothing adjusted (a₀ 8.4 against 8.35×10⁻¹¹); no for the whole sample: early types need about 2.2× more | Ch. 17 |
 | Wide binary stars? | "Own pull only" is excluded by all published results (predicts 40–65% faster orbits); the law needs a rule for systems inside larger ones | Ch. 17 |
 | Does light bend like matter falls? | Yes for disks: lensing efficiency 0.96 ± 0.10 (1 = yes, 0 = no); pure modified inertia excluded | Ch. 17 |
+| Can the helix field act on matter only? | No: its energy bends light about a million times too weakly; it must be geometry or couple to light | Ch. 18 |
+| Does the f(T) rest frame break relativity? | Not necessarily: the cosmic background can be the reference through the invariant T_μT^μ (one open assumption) | Ch. 18 |
+| Are a₀ and g_c at the cosmic scale c·H₀? | Yes: a₀ ≈ 0.12–0.15·cH₀; g_c ≈ 0.2–0.6·cH₀. Next: does a₀ grow with redshift? | Ch. 18 |
 | Can one teleparallel F(T) be the working law? | Yes in weak, spherical fields. But the cosmic background torsion exceeds the threshold, so it needs a rest-frame (spatial) projection | Ch. 13 |
 | Do "reversed" Born–Infeld or log forms work? | No: one fits galaxies worse, the other breaks the Solar System; the working law is the reversed-log shape plus the switch-off | Ch. 13 |
 | Does the surroundings' external field explain the slow dwarfs? | No (2 of 7); but including it improves all galaxies' fit by 2.3% | Ch. 13 |
@@ -2290,10 +2316,11 @@ Each was pre-registered, with a symbolic-gate check first (Chapter 15).
 | Ch. 13 (full field equation) | `phase3b-solver/` (`PHASE3B-PREREGISTRATION.md`, `PHASE3B-REPORT.md`, `aqual.py`, `massmodel.py`, `phase3b_run.py`, `phase3b_analyse.py`; exploratory switch variants: `SWITCH-FIX-EXPLORATORY-PLAN.md`, `SWITCH-FIX-EXPLORATORY-REPORT.md`, `aqual_variants.py`, `diag_massmodel.py`) |
 | Ch. 13 (external field, slow dwarfs) | `phase3a-efe/` (`PHASE3A-PREREGISTRATION.md`, `PHASE3A-REPORT.md`, `phase3a_efe.py`, Chae et al. 2020 table in `data/chae2020/`) |
 | Ch. 13 | `torsion-tests/` (`A-`, `B-`, `C-PREREGISTRATION.md` and `-REPORT.md`; `tegr_weak_field.py`), `docs/hft_lagrangian_current.png` |
-| Lagrangian and breakdown | `docs/hft_lagrangian_v9.png` (current: v8 plus the light-bending test; source `docs/hft_lagrangian_v9_source.html`), `docs/hft_lagrangian_v8.png` (v7 plus the Chapter 17 tests), `docs/hft_lagrangian_v7.png` (v6 corrected and extended with the Chapter 16 gap checks), `docs/hft_lagrangian_v6.png` (v5 plus the Phase 12b sweep; its "n ≈ 1.25" switch claim is superseded), `docs/hft_lagrangian_v5.png` (v4 plus the once-over checks), `docs/hft_lagrangian_v4.png` (v3 plus the full field-equation test), `docs/hft_lagrangian_v3.png` (v2 plus the f(T) candidate in teal and the external field result), `docs/hft_lagrangian_v2.png` (checked by an independent review against the data files; red = crossed out, amber = not galaxy rotation or unproven, purple = measured effect without a term), `docs/BREAKDOWN.md` (every test grouped by Lagrangian term) |
+| Lagrangian and breakdown | `docs/hft_lagrangian_v10.png` (current: v9 plus Chapter 18; source `docs/hft_lagrangian_v10_source.html`), `docs/hft_lagrangian_v9.png` (v8 plus the light-bending test), `docs/hft_lagrangian_v8.png` (v7 plus the Chapter 17 tests), `docs/hft_lagrangian_v7.png` (v6 corrected and extended with the Chapter 16 gap checks), `docs/hft_lagrangian_v6.png` (v5 plus the Phase 12b sweep; its "n ≈ 1.25" switch claim is superseded), `docs/hft_lagrangian_v5.png` (v4 plus the once-over checks), `docs/hft_lagrangian_v4.png` (v3 plus the full field-equation test), `docs/hft_lagrangian_v3.png` (v2 plus the f(T) candidate in teal and the external field result), `docs/hft_lagrangian_v2.png` (checked by an independent review against the data files; red = crossed out, amber = not galaxy rotation or unproven, purple = measured effect without a term), `docs/BREAKDOWN.md` (every test grouped by Lagrangian term) |
 | Ch. 14 | `bitorsion-tests/` (`REPLICATION-PREREGISTRATION.md`, `REPLICATION-REPORT.md`, `PHASE1-ORDINARY-PHYSICS-PREREGISTRATION.md`, `PHASE1-ORDINARY-PHYSICS-REPORT.md`, `PHASE1D-AGES-PREREGISTRATION.md`, `PHASE1D-AGES-REPORT.md`, `PHASE1D-FINE-PREREGISTRATION.md`, `PHASE1D-FINE-REPORT.md`, `PHASE4-PREREGISTRATION.md`, `PHASE4-REPORT.md`, `STEP1–3-PREREGISTRATION.md` and `-REPORT.md`, `CAUSES-PREREGISTRATION.md`, `CAUSES-REPORT.md`, `THICKNESS-PREREGISTRATION.md`, `THICKNESS-REPORT.md`, `GAS-ANCHOR-PREREGISTRATION.md`, `GAS-ANCHOR-REPORT.md`, mock fits in `mock_results/`) |
 | Ch. 15 | `docs/STUDY-ONCE-OVER-REVIEW-AND-PLAN.md`, `docs/SYMBOLIC-GATE.md`, `bitorsion-tests/ONCEOVER-1A-PREREGISTRATION.md`, `ONCEOVER-1B-PREREGISTRATION.md`, `ONCEOVER-1-REPORT.md`; `phase3b-solver/ONCEOVER-3-PREREGISTRATION.md`, `ONCEOVER-3-REPORT.md` |
 | Ch. 16 | `phase12b-sweep/GAPS-REPORT.md` (gaps 1–5, with `GAPS-1-2-` and `GAPS-3-4-PREREGISTRATION.md`, `phase3b-solver/GAP5-PREREGISTRATION.md`), `bitorsion-tests/GAPS-6-7-REPORT.md`, `BOUNDED-REFIT-REPORT.md` (and their pre-registrations) |
 | Ch. 17 | `torsion-tests/GAPS-9-11-REPORT.md`, `GAP9-PREREGISTRATION.md`; `phase12b-sweep/GAP10-PREREGISTRATION.md`, `GAP11-PREREGISTRATION.md`, `LIGHT-PREREGISTRATION.md`, `LIGHT-REPORT.md`; `data/lensing/brouwer2021/` |
+| Ch. 18 | `docs/MAGNETIC-TORSION-PLAN.md`, `docs/COSMIC-FRAME-PLAN.md`, `docs/COMBINED-PLAN-MAGNETIC-AND-COSMIC-FRAME.md`, `phase2-fT/STEPS-1-3-PREREGISTRATION.md`, `STEPS-1-3-REPORT.md`, `steps_1_3.py` |
 | Whole study in one document | `HFT-STUDY-COMPLETE-OVERVIEW.md` (with every formula), `HFT-STUDY-DATA-APPENDIX.md` (data sources; written 10 November) |
 | Results we have not checked | `external/2026-11-06-simulations-handoff/` |

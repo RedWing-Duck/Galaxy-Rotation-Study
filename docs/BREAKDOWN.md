@@ -1,6 +1,6 @@
 # Helix Field Theory, tested against the sky: breakdown by Lagrangian term
 
-*Theory: Helix Field Theory (HFT), by Clinton Desveaux. Testing and analysis: [author]. The current Lagrangian, with every fix and addition marked, is in `hft_lagrangian_v9.png` beside this file (v9 adds the light-bending test; v8 the Chapter 17 tests; earlier: v3 added the derived f(T) candidate in teal; v4 the full field-equation test; v5 the once-over checks; v6 the Phase 12b sweep; v7 the Chapter 16 gap checks, which correct v6's switch-steepness claim; v2 is the reviewed version without them). The original is `hft_lagrangian.webp`.*
+*Theory: Helix Field Theory (HFT), by Clinton Desveaux. Testing and analysis: [author]. The current Lagrangian, with every fix and addition marked, is in `hft_lagrangian_v10.png` beside this file (v10 adds Chapter 18; v9 the light-bending test; v8 the Chapter 17 tests; earlier: v3 added the derived f(T) candidate in teal; v4 the full field-equation test; v5 the once-over checks; v6 the Phase 12b sweep; v7 the Chapter 16 gap checks, which correct v6's switch-steepness claim; v2 is the reviewed version without them). The original is `hft_lagrangian.webp`.*
 
 ## How to read this
 
@@ -300,6 +300,19 @@ The Lagrangian has to reproduce how fast stars and gas orbit in galaxies. These 
 - **Changed:**
   - **the "n ≈ 1.25" preference is withdrawn**;
   - steepness 1.5–3 is allowed, and "linear in torsion" (n = 2) with a₀ ≈ 1.0×10⁻¹⁰ and g_c ≈ 4.0×10⁻¹⁰ m/s² is the version that also fits the Milky Way.
+
+**Can the helix field act on matter only? And can the cosmic background be its reference?** (Chapter 18)
+- **Looking for:**
+  - whether a field that pulls on matter but not light could produce the observed lensing;
+  - whether the f(T) rest frame can be the expanding universe itself rather than an added field.
+- **Found:**
+  - **a matter-only field fails:** its energy bends light at most a millionth as much as observed, and its electromagnetic coupling bends none;
+  - **the invariant works:** for an expanding universe containing a galaxy, T_μT^μ = −(9H²/c²)(1 − 2Φ/c²) + |∇(Φ − 2Ψ)|²/c⁴. Referencing the local part to the cosmic part compares the galaxy's pull with 3cH, with no added field (one open assumption);
+  - a₀ ≈ 0.12–0.15·cH₀ and g_c ≈ 0.2–0.6·cH₀.
+- **Changed:**
+  - **the extra pull must be geometric** (or couple to light);
+  - the switch-off can be written frame-independently against the cosmic background, W(x) with x² = 1 + c²T_μT^μ/(9H²);
+  - this predicts a₀ and g_c grow with H(z), the next test.
 
 ## 6. Chiral term and handedness: (λ/M_Pl)·φ·R·R̃
 
