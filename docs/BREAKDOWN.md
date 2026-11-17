@@ -1,6 +1,6 @@
 # Helix Field Theory, tested against the sky: breakdown by Lagrangian term
 
-*Theory: Helix Field Theory (HFT), by Clinton Desveaux. Testing and analysis: [author]. The current Lagrangian, with every fix and addition marked, is in `hft_lagrangian_v10.png` beside this file (v10 adds Chapter 18; v9 the light-bending test; v8 the Chapter 17 tests; earlier: v3 added the derived f(T) candidate in teal; v4 the full field-equation test; v5 the once-over checks; v6 the Phase 12b sweep; v7 the Chapter 16 gap checks, which correct v6's switch-steepness claim; v2 is the reviewed version without them). The original is `hft_lagrangian.webp`.*
+*Theory: Helix Field Theory (HFT), by Clinton Desveaux. Testing and analysis: [author]. The current Lagrangian, with every fix and addition marked, is in `hft_lagrangian_v11.png` beside this file (v11 adds the step-4 redshift test: the constants do not grow with H(z); v10 adds Chapter 18; v9 the light-bending test; v8 the Chapter 17 tests; earlier: v3 added the derived f(T) candidate in teal; v4 the full field-equation test; v5 the once-over checks; v6 the Phase 12b sweep; v7 the Chapter 16 gap checks, which correct v6's switch-steepness claim; v2 is the reviewed version without them). The original is `hft_lagrangian.webp`.*
 
 ## How to read this
 
@@ -34,7 +34,7 @@ Each section takes one part of the Lagrangian and lists, in the order the tests 
 | Gauge sector, −¼Z(φ)F_μνF^μν | Its speed-dependent "worldline" force is not seen. It does not apply to galaxy rotation. |
 | Scalar kinetic term, ½∂φ∂φ | **Replaced** by a nonlinear kinetic function of (∂φ)²/a₀². |
 | Matter coupling, ℒ_matter | **Added:** the field is sourced by all visible mass, gas included. |
-| Switch-off, ℒ_EW with W(x) | **Defined and measured**, and **rewritten in torsion**: W = 1/[1 + (√\|T_μT^μ\|/T_c)²]. |
+| Switch-off, ℒ_EW with W(x) | **Defined and measured**, and **rewritten in torsion**: W = 1/[1 + (√\|T_μT^μ\|/T_c)²]. **Fixed in time:** a₀ and g_c do not grow with H(z) out to z = 2.5 (step 4). |
 | Chiral term, (λ/M_Pl)·φ·R·R̃, and handedness | Not detected anywhere. Cosmic limit below 0.073, local range −0.51 to +0.18. Does not apply to galaxy rotation. |
 | Eight-well potential, V₈(φ), and the 8D model | No preference for eight steps. The 8D model needs a plane-coupling rule. The Bott statement is corrected. |
 | Torsion and topology, ½T_μT^μ and ℒ_top | ½T_μT^μ is not yet tested as a gravity term. **ℒ_top has no effect as written:** with a constant Θ₈ it changes nothing in the field equations. **Clinton's LMC "de-braiding" idea is unproven:** it waits on the LMC wake test with new data. |
@@ -313,6 +313,21 @@ The Lagrangian has to reproduce how fast stars and gas orbit in galaxies. These 
   - **the extra pull must be geometric** (or couple to light);
   - the switch-off can be written frame-independently against the cosmic background, W(x) with x² = 1 + c²T_μT^μ/(9H²);
   - this predicts a₀ and g_c grow with H(z), the next test.
+
+**Do a₀ and g_c grow with the expansion rate?** (Chapter 18, step 4; pre-registered)
+- **Looking for:**
+  - the no-free-parameter prediction a₀, g_c ∝ H(z);
+  - the test: the law's predicted dark-matter fractions against those measured for 100 disk galaxies at z = 0.6–2.5 (RC100), with a₀, g_c ∝ E(z)^p.
+- **Found:**
+  - p = 0.07 (−0.00 to 0.15); p = 1 excluded at 11.6σ, in both redshift halves;
+  - trend-only (overall level free): p = 0.02 ± 0.25, p = 1 at 3.8σ;
+  - today's constants fit the high-z fractions with nothing adjusted (χ²/dof ≈ 1.2);
+  - a uniform 0.16 dex visible-mass error could rescue the absolute test, but not the trend-only one;
+  - Übler et al.'s same-survey Tully–Fisher change (z 0.9 → 2.3) also goes the opposite way.
+- **Changed:**
+  - **the constants are fixed; the link to the changing H(z) is excluded**, so the cosmic-torsion reference x² = 1 + c²T_μT^μ/(9H²), taken literally, fails;
+  - the reference frame is again an ingredient (plain f(T));
+  - a time-independent cosmic reference (the Λ part, H₀√Ω_Λ) remains possible but untested; a₀ ≈ 0.154·cH₀√Ω_Λ is a coincidence found after the fact.
 
 ## 6. Chiral term and handedness: (λ/M_Pl)·φ·R·R̃
 

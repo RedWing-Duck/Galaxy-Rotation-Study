@@ -1,0 +1,22 @@
+{
+ "N": 99,
+ "p_best": 0.02,
+ "p_1sigma": [
+  -0.22,
+  0.28
+ ],
+ "interval_hits_grid_edge": false,
+ "chi2_min": 116.60220574437399,
+ "reduced_chi2_min": 1.1898184259629998,
+ "rescale_factor": 1.1898184259629998,
+ "chi2_fixed_p0": 116.70126109617176,
+ "chi2_cosmic_p1": 133.26588907578292,
+ "chi2_fixed_minus_cosmic": -16.56462797961116,
+ "nsigma_from_0": 0.08333333333333334,
+ "nsigma_from_1": 3.769230769230769,
+ "reading": "constants are fixed",
+ "log10_k_best": 0.02,
+ "k_at_p1": 0.436515832240166,
+ "k_at_p0": 1.096478196143185,
+ "note": "exploratory; k profiled; N passed as N-1 for dof"
+}

@@ -2094,6 +2094,37 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 
 **What it means.** John's reading removes the "relativity break" the f(T) candidate seemed to need. And it makes a prediction with no free parameter: galaxies at redshift 1–2 should rotate faster at the same visible mass (log v higher by 0.06 at z = 1, 0.12 at z = 2). That is the next step.
 
+### Do the constants grow with the expansion rate? (step 4)
+
+`phase2-fT/STEP4-REPORT.md`; pre-registered.
+
+**The test.**
+- **Data:** 100 massive disk galaxies at redshift 0.6–2.5 (RC100, Nestor Shachar et al. 2023). Their table was transcribed by hand and checked against the paper's text.
+- **What was compared:** for each galaxy, the dark-matter fraction the working law predicts, against the one the authors measured.
+- **How:** the constants were scaled as a₀, g_c ∝ E(z)^p, with E(z) = H(z)/H₀. p = 0 means fixed constants; p = 1 means John's cosmic-frame reading.
+
+**What we found.**
+- **The constants do not grow with the expansion rate.**
+  - Best p = 0.07 (−0.00 to 0.15).
+  - p = 1 is excluded at 11.6σ: 4.7σ in the lower half of the redshift range and 11.4σ in the upper half.
+  - Pre-registered reading: **"the constants are fixed."**
+- **With today's constants and nothing refitted, the law matches the high-redshift dark-matter fractions** (χ²/dof ≈ 1.2). With constants ∝ H(z), it predicts about 0.2 more apparent dark matter at z ≈ 2 than is seen.
+- **Exploratory checks:**
+  - **A uniform calibration error could rescue p = 1:** RC100's visible masses would have to be too high by about 0.16 dex.
+  - **But letting the overall level float** (so any such constant error cancels) still gives p = 0.02 ± 0.25, with p = 1 disfavoured at 3.8σ. RC100 by itself prefers constants within 5% of today's.
+  - **Only a redshift-dependent mass error of about 0.2 dex could undo it.**
+- **Published Tully–Fisher evolution** (reported, not scored):
+  - Übler et al.'s same-survey change from z ≈ 0.9 to 2.3 goes the opposite way to the prediction (+0.17 ± 0.06 dex in mass at fixed speed, against 0 to −0.31);
+  - the offsets from z = 0 point the predicted way but compare different regimes.
+- **This agrees with what we had read before the test:** Milgrom 2017, and a 2008 test of a₀ ∝ cH.
+
+**What it means.**
+- **The link to the *changing* expansion rate is excluded.** Chapter 18's construction, as written, fails: it measures the switch-off against the local cosmic torsion 3cH(z).
+  - Per the plan, the next steps build on plain f(T), with the reference frame as an ingredient again.
+- **John's broader idea is not excluded:** that the cosmic background sets the scale. A reference that does not change with time would agree with the data. The natural one is the cosmological constant's part of the expansion.
+  - a₀ is 0.154 of c·H₀√Ω_Λ, close to 1/2π = 0.159. That was noticed after the result, so it is a coincidence, not evidence.
+- **The working law passed a new regime:** the high-redshift dark-matter fractions, with nothing adjusted.
+
 ## Where things stand
 
 | Question | Answer | Where |
@@ -2145,7 +2176,8 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 | Does light bend like matter falls? | Yes for disks: lensing efficiency 0.96 ± 0.10 (1 = yes, 0 = no); pure modified inertia excluded | Ch. 17 |
 | Can the helix field act on matter only? | No: its energy bends light about a million times too weakly; it must be geometry or couple to light | Ch. 18 |
 | Does the f(T) rest frame break relativity? | Not necessarily: the cosmic background can be the reference through the invariant T_μT^μ (one open assumption) | Ch. 18 |
-| Are a₀ and g_c at the cosmic scale c·H₀? | Yes: a₀ ≈ 0.12–0.15·cH₀; g_c ≈ 0.2–0.6·cH₀. Next: does a₀ grow with redshift? | Ch. 18 |
+| Are a₀ and g_c at the cosmic scale c·H₀? | Yes: a₀ ≈ 0.12–0.15·cH₀; g_c ≈ 0.2–0.6·cH₀ | Ch. 18 |
+| Do a₀ and g_c grow with the expansion rate H(z)? | **No:** RC100 at z = 0.6–2.5 gives p = 0.07 ± 0.08 in a₀, g_c ∝ E(z)^p; p = 1 excluded at 11.6σ (3.8σ trend-only). Today's constants fit the high-z dark-matter fractions with nothing adjusted | Ch. 18 |
 | Can one teleparallel F(T) be the working law? | Yes in weak, spherical fields. But the cosmic background torsion exceeds the threshold, so it needs a rest-frame (spatial) projection | Ch. 13 |
 | Do "reversed" Born–Infeld or log forms work? | No: one fits galaxies worse, the other breaks the Solar System; the working law is the reversed-log shape plus the switch-off | Ch. 13 |
 | Does the surroundings' external field explain the slow dwarfs? | No (2 of 7); but including it improves all galaxies' fit by 2.3% | Ch. 13 |
@@ -2321,6 +2353,6 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 | Ch. 15 | `docs/STUDY-ONCE-OVER-REVIEW-AND-PLAN.md`, `docs/SYMBOLIC-GATE.md`, `bitorsion-tests/ONCEOVER-1A-PREREGISTRATION.md`, `ONCEOVER-1B-PREREGISTRATION.md`, `ONCEOVER-1-REPORT.md`; `phase3b-solver/ONCEOVER-3-PREREGISTRATION.md`, `ONCEOVER-3-REPORT.md` |
 | Ch. 16 | `phase12b-sweep/GAPS-REPORT.md` (gaps 1–5, with `GAPS-1-2-` and `GAPS-3-4-PREREGISTRATION.md`, `phase3b-solver/GAP5-PREREGISTRATION.md`), `bitorsion-tests/GAPS-6-7-REPORT.md`, `BOUNDED-REFIT-REPORT.md` (and their pre-registrations) |
 | Ch. 17 | `torsion-tests/GAPS-9-11-REPORT.md`, `GAP9-PREREGISTRATION.md`; `phase12b-sweep/GAP10-PREREGISTRATION.md`, `GAP11-PREREGISTRATION.md`, `LIGHT-PREREGISTRATION.md`, `LIGHT-REPORT.md`; `data/lensing/brouwer2021/` |
-| Ch. 18 | `docs/MAGNETIC-TORSION-PLAN.md`, `docs/COSMIC-FRAME-PLAN.md`, `docs/COMBINED-PLAN-MAGNETIC-AND-COSMIC-FRAME.md`, `phase2-fT/STEPS-1-3-PREREGISTRATION.md`, `STEPS-1-3-REPORT.md`, `steps_1_3.py` |
+| Ch. 18 | `docs/MAGNETIC-TORSION-PLAN.md`, `docs/COSMIC-FRAME-PLAN.md`, `docs/COMBINED-PLAN-MAGNETIC-AND-COSMIC-FRAME.md`, `phase2-fT/STEPS-1-3-PREREGISTRATION.md`, `STEPS-1-3-REPORT.md`, `steps_1_3.py`, `STEP4-PREREGISTRATION.md`, `STEP4-REPORT.md`, `step4_highz.py`, `step4_sensitivity.py`, `step4_trend_only.py`; `data/highz/` (RC100 Table 3, `SOURCE.md`) |
 | Whole study in one document | `HFT-STUDY-COMPLETE-OVERVIEW.md` (with every formula), `HFT-STUDY-DATA-APPENDIX.md` (data sources; written 10 November) |
 | Results we have not checked | `external/2026-11-06-simulations-handoff/` |
