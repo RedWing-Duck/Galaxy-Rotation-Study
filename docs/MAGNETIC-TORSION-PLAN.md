@@ -95,3 +95,51 @@ These are the candidates; only those M0 says can discriminate will be run.
 3. **M2,** chosen from M0's predictions.
 
 **Waiting for John's approval.**
+
+## 5. Clarification (2026-11-17): John meant gravity itself, as HFT treats it
+
+John clarified: "I meant, how we treat gravity, within the helix field theory."
+
+So the idea is that **HFT's helix field, the thing that makes the extra pull, is a "magnetic"-style field that matter lines up with and light does not.**
+
+### This is already the structure of the current Lagrangian
+
+- The helix field φ is sourced by visible matter (−ρ_b·φ) and acts on matter.
+- Nothing couples it to light, so light passes through it untouched.
+- **In that form the idea is the V1/V3 case of the table above:**
+  - light can only feel the helix field through the gravity of the field's own energy (V3);
+  - otherwise it does not feel it at all (V1).
+
+### A quick estimate settles how large that effect is
+
+- **What lensing needs:** in the weak-field regime, the extra pull of a galaxy acts like an added mass density ρ_extra = √(G·M·a₀)/(4πG·r²).
+- **What the field's own energy gives:** about g_extra²/(8πG), or ρ_field = M·a₀/(8π·r²·c²) as a mass density.
+- **Their ratio is v_flat²/(2c²).** Computed for a₀ = 1.0×10⁻¹⁰ m/s²:
+
+| Galaxy mass | v_flat | Field energy ÷ what lensing needs |
+|---|---|---|
+| 10⁹ M☉ | 60 km/s | 2×10⁻⁸ |
+| 10¹⁰ M☉ | 107 km/s | 6×10⁻⁸ |
+| 10¹¹ M☉ | 191 km/s | 2×10⁻⁷ |
+
+**So a helix field that acts only on matter would bend light about ten million times too weakly.** The measured lensing efficiency for disks, η = 0.96 ± 0.10, would be about 0.0000001.
+
+### What this changes
+
+- **As stated, the idea is excluded by the lensing result:** the helix field cannot act on matter alone.
+  - **This is the same problem MOND's early scalar-field version had.** It was the reason later relativistic versions added a field that couples to light [from memory: Bekenstein's RAQUAL gave no extra lensing; TeVeS added a vector field partly for this; to be sourced].
+- **There are only two ways out:**
+  1. **The helix field also couples to light.** A "disformal" coupling: light paths respond to the field's gradient. That keeps the helix field a separate field, but light no longer ignores it.
+  2. **The helix field is part of spacetime's geometry,** like the f(T) candidate of Chapter 13 (gravity itself, modified), so light bends with it automatically.
+- **The appealing part of the idea can survive in either:** matter "lining up" could still set **how strongly** a system produces the extra pull, which bears on wide binaries and possibly the two-disk effect. But the pull, once produced, must act on light as fully as on matter.
+
+### Revised M0
+
+- **Primary:** derive, for the current Lagrangian, the light bending from φ:
+  - its energy (confirming the estimate);
+  - any coupling the sheet implies.
+- **Then:** write the two ways out in minimal form, and check that each gives η ≈ 1 for disks and a non-zero force on steady disks.
+- **Then:** check whether an "alignment" dependence of the source can be added without breaking that.
+
+M1 and M2 as before, for whatever survives.
+
