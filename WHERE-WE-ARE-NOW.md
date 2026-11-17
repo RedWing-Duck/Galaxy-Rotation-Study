@@ -2169,6 +2169,43 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
   - how the tetrad changes from static to expanding between a galaxy and the cosmic flow;
   - whether that switches the extra pull off beyond a galaxy's bound region (about 1 Mpc), which is a possible lensing test.
 
+### Can "lining up" set how strongly matter produces the extra pull? (steps 5–7)
+
+`phase2-fT/STEP5-REPORT.md`, `STEPS-6-7-REPORT.md`; pre-registered.
+
+**What we tested.** The surviving part of John's "magnetic" idea: that matter's alignment sets how much extra pull a system produces. Four options:
+- all mass (today's law);
+- ordered motion;
+- rotation;
+- "collective" (a system needs many bodies).
+
+**What we found.**
+- **First, a correction to the Lagrangian (step 5).** We worked out how light bends in the f(T) framework.
+  - **If the extra pull is built from the torsion scalar T,** light bends exactly as matter falls (η = 1).
+  - **If it is built from the vector quantity T_μT^μ** (which Chapters 13 and 18 used for the switch-off), the extra pull acts on matter but light never sees it (η = 0, excluded by the measured 0.96 ± 0.10).
+  - **So the switch-off must be written with T.** For rotation curves the two are identical, so no earlier result changes.
+- **Alignment can only weight the source, not act where the pull is felt.** A factor applied at the field point would leave empty space, where lensing is measured, with no extra pull.
+- **"Lines up through motion" and "lines up through rotation" are excluded (step 6):**
+  - non-rotating dwarf spheroidals would have essentially no extra pull (8.8× too slow in median, against 1.75× for today's law);
+  - a star pair's orbit is perfectly ordered, so it would get the full extra pull that every published wide-binary result excludes.
+- **"Collective" survives only conditionally (step 7).**
+  - If Banik et al. 2024 are right (star pairs are Newtonian), no setting works: pairs need the threshold N₀ ≥ 2,600 bodies, but the faintest dwarf (Segue 1, about 700 stars) needs N₀ ≤ about 360.
+  - If Chae's low-pull results are right, N₀ ≈ 7–18 works.
+  - It has a free parameter and no proper field-theory form.
+
+**What it means.** The "lining up" idea does not work as formulated. Its only surviving form is a rule for few-body systems, which re-describes the wide-binary dispute rather than explaining anything new. That points back to the open question from Chapter 17: a rule for small systems inside larger ones.
+
+### Does motion relative to the cosmic background matter? (step 8)
+
+`phase2-fT/STEP8-REPORT.md`; pre-registered.
+
+**What we found.**
+- **No effect.**
+  - The 0.35 dex sky pattern in a₀ points 73° away from the CMB dipole; its component along that direction is 0.10 ± 0.10 dex (p = 0.32).
+  - For 107 galaxies with Cosmicflows-4 peculiar velocities, a₀ does not track speed (ρ = 0.04, p = 0.71).
+- **This agrees with step 4c's prediction.**
+- **But the test is weak.** An alternative in which each galaxy's own motion acts like an external field would shift a₀ by only about −0.16 dex per 1000 km/s, inside the measured range (−0.43 to +0.77).
+
 ## Where things stand
 
 | Question | Answer | Where |
@@ -2224,6 +2261,9 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 | Do a₀ and g_c grow with the expansion rate H(z)? | **No:** RC100 at z = 0.6–2.5 gives p = 0.07 ± 0.08 in a₀, g_c ∝ E(z)^p; p = 1 excluded at 11.6σ (3.8σ trend-only). Today's constants fit the high-z dark-matter fractions with nothing adjusted | Ch. 18 |
 | Can the cosmic reference be time-independent (the Λ part, H₀√Ω_Λ)? | Yes, exactly for a mass in a Λ universe: torsion invariant = −9H_Λ² + local pull. Same as fixed constants inside galaxies; two open assumptions (bound regions feel only Λ; the expanding tetrad). The a₀ ≈ cH_Λ/2π match is not evidence (59% chance) | Ch. 18 |
 | Does the f(T) field equation allow the expanding tetrad around a bound mass? | **No** (antisymmetric equations violated at full size). The static tetrad is allowed and has no cosmic torsion, so inside bound systems no reference or rest frame is needed and the constants are plain constants; the cosmic background switches the extra pull off only on cosmic scales | Ch. 18 |
+| Must the f(T) switch-off use the torsion scalar T or T_μT^μ? | **T:** built from T, light bends fully (η = 1, no slip); built from T_μT^μ, light sees none of the extra pull (η = 0, excluded) | Ch. 18 |
+| Does "lining up" (motion, rotation) set the strength of the extra pull? | **No:** excluded by dwarf spheroidals (8.8× too slow) and wide binaries. Only a phenomenological "needs many bodies" rule survives, and only if Chae's wide-binary results are right (N₀ ≈ 7–18; excluded if Banik's are) | Ch. 18 |
+| Does motion relative to the CMB affect a₀? | Not detected: dipole 73° from the CMB direction (p = 0.32); no correlation with peculiar velocity (p = 0.71, 107 galaxies). Weak: a plausible effect would fit inside the errors | Ch. 18 |
 | Can one teleparallel F(T) be the working law? | Yes in weak, spherical fields. But the cosmic background torsion exceeds the threshold, so it needs a rest-frame (spatial) projection | Ch. 13 |
 | Do "reversed" Born–Infeld or log forms work? | No: one fits galaxies worse, the other breaks the Solar System; the working law is the reversed-log shape plus the switch-off | Ch. 13 |
 | Does the surroundings' external field explain the slow dwarfs? | No (2 of 7); but including it improves all galaxies' fit by 2.3% | Ch. 13 |
@@ -2399,6 +2439,6 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 | Ch. 15 | `docs/STUDY-ONCE-OVER-REVIEW-AND-PLAN.md`, `docs/SYMBOLIC-GATE.md`, `bitorsion-tests/ONCEOVER-1A-PREREGISTRATION.md`, `ONCEOVER-1B-PREREGISTRATION.md`, `ONCEOVER-1-REPORT.md`; `phase3b-solver/ONCEOVER-3-PREREGISTRATION.md`, `ONCEOVER-3-REPORT.md` |
 | Ch. 16 | `phase12b-sweep/GAPS-REPORT.md` (gaps 1–5, with `GAPS-1-2-` and `GAPS-3-4-PREREGISTRATION.md`, `phase3b-solver/GAP5-PREREGISTRATION.md`), `bitorsion-tests/GAPS-6-7-REPORT.md`, `BOUNDED-REFIT-REPORT.md` (and their pre-registrations) |
 | Ch. 17 | `torsion-tests/GAPS-9-11-REPORT.md`, `GAP9-PREREGISTRATION.md`; `phase12b-sweep/GAP10-PREREGISTRATION.md`, `GAP11-PREREGISTRATION.md`, `LIGHT-PREREGISTRATION.md`, `LIGHT-REPORT.md`; `data/lensing/brouwer2021/` |
-| Ch. 18 | `docs/MAGNETIC-TORSION-PLAN.md`, `docs/COSMIC-FRAME-PLAN.md`, `docs/COMBINED-PLAN-MAGNETIC-AND-COSMIC-FRAME.md`, `phase2-fT/STEPS-1-3-PREREGISTRATION.md`, `STEPS-1-3-REPORT.md`, `steps_1_3.py`, `STEP4-PREREGISTRATION.md`, `STEP4-REPORT.md`, `step4_highz.py`, `step4_sensitivity.py`, `step4_trend_only.py`, `STEP4B-PREREGISTRATION.md`, `STEP4B-REPORT.md`, `step4b_lambda.py`, `STEP4C-PREREGISTRATION.md`, `STEP4C-REPORT.md`, `step4c_tetrad.py`; `data/highz/` (RC100 Table 3, `SOURCE.md`) |
+| Ch. 18 | `docs/MAGNETIC-TORSION-PLAN.md`, `docs/COSMIC-FRAME-PLAN.md`, `docs/COMBINED-PLAN-MAGNETIC-AND-COSMIC-FRAME.md`, `phase2-fT/STEPS-1-3-PREREGISTRATION.md`, `STEPS-1-3-REPORT.md`, `steps_1_3.py`, `STEP4-PREREGISTRATION.md`, `STEP4-REPORT.md`, `step4_highz.py`, `step4_sensitivity.py`, `step4_trend_only.py`, `STEP4B-PREREGISTRATION.md`, `STEP4B-REPORT.md`, `step4b_lambda.py`, `STEP4C-PREREGISTRATION.md`, `STEP4C-REPORT.md`, `step4c_tetrad.py`, `STEPS-5-8-PREREGISTRATION.md`, `STEP5-REPORT.md`, `step5_alignment.py`, `STEPS-6-7-PREREGISTRATION.md`, `STEPS-6-7-REPORT.md`, `steps_6_7.py`, `STEP8-REPORT.md`, `step8_cmbframe.py`; `data/cf4/` (Cosmicflows-4); `data/highz/` (RC100 Table 3, `SOURCE.md`) |
 | Whole study in one document | `HFT-STUDY-COMPLETE-OVERVIEW.md` (with every formula), `HFT-STUDY-DATA-APPENDIX.md` (data sources; written 10 November) |
 | Results we have not checked | `external/2026-11-06-simulations-handoff/` |

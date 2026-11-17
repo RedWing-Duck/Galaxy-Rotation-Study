@@ -1,6 +1,6 @@
 # Helix Field Theory, tested against the sky: breakdown by Lagrangian term
 
-*Theory: Helix Field Theory (HFT), by Clinton Desveaux. Testing and analysis: [author]. The current Lagrangian, with every fix and addition marked, is in `hft_lagrangian_v13.png` beside this file (v13 adds the tetrad check, step 4c, which withdraws v12's Λ reference and removes the rest-frame requirement inside bound systems; v12 adds the time-independent Λ reference, step 4b; v11 adds the step-4 redshift test: the constants do not grow with H(z); v10 adds Chapter 18; v9 the light-bending test; v8 the Chapter 17 tests; earlier: v3 added the derived f(T) candidate in teal; v4 the full field-equation test; v5 the once-over checks; v6 the Phase 12b sweep; v7 the Chapter 16 gap checks, which correct v6's switch-steepness claim; v2 is the reviewed version without them). The original is `hft_lagrangian.webp`.*
+*Theory: Helix Field Theory (HFT), by Clinton Desveaux. Testing and analysis: [author]. The current Lagrangian, with every fix and addition marked, is in `hft_lagrangian_v14.png` beside this file (v14 adds steps 5–8 and writes the switch-off with the torsion scalar T, which step 5 showed is required for light bending; v13 adds the tetrad check, step 4c, which withdraws v12's Λ reference and removes the rest-frame requirement inside bound systems; v12 adds the time-independent Λ reference, step 4b; v11 adds the step-4 redshift test: the constants do not grow with H(z); v10 adds Chapter 18; v9 the light-bending test; v8 the Chapter 17 tests; earlier: v3 added the derived f(T) candidate in teal; v4 the full field-equation test; v5 the once-over checks; v6 the Phase 12b sweep; v7 the Chapter 16 gap checks, which correct v6's switch-steepness claim; v2 is the reviewed version without them). The original is `hft_lagrangian.webp`.*
 
 ## How to read this
 
@@ -34,7 +34,7 @@ Each section takes one part of the Lagrangian and lists, in the order the tests 
 | Gauge sector, −¼Z(φ)F_μνF^μν | Its speed-dependent "worldline" force is not seen. It does not apply to galaxy rotation. |
 | Scalar kinetic term, ½∂φ∂φ | **Replaced** by a nonlinear kinetic function of (∂φ)²/a₀². |
 | Matter coupling, ℒ_matter | **Added:** the field is sourced by all visible mass, gas included. |
-| Switch-off, ℒ_EW with W(x) | **Defined and measured**, and **rewritten in torsion**: W = 1/[1 + (√\|T_μT^μ\|/T_c)²]. **Fixed in time:** a₀ and g_c do not grow with H(z) out to z = 2.5 (step 4). **No rest frame needed inside bound systems:** the f(T) field equations select a static tetrad with no cosmic torsion (step 4c). |
+| Switch-off, ℒ_EW with W(x) | **Defined and measured**, and **rewritten in torsion**: W = 1/[1 + (√\|T_μT^μ\|/T_c)²]. **Fixed in time:** a₀ and g_c do not grow with H(z) out to z = 2.5 (step 4). **No rest frame needed inside bound systems:** the f(T) field equations select a static tetrad with no cosmic torsion (step 4c). **Must be written with the torsion scalar:** W = 1/[1 + (√(T/2)/T_c)²]; a T_μT^μ form would hide the extra pull from light (step 5). |
 | Chiral term, (λ/M_Pl)·φ·R·R̃, and handedness | Not detected anywhere. Cosmic limit below 0.073, local range −0.51 to +0.18. Does not apply to galaxy rotation. |
 | Eight-well potential, V₈(φ), and the 8D model | No preference for eight steps. The 8D model needs a plane-coupling rule. The Bott statement is corrected. |
 | Torsion and topology, ½T_μT^μ and ℒ_top | ½T_μT^μ is not yet tested as a gravity term. **ℒ_top has no effect as written:** with a constant Θ₈ it changes nothing in the field equations. **Clinton's LMC "de-braiding" idea is unproven:** it waits on the LMC wake test with new data. |
@@ -354,6 +354,31 @@ The Lagrangian has to reproduce how fast stars and gas orbit in galaxies. These 
   - the constants are plain constants;
   - the cosmic background switches the extra pull off on cosmic scales (expanding tetrad, 3cH ≫ g_c);
   - open: the static-to-expanding transition and whether the extra pull switches off beyond about 1 Mpc.
+
+**Must the switch-off use the torsion scalar T?** (Chapter 18, step 5a; pre-registered)
+- **Looking for:** whether the f(T) extra pull bends light, i.e. whether there is gravitational slip.
+- **Found:**
+  - weak field: T = 4∇Φ·∇Ψ − 2|∇Ψ|² and T_μT^μ = |∇Φ − 2∇Ψ|²;
+  - built from T: Φ′ = Ψ′ = g_N/(1 + 𝒢′), so η = 1 exactly;
+  - built from T_μT^μ: the lensing pull is exactly g_N, so η = 0.
+- **Changed:** **the switch-off and extra pull must be functions of T,** so W = 1/[1 + (√(T/2)/T_c)²]. This is identical to the T_μT^μ form for rotation curves, but only this form bends light.
+
+**Does matter "lining up" set the strength of the extra pull?** (Chapter 18, steps 5–7; pre-registered)
+- **Looking for:** a source weight Ξ for ordered motion, rotation, or collective (N/(N + N₀)).
+- **Found:**
+  - weighting at the field point removes the extra pull in empty space (no lensing);
+  - source weighting passes the gate;
+  - motion and rotation weights are excluded by dwarf spheroidals (σ 8.8× too low) and by wide binaries (an ordered orbit gets the full own pull);
+  - the collective weight is excluded if Banik 2024 is right (N₀ ≥ 2,620 against ≤ 356 from Segue 1) and allowed with N₀ ≈ 7–18 if Chae's low-pull results are right.
+- **Changed:** the "magnetic" alignment refinement **does not work as formulated.** It survives only as a phenomenological few-body rule, with no covariant form.
+
+**Does motion relative to the CMB matter?** (Chapter 18, step 8; pre-registered)
+- **Looking for:** a CMB-aligned a₀ dipole, or a correlation of a₀ with peculiar velocity (Cosmicflows-4).
+- **Found:**
+  - dipole 0.35 dex, 73° from the CMB direction; its CMB component is 0.10 ± 0.10 dex (p = 0.32);
+  - ρ(a₀, |Vpec|) = 0.04 (p = 0.71, n = 107);
+  - a galaxy-frame alternative (−0.16 dex per 1000 km/s) is not excluded.
+- **Changed:** nothing. This is consistent with no preferred-frame effect inside bound systems (step 4c).
 
 ## 6. Chiral term and handedness: (λ/M_Pl)·φ·R·R̃
 
