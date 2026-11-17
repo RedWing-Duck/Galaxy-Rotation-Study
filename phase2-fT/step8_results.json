@@ -1,0 +1,35 @@
+{
+ "V_apex_kms": 370.56457785043983,
+ "8a": {
+  "n": 153,
+  "dipole_amplitude_dex": 0.34559255674613654,
+  "dipole_dir_l": 281.45062933885595,
+  "dipole_dir_b": -22.861781276892778,
+  "component_along_CMB_dex": 0.10221651568540788,
+  "component_perm_sd": 0.10398348848127777,
+  "p_component": 0.3248375812093953,
+  "angle_to_CMB_deg": 72.79617929072248,
+  "chance_angle_this_small": 0.35211412443628887
+ },
+ "8b_matched": 107,
+ "8b_unmatched": 46,
+ "8b": {
+  "n": 107,
+  "spearman_rho": 0.036788595214485256,
+  "p": 0.7067668066534823,
+  "partial_rho_given_distance": 0.0310407930046807,
+  "partial_p": 0.7509449558251059,
+  "slope_dex_per_1000kms": 0.15525521363207817,
+  "slope_95_lo": -0.4266916450186212,
+  "slope_95_hi": 0.772142078075171,
+  "median_abs_vpec": 202.0
+ },
+ "alternative_effect": {
+  "external_field_ms2_at_300": 1.965842434455715e-12,
+  "median_dlog_a0_at_300kms": -0.05033829905898979,
+  "median_dlog_a0_at_600kms": -0.09870228016902383,
+  "implied_slope_dex_per_1000kms": -0.16450380028170639,
+  "note": "approximate: noiseless mocks, catalogue nuisance, L5 external-field law with ge = 3 H0 v"
+ },
+ "reading": "no effect of motion relative to the CMB"
+}
