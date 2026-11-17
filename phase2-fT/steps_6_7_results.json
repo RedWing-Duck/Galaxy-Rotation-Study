@@ -1,0 +1,278 @@
+{
+ "S1_dwarfs": {
+  "O2_O3": {
+   "median_mass_ratio": 76.64071190211345,
+   "median_sigma_ratio": 8.754355154197526,
+   "excluded_by_sigma_ratio_gt_3": true,
+   "excluded_by_parenthetical_mass_ratio_gt_81": false
+  },
+  "O1_O4": {
+   "median_mass_ratio": 3.0743637843234937,
+   "median_sigma_ratio": 1.7518196908759467
+  },
+  "note": "catalogue M_dyn = 580 r_h sigma^2, so sigma_obs/sigma_pred = sqrt(mass ratio)"
+ },
+ "S2_lensing_by_type": {
+  "eta_disk": 0.9623990629596593,
+  "eta_disk_err": 0.09546965550464548,
+  "eta_bulge": 1.4294998132335173,
+  "eta_bulge_err": 0.10031554448643208,
+  "ratio": 1.4853503793295333,
+  "ratio_err": 0.18048774203109277,
+  "sigma_above_1": 2.689104389404581,
+  "note": "O1, O4 predict 1; O2, O3 predict <= 1 (bound only): no option is worse than baseline by this bound"
+ },
+ "S5_wide_binaries_O1_O2_O3": {
+  "own_pull_compatible_with_any": false,
+  "detail": {
+   "Chae 2023 @1e-8.91": false,
+   "Chae 2023 @1e-10.15": false,
+   "Chae 2024a (<~1e-10)": false,
+   "Chae 2024b (s>~5 kAU)": false,
+   "Banik 2024 (alpha_grav)": false
+  }
+ },
+ "scorecard": {
+  "O1": {
+   "S1": "pass (baseline)",
+   "S2": "tension 2.6-sigma-level, baseline",
+   "S3": "pass",
+   "S4": "does not explain",
+   "S5": "excluded (own pull)",
+   "S6": "pass"
+  },
+  "O2": {
+   "S1": "EXCLUDED",
+   "S2": "no better than baseline",
+   "S3": "pass",
+   "S4": "does not explain",
+   "S5": "excluded (ordered orbit, Xi=1)",
+   "S6": "pass"
+  },
+  "O3": {
+   "S1": "EXCLUDED",
+   "S2": "no better than baseline",
+   "S3": "pass",
+   "S4": "does not explain",
+   "S5": "excluded (ordered orbit, Xi=1)",
+   "S6": "pass"
+  },
+  "O4": {
+   "S1": "pass (N >> N0)",
+   "S2": "same as baseline",
+   "S3": "pass",
+   "S4": "does not explain",
+   "S5": "depends on N0 -> step 7",
+   "S6": "pass"
+  }
+ },
+ "step7": {
+  "published": {
+   "Chae 2023 @1e-8.91": {
+    "Xi2_range": null,
+    "N0_range": null
+   },
+   "Chae 2023 @1e-10.15": {
+    "Xi2_range": [
+     0.09772372209558111,
+     0.30619634336906754
+    ],
+    "N0_range": [
+     4.5317566434467205,
+     18.465859845615075
+    ]
+   },
+   "Chae 2024a (<~1e-10)": {
+    "Xi2_range": [
+     0.004764309868054156,
+     0.32508729738543474
+    ],
+    "N0_range": [
+     4.15219362948141,
+     417.78797672470495
+    ]
+   },
+   "Chae 2024b (s>~5 kAU)": {
+    "Xi2_range": [
+     0.005248074602497723,
+     0.21877616239495518
+    ],
+    "N0_range": [
+     7.141763792297503,
+     379.0921435926497
+    ]
+   },
+   "Banik 2024 (alpha_grav)": {
+    "Xi2_range": [
+     1e-08,
+     0.0007620790100254114
+    ],
+    "N0_range": [
+     2622.3997980384083,
+     199999998.0
+    ]
+   },
+   "Chae camp (all four jointly)": {
+    "Xi2_range": null,
+    "N0_range": null
+   }
+  },
+  "profiled": {
+   "Chae 2023 @1e-8.91": {
+    "Xi2_range": null,
+    "N0_range": null
+   },
+   "Chae 2023 @1e-10.15": {
+    "Xi2_range": [
+     0.07277798045368242,
+     0.22803420720004208
+    ],
+    "N0_range": [
+     6.770613955499703,
+     25.4808395002503
+    ]
+   },
+   "Chae 2024a (<~1e-10)": {
+    "Xi2_range": [
+     0.003908408957924025,
+     0.26546055619755415
+    ],
+    "N0_range": [
+     5.534075979678171,
+     509.7171773811285
+    ]
+   },
+   "Chae 2024b (s>~5 kAU)": {
+    "Xi2_range": [
+     0.00430526610491711,
+     0.17947336268325284
+    ],
+    "N0_range": [
+     9.143714978638585,
+     462.547359271421
+    ]
+   },
+   "Banik 2024 (alpha_grav)": {
+    "Xi2_range": [
+     1e-08,
+     0.0006223002851691602
+    ],
+    "N0_range": [
+     3211.882506025751,
+     199999998.0
+    ]
+   },
+   "Chae camp (all four jointly)": {
+    "Xi2_range": null,
+    "N0_range": null
+   }
+  },
+  "dwarf_bound": {
+   "0.17": {
+    "N_min": 1999.9999999999998,
+    "N0_max": 1048.0
+   },
+   "0.5": {
+    "N_min": 680.0,
+    "N0_max": 356.32
+   },
+   "1.5": {
+    "N_min": 226.66666666666666,
+    "N0_max": 118.77333333333333
+   }
+  },
+  "binding_dwarf": "Segue",
+  "windows": {
+   "published|Chae 2023 @1e-8.91|m=0.17": null,
+   "published|Chae 2023 @1e-8.91|m=0.5": null,
+   "published|Chae 2023 @1e-8.91|m=1.5": null,
+   "published|Chae 2023 @1e-10.15|m=0.17": [
+    4.5317566434467205,
+    18.465859845615075
+   ],
+   "published|Chae 2023 @1e-10.15|m=0.5": [
+    4.5317566434467205,
+    18.465859845615075
+   ],
+   "published|Chae 2023 @1e-10.15|m=1.5": [
+    4.5317566434467205,
+    18.465859845615075
+   ],
+   "published|Chae 2024a (<~1e-10)|m=0.17": [
+    4.15219362948141,
+    417.78797672470495
+   ],
+   "published|Chae 2024a (<~1e-10)|m=0.5": [
+    4.15219362948141,
+    356.32
+   ],
+   "published|Chae 2024a (<~1e-10)|m=1.5": [
+    4.15219362948141,
+    118.77333333333333
+   ],
+   "published|Chae 2024b (s>~5 kAU)|m=0.17": [
+    7.141763792297503,
+    379.0921435926497
+   ],
+   "published|Chae 2024b (s>~5 kAU)|m=0.5": [
+    7.141763792297503,
+    356.32
+   ],
+   "published|Chae 2024b (s>~5 kAU)|m=1.5": [
+    7.141763792297503,
+    118.77333333333333
+   ],
+   "published|Banik 2024 (alpha_grav)|m=0.17": null,
+   "published|Banik 2024 (alpha_grav)|m=0.5": null,
+   "published|Banik 2024 (alpha_grav)|m=1.5": null,
+   "published|Chae camp (all four jointly)|m=0.17": null,
+   "published|Chae camp (all four jointly)|m=0.5": null,
+   "published|Chae camp (all four jointly)|m=1.5": null,
+   "profiled|Chae 2023 @1e-8.91|m=0.17": null,
+   "profiled|Chae 2023 @1e-8.91|m=0.5": null,
+   "profiled|Chae 2023 @1e-8.91|m=1.5": null,
+   "profiled|Chae 2023 @1e-10.15|m=0.17": [
+    6.770613955499703,
+    25.4808395002503
+   ],
+   "profiled|Chae 2023 @1e-10.15|m=0.5": [
+    6.770613955499703,
+    25.4808395002503
+   ],
+   "profiled|Chae 2023 @1e-10.15|m=1.5": [
+    6.770613955499703,
+    25.4808395002503
+   ],
+   "profiled|Chae 2024a (<~1e-10)|m=0.17": [
+    5.534075979678171,
+    509.7171773811285
+   ],
+   "profiled|Chae 2024a (<~1e-10)|m=0.5": [
+    5.534075979678171,
+    356.32
+   ],
+   "profiled|Chae 2024a (<~1e-10)|m=1.5": [
+    5.534075979678171,
+    118.77333333333333
+   ],
+   "profiled|Chae 2024b (s>~5 kAU)|m=0.17": [
+    9.143714978638585,
+    462.547359271421
+   ],
+   "profiled|Chae 2024b (s>~5 kAU)|m=0.5": [
+    9.143714978638585,
+    356.32
+   ],
+   "profiled|Chae 2024b (s>~5 kAU)|m=1.5": [
+    9.143714978638585,
+    118.77333333333333
+   ],
+   "profiled|Banik 2024 (alpha_grav)|m=0.17": null,
+   "profiled|Banik 2024 (alpha_grav)|m=0.5": null,
+   "profiled|Banik 2024 (alpha_grav)|m=1.5": null,
+   "profiled|Chae camp (all four jointly)|m=0.17": null,
+   "profiled|Chae camp (all four jointly)|m=0.5": null,
+   "profiled|Chae camp (all four jointly)|m=1.5": null
+  }
+ }
+}
