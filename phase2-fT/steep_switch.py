@@ -64,5 +64,5 @@ if __name__ == "__main__":
                rescue_points=rescue, n_pass_cassini_2sigma=len(passing), n_pass_cassini_3sigma=sum(r["cassini_3sigma"] for r in rows),
                min_Q2=min(valid_q, key=lambda r: r["Q2"]), min_dchi2_among_cassini_pass=(min(passing, key=lambda r: r["dchi2_over_s"]) if passing else None),
                n_non_monotonic=sum(r["status"] == "non-monotonic law" for r in rows), rows=rows)
-    json.dump(out, open(os.path.join(HERE, "steep_switch_results.json"), "w"), indent=1)
+    json.dump(out, open(os.path.join(HERE, "steep_switch_results.json"), "w"), indent=1, default=lambda o: o.item() if hasattr(o, "item") else str(o))
     print({k: v for k, v in out.items() if k != "rows"})
