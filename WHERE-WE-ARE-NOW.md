@@ -2246,6 +2246,25 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
   - The theory now has a derived rule for small systems inside larger ones, and the wide-binary dispute tests it directly.
   - **A sharper test is possible:** wide binaries aligned with the Galactic field should show more extra pull than those across it.
 
+### Four consequences of the external-field rule and the law's reach
+
+`phase2-fT/FOUR-TESTS-REPORT.md`; pre-registered.
+
+**What we tested.** The new external-field rule, and how far the law's pull reaches, in four places. A new solver for the full equation was checked against published values first (within 5%).
+
+**What we found.**
+- **The Local Group's turnaround radius is predicted 2× too large:** 2.05–2.31 Mpc against the measured 0.96 Mpc. Matching it would need 20× less visible mass.
+- **Dwarf satellites get worse with the rule:** the median miss grows from 3.7× to 9.3×.
+- **The Solar System rules the rule out.** The Milky Way's field should distort the Sun's gravity slightly (a "tide" on the planets). For this law it comes out about 16 times larger than Cassini allows (5×10⁻²⁶ against (3 ± 3)×10⁻²⁷ s⁻²). The cause is that the working law is MOND's "simple" form, which is known to fail this test.
+- **Wide binaries, solved in full, still match Chae's results** (1.32–1.34× Newton) and contradict Banik's.
+
+**What it means.**
+- **As it stands, the f(T) form with the working law fails the Solar System by about 16σ,** even though it suits Chae's wide binaries.
+- **Two ways out:**
+  - **a steeper switch-off** (μ reaching 1 faster above about 2a₀), a quick test with the new solver;
+  - **a field equation that is not AQUAL.** Phase 3b already found the AQUAL equation fits galaxies worse than the point-by-point law, and the Solar System tide is absent in "modified inertia" versions. But lensing requires the extra pull to bend light, which pure modified inertia does not.
+- **Reconciling these is now the central question for the theory.**
+
 ## 19. Theory exploration: the Planck scale as reference, or as one step in time
 
 > **THEORY EXPLORATION.** Not a pre-registered test; no data compared. `planck-exploration/PLANCK-EXPLORATION.md`.
@@ -2352,6 +2371,10 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 | Does the extra pull switch off at a galaxy's bound-region edge (≈ 0.35–1.2 Mpc)? | **No:** lensing beyond 0.3 Mpc is 13–17σ above an edge (even allowing 50% satellites); GAMA excludes both versions (Δχ² 12–17). Any switch-off lies beyond ≈ 2 Mpc | Ch. 18 |
 | Does it switch off at the turnaround radius (0.9–1.5 Mpc)? | **Not sharply:** lensing beyond it is ~10σ too strong (even with 50% satellites). A gradual taper to ~2–3 Mpc is only marginally disfavoured | Ch. 18 |
 | What rule do small systems inside larger ones follow (wide binaries)? | **Derived from the f(T) equation (AQUAL-type external field):** ⟨γ⟩ = 1.35 (published constants), 1.58 along / 1.25 across the Galactic field. Consistent with Chae's low-pull results; excluded if Banik's Newtonian result holds (12.7σ). Profiled constants: one Chae point off by 3.5σ | Ch. 18 |
+| Does the law predict the Local Group's turnaround radius? | **No:** 2.05–2.31 Mpc predicted vs 0.96 ± 0.03 measured (2.1×) | Ch. 18 |
+| Does the external-field rule help the dwarf spheroidals? | **No, it worsens them:** median miss 3.7 → 9.3 | Ch. 18 |
+| Does the Solar System allow the external-field tide? | **No:** Q₂ = 5×10⁻²⁶ s⁻² predicted vs Cassini (3 ± 3)×10⁻²⁷ (≈16σ); the f(T)/AQUAL form with this μ is excluded unless the switch is steeper or the equation is not AQUAL | Ch. 18 |
+| Wide binaries, full nonlinear solution? | ⟨γ⟩ = 1.32–1.34: Chae camp consistent, Banik excluded (published constants) | Ch. 18 |
 | Could the Planck length or Planck time be HFT's reference or time step? *(theory exploration)* | Not for galaxies: alone it is 61 orders too large; with the cosmic scale it gives exactly c·H₀ (already tested). As a time step, its only measurable trace is light dispersion; the simple linear Planck-scale version is disfavoured by Fermi burst timing. Needs a formula from the theory | Ch. 19 |
 | Which Planck-scale light/length effects survive published limits? *(theory exploration)* | Linear (necessarily handed) light step: excluded (polarisation < 10⁻¹⁶; timing < 0.1). Quadratic step: allowed. 47/88 μm force: allowed only below ~0.5/0.04 of gravity. Shear jitter: excluded; rotational (helix-like) jitter: untested | Ch. 19 |
 | Is helix-like (rotational) Planck jitter, a meV helix scalar, or a GW step allowed? *(theory exploration)* | Single-axis rotational jitter: excluded (Holometer 2021, < 0.25 t_P); 3D-entangled: untested. Helix-scalar mass undetermined; a 0.05 mm force needs 2–4 meV and coupling < 0.15–0.51 of gravity. GW step: untestable; f(T) gives c_g = c | Ch. 19 |
@@ -2530,7 +2553,7 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 | Ch. 15 | `docs/STUDY-ONCE-OVER-REVIEW-AND-PLAN.md`, `docs/SYMBOLIC-GATE.md`, `bitorsion-tests/ONCEOVER-1A-PREREGISTRATION.md`, `ONCEOVER-1B-PREREGISTRATION.md`, `ONCEOVER-1-REPORT.md`; `phase3b-solver/ONCEOVER-3-PREREGISTRATION.md`, `ONCEOVER-3-REPORT.md` |
 | Ch. 16 | `phase12b-sweep/GAPS-REPORT.md` (gaps 1–5, with `GAPS-1-2-` and `GAPS-3-4-PREREGISTRATION.md`, `phase3b-solver/GAP5-PREREGISTRATION.md`), `bitorsion-tests/GAPS-6-7-REPORT.md`, `BOUNDED-REFIT-REPORT.md` (and their pre-registrations) |
 | Ch. 17 | `torsion-tests/GAPS-9-11-REPORT.md`, `GAP9-PREREGISTRATION.md`; `phase12b-sweep/GAP10-PREREGISTRATION.md`, `GAP11-PREREGISTRATION.md`, `LIGHT-PREREGISTRATION.md`, `LIGHT-REPORT.md`; `data/lensing/brouwer2021/` |
-| Ch. 18 | `docs/MAGNETIC-TORSION-PLAN.md`, `docs/COSMIC-FRAME-PLAN.md`, `docs/COMBINED-PLAN-MAGNETIC-AND-COSMIC-FRAME.md`, `phase2-fT/STEPS-1-3-PREREGISTRATION.md`, `STEPS-1-3-REPORT.md`, `steps_1_3.py`, `STEP4-PREREGISTRATION.md`, `STEP4-REPORT.md`, `step4_highz.py`, `step4_sensitivity.py`, `step4_trend_only.py`, `STEP4B-PREREGISTRATION.md`, `STEP4B-REPORT.md`, `step4b_lambda.py`, `STEP4C-PREREGISTRATION.md`, `STEP4C-REPORT.md`, `step4c_tetrad.py`, `STEPS-5-8-PREREGISTRATION.md`, `STEP5-REPORT.md`, `step5_alignment.py`, `STEPS-6-7-PREREGISTRATION.md`, `STEPS-6-7-REPORT.md`, `steps_6_7.py`, `STEP8-REPORT.md`, `step8_cmbframe.py`, `EDGE-LENSING-PREREGISTRATION.md`, `EDGE-LENSING-REPORT.md`, `edge_lensing.py`, `edge_lensing_binavg.py`, `TURNAROUND-AND-EFE-PREREGISTRATION.md`, `TURNAROUND-AND-EFE-REPORT.md`, `turnaround_lensing.py`, `efe_wide_binaries.py`; `data/cf4/` (Cosmicflows-4); `data/highz/` (RC100 Table 3, `SOURCE.md`) |
+| Ch. 18 | `docs/MAGNETIC-TORSION-PLAN.md`, `docs/COSMIC-FRAME-PLAN.md`, `docs/COMBINED-PLAN-MAGNETIC-AND-COSMIC-FRAME.md`, `phase2-fT/STEPS-1-3-PREREGISTRATION.md`, `STEPS-1-3-REPORT.md`, `steps_1_3.py`, `STEP4-PREREGISTRATION.md`, `STEP4-REPORT.md`, `step4_highz.py`, `step4_sensitivity.py`, `step4_trend_only.py`, `STEP4B-PREREGISTRATION.md`, `STEP4B-REPORT.md`, `step4b_lambda.py`, `STEP4C-PREREGISTRATION.md`, `STEP4C-REPORT.md`, `step4c_tetrad.py`, `STEPS-5-8-PREREGISTRATION.md`, `STEP5-REPORT.md`, `step5_alignment.py`, `STEPS-6-7-PREREGISTRATION.md`, `STEPS-6-7-REPORT.md`, `steps_6_7.py`, `STEP8-REPORT.md`, `step8_cmbframe.py`, `EDGE-LENSING-PREREGISTRATION.md`, `EDGE-LENSING-REPORT.md`, `edge_lensing.py`, `edge_lensing_binavg.py`, `TURNAROUND-AND-EFE-PREREGISTRATION.md`, `TURNAROUND-AND-EFE-REPORT.md`, `turnaround_lensing.py`, `efe_wide_binaries.py`, `FOUR-TESTS-PREREGISTRATION.md`, `FOUR-TESTS-REPORT.md`, `lg_turnaround.py`, `dwarfs_efe.py`, `aqual_efe.py`, `solar_q2_binaries.py`; `data/cf4/` (Cosmicflows-4); `data/highz/` (RC100 Table 3, `SOURCE.md`) |
 | Ch. 19 (exploration) | `planck-exploration/` (`PLANCK-EXPLORATION.md`, `planck_numbers.py`, `PLANCK-TESTS-PROPOSAL.md`, `STEP0-AND-LOW-EFFORT-PREREGISTRATION.md`, `STEP0-AND-LOW-EFFORT-REPORT.md`, `step0_low_effort.py`, `s1_readoff.py`, `NEXT-STEPS-PREREGISTRATION.md`, `NEXT-STEPS-REPORT.md`, `next_steps.py`) |
 | Whole study in one document | `HFT-STUDY-COMPLETE-OVERVIEW.md` (with every formula), `HFT-STUDY-DATA-APPENDIX.md` (data sources; written 10 November) |
 | Results we have not checked | `external/2026-11-06-simulations-handoff/` |

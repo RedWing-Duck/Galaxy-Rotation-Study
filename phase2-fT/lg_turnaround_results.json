@@ -1,0 +1,21 @@
+{
+ "t0_Gyr": 13.795285727453892,
+ "R0_observed": 0.96,
+ "R0_err": 0.03,
+ "R_ta_Mpc": {
+  "published|low (MW 6.15 + M31 10 + gas 0)": 2.0465385895684696,
+  "published|mid (MW 6.15 + M31 12.5 + gas 0.5)": 2.1361144473342253,
+  "published|high (MW 6.15 + M31 15 + gas 1)": 2.21574639715312,
+  "profiled|low (MW 6.15 + M31 10 + gas 0)": 2.13684666517488,
+  "profiled|mid (MW 6.15 + M31 12.5 + gas 0.5)": 2.2303131909421925,
+  "profiled|high (MW 6.15 + M31 15 + gas 1)": 2.3133916473461533
+ },
+ "predicted_range_Mpc": [
+  2.0465385895684696,
+  2.3133916473461533
+ ],
+ "reading": "inconsistent",
+ "miss_factor": 2.131811030800489,
+ "miss_sigma_obs_only": 36.21795298561565,
+ "visible_mass_needed_for_0.96Mpc_published": 7913045874.310394
+}
