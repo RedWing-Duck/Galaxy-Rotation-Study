@@ -31,6 +31,15 @@ out["GRB090510_delay_s_for_xi1_linear"] = (dE / EP_GeV) * I / H0
 out["xi1_bound_from_EQG1_gt_7.6EP"] = 1 / 7.6
 out["xi2_bound_from_EQG2_gt_1.3e11GeV"] = (EP_GeV / 1.3e11) ** 2
 out["GRB090510_delay_s_for_xi2_1_quadratic"] = 1.5 * (dE / EP_GeV) ** 2 * quad(lambda zz: (1 + zz) ** 2 / np.sqrt(Om * (1 + zz) ** 3 + 1 - Om), 0, z)[0] / H0
+# dark-energy length l_L = (hbar c / rho_L c^2)^(1/4) = (8 pi/(3 Omega_L))^(1/4) sqrt(l_P R_H)
+OL = 1 - Om
+rhoLc2 = OL * 3 * H0**2 * c**2 / (8 * np.pi * G)
+out["dark_energy_length_m"] = (hbar * c / rhoLc2) ** 0.25
+out["dark_energy_length_over_sqrt_lP_RH"] = out["dark_energy_length_m"] / out["sqrt_lP_RH_m"]
+out["(8pi/(3 Omega_L))^(1/4)"] = (8 * np.pi / (3 * OL)) ** 0.25
+# LHAASO GRB 221009A (arXiv:2402.06009): E_QG,1 > 10 E_P, E_QG,2 > 6e-8 E_P
+out["xi1_bound_LHAASO"] = 1 / 10
+out["xi2_bound_LHAASO"] = (1 / 6e-8) ** 2
 json.dump(out, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "planck_numbers.json"), "w"), indent=1)
 for k, v in out.items():
     print(f"{k:40s} {v:.4g}")

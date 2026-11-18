@@ -2243,6 +2243,14 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 
 **What it means.** Neither reading changes anything for galaxies. Testing either needs a formula from the theory for how the Planck tick, or the Planck-unit helix, enters. It may connect to Phase 10's still-missing "flattening factor".
 
+**Proposed tests (not run):** `planck-exploration/PLANCK-TESTS-PROPOSAL.md`.
+- **Light:** time of flight, handed light, gravity against light, and direction dependence.
+- **The 0.05 mm length:** short-range gravity, Planck-scale position jitter (Holometer), and clock noise.
+- **Two simple versions are already excluded by published limits:**
+  - a light-speed change proportional to energy at Planck strength (LHAASO);
+  - a gravity-strength force with a range of 47–88 μm (Eöt-Wash 2020).
+- **A new link:** the 0.05 mm length is the dark-energy length (88 μm) up to a factor of 1.87.
+
 ## Where things stand
 
 | Question | Answer | Where |

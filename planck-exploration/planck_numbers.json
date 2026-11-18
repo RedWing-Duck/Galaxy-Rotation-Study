@@ -20,5 +20,10 @@
  "GRB090510_delay_s_for_xi1_linear": 1.163124301515621,
  "xi1_bound_from_EQG1_gt_7.6EP": 0.13157894736842105,
  "xi2_bound_from_EQG2_gt_1.3e11GeV": 8823644029447876.0,
- "GRB090510_delay_s_for_xi2_1_quadratic": 6.4620719609089996e-18
+ "GRB090510_delay_s_for_xi2_1_quadratic": 6.4620719609089996e-18,
+ "dark_energy_length_m": 8.807740193782691e-05,
+ "dark_energy_length_over_sqrt_lP_RH": 1.87006631890975,
+ "(8pi/(3 Omega_L))^(1/4)": 1.8700663189097502,
+ "xi1_bound_LHAASO": 0.1,
+ "xi2_bound_LHAASO": 277777777777777.8
 }
