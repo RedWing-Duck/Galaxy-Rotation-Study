@@ -1,0 +1,663 @@
+{
+ "npts": 3168,
+ "chi2_min": 16258.898899356804,
+ "chi2_current_family_best": 16258.898899356804,
+ "scale": 5.137092859196462,
+ "rows": {
+  "F1_alpha1": {
+   "a0": 1.1131643621787645e-10,
+   "sparc_chi2": 16422.368301737675,
+   "S1_dchi2_over_s": 31.821383584341362,
+   "S1": false,
+   "S2_mw_chi2pt": 6.751396475387322,
+   "S2": false,
+   "S3": {
+    "extra_Mars": 1.113164313646822e-10,
+    "extra_Saturn": 1.1131624432482146e-10,
+    "reading": "EXCLUDED",
+    "reading_loose_Mars": "EXCLUDED"
+   },
+   "S3_pass": false,
+   "S4": {
+    "Q2": -1.0514635657842008e-25,
+    "Q2_alt": -6.163088908180043e-26,
+    "cassini_pass": false,
+    "mu_e": 0.6580219531286298,
+    "L_e": 0.3419712995939565,
+    "gamma": {
+     "1e-8.91": 1.0828145910865623,
+     "1e-10.15": 1.3662915530255433,
+     "1e-10.5": 1.371982767884508
+    }
+   },
+   "S4_pass": false,
+   "S5": "Chae camp",
+   "S6": {
+    "chi2": 128.13960558114803,
+    "chi2_dof": 1.2943394503146266
+   },
+   "S6_pass": true,
+   "S7": {
+    "chi2_at_sparc_a0": 51.16622698181232,
+    "log_a0_lens": -9.783280762334073,
+    "err_dex": 0.03049999999999997,
+    "consistent": true
+   },
+   "survives_local": false,
+   "survives_AQUAL": false
+  },
+  "F1_alpha1.5": {
+   "a0": 1.1215953380373074e-10,
+   "sparc_chi2": 17314.60741184361,
+   "S1_dchi2_over_s": 205.50699421305393,
+   "S1": false,
+   "S2_mw_chi2pt": 19.86757509997999,
+   "S2": false,
+   "S3": {
+    "extra_Mars": 1.567175364765158e-14,
+    "extra_Saturn": 9.854489160497114e-14,
+    "reading": "EXCLUDED",
+    "reading_loose_Mars": "EXCLUDED"
+   },
+   "S3_pass": false,
+   "S4": {
+    "Q2": 1.2831375273578825e-26,
+    "Q2_alt": 1.2358497234655512e-26,
+    "cassini_pass": false,
+    "mu_e": 0.8071850850480005,
+    "L_e": 0.2750336003144909,
+    "gamma": {
+     "1e-8.91": 1.0175950582784201,
+     "1e-10.15": 1.1395799759901943,
+     "1e-10.5": 1.1403895253646665
+    }
+   },
+   "S4_pass": false,
+   "S5": "neither",
+   "S6": {
+    "chi2": 168.43009041854316,
+    "chi2_dof": 1.7013140446317492
+   },
+   "S6_pass": false,
+   "S7": {
+    "chi2_at_sparc_a0": 55.77259292339087,
+    "log_a0_lens": -9.755585838850925,
+    "err_dex": 0.029499999999999638,
+    "consistent": true
+   },
+   "survives_local": false,
+   "survives_AQUAL": false
+  },
+  "F1_alpha2": {
+   "a0": 1.1082711950898234e-10,
+   "sparc_chi2": 18762.801122640136,
+   "S1_dchi2_over_s": 487.4161888665936,
+   "S1": false,
+   "S2_mw_chi2pt": 28.58821108124181,
+   "S2": false,
+   "S3": {
+    "extra_Mars": 2.405310902246998e-18,
+    "extra_Saturn": 9.51051997465865e-17,
+    "reading": "ALLOWED",
+    "reading_loose_Mars": "ALLOWED"
+   },
+   "S3_pass": true,
+   "S4": {
+    "Q2": 1.8123228863704325e-26,
+    "Q2_alt": 1.708226190527072e-26,
+    "cassini_pass": false,
+    "mu_e": 0.888152222031312,
+    "L_e": 0.21127599952076687,
+    "gamma": {
+     "1e-8.91": 1.0039755637364192,
+     "1e-10.15": 1.0560819810764945,
+     "1e-10.5": 1.0554384957679255
+    }
+   },
+   "S4_pass": false,
+   "S5": "neither",
+   "S6": {
+    "chi2": 236.50970535510632,
+    "chi2_dof": 2.3889869227788516
+   },
+   "S6_pass": false,
+   "S7": {
+    "chi2_at_sparc_a0": 58.50641333610463,
+    "log_a0_lens": -9.750657277047438,
+    "err_dex": 0.029499999999999638,
+    "consistent": true
+   },
+   "survives_local": false,
+   "survives_AQUAL": false
+  },
+  "F1_alpha3": {
+   "a0": 1.0986135005155015e-10,
+   "sparc_chi2": 21617.45016341823,
+   "S1_dchi2_over_s": 1043.1096752453109,
+   "S1": false,
+   "S2_mw_chi2pt": 37.16841427712064,
+   "S2": false,
+   "S3": {
+    "extra_Mars": 6.780032695839845e-26,
+    "extra_Saturn": 1.0599804926014264e-22,
+    "reading": "ALLOWED",
+    "reading_loose_Mars": "ALLOWED"
+   },
+   "S3_pass": true,
+   "S4": {
+    "Q2": 1.0682912592205422e-26,
+    "Q2_alt": 1.0584504449146421e-26,
+    "cassini_pass": false,
+    "mu_e": 0.9586852621157695,
+    "L_e": 0.11897955596523054,
+    "gamma": {
+     "1e-8.91": 1.0002372542903968,
+     "1e-10.15": 1.0055329412073648,
+     "1e-10.5": 1.0046696734293519
+    }
+   },
+   "S4_pass": false,
+   "S5": "Banik camp",
+   "S6": {
+    "chi2": 324.377020744443,
+    "chi2_dof": 3.2765355630751816
+   },
+   "S6_pass": false,
+   "S7": {
+    "chi2_at_sparc_a0": 60.04109082976726,
+    "log_a0_lens": -9.749365087436281,
+    "err_dex": 0.029499999999999638,
+    "consistent": true
+   },
+   "survives_local": false,
+   "survives_AQUAL": false
+  },
+  "F1_alpha4": {
+   "a0": 1.1107007755232859e-10,
+   "sparc_chi2": 23851.963600266983,
+   "S1_dchi2_over_s": 1478.0859347942323,
+   "S1": false,
+   "S2_mw_chi2pt": 40.049113712838256,
+   "S2": false,
+   "S3": {
+    "extra_Mars": 2.2858918601444753e-33,
+    "extra_Saturn": 1.413041145591276e-28,
+    "reading": "ALLOWED",
+    "reading_loose_Mars": "ALLOWED"
+   },
+   "S3_pass": true,
+   "S4": {
+    "Q2": 6.499360291791493e-27,
+    "Q2_alt": 6.503653242166384e-27,
+    "cassini_pass": true,
+    "mu_e": 0.9826981213028909,
+    "L_e": 0.06749930725958785,
+    "gamma": {
+     "1e-8.91": 1.000017133400074,
+     "1e-10.15": 0.9958450164352389,
+     "1e-10.5": 0.995637008375076
+    }
+   },
+   "S4_pass": true,
+   "S5": "Banik camp",
+   "S6": {
+    "chi2": 362.73294916442785,
+    "chi2_dof": 3.663969183479069
+   },
+   "S6_pass": false,
+   "S7": {
+    "chi2_at_sparc_a0": 58.47830912049373,
+    "log_a0_lens": -9.74929139571462,
+    "err_dex": 0.029499999999999638,
+    "consistent": true
+   },
+   "survives_local": false,
+   "survives_AQUAL": false
+  },
+  "F1_alpha6": {
+   "a0": 1.1236345292162921e-10,
+   "sparc_chi2": 26548.50529730933,
+   "S1_dchi2_over_s": 2003.001830019871,
+   "S1": false,
+   "S2_mw_chi2pt": 42.15895397567004,
+   "S2": false,
+   "S3": {
+    "extra_Mars": 3.0913261607417714e-48,
+    "extra_Saturn": 2.987514629328329e-40,
+    "reading": "ALLOWED",
+    "reading_loose_Mars": "ALLOWED"
+   },
+   "S3_pass": true,
+   "S4": {
+    "Q2": 3.00736600608136e-27,
+    "Q2_alt": 3.0205713418720912e-27,
+    "cassini_pass": true,
+    "mu_e": 0.996567860622469,
+    "L_e": 0.02046641195610506,
+    "gamma": {
+     "1e-8.91": 1.0000002519507216,
+     "1e-10.15": 0.9957458330860316,
+     "1e-10.5": 0.9965104643424832
+    }
+   },
+   "S4_pass": true,
+   "S5": "Banik camp",
+   "S6": {
+    "chi2": 393.72800269641874,
+    "chi2_dof": 3.977050532287058
+   },
+   "S6_pass": false,
+   "S7": {
+    "chi2_at_sparc_a0": 56.83593847021721,
+    "log_a0_lens": -9.749286960390194,
+    "err_dex": 0.029499999999999638,
+    "consistent": true
+   },
+   "survives_local": false,
+   "survives_AQUAL": false
+  },
+  "F2_alpha0.5": {
+   "a0": 1.0458191529958534e-10,
+   "sparc_chi2": 16321.363683311954,
+   "S1_dchi2_over_s": 12.159559047745429,
+   "S1": false,
+   "S2_mw_chi2pt": 9.428571353131108,
+   "S2": false,
+   "S3": {
+    "extra_Mars": 0.0,
+    "extra_Saturn": 0.0,
+    "reading": "ALLOWED",
+    "reading_loose_Mars": "ALLOWED"
+   },
+   "S3_pass": true,
+   "S4": {
+    "Q2": 2.68640963636369e-26,
+    "Q2_alt": 1.5484465937402832e-26,
+    "cassini_pass": false,
+    "mu_e": 0.6973108246878258,
+    "L_e": 0.3503142325442259,
+    "gamma": {
+     "1e-8.91": 1.0330207279422976,
+     "1e-10.15": 1.2869968217667334,
+     "1e-10.5": 1.292048823891694
+    }
+   },
+   "S4_pass": false,
+   "S5": "neither",
+   "S6": {
+    "chi2": 124.79035549136654,
+    "chi2_dof": 1.2605086413269349
+   },
+   "S6_pass": true,
+   "S7": {
+    "chi2_at_sparc_a0": 58.83822298594935,
+    "log_a0_lens": -9.783042028930623,
+    "err_dex": 0.03049999999999997,
+    "consistent": true
+   },
+   "survives_local": false,
+   "survives_AQUAL": false
+  },
+  "F2_alpha1": {
+   "a0": 9.158145325290124e-11,
+   "sparc_chi2": 17371.86053464789,
+   "S1_dchi2_over_s": 216.65203760112195,
+   "S1": false,
+   "S2_mw_chi2pt": 18.988333769378222,
+   "S2": false,
+   "S3": {
+    "extra_Mars": 0.0,
+    "extra_Saturn": 0.0,
+    "reading": "ALLOWED",
+    "reading_loose_Mars": "ALLOWED"
+   },
+   "S3_pass": true,
+   "S4": {
+    "Q2": 2.602499704867886e-26,
+    "Q2_alt": 2.600749084666153e-26,
+    "cassini_pass": false,
+    "mu_e": 0.8819087407018831,
+    "L_e": 0.34651607507016857,
+    "gamma": {
+     "1e-8.91": 1.0000031103305944,
+     "1e-10.15": 1.0280435159814285,
+     "1e-10.5": 1.025280426050627
+    }
+   },
+   "S4_pass": false,
+   "S5": "Banik camp",
+   "S6": {
+    "chi2": 210.60047950594375,
+    "chi2_dof": 2.1272775707671085
+   },
+   "S6_pass": false,
+   "S7": {
+    "chi2_at_sparc_a0": 77.27588990209502,
+    "log_a0_lens": -9.783763586786101,
+    "err_dex": 0.03049999999999997,
+    "consistent": true
+   },
+   "survives_local": false,
+   "survives_AQUAL": false
+  },
+  "F2_alpha1.5": {
+   "a0": 1.0866936688785808e-10,
+   "sparc_chi2": 21004.07764959927,
+   "S1_dchi2_over_s": 923.708969314738,
+   "S1": false,
+   "S2_mw_chi2pt": 10.588175655518063,
+   "S2": false,
+   "S3": {
+    "extra_Mars": 0.0,
+    "extra_Saturn": 0.0,
+    "reading": "ALLOWED",
+    "reading_loose_Mars": "ALLOWED"
+   },
+   "S3_pass": true,
+   "S4": {
+    "Q2": 2.7075252342510763e-26,
+    "Q2_alt": 2.7115018108794994e-26,
+    "cassini_pass": false,
+    "mu_e": 0.9177530598320126,
+    "L_e": 0.44227454874871547,
+    "gamma": {
+     "1e-8.91": 1.000000649424646,
+     "1e-10.15": 0.9721424487255194,
+     "1e-10.5": 0.9636269942806431
+    }
+   },
+   "S4_pass": false,
+   "S5": "Banik camp",
+   "S6": {
+    "chi2": 201.68482170639948,
+    "chi2_dof": 2.0372204212767624
+   },
+   "S6_pass": false,
+   "S7": {
+    "chi2_at_sparc_a0": 52.241064803171064,
+    "log_a0_lens": -9.79400727096234,
+    "err_dex": 0.030999999999999694,
+    "consistent": true
+   },
+   "survives_local": false,
+   "survives_AQUAL": false
+  },
+  "F2_alpha2": {
+   "a0": 1.2062049646186523e-10,
+   "sparc_chi2": 24618.789351325817,
+   "S1_dchi2_over_s": 1627.3582512730084,
+   "S1": false,
+   "S2_mw_chi2pt": 6.059625555581961,
+   "S2": false,
+   "S3": {
+    "extra_Mars": 0.0,
+    "extra_Saturn": 0.0,
+    "reading": "ALLOWED",
+    "reading_loose_Mars": "ALLOWED"
+   },
+   "S3_pass": true,
+   "S4": {
+    "Q2": 2.929692342020015e-26,
+    "Q2_alt": 2.933854132092953e-26,
+    "cassini_pass": false,
+    "mu_e": 0.9420482401077803,
+    "L_e": 0.48716044345586035,
+    "gamma": {
+     "1e-8.91": 1.000000747208582,
+     "1e-10.15": 0.9379207459124943,
+     "1e-10.5": 0.9273985198453141
+    }
+   },
+   "S4_pass": false,
+   "S5": "neither",
+   "S6": {
+    "chi2": 188.9929954921331,
+    "chi2_dof": 1.909020156486193
+   },
+   "S6_pass": false,
+   "S7": {
+    "chi2_at_sparc_a0": 41.25745617632976,
+    "log_a0_lens": -9.799698545948688,
+    "err_dex": 0.030999999999999694,
+    "consistent": true
+   },
+   "survives_local": false,
+   "survives_AQUAL": false
+  },
+  "F2_alpha3": {
+   "a0": 1.276024345842594e-10,
+   "sparc_chi2": 28821.924997620852,
+   "S1_dchi2_over_s": 2445.551685088508,
+   "S1": false,
+   "S2_mw_chi2pt": 3.949386161238853,
+   "S2": false,
+   "S3": {
+    "extra_Mars": 0.0,
+    "extra_Saturn": 0.0,
+    "reading": "ALLOWED",
+    "reading_loose_Mars": "ALLOWED"
+   },
+   "S3_pass": true,
+   "S4": {
+    "Q2": 2.622013722363526e-26,
+    "Q2_alt": 2.6268815895065634e-26,
+    "cassini_pass": false,
+    "mu_e": 0.9899186787395349,
+    "L_e": 0.1614830737579893,
+    "gamma": {
+     "1e-8.91": 1.0000008487660328,
+     "1e-10.15": 0.8975478455159873,
+     "1e-10.5": 0.9246401411651904
+    }
+   },
+   "S4_pass": false,
+   "S5": "neither",
+   "S6": {
+    "chi2": 184.68447500951,
+    "chi2_dof": 1.8654997475708082
+   },
+   "S6_pass": false,
+   "S7": {
+    "chi2_at_sparc_a0": 36.86158140508378,
+    "log_a0_lens": -9.805479641399959,
+    "err_dex": 0.031500000000000306,
+    "consistent": true
+   },
+   "survives_local": false,
+   "survives_AQUAL": false
+  },
+  "F3_delta0.5": {
+   "a0": 1.0458191529958534e-10,
+   "sparc_chi2": 16321.363683311954,
+   "S1_dchi2_over_s": 12.159559047745429,
+   "S1": false,
+   "S2_mw_chi2pt": 9.428571353131108,
+   "S2": false,
+   "S3": {
+    "extra_Mars": -0.0,
+    "extra_Saturn": -0.0,
+    "reading": "ALLOWED",
+    "reading_loose_Mars": "ALLOWED"
+   },
+   "S3_pass": true,
+   "S4": {
+    "Q2": 2.68640963636369e-26,
+    "Q2_alt": 1.5484465937402832e-26,
+    "cassini_pass": false,
+    "mu_e": 0.6973108246878258,
+    "L_e": 0.3503142325442259,
+    "gamma": {
+     "1e-8.91": 1.0330207279422976,
+     "1e-10.15": 1.2869968217667334,
+     "1e-10.5": 1.292048823891694
+    }
+   },
+   "S4_pass": false,
+   "S5": "neither",
+   "S6": {
+    "chi2": 124.79035549136654,
+    "chi2_dof": 1.2605086413269349
+   },
+   "S6_pass": true,
+   "S7": {
+    "chi2_at_sparc_a0": 58.83822298594935,
+    "log_a0_lens": -9.783042028930623,
+    "err_dex": 0.03049999999999997,
+    "consistent": true
+   },
+   "survives_local": false,
+   "survives_AQUAL": false
+  },
+  "F3_delta1": {
+   "a0": 1.0804345446662363e-10,
+   "sparc_chi2": 18818.5166701931,
+   "S1_dchi2_over_s": 498.2619238143711,
+   "S1": false,
+   "S2_mw_chi2pt": 30.601046911408655,
+   "S2": false,
+   "S3": {
+    "extra_Mars": -0.0,
+    "extra_Saturn": -0.0,
+    "reading": "ALLOWED",
+    "reading_loose_Mars": "ALLOWED"
+   },
+   "S3_pass": true,
+   "S4": {
+    "Q2": 1.8299880768859887e-26,
+    "Q2_alt": 1.8293542972926048e-26,
+    "cassini_pass": false,
+    "mu_e": 0.9148440429524713,
+    "L_e": 0.2146215108691554,
+    "gamma": {
+     "1e-8.91": 1.0000086372003736,
+     "1e-10.15": 1.0250187373651518,
+     "1e-10.5": 1.023829175815703
+    }
+   },
+   "S4_pass": false,
+   "S5": "Banik camp",
+   "S6": {
+    "chi2": 263.8224212596425,
+    "chi2_dof": 2.664872942016591
+   },
+   "S6_pass": false,
+   "S7": {
+    "chi2_at_sparc_a0": 62.1744234486667,
+    "log_a0_lens": -9.75065656125822,
+    "err_dex": 0.029499999999999638,
+    "consistent": true
+   },
+   "survives_local": false,
+   "survives_AQUAL": false
+  },
+  "F3_delta2": {
+   "a0": 1.1068953443217429e-10,
+   "sparc_chi2": 24086.283421999015,
+   "S1_dchi2_over_s": 1523.6992472560755,
+   "S1": false,
+   "S2_mw_chi2pt": 40.58426139441968,
+   "S2": false,
+   "S3": {
+    "extra_Mars": -0.0,
+    "extra_Saturn": -0.0,
+    "reading": "ALLOWED",
+    "reading_loose_Mars": "ALLOWED"
+   },
+   "S3_pass": true,
+   "S4": {
+    "Q2": 4.9550816563193665e-27,
+    "Q2_alt": 4.9700987668045886e-27,
+    "cassini_pass": true,
+    "mu_e": 0.993746986069875,
+    "L_e": 0.049486392178084364,
+    "gamma": {
+     "1e-8.91": 1.0000001958111189,
+     "1e-10.15": 0.9903527203931342,
+     "1e-10.5": 0.9901870519095245
+    }
+   },
+   "S4_pass": true,
+   "S5": "Banik camp",
+   "S6": {
+    "chi2": 372.5327735807042,
+    "chi2_dof": 3.762957308896002
+   },
+   "S6_pass": false,
+   "S7": {
+    "chi2_at_sparc_a0": 58.970293968623366,
+    "log_a0_lens": -9.749291395990598,
+    "err_dex": 0.029499999999999638,
+    "consistent": true
+   },
+   "survives_local": false,
+   "survives_AQUAL": false
+  },
+  "F3_delta3": {
+   "a0": 1.1240509122124166e-10,
+   "sparc_chi2": 26749.32739958868,
+   "S1_dchi2_over_s": 2042.094388356604,
+   "S1": false,
+   "S2_mw_chi2pt": 42.33279892058516,
+   "S2": false,
+   "S3": {
+    "extra_Mars": -0.0,
+    "extra_Saturn": -0.0,
+    "reading": "ALLOWED",
+    "reading_loose_Mars": "ALLOWED"
+   },
+   "S3_pass": true,
+   "S4": {
+    "Q2": 2.122516363300894e-27,
+    "Q2_alt": 2.1361241119574764e-27,
+    "cassini_pass": true,
+    "mu_e": 0.999834561982001,
+    "L_e": 0.0035093910533471125,
+    "gamma": {
+     "1e-8.91": 1.0000001388730155,
+     "1e-10.15": 0.9966194472468058,
+     "1e-10.5": 0.9985272314111825
+    }
+   },
+   "S4_pass": true,
+   "S5": "Banik camp",
+   "S6": {
+    "chi2": 397.28079200048006,
+    "chi2_dof": 4.012937292934142
+   },
+   "S6_pass": false,
+   "S7": {
+    "chi2_at_sparc_a0": 56.783813139225835,
+    "log_a0_lens": -9.74928696039029,
+    "err_dex": 0.029499999999999638,
+    "consistent": true
+   },
+   "survives_local": false,
+   "survives_AQUAL": false
+  }
+ },
+ "survivors_AQUAL": [],
+ "survivors_local": [],
+ "S8_LG_turnaround_Mpc": {},
+ "reading": "no shape works",
+ "context_current_law_extra": {
+  "F0 SPARC-best (gc 1.90e-10, n 1.5)": {
+   "a0": 8.12680292053602e-11,
+   "S2_mw": 6.075199839799553,
+   "S3": "ALLOWED",
+   "S6": 1.2272516991387357
+  },
+  "F0 published (gc 2.30e-10, n 2)": {
+   "a0": 8.354e-11,
+   "S2_mw": 3.3558593803828574,
+   "S3": "ALLOWED",
+   "S6": 1.1875892887306754
+  },
+  "F0 Milky-Way choice (gc 3.99e-10, n 2)": {
+   "a0": 9.956e-11,
+   "S2_mw": 0.9529833745408101,
+   "S3": "ALLOWED",
+   "S6": 1.3873901935310275
+  }
+ },
+ "note_identical_shapes": "F2_alpha0.5 and F3_delta0.5 are the same function (1/(1-exp(-sqrt y)))"
+}

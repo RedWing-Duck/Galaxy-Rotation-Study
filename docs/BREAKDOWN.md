@@ -1,6 +1,6 @@
 # Helix Field Theory, tested against the sky: breakdown by Lagrangian term
 
-*Theory: Helix Field Theory (HFT), by Clinton Desveaux. Testing and analysis: [author]. The current Lagrangian, with every fix and addition marked, is in `hft_lagrangian_v18.png` beside this file (v18 adds the steeper-switch test: no switch fits galaxies and passes Cassini; v17 marks the AQUAL-form external-field rule as excluded by Cassini with the working law's μ; v16 adds the derived external-field rule for small systems and the turnaround-radius test; v15 adds the bound-region-edge lensing test: no switch-off at the edge; v14 adds steps 5–8 and writes the switch-off with the torsion scalar T, which step 5 showed is required for light bending; v13 adds the tetrad check, step 4c, which withdraws v12's Λ reference and removes the rest-frame requirement inside bound systems; v12 adds the time-independent Λ reference, step 4b; v11 adds the step-4 redshift test: the constants do not grow with H(z); v10 adds Chapter 18; v9 the light-bending test; v8 the Chapter 17 tests; earlier: v3 added the derived f(T) candidate in teal; v4 the full field-equation test; v5 the once-over checks; v6 the Phase 12b sweep; v7 the Chapter 16 gap checks, which correct v6's switch-steepness claim; v2 is the reviewed version without them). The original is `hft_lagrangian.webp`.*
+*Theory: Helix Field Theory (HFT), by Clinton Desveaux. Testing and analysis: [author]. The current Lagrangian, with every fix and addition marked, is in `hft_lagrangian_v19.png` beside this file (v19 adds the shape exploration: no shape fits galaxies and passes Cassini; v18 adds the steeper-switch test: no switch fits galaxies and passes Cassini; v17 marks the AQUAL-form external-field rule as excluded by Cassini with the working law's μ; v16 adds the derived external-field rule for small systems and the turnaround-radius test; v15 adds the bound-region-edge lensing test: no switch-off at the edge; v14 adds steps 5–8 and writes the switch-off with the torsion scalar T, which step 5 showed is required for light bending; v13 adds the tetrad check, step 4c, which withdraws v12's Λ reference and removes the rest-frame requirement inside bound systems; v12 adds the time-independent Λ reference, step 4b; v11 adds the step-4 redshift test: the constants do not grow with H(z); v10 adds Chapter 18; v9 the light-bending test; v8 the Chapter 17 tests; earlier: v3 added the derived f(T) candidate in teal; v4 the full field-equation test; v5 the once-over checks; v6 the Phase 12b sweep; v7 the Chapter 16 gap checks, which correct v6's switch-steepness claim; v2 is the reviewed version without them). The original is `hft_lagrangian.webp`.*
 
 ## How to read this
 
@@ -423,6 +423,15 @@ The Lagrangian has to reproduce how fast stars and gas orbit in galaxies. These 
   - n = 8–10 makes the law non-monotonic;
   - the pre-registered one-sided pass rule was corrected to two-sided (disclosed; same reading).
 - **Changed:** **option 1 closed.** No switch reconciles galaxies with Cassini in the AQUAL form; a non-AQUAL, more local field equation that still bends light is the remaining route.
+
+**Different law shapes** (Chapter 18; **exploratory**, plan fixed in advance)
+- **Looking for:** a shape ν(y) (F1 Milgrom μ_α; F2 ν̄_α; F3 exponential RAR) that passes SPARC, Milky Way, planets, Cassini (AQUAL) and RC100.
+- **Found:**
+  - none passes SPARC against the current law's best (RAR closest, Δχ²/s = 12.2);
+  - Cassini-passing shapes (F1 α ≥ 4, F3 δ ≥ 2) are 1,500–2,000 worse and give Newtonian wide binaries;
+  - the Chae-matching shape (MOND simple) fails Cassini and Iorio;
+  - SPARC and the Milky Way prefer different constants for every shape, including the current law (6.1 per point at the SPARC best).
+- **Changed:** **both AQUAL routes are closed** for the tested families; a local field equation remains. New open item: the SPARC–Milky Way constant tension.
 
 ## 6. Chiral term and handedness: (λ/M_Pl)·φ·R·R̃
 
