@@ -1,0 +1,55 @@
+{
+ "sparc_F0_vs_bpoint": {
+  "harness": 17144.347015993993,
+  "bpoint": 17144.346949482133,
+  "rel": 3.879521370819816e-09
+ },
+ "generic_vs_builtin": {
+  "L4": 171888.07120262476,
+  "F1_alpha1": 171888.07120262476,
+  "L3": 176526.15879046623,
+  "F3_delta05": 176526.1587904662,
+  "rel4": 0.0,
+  "rel3": 1.1102230246251565e-16
+ },
+ "Q2": {
+  "harness": 5.052057812829983e-26,
+  "stored": 5.05205781282913e-26,
+  "rel": 1.687538997430238e-13
+ },
+ "gamma_1e-10.5": {
+  "harness": 1.335716554728289,
+  "stored": 1.3357165547283043
+ },
+ "rc100": {
+  "harness": 117.57133958433685,
+  "stored": 117.57133958433684,
+  "rel": 2.220446049250313e-16
+ },
+ "lensing": {
+  "harness": 81.44030109875558,
+  "stored": 81.44030109875558,
+  "rel": 0.0
+ },
+ "mw": {
+  "max_rel_dev": 2.220446049250313e-16
+ },
+ "monotonic": {
+  "F1_alpha1": true,
+  "F1_alpha1.5": true,
+  "F1_alpha2": true,
+  "F1_alpha3": true,
+  "F1_alpha4": true,
+  "F1_alpha6": true,
+  "F2_alpha0.5": true,
+  "F2_alpha1": true,
+  "F2_alpha1.5": true,
+  "F2_alpha2": true,
+  "F2_alpha3": true,
+  "F3_delta0.5": true,
+  "F3_delta1": true,
+  "F3_delta2": true,
+  "F3_delta3": true
+ },
+ "ALL_REGRESSION_CHECKS_PASS": true
+}
