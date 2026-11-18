@@ -1,0 +1,208 @@
+{
+ "L1": {
+  "n=1|subluminal": {
+   "all": [
+    {
+     "source": "Fermi-LAT 2013, GRB 090510, PV (total dispersion)",
+     "E_QG_GeV": 9.272e+19,
+     "xi_max": 0.13157894736842105
+    },
+    {
+     "source": "Fermi-LAT 2013, SMM",
+     "E_QG_GeV": 7.198000000000001e+19,
+     "xi_max": 0.1694915254237288
+    },
+    {
+     "source": "Fermi-LAT 2013, ML",
+     "E_QG_GeV": 6.344e+19,
+     "xi_max": 0.19230769230769232
+    },
+    {
+     "source": "Fermi-LAT 2013, intrinsic effects allowed (as quoted by MAGIC 2020)",
+     "E_QG_GeV": 2.2e+19,
+     "xi_max": 0.5545454545454546
+    },
+    {
+     "source": "LHAASO 2024, GRB 221009A",
+     "E_QG_GeV": 1e+20,
+     "xi_max": 0.122
+    },
+    {
+     "source": "MAGIC 2020, GRB 190114C",
+     "E_QG_GeV": 5.8e+18,
+     "xi_max": 2.103448275862069
+    }
+   ],
+   "strongest": {
+    "source": "LHAASO 2024, GRB 221009A",
+    "E_QG_GeV": 1e+20,
+    "xi_max": 0.122
+   },
+   "most_cautious": {
+    "source": "MAGIC 2020, GRB 190114C",
+    "E_QG_GeV": 5.8e+18,
+    "xi_max": 2.103448275862069
+   },
+   "natural_xi1_excluded_strongest": true,
+   "natural_xi1_excluded_most_cautious": false
+  },
+  "n=1|superluminal": {
+   "all": [
+    {
+     "source": "Fermi-LAT 2013, PV",
+     "E_QG_GeV": 6.832000000000001e+18,
+     "xi_max": 1.7857142857142854
+    },
+    {
+     "source": "Fermi-LAT 2013, SMM",
+     "E_QG_GeV": 6.953999999999999e+18,
+     "xi_max": 1.754385964912281
+    },
+    {
+     "source": "Fermi-LAT 2013, ML",
+     "E_QG_GeV": 1.342e+20,
+     "xi_max": 0.09090909090909091
+    },
+    {
+     "source": "Fermi-LAT 2013, intrinsic effects allowed (as quoted by MAGIC 2020)",
+     "E_QG_GeV": 3.9e+19,
+     "xi_max": 0.3128205128205128
+    },
+    {
+     "source": "LHAASO 2024",
+     "E_QG_GeV": 1.1e+20,
+     "xi_max": 0.11090909090909092
+    },
+    {
+     "source": "MAGIC 2020",
+     "E_QG_GeV": 5.5e+18,
+     "xi_max": 2.2181818181818183
+    }
+   ],
+   "strongest": {
+    "source": "Fermi-LAT 2013, ML",
+    "E_QG_GeV": 1.342e+20,
+    "xi_max": 0.09090909090909091
+   },
+   "most_cautious": {
+    "source": "MAGIC 2020",
+    "E_QG_GeV": 5.5e+18,
+    "xi_max": 2.2181818181818183
+   },
+   "natural_xi1_excluded_strongest": true,
+   "natural_xi1_excluded_most_cautious": false
+  },
+  "n=2|subluminal": {
+   "all": [
+    {
+     "source": "Fermi-LAT 2013, SMM",
+     "E_QG_GeV": 130000000000.0,
+     "xi_max": 8807100591715975.0
+    },
+    {
+     "source": "LHAASO 2024",
+     "E_QG_GeV": 690000000000.0,
+     "xi_max": 312623398445704.7
+    },
+    {
+     "source": "MAGIC 2020",
+     "E_QG_GeV": 63000000000.0,
+     "xi_max": 3.750062988158226e+16
+    }
+   ],
+   "strongest": {
+    "source": "LHAASO 2024",
+    "E_QG_GeV": 690000000000.0,
+    "xi_max": 312623398445704.7
+   },
+   "most_cautious": {
+    "source": "MAGIC 2020",
+    "E_QG_GeV": 63000000000.0,
+    "xi_max": 3.750062988158226e+16
+   },
+   "natural_xi1_excluded_strongest": false,
+   "natural_xi1_excluded_most_cautious": false
+  },
+  "n=2|superluminal": {
+   "all": [
+    {
+     "source": "Fermi-LAT 2013, ML",
+     "E_QG_GeV": 94000000000.0,
+     "xi_max": 1.6844726120416476e+16
+    },
+    {
+     "source": "LHAASO 2024",
+     "E_QG_GeV": 700000000000.0,
+     "xi_max": 303755102040816.4
+    },
+    {
+     "source": "MAGIC 2020",
+     "E_QG_GeV": 56000000000.0,
+     "xi_max": 4.746173469387755e+16
+    }
+   ],
+   "strongest": {
+    "source": "LHAASO 2024",
+    "E_QG_GeV": 700000000000.0,
+    "xi_max": 303755102040816.4
+   },
+   "most_cautious": {
+    "source": "MAGIC 2020",
+    "E_QG_GeV": 56000000000.0,
+    "xi_max": 4.746173469387755e+16
+   },
+   "natural_xi1_excluded_strongest": false,
+   "natural_xi1_excluded_most_cautious": false
+  }
+ },
+ "L3": {
+  "limits": [
+   {
+    "source": "INTEGRAL GRB 061122 (arXiv:1303.4186)",
+    "xi_max": 3.4e-16
+   },
+   {
+    "source": "INTEGRAL GRB 140206A (arXiv:1408.4121)",
+    "xi_max": 1e-16
+   },
+   {
+    "source": "GRB polarisation, EFT dim-5 (arXiv:1102.2784)",
+    "xi_max": 2.4e-15
+   }
+  ],
+  "strongest": {
+   "source": "INTEGRAL GRB 140206A (arXiv:1408.4121)",
+   "xi_max": 1e-16
+  },
+  "natural_excluded": true,
+  "orders_of_magnitude_below_1": 16.0,
+  "note": "Myers-Pospelov convention: E^2 = p^2 -/+ 2 xi p^3/M_Pl, so family A2's xi_b = 2 xi; irrelevant at this size"
+ },
+ "S1": {
+  "lambda_38.6um": {
+   "alpha_max": 1.0386841787287613,
+   "natural_excluded": false
+  },
+  "lambda_47.1um": {
+   "alpha_max": 0.5202930655566103,
+   "natural_excluded": true
+  },
+  "lambda_88.1um": {
+   "alpha_max": 0.04390001596480946,
+   "natural_excluded": true
+  },
+  "calibration_check": "read-off at 38.6 um gives |alpha| = 1.039; the paper states alpha = 1 at 38.6 um"
+ },
+ "S4": {
+  "model": "shear-symmetric Planck noise: beta_L + beta_2L/2 ~ t_P",
+  "limit_beta_L_over_tP": 0.1,
+  "limit_beta_2L_over_tP": 0.25,
+  "shear_natural_excluded": true,
+  "rotational_geometry_tested": false,
+  "note": "first-generation Holometer has no sensitivity to rotational correlations (paper conclusions); second-generation result not found in one arXiv search"
+ },
+ "step0_mass_for_range_eV": {
+  "47.1um": 0.004189532908704883,
+  "88.1um": 0.0022398070374574346
+ }
+}

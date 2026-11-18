@@ -616,6 +616,15 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
   - its one observable trace is light dispersion. A linear Planck-scale version is disfavoured by Fermi GRB timing (E_QG,1 > 7.6 E_P, arXiv:1305.3463); the quadratic version cannot be tested this way.
 - **Changed:** nothing in the Lagrangian. A formula for how a Planck tick or a Planck-unit helix enters is needed before any test; it may be what Phase 10's flattening factor f is meant to supply.
 
+**Planck-scale light and length effects against published limits** (Chapter 19, Step 0 + L1, L3, S1, S4; **exploration**, pre-registered)
+- **Looking for:** which Planck-strength versions survive published limits.
+- **Found:**
+  - a linear light-speed step must be handed in field theory (Myers–Pospelov) and is excluded by burst polarisation (ξ < 10⁻¹⁶) and by timing (ξ < 0.1);
+  - a quadratic step is allowed (timing 14 orders too weak);
+  - a Yukawa force at 47/88 μm is allowed only for |α| < 0.52/0.044 (Eöt-Wash 2020 plot, read off);
+  - shear-type Planck jitter is excluded (Holometer); rotational jitter is untested.
+- **Changed:** nothing in the Lagrangian. The open windows tied to HFT are rotational (helix-like) jitter and a helix-scalar mass of 2–4 meV.
+
 ## What is still needed
 
 - **A term for the two-disk effect** (section 7), and a rule for which way the field points.
