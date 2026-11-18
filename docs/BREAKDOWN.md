@@ -1,6 +1,6 @@
 # Helix Field Theory, tested against the sky: breakdown by Lagrangian term
 
-*Theory: Helix Field Theory (HFT), by Clinton Desveaux. Testing and analysis: [author]. The current Lagrangian, with every fix and addition marked, is in `hft_lagrangian_v15.png` beside this file (v15 adds the bound-region-edge lensing test: no switch-off at the edge; v14 adds steps 5–8 and writes the switch-off with the torsion scalar T, which step 5 showed is required for light bending; v13 adds the tetrad check, step 4c, which withdraws v12's Λ reference and removes the rest-frame requirement inside bound systems; v12 adds the time-independent Λ reference, step 4b; v11 adds the step-4 redshift test: the constants do not grow with H(z); v10 adds Chapter 18; v9 the light-bending test; v8 the Chapter 17 tests; earlier: v3 added the derived f(T) candidate in teal; v4 the full field-equation test; v5 the once-over checks; v6 the Phase 12b sweep; v7 the Chapter 16 gap checks, which correct v6's switch-steepness claim; v2 is the reviewed version without them). The original is `hft_lagrangian.webp`.*
+*Theory: Helix Field Theory (HFT), by Clinton Desveaux. Testing and analysis: [author]. The current Lagrangian, with every fix and addition marked, is in `hft_lagrangian_v16.png` beside this file (v16 adds the derived external-field rule for small systems and the turnaround-radius test; v15 adds the bound-region-edge lensing test: no switch-off at the edge; v14 adds steps 5–8 and writes the switch-off with the torsion scalar T, which step 5 showed is required for light bending; v13 adds the tetrad check, step 4c, which withdraws v12's Λ reference and removes the rest-frame requirement inside bound systems; v12 adds the time-independent Λ reference, step 4b; v11 adds the step-4 redshift test: the constants do not grow with H(z); v10 adds Chapter 18; v9 the light-bending test; v8 the Chapter 17 tests; earlier: v3 added the derived f(T) candidate in teal; v4 the full field-equation test; v5 the once-over checks; v6 the Phase 12b sweep; v7 the Chapter 16 gap checks, which correct v6's switch-steepness claim; v2 is the reviewed version without them). The original is `hft_lagrangian.webp`.*
 
 ## How to read this
 
@@ -389,6 +389,23 @@ The Lagrangian has to reproduce how fast stars and gas orbit in galaxies. These 
   - inside 0.3 Mpc the test has no power;
   - a sharp-edge projection artefact was checked by bin-averaging, and the readings hold.
 - **Changed:** the static-to-expanding tetrad transition **cannot sit at the bound-region edge**. It must lie beyond about 2 Mpc, be gradual, or not be set locally by the expansion.
+
+**Switch-off at the turnaround radius?** (Chapter 18, thread A; pre-registered)
+- **Looking for:** a switch-off where matter starts to expand (step 4c: (∂_t A)·∂_R𝒢′ must vanish). R_ta = 0.9–1.5 Mpc from the law's own pull plus Λ at z = 0.22.
+- **Found:**
+  - sharp version excluded (KiDS beyond R_ta 9.7σ; 9.2σ with 50% satellites);
+  - taper to 2R_ta only marginally excluded (3.7σ; 0.8σ with 50%);
+  - GAMA cannot tell (Δχ² 1.5–9.2).
+- **Changed:** any switch-off must be gradual and reach beyond about 2–3 Mpc.
+
+**The rule for small systems inside larger ones** (Chapter 18, thread B; pre-registered)
+- **Looking for:** what the T-scalar field equation (AQUAL form, μ = F′) predicts for a wide binary in the Milky Way's field.
+- **Found:**
+  - μ_e[∂ₓ² + ∂ᵧ² + (1 + L_e)∂_z²]φ = 4πGρ; γ(θ) = 1/[μ_e√((1 + L_e) sin²θ + cos²θ)];
+  - at the Sun μ_e = 0.63, L_e = 0.60, so ⟨γ⟩ = 1.35 (1.58 along, 1.25 across the field);
+  - compatible with Chae 2023 (10^−10.15), 2024a and 2024b; excluded by Banik 2024 (12.7σ);
+  - profiled constants: ⟨γ⟩ = 1.64, one Chae point at 3.5σ.
+- **Changed:** **the law's "rule for systems inside larger ones" is the AQUAL external-field effect, derived from the action.** It replaces gap 11's open question; the wide-binary dispute tests it; orientation dependence is a sharper test.
 
 ## 6. Chiral term and handedness: (λ/M_Pl)·φ·R·R̃
 

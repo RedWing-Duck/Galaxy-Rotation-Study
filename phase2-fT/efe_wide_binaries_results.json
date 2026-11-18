@@ -1,0 +1,130 @@
+{
+ "check_solves_linearised_equation_away_from_origin": true,
+ "check_gamma_theta_formula": true,
+ "results": {
+  "published": {
+   "g_e": 2.1419116566590307e-10,
+   "mu_e": 0.6316536321505972,
+   "L_e": 0.597842694638025,
+   "gamma_avg_low_pull": 1.347647769855667,
+   "gamma_along_field": 1.5831461248711423,
+   "gamma_perp_to_field": 1.2524315273061162,
+   "predictions": {
+    "1e-8.91": {
+     "gamma": 1.0087638156779004,
+     "method": "own pull (external field negligible)",
+     "g_int_over_g_e": 5.743788577776187
+    },
+    "1e-10.15": {
+     "gamma": 1.347647769855667,
+     "method": "linearised AQUAL external-field rule",
+     "g_int_over_g_e": 0.33052053392734054
+    },
+    "1e-10.5": {
+     "gamma": 1.347647769855667,
+     "method": "linearised AQUAL external-field rule",
+     "g_int_over_g_e": 0.14763809937431888
+    }
+   },
+   "comparison": {
+    "Chae 2023 @1e-8.91": {
+     "pred": 1.0087638156779004,
+     "published": 1.117077388655146,
+     "sigma": 4.253739544473626,
+     "compatible": false
+    },
+    "Chae 2023 @1e-10.15": {
+     "pred": 1.347647769855667,
+     "published": 1.43,
+     "sigma": 1.3725371690722152,
+     "compatible": true
+    },
+    "Chae 2024a (<~1e-10)": {
+     "pred": 1.347647769855667,
+     "published": 1.49,
+     "sigma": 0.7492222639175419,
+     "compatible": true
+    },
+    "Chae 2024b (s>~5 kAU)": {
+     "pred": 1.347647769855667,
+     "published": 1.37,
+     "sigma": 0.17561570566333642,
+     "compatible": true
+    },
+    "Banik 2024 (alpha_grav)": {
+     "pred_alpha": 0.8044116193109252,
+     "published": -0.021,
+     "sigma": 12.698640297091156,
+     "compatible": false
+    }
+   },
+   "reading": "consistent with the Chae camp",
+   "extra_pull_fraction_vs_own_pull": {
+    "1e-10.15": 0.35048123909929446,
+    "1e-10.5": 0.21795144147559756
+   }
+  },
+  "profiled": {
+   "g_e": 2.1419116566590307e-10,
+   "mu_e": 0.5383587921555613,
+   "L_e": 0.4327877647510204,
+   "gamma_avg_low_pull": 1.6429636190594434,
+   "gamma_along_field": 1.8574972946871562,
+   "gamma_perp_to_field": 1.551805396454486,
+   "predictions": {
+    "1e-8.91": {
+     "gamma": 1.0270483167351634,
+     "method": "own pull (external field negligible)",
+     "g_int_over_g_e": 5.743788577776187
+    },
+    "1e-10.15": {
+     "gamma": 1.6429636190594434,
+     "method": "linearised AQUAL external-field rule",
+     "g_int_over_g_e": 0.33052053392734054
+    },
+    "1e-10.5": {
+     "gamma": 1.6429636190594434,
+     "method": "linearised AQUAL external-field rule",
+     "g_int_over_g_e": 0.14763809937431888
+    }
+   },
+   "comparison": {
+    "Chae 2023 @1e-8.91": {
+     "pred": 1.0270483167351634,
+     "published": 1.117077388655146,
+     "sigma": 3.535662363005438,
+     "compatible": false
+    },
+    "Chae 2023 @1e-10.15": {
+     "pred": 1.6429636190594434,
+     "published": 1.43,
+     "sigma": 3.549393650990725,
+     "compatible": false
+    },
+    "Chae 2024a (<~1e-10)": {
+     "pred": 1.6429636190594434,
+     "published": 1.49,
+     "sigma": 0.7283981859973497,
+     "compatible": true
+    },
+    "Chae 2024b (s>~5 kAU)": {
+     "pred": 1.6429636190594434,
+     "published": 1.37,
+     "sigma": 1.4467042876093679,
+     "compatible": true
+    },
+    "Banik 2024 (alpha_grav)": {
+     "pred_alpha": 1.4089071202886128,
+     "published": -0.021,
+     "sigma": 21.99857108136327,
+     "compatible": false
+    }
+   },
+   "reading": "consistent with neither",
+   "extra_pull_fraction_vs_own_pull": {
+    "1e-10.15": 0.5592671690866107,
+    "1e-10.5": 0.3646416248435791
+   }
+  }
+ }
+}

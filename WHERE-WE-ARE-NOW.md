@@ -2225,6 +2225,27 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 
 **What it means.** The change from "extra pull on" to "off" cannot happen at the bound-region edge. If it happens at all, it is further out, gradual, or not set by the expansion locally. Step 4c's picture needs this extra condition.
 
+### Does it switch off at the turnaround radius? And what rule do wide binaries follow? (two threads)
+
+`phase2-fT/TURNAROUND-AND-EFE-REPORT.md`; pre-registered.
+
+**Thread A: the turnaround radius.**
+- **The idea.** Step 4c's equations imply the extra pull must be off wherever space expands. The natural boundary is the turnaround radius, where infalling matter gives way to the cosmic flow. Computed with the law's own pull, it is 0.9–1.5 Mpc for these galaxies.
+- **What we found.**
+  - **A sharp switch-off there is excluded:** the lensing signal beyond it is about 10σ too strong, even allowing half of it to come from neighbours.
+  - **A gradual switch-off reaching zero only at about 2–3 Mpc** is marginally disfavoured, not robustly.
+- **What it means.** Any switch-off must be gradual and extend past the reach of the data (2.6 Mpc).
+
+**Thread B: the rule for small systems inside larger ones.**
+- **The idea.** HFT's f(T) field equation has the same form as AQUAL. That form contains a definite external-field rule: a small system inside a strong outside field feels an extra pull set by the *outside* field, and it depends on direction.
+- **What we found.**
+  - For wide binaries near the Sun, the rule predicts about 1.35× Newton on average (published constants): 1.58× along the Galaxy's field and 1.25× across it.
+  - That agrees with all three low-pull Chae results and is excluded by Banik et al.'s Newtonian result (12.7σ).
+  - With the profiled constants one Chae point is 3.5σ off.
+- **What it means.**
+  - The theory now has a derived rule for small systems inside larger ones, and the wide-binary dispute tests it directly.
+  - **A sharper test is possible:** wide binaries aligned with the Galactic field should show more extra pull than those across it.
+
 ## 19. Theory exploration: the Planck scale as reference, or as one step in time
 
 > **THEORY EXPLORATION.** Not a pre-registered test; no data compared. `planck-exploration/PLANCK-EXPLORATION.md`.
@@ -2329,6 +2350,8 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 | Does "lining up" (motion, rotation) set the strength of the extra pull? | **No:** excluded by dwarf spheroidals (8.8× too slow) and wide binaries. Only a phenomenological "needs many bodies" rule survives, and only if Chae's wide-binary results are right (N₀ ≈ 7–18; excluded if Banik's are) | Ch. 18 |
 | Does motion relative to the CMB affect a₀? | Not detected: dipole 73° from the CMB direction (p = 0.32); no correlation with peculiar velocity (p = 0.71, 107 galaxies). Weak: a plausible effect would fit inside the errors | Ch. 18 |
 | Does the extra pull switch off at a galaxy's bound-region edge (≈ 0.35–1.2 Mpc)? | **No:** lensing beyond 0.3 Mpc is 13–17σ above an edge (even allowing 50% satellites); GAMA excludes both versions (Δχ² 12–17). Any switch-off lies beyond ≈ 2 Mpc | Ch. 18 |
+| Does it switch off at the turnaround radius (0.9–1.5 Mpc)? | **Not sharply:** lensing beyond it is ~10σ too strong (even with 50% satellites). A gradual taper to ~2–3 Mpc is only marginally disfavoured | Ch. 18 |
+| What rule do small systems inside larger ones follow (wide binaries)? | **Derived from the f(T) equation (AQUAL-type external field):** ⟨γ⟩ = 1.35 (published constants), 1.58 along / 1.25 across the Galactic field. Consistent with Chae's low-pull results; excluded if Banik's Newtonian result holds (12.7σ). Profiled constants: one Chae point off by 3.5σ | Ch. 18 |
 | Could the Planck length or Planck time be HFT's reference or time step? *(theory exploration)* | Not for galaxies: alone it is 61 orders too large; with the cosmic scale it gives exactly c·H₀ (already tested). As a time step, its only measurable trace is light dispersion; the simple linear Planck-scale version is disfavoured by Fermi burst timing. Needs a formula from the theory | Ch. 19 |
 | Which Planck-scale light/length effects survive published limits? *(theory exploration)* | Linear (necessarily handed) light step: excluded (polarisation < 10⁻¹⁶; timing < 0.1). Quadratic step: allowed. 47/88 μm force: allowed only below ~0.5/0.04 of gravity. Shear jitter: excluded; rotational (helix-like) jitter: untested | Ch. 19 |
 | Is helix-like (rotational) Planck jitter, a meV helix scalar, or a GW step allowed? *(theory exploration)* | Single-axis rotational jitter: excluded (Holometer 2021, < 0.25 t_P); 3D-entangled: untested. Helix-scalar mass undetermined; a 0.05 mm force needs 2–4 meV and coupling < 0.15–0.51 of gravity. GW step: untestable; f(T) gives c_g = c | Ch. 19 |
@@ -2507,7 +2530,7 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 | Ch. 15 | `docs/STUDY-ONCE-OVER-REVIEW-AND-PLAN.md`, `docs/SYMBOLIC-GATE.md`, `bitorsion-tests/ONCEOVER-1A-PREREGISTRATION.md`, `ONCEOVER-1B-PREREGISTRATION.md`, `ONCEOVER-1-REPORT.md`; `phase3b-solver/ONCEOVER-3-PREREGISTRATION.md`, `ONCEOVER-3-REPORT.md` |
 | Ch. 16 | `phase12b-sweep/GAPS-REPORT.md` (gaps 1–5, with `GAPS-1-2-` and `GAPS-3-4-PREREGISTRATION.md`, `phase3b-solver/GAP5-PREREGISTRATION.md`), `bitorsion-tests/GAPS-6-7-REPORT.md`, `BOUNDED-REFIT-REPORT.md` (and their pre-registrations) |
 | Ch. 17 | `torsion-tests/GAPS-9-11-REPORT.md`, `GAP9-PREREGISTRATION.md`; `phase12b-sweep/GAP10-PREREGISTRATION.md`, `GAP11-PREREGISTRATION.md`, `LIGHT-PREREGISTRATION.md`, `LIGHT-REPORT.md`; `data/lensing/brouwer2021/` |
-| Ch. 18 | `docs/MAGNETIC-TORSION-PLAN.md`, `docs/COSMIC-FRAME-PLAN.md`, `docs/COMBINED-PLAN-MAGNETIC-AND-COSMIC-FRAME.md`, `phase2-fT/STEPS-1-3-PREREGISTRATION.md`, `STEPS-1-3-REPORT.md`, `steps_1_3.py`, `STEP4-PREREGISTRATION.md`, `STEP4-REPORT.md`, `step4_highz.py`, `step4_sensitivity.py`, `step4_trend_only.py`, `STEP4B-PREREGISTRATION.md`, `STEP4B-REPORT.md`, `step4b_lambda.py`, `STEP4C-PREREGISTRATION.md`, `STEP4C-REPORT.md`, `step4c_tetrad.py`, `STEPS-5-8-PREREGISTRATION.md`, `STEP5-REPORT.md`, `step5_alignment.py`, `STEPS-6-7-PREREGISTRATION.md`, `STEPS-6-7-REPORT.md`, `steps_6_7.py`, `STEP8-REPORT.md`, `step8_cmbframe.py`, `EDGE-LENSING-PREREGISTRATION.md`, `EDGE-LENSING-REPORT.md`, `edge_lensing.py`, `edge_lensing_binavg.py`; `data/cf4/` (Cosmicflows-4); `data/highz/` (RC100 Table 3, `SOURCE.md`) |
+| Ch. 18 | `docs/MAGNETIC-TORSION-PLAN.md`, `docs/COSMIC-FRAME-PLAN.md`, `docs/COMBINED-PLAN-MAGNETIC-AND-COSMIC-FRAME.md`, `phase2-fT/STEPS-1-3-PREREGISTRATION.md`, `STEPS-1-3-REPORT.md`, `steps_1_3.py`, `STEP4-PREREGISTRATION.md`, `STEP4-REPORT.md`, `step4_highz.py`, `step4_sensitivity.py`, `step4_trend_only.py`, `STEP4B-PREREGISTRATION.md`, `STEP4B-REPORT.md`, `step4b_lambda.py`, `STEP4C-PREREGISTRATION.md`, `STEP4C-REPORT.md`, `step4c_tetrad.py`, `STEPS-5-8-PREREGISTRATION.md`, `STEP5-REPORT.md`, `step5_alignment.py`, `STEPS-6-7-PREREGISTRATION.md`, `STEPS-6-7-REPORT.md`, `steps_6_7.py`, `STEP8-REPORT.md`, `step8_cmbframe.py`, `EDGE-LENSING-PREREGISTRATION.md`, `EDGE-LENSING-REPORT.md`, `edge_lensing.py`, `edge_lensing_binavg.py`, `TURNAROUND-AND-EFE-PREREGISTRATION.md`, `TURNAROUND-AND-EFE-REPORT.md`, `turnaround_lensing.py`, `efe_wide_binaries.py`; `data/cf4/` (Cosmicflows-4); `data/highz/` (RC100 Table 3, `SOURCE.md`) |
 | Ch. 19 (exploration) | `planck-exploration/` (`PLANCK-EXPLORATION.md`, `planck_numbers.py`, `PLANCK-TESTS-PROPOSAL.md`, `STEP0-AND-LOW-EFFORT-PREREGISTRATION.md`, `STEP0-AND-LOW-EFFORT-REPORT.md`, `step0_low_effort.py`, `s1_readoff.py`, `NEXT-STEPS-PREREGISTRATION.md`, `NEXT-STEPS-REPORT.md`, `next_steps.py`) |
 | Whole study in one document | `HFT-STUDY-COMPLETE-OVERVIEW.md` (with every formula), `HFT-STUDY-DATA-APPENDIX.md` (data sources; written 10 November) |
 | Results we have not checked | `external/2026-11-06-simulations-handoff/` |
