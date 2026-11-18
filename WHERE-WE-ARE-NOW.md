@@ -2261,6 +2261,15 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
   - the shear type is excluded (Holometer);
   - **the rotational type, the natural one for a helix, has not been tested.**
 
+**Next steps 1–4 (exploration, pre-registered).** `planck-exploration/NEXT-STEPS-REPORT.md`.
+- **The rotational type has now been tested.** The rebuilt Holometer (2021) excludes single-axis rotational Planck jitter (strength below 0.25 of the Planck value). Only jitter entangled in all three directions remains untested.
+- **HFT's classical equations cannot predict any jitter.**
+- **The helix scalar's mass is not fixed by the theory.** A force at 0.05 mm needs 2–4 meV and a coupling below 0.15–0.51 of gravity. Such a field could not also carry the galaxy pull, which fits Chapter 18's picture, where that pull is geometric.
+- **A Planck step in gravitational waves is untestable** (26 orders too small). f(T) gives waves at exactly light speed, consistent with GW170817.
+- **HFT's own constants with Planck's constant give natural lengths of 0.13 and 0.30 mm.** A gravity-strength force there is excluded by 100–300×, and no term of the classical theory produces those lengths.
+
+**So far, every Planck-strength form that can be measured is excluded.** What remains is untestable or not yet derived from the theory.
+
 ## Where things stand
 
 | Question | Answer | Where |
@@ -2322,6 +2331,7 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 | Does the extra pull switch off at a galaxy's bound-region edge (≈ 0.35–1.2 Mpc)? | **No:** lensing beyond 0.3 Mpc is 13–17σ above an edge (even allowing 50% satellites); GAMA excludes both versions (Δχ² 12–17). Any switch-off lies beyond ≈ 2 Mpc | Ch. 18 |
 | Could the Planck length or Planck time be HFT's reference or time step? *(theory exploration)* | Not for galaxies: alone it is 61 orders too large; with the cosmic scale it gives exactly c·H₀ (already tested). As a time step, its only measurable trace is light dispersion; the simple linear Planck-scale version is disfavoured by Fermi burst timing. Needs a formula from the theory | Ch. 19 |
 | Which Planck-scale light/length effects survive published limits? *(theory exploration)* | Linear (necessarily handed) light step: excluded (polarisation < 10⁻¹⁶; timing < 0.1). Quadratic step: allowed. 47/88 μm force: allowed only below ~0.5/0.04 of gravity. Shear jitter: excluded; rotational (helix-like) jitter: untested | Ch. 19 |
+| Is helix-like (rotational) Planck jitter, a meV helix scalar, or a GW step allowed? *(theory exploration)* | Single-axis rotational jitter: excluded (Holometer 2021, < 0.25 t_P); 3D-entangled: untested. Helix-scalar mass undetermined; a 0.05 mm force needs 2–4 meV and coupling < 0.15–0.51 of gravity. GW step: untestable; f(T) gives c_g = c | Ch. 19 |
 | Can one teleparallel F(T) be the working law? | Yes in weak, spherical fields. But the cosmic background torsion exceeds the threshold, so it needs a rest-frame (spatial) projection | Ch. 13 |
 | Do "reversed" Born–Infeld or log forms work? | No: one fits galaxies worse, the other breaks the Solar System; the working law is the reversed-log shape plus the switch-off | Ch. 13 |
 | Does the surroundings' external field explain the slow dwarfs? | No (2 of 7); but including it improves all galaxies' fit by 2.3% | Ch. 13 |
@@ -2498,6 +2508,6 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 | Ch. 16 | `phase12b-sweep/GAPS-REPORT.md` (gaps 1–5, with `GAPS-1-2-` and `GAPS-3-4-PREREGISTRATION.md`, `phase3b-solver/GAP5-PREREGISTRATION.md`), `bitorsion-tests/GAPS-6-7-REPORT.md`, `BOUNDED-REFIT-REPORT.md` (and their pre-registrations) |
 | Ch. 17 | `torsion-tests/GAPS-9-11-REPORT.md`, `GAP9-PREREGISTRATION.md`; `phase12b-sweep/GAP10-PREREGISTRATION.md`, `GAP11-PREREGISTRATION.md`, `LIGHT-PREREGISTRATION.md`, `LIGHT-REPORT.md`; `data/lensing/brouwer2021/` |
 | Ch. 18 | `docs/MAGNETIC-TORSION-PLAN.md`, `docs/COSMIC-FRAME-PLAN.md`, `docs/COMBINED-PLAN-MAGNETIC-AND-COSMIC-FRAME.md`, `phase2-fT/STEPS-1-3-PREREGISTRATION.md`, `STEPS-1-3-REPORT.md`, `steps_1_3.py`, `STEP4-PREREGISTRATION.md`, `STEP4-REPORT.md`, `step4_highz.py`, `step4_sensitivity.py`, `step4_trend_only.py`, `STEP4B-PREREGISTRATION.md`, `STEP4B-REPORT.md`, `step4b_lambda.py`, `STEP4C-PREREGISTRATION.md`, `STEP4C-REPORT.md`, `step4c_tetrad.py`, `STEPS-5-8-PREREGISTRATION.md`, `STEP5-REPORT.md`, `step5_alignment.py`, `STEPS-6-7-PREREGISTRATION.md`, `STEPS-6-7-REPORT.md`, `steps_6_7.py`, `STEP8-REPORT.md`, `step8_cmbframe.py`, `EDGE-LENSING-PREREGISTRATION.md`, `EDGE-LENSING-REPORT.md`, `edge_lensing.py`, `edge_lensing_binavg.py`; `data/cf4/` (Cosmicflows-4); `data/highz/` (RC100 Table 3, `SOURCE.md`) |
-| Ch. 19 (exploration) | `planck-exploration/` (`PLANCK-EXPLORATION.md`, `planck_numbers.py`, `PLANCK-TESTS-PROPOSAL.md`, `STEP0-AND-LOW-EFFORT-PREREGISTRATION.md`, `STEP0-AND-LOW-EFFORT-REPORT.md`, `step0_low_effort.py`, `s1_readoff.py`) |
+| Ch. 19 (exploration) | `planck-exploration/` (`PLANCK-EXPLORATION.md`, `planck_numbers.py`, `PLANCK-TESTS-PROPOSAL.md`, `STEP0-AND-LOW-EFFORT-PREREGISTRATION.md`, `STEP0-AND-LOW-EFFORT-REPORT.md`, `step0_low_effort.py`, `s1_readoff.py`, `NEXT-STEPS-PREREGISTRATION.md`, `NEXT-STEPS-REPORT.md`, `next_steps.py`) |
 | Whole study in one document | `HFT-STUDY-COMPLETE-OVERVIEW.md` (with every formula), `HFT-STUDY-DATA-APPENDIX.md` (data sources; written 10 November) |
 | Results we have not checked | `external/2026-11-06-simulations-handoff/` |

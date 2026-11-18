@@ -625,6 +625,14 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
   - shear-type Planck jitter is excluded (Holometer); rotational jitter is untested.
 - **Changed:** nothing in the Lagrangian. The open windows tied to HFT are rotational (helix-like) jitter and a helix-scalar mass of 2–4 meV.
 
+**Rotational jitter, helix-scalar mass, gravity against light, HFT's own short lengths** (Chapter 19, next steps; **exploration**, pre-registered)
+- **Found:**
+  - single-axis rotational Planck jitter excluded (Holometer 2021, η < 0.25 t_P); 3D-entangled jitter untested; no jitter derivable from the classical action;
+  - φ's mass from V₈ is undetermined (m² = V₀(π/4φ₀)² + 2Λ₁/φ₀²); a 0.05 mm force needs 2–4 meV and β < 0.15–0.51; a meV φ cannot carry the galaxy pull;
+  - a Planck step in gravitational waves is untestable (E/E_P ≈ 10⁻⁴¹); f(T) has c_g = c (arXiv:1801.05827);
+  - √(ℓ_P c²/a₀) = 0.13 mm and (ħc·8πG/a₀²)^{1/4} = 0.30 mm, where Yukawa |α| < 0.012 and < 0.0035.
+- **Changed:** nothing in the Lagrangian. Every measurable Planck-strength form is excluded; the remainder needs a quantum layer the theory does not have.
+
 ## What is still needed
 
 - **A term for the two-disk effect** (section 7), and a rule for which way the field points.

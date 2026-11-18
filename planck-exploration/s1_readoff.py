@@ -5,6 +5,7 @@ import sys, json
 import numpy as np
 import pymupdf
 pdf, out = sys.argv[1], sys.argv[2]
+LAMS = [float(x) for x in sys.argv[3].split(",")] if len(sys.argv) > 3 else [38.6e-6, 47.1e-6, 88.1e-6]
 pix = pymupdf.open(pdf)[0].get_pixmap(dpi=600)
 im = np.frombuffer(pix.samples, dtype=np.uint8).reshape(pix.height, pix.width, pix.n)[:, :, :3].astype(int)
 black = (im.sum(axis=2) < 150)
@@ -19,7 +20,7 @@ excl = yellow | green
 def x_of(lam): return left + (np.log10(lam) - np.log10(2e-6)) / (np.log10(1e-3) - np.log10(2e-6)) * (right - left)
 def alpha_of(y): return 10 ** (6 - (y - top) / (bot - top) * 9)
 res = dict(frame_px=dict(top=top, bottom=bot, left=left, right=right), dpi=600)
-for lam in (38.6e-6, 47.1e-6, 88.1e-6):
+for lam in LAMS:
     vals = []
     for dx in (-2, -1, 0, 1, 2):
         x = int(round(x_of(lam))) + dx

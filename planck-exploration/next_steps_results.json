@@ -1,0 +1,52 @@
+{
+ "step1_natural_strain_PSD_s": 5.390858261918951e-44,
+ "step2": {
+  "limit_eta_over_tP": 0.25,
+  "natural_eta_over_tP": 1.0,
+  "single_axis_natural_excluded": true,
+  "three_d_entangled_tested": false
+ },
+ "step3": {
+  "mass_formula": "m^2 = V0*(pi/(4 phi0))^2 + 2*Lambda1/phi0^2 (V0, phi0, Lambda1 not fixed by the theory)",
+  "rho_Lambda_quarter_eV": 0.002240744753335986,
+  "mass_needed_eV": {
+   "47um": 0.00419021181060829,
+   "88um": 0.002240169991823501
+  },
+  "phi0_needed_if_V0_eq_rhoL_and_Lambda1_0_eV": {
+   "47um": 0.0009411063009532532,
+   "88um": 0.0017603283463690363
+  },
+  "beta_max_from_S1": {
+   "47um": 0.5100490172522637,
+   "88um": 0.14815532390029054
+  },
+  "galaxy_pull_field_mass_max_eV": 6.395922360555156e-29
+ },
+ "L4": {
+  "E_gw_100Hz_eV": 4.136079900124844e-13,
+  "E_over_EP": 3.387049767065709e-41,
+  "GW170817_speed_bound": [
+   -3e-15,
+   7e-16
+  ],
+  "fT_tensor_speed": "exactly c (arXiv:1801.05827)",
+  "graviton_mass_bound_eV": 2.42e-23,
+  "planck_step_testable": false
+ },
+ "S3": {
+  "l_q_m": 0.00013186488610281776,
+  "rho_a_J_m3": 4.160666248277758e-12,
+  "l_rho_m": 0.0002952494715132782,
+  "rho_a_over_rhoLambda": 0.007919567533469027,
+  "energies_eV": {
+   "l_q": 0.0014966757422121126,
+   "l_rho": 0.0006684481949048117
+  },
+  "alpha_max": {
+   "lambda_38.6um": 1.0386841787287613,
+   "lambda_131.9um": 0.011948559253422324,
+   "lambda_295.2um": 0.003527672227936095
+  }
+ }
+}
