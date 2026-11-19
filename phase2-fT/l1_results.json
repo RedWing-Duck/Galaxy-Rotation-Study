@@ -1,0 +1,215 @@
+{
+ "g_N_ext_Sun": 1.1653558108631926e-10,
+ "published": {
+  "solar": {
+   "5AU": {
+    "Q2_equiv": 1.979261038124744e-46,
+    "monopole": -1.5800916625671072e-19
+   },
+   "10AU": {
+    "Q2_equiv": -3.1833002460844322e-46,
+    "monopole": -1.0533944417114216e-18
+   },
+   "20AU": {
+    "Q2_equiv": 1.8982573316266198e-45,
+    "monopole": -8.433739248951966e-18
+   },
+   "max_abs_Q2": 1.8982573316266198e-45,
+   "cassini_pass": true,
+   "iorio": {
+    "extra": {
+     "Mars": 0.0,
+     "Saturn": 9.31990350414677e-19
+    },
+    "reading": "ALLOWED"
+   },
+   "D1_uniform_leftover_m_s2": -7.844379096675522e-11,
+   "D1_pass": false
+  },
+  "binaries": {
+   "gamma": {
+    "1e-8.91": 1.0088080481454471,
+    "1e-10.15": 1.641853183431523,
+    "1e-10.5": 1.6670375452807669
+   },
+   "comparison": {
+    "Chae 2023 @1e-10.15": {
+     "pred": 1.641853183431523,
+     "sigma": 3.530886390525386,
+     "compatible": false
+    },
+    "Chae 2024a (<~1e-10)": {
+     "pred": 1.6670375452807669,
+     "sigma": 0.8430359299084137,
+     "compatible": true
+    },
+    "Chae 2024b (s>~5 kAU)": {
+     "pred": 1.6670375452807669,
+     "sigma": 1.5742958413995296,
+     "compatible": true
+    },
+    "Chae 2023 @1e-8.91": {
+     "pred": 1.0088080481454471,
+     "sigma": 4.252002427035975,
+     "compatible": false
+    },
+    "Banik 2024": {
+     "pred_alpha": 1.455690407076471,
+     "sigma": 22.718313955022627,
+     "compatible": false
+    }
+   },
+   "reading": "neither"
+  },
+  "dwarfs": {
+   "n": 34,
+   "median_isolated": 2.8218631476583944,
+   "median_with_host": 7.6111179203758965,
+   "factor": 2.697195973763528,
+   "not_worse": false,
+   "within3_isolated": 0.5,
+   "within3_with_host": 0.2647058823529412
+  },
+  "sparc": {
+   "isolated": {
+    "chi2": 17216.300015743836,
+    "a0": 7.229150496224717e-11
+   },
+   "perpendicular (primary)": {
+    "chi2": 19575.06858350275,
+    "a0": 9.447568908575122e-11,
+    "dchi2": 2358.7685677589143,
+    "dchi2_over_s": 459.1640899650527,
+    "n_better": 65,
+    "n_galaxies": 153,
+    "not_worse": false
+   },
+   "colinear": {
+    "chi2": 21864.485618225,
+    "a0": 1.1630371660898904e-10,
+    "dchi2": 4648.185602481164,
+    "dchi2_over_s": 904.8280282027504,
+    "n_better": 63,
+    "n_galaxies": 153,
+    "not_worse": false
+   },
+   "observed-field reading": {
+    "chi2": 17327.414000843488,
+    "a0": 7.229150496224717e-11,
+    "dchi2": 111.11398509965147,
+    "dchi2_over_s": 21.629740428136195,
+    "n_better": 72,
+    "n_galaxies": 153,
+    "not_worse": false
+   }
+  },
+  "reading_D2": "D2 fails L1: R6, R9",
+  "reading_D1": "D1 fails R3 (leftover uniform acceleration)"
+ },
+ "sparc_best": {
+  "solar": {
+   "5AU": {
+    "Q2_equiv": 3.6671550117135446e-45,
+    "monopole": -9.965111418589993e-17
+   },
+   "10AU": {
+    "Q2_equiv": -8.000937968778274e-44,
+    "monopole": -3.985781218825585e-16
+   },
+   "20AU": {
+    "Q2_equiv": 2.758010879178989e-35,
+    "monopole": -1.5943321372922756e-15
+   },
+   "max_abs_Q2": 2.758010879178989e-35,
+   "cassini_pass": true,
+   "iorio": {
+    "extra": {
+     "Mars": 9.070914723233307e-18,
+     "Saturn": 3.6604279470363523e-16
+    },
+    "reading": "ALLOWED"
+   },
+   "D1_uniform_leftover_m_s2": -6.576329813995016e-11,
+   "D1_pass": false
+  },
+  "binaries": {
+   "gamma": {
+    "1e-8.91": 1.0147578359420102,
+    "1e-10.15": 1.5448247221952434,
+    "1e-10.5": 1.5607406573604115
+   },
+   "comparison": {
+    "Chae 2023 @1e-10.15": {
+     "pred": 1.5448247221952434,
+     "sigma": 1.9137453699207239,
+     "compatible": true
+    },
+    "Chae 2024a (<~1e-10)": {
+     "pred": 1.5607406573604115,
+     "sigma": 0.3368602731448165,
+     "compatible": true
+    },
+    "Chae 2024b (s>~5 kAU)": {
+     "pred": 1.5607406573604115,
+     "sigma": 1.0109234621652776,
+     "compatible": true
+    },
+    "Chae 2023 @1e-8.91": {
+     "pred": 1.0147578359420102,
+     "sigma": 4.018339674199044,
+     "compatible": false
+    },
+    "Banik 2024": {
+     "pred_alpha": 1.2464803236711064,
+     "sigma": 19.499697287247788,
+     "compatible": false
+    }
+   },
+   "reading": "Chae camp"
+  },
+  "dwarfs": {
+   "n": 34,
+   "median_isolated": 2.8601260985566013,
+   "median_with_host": 7.709015347464755,
+   "factor": 2.6953410730230414,
+   "not_worse": false,
+   "within3_isolated": 0.5,
+   "within3_with_host": 0.2647058823529412
+  },
+  "sparc": {
+   "isolated": {
+    "chi2": 16265.188633857631,
+    "a0": 7.882038296883918e-11
+   },
+   "perpendicular (primary)": {
+    "chi2": 18441.256939002687,
+    "a0": 9.539681535114709e-11,
+    "dchi2": 2176.068305145056,
+    "dchi2_over_s": 423.59917657502376,
+    "n_better": 65,
+    "n_galaxies": 153,
+    "not_worse": false
+   },
+   "colinear": {
+    "chi2": 19822.29575056751,
+    "a0": 1.2769479903898863e-10,
+    "dchi2": 3557.10711670988,
+    "dchi2_over_s": 692.4358220120394,
+    "n_better": 64,
+    "n_galaxies": 153,
+    "not_worse": false
+   },
+   "observed-field reading": {
+    "chi2": 16257.669486118162,
+    "a0": 8.129122727468918e-11,
+    "dchi2": -7.51914773946919,
+    "dchi2_over_s": -1.4636970647724141,
+    "n_better": 72,
+    "n_galaxies": 153,
+    "not_worse": true
+   }
+  },
+  "reading_D2": "D2 fails L1: R6, R9",
+  "reading_D1": "D1 fails R3 (leftover uniform acceleration)"
+ }
+}
