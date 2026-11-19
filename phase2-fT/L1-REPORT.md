@@ -47,11 +47,13 @@ Written 2026-11-19. Pre-registration: `L1-PREREGISTRATION.md` (committed before 
 | Item | Before | Robust | Effect on readings |
 |---|---|---|---|
 | L1, R9 (perpendicular, published) | +459 | **+502** | none |
+| L1, R9 ("observed-field" reading, published) | +21.6 (would read "worse") | **+0.1** | **yes, for this secondary reading:** the first run's "worse" was path noise. The primary reading is unaffected |
+| L1, R9 ("observed-field" reading, SPARC-best) | −1.5 | **−0.2** | none |
 | Shape exploration, S1 (all 14 shapes) | e.g. RAR 12.2 | **identical** (RAR 12.2) | none |
 | Current law, SPARC-best fit (g_c = 1.9×10⁻¹⁰, n = 1.5) | 16,258.9 | **16,258.9** | none |
 | Current law, published constants | 17,144 (Δχ²/s ≈ 172) | **16,995 (Δχ²/s = 143)** | none (the steep-switch conclusions rest on margins ≥ 137, much larger than this) |
 
-**Every reading in this report and the earlier ones stands.** Future profiled fits should use `robust_profile.py`.
+**Every primary reading in this report and the earlier ones stands; one secondary reading (above) changed.** Future profiled fits should use `robust_profile.py`.
 
 ## What it means
 
