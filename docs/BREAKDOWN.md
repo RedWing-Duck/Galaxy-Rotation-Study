@@ -441,6 +441,17 @@ The Lagrangian has to reproduce how fast stars and gas orbit in galaxies. These 
   - with mass-to-light free its own constants are degenerate (a₀ 4–6×10⁻¹¹, g_c 1.2–2.7×10⁻¹⁰, n 2.2–3.9).
 - **Changed:** **no real tension.** The open item is closed; Chapter 16's "the Milky Way prefers n = 2, g_c ≈ 4×10⁻¹⁰" is softened (it relied on mass-to-light fixed at 1).
 
+**A local force law** (Chapter 18, step L1; pre-registered)
+- **Looking for:** a_int = ν(|g_N,int + g_N,ext|)·g_N,int (system version) against the Solar System, dwarfs, wide binaries and SPARC in Chae's environments.
+- **Found:**
+  - Solar System passes (no tide);
+  - dwarfs ×2.7 worse;
+  - SPARC-in-environment +502 (Newtonian e_env) or +0.1 ('observed' e_env);
+  - binaries 1.55–1.67;
+  - the naive per-body version breaks the Solar System (−7.8×10⁻¹¹ m/s² drift);
+  - profiled fits found warm-start path-dependent (up to about 30 acceptance units); a robust multi-start method (`robust_profile.py`) leaves all readings unchanged.
+- **Changed:** the external-field effect, in AQUAL or local form, conflicts with the dwarfs and galaxies in environments while Chae's binaries need it. This is now the sharpest open problem. Loopholes: the e_env definition; dwarf equilibrium.
+
 ## 6. Chiral term and handedness: (λ/M_Pl)·φ·R·R̃
 
 Handedness is HFT's distinctive prediction: matter rotating with the field is pulled more than matter rotating against it, by a factor (1 ± ε_h).
