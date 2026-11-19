@@ -2299,6 +2299,21 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 - **Both AQUAL-type routes are now closed** for the shapes tested: a steeper switch, and a different shape.
 - **The remaining route is a local field equation,** which is automatically safe with Cassini. It still has to explain the SPARC–Milky Way difference, wide binaries, the dwarfs and the Local Group.
 
+### Is the Milky Way really at odds with the other galaxies? (no)
+
+`phase2-fT/MW-TENSION-REPORT.md`; pre-registered.
+
+**What we tested.** Whether the Milky Way's preference for different constants is real, or normal galaxy-to-galaxy variation. Checked with two Milky Way rotation curves and two models of its visible mass.
+
+**What we found.**
+- **The Milky Way is an ordinary galaxy for this law.**
+  - Its own a₀ lies well inside the spread of the 153 SPARC galaxies (within half a standard deviation, in every version).
+  - With SPARC's best constants, its rotation curve is matched to about 3–5%, better than 85–90% of SPARC galaxies.
+- **The apparent conflict came from two things:** the Milky Way's very small error bars, and holding its stellar mass fixed. Allowing the stellar mass to move within its usual uncertainty removes it.
+- **The earlier "the Milky Way prefers a sharper switch at g_c ≈ 4×10⁻¹⁰" (Chapter 16) depends on that fixed stellar mass,** and is not robust.
+
+**What it means.** One item is crossed off the list a local field equation must explain.
+
 ## 19. Theory exploration: the Planck scale as reference, or as one step in time
 
 > **THEORY EXPLORATION.** Not a pre-registered test; no data compared. `planck-exploration/PLANCK-EXPLORATION.md`.
@@ -2410,6 +2425,7 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 | Does the Solar System allow the external-field tide? | **No:** Q₂ = 5×10⁻²⁶ s⁻² predicted vs Cassini (3 ± 3)×10⁻²⁷ (≈16σ); the f(T)/AQUAL form with this μ is excluded unless the switch is steeper or the equation is not AQUAL | Ch. 18 |
 | Can a steeper or shifted switch pass Cassini while fitting galaxies? | **No:** galaxy-acceptable switches give Q₂ = 2.9–6.0×10⁻²⁶ (rising with steepness); the 25 that pass Cassini are rejected by galaxies at Δχ²/s ≥ 137 | Ch. 18 |
 | Can a different law shape fit galaxies and pass Cassini? *(exploratory)* | **No:** 14 shapes (MOND μ_α, ν̄_α, exponential RAR); none fits SPARC as well as the current law (best: RAR, +12 vs margin 6). Cassini-passing shapes are 1,500–2,000 worse and imply Newtonian wide binaries. SPARC and Milky Way prefer different constants for every shape | Ch. 18 |
+| Do SPARC and the Milky Way really need different constants? | **No:** the Milky Way's a₀ is within 0.5σ of SPARC's spread; at SPARC's best constants its curve is matched to 3–5% (better than ~88% of SPARC). The apparent tension came from its small error bars with mass-to-light fixed | Ch. 18 |
 | Wide binaries, full nonlinear solution? | ⟨γ⟩ = 1.32–1.34: Chae camp consistent, Banik excluded (published constants) | Ch. 18 |
 | Could the Planck length or Planck time be HFT's reference or time step? *(theory exploration)* | Not for galaxies: alone it is 61 orders too large; with the cosmic scale it gives exactly c·H₀ (already tested). As a time step, its only measurable trace is light dispersion; the simple linear Planck-scale version is disfavoured by Fermi burst timing. Needs a formula from the theory | Ch. 19 |
 | Which Planck-scale light/length effects survive published limits? *(theory exploration)* | Linear (necessarily handed) light step: excluded (polarisation < 10⁻¹⁶; timing < 0.1). Quadratic step: allowed. 47/88 μm force: allowed only below ~0.5/0.04 of gravity. Shear jitter: excluded; rotational (helix-like) jitter: untested | Ch. 19 |
@@ -2589,7 +2605,7 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 | Ch. 15 | `docs/STUDY-ONCE-OVER-REVIEW-AND-PLAN.md`, `docs/SYMBOLIC-GATE.md`, `bitorsion-tests/ONCEOVER-1A-PREREGISTRATION.md`, `ONCEOVER-1B-PREREGISTRATION.md`, `ONCEOVER-1-REPORT.md`; `phase3b-solver/ONCEOVER-3-PREREGISTRATION.md`, `ONCEOVER-3-REPORT.md` |
 | Ch. 16 | `phase12b-sweep/GAPS-REPORT.md` (gaps 1–5, with `GAPS-1-2-` and `GAPS-3-4-PREREGISTRATION.md`, `phase3b-solver/GAP5-PREREGISTRATION.md`), `bitorsion-tests/GAPS-6-7-REPORT.md`, `BOUNDED-REFIT-REPORT.md` (and their pre-registrations) |
 | Ch. 17 | `torsion-tests/GAPS-9-11-REPORT.md`, `GAP9-PREREGISTRATION.md`; `phase12b-sweep/GAP10-PREREGISTRATION.md`, `GAP11-PREREGISTRATION.md`, `LIGHT-PREREGISTRATION.md`, `LIGHT-REPORT.md`; `data/lensing/brouwer2021/` |
-| Ch. 18 | `docs/MAGNETIC-TORSION-PLAN.md`, `docs/COSMIC-FRAME-PLAN.md`, `docs/COMBINED-PLAN-MAGNETIC-AND-COSMIC-FRAME.md`, `phase2-fT/STEPS-1-3-PREREGISTRATION.md`, `STEPS-1-3-REPORT.md`, `steps_1_3.py`, `STEP4-PREREGISTRATION.md`, `STEP4-REPORT.md`, `step4_highz.py`, `step4_sensitivity.py`, `step4_trend_only.py`, `STEP4B-PREREGISTRATION.md`, `STEP4B-REPORT.md`, `step4b_lambda.py`, `STEP4C-PREREGISTRATION.md`, `STEP4C-REPORT.md`, `step4c_tetrad.py`, `STEPS-5-8-PREREGISTRATION.md`, `STEP5-REPORT.md`, `step5_alignment.py`, `STEPS-6-7-PREREGISTRATION.md`, `STEPS-6-7-REPORT.md`, `steps_6_7.py`, `STEP8-REPORT.md`, `step8_cmbframe.py`, `EDGE-LENSING-PREREGISTRATION.md`, `EDGE-LENSING-REPORT.md`, `edge_lensing.py`, `edge_lensing_binavg.py`, `TURNAROUND-AND-EFE-PREREGISTRATION.md`, `TURNAROUND-AND-EFE-REPORT.md`, `turnaround_lensing.py`, `efe_wide_binaries.py`, `FOUR-TESTS-PREREGISTRATION.md`, `FOUR-TESTS-REPORT.md`, `lg_turnaround.py`, `dwarfs_efe.py`, `aqual_efe.py`, `solar_q2_binaries.py`, `STEEP-SWITCH-PREREGISTRATION.md`, `STEEP-SWITCH-REPORT.md`, `steep_switch.py`, `steep_switch_post.py`, `SHAPES-EXPLORATION-PLAN.md`, `SHAPES-EXPLORATION-REPORT.md`, `shapes_harness.py`, `shapes_run.py`; `data/cf4/` (Cosmicflows-4); `data/highz/` (RC100 Table 3, `SOURCE.md`) |
+| Ch. 18 | `docs/MAGNETIC-TORSION-PLAN.md`, `docs/COSMIC-FRAME-PLAN.md`, `docs/COMBINED-PLAN-MAGNETIC-AND-COSMIC-FRAME.md`, `phase2-fT/STEPS-1-3-PREREGISTRATION.md`, `STEPS-1-3-REPORT.md`, `steps_1_3.py`, `STEP4-PREREGISTRATION.md`, `STEP4-REPORT.md`, `step4_highz.py`, `step4_sensitivity.py`, `step4_trend_only.py`, `STEP4B-PREREGISTRATION.md`, `STEP4B-REPORT.md`, `step4b_lambda.py`, `STEP4C-PREREGISTRATION.md`, `STEP4C-REPORT.md`, `step4c_tetrad.py`, `STEPS-5-8-PREREGISTRATION.md`, `STEP5-REPORT.md`, `step5_alignment.py`, `STEPS-6-7-PREREGISTRATION.md`, `STEPS-6-7-REPORT.md`, `steps_6_7.py`, `STEP8-REPORT.md`, `step8_cmbframe.py`, `EDGE-LENSING-PREREGISTRATION.md`, `EDGE-LENSING-REPORT.md`, `edge_lensing.py`, `edge_lensing_binavg.py`, `TURNAROUND-AND-EFE-PREREGISTRATION.md`, `TURNAROUND-AND-EFE-REPORT.md`, `turnaround_lensing.py`, `efe_wide_binaries.py`, `FOUR-TESTS-PREREGISTRATION.md`, `FOUR-TESTS-REPORT.md`, `lg_turnaround.py`, `dwarfs_efe.py`, `aqual_efe.py`, `solar_q2_binaries.py`, `STEEP-SWITCH-PREREGISTRATION.md`, `STEEP-SWITCH-REPORT.md`, `steep_switch.py`, `steep_switch_post.py`, `SHAPES-EXPLORATION-PLAN.md`, `SHAPES-EXPLORATION-REPORT.md`, `shapes_harness.py`, `shapes_run.py`, `MW-TENSION-PREREGISTRATION.md`, `MW-TENSION-REPORT.md`, `mw_tension.py`; `data/cf4/` (Cosmicflows-4); `data/highz/` (RC100 Table 3, `SOURCE.md`) |
 | Ch. 19 (exploration) | `planck-exploration/` (`PLANCK-EXPLORATION.md`, `planck_numbers.py`, `PLANCK-TESTS-PROPOSAL.md`, `STEP0-AND-LOW-EFFORT-PREREGISTRATION.md`, `STEP0-AND-LOW-EFFORT-REPORT.md`, `step0_low_effort.py`, `s1_readoff.py`, `NEXT-STEPS-PREREGISTRATION.md`, `NEXT-STEPS-REPORT.md`, `next_steps.py`) |
 | Whole study in one document | `HFT-STUDY-COMPLETE-OVERVIEW.md` (with every formula), `HFT-STUDY-DATA-APPENDIX.md` (data sources; written 10 November) |
 | Results we have not checked | `external/2026-11-06-simulations-handoff/` |

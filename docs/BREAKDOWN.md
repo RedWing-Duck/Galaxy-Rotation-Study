@@ -433,6 +433,14 @@ The Lagrangian has to reproduce how fast stars and gas orbit in galaxies. These 
   - SPARC and the Milky Way prefer different constants for every shape, including the current law (6.1 per point at the SPARC best).
 - **Changed:** **both AQUAL routes are closed** for the tested families; a local field equation remains. New open item: the SPARC–Milky Way constant tension.
 
+**SPARC–Milky Way tension** (Chapter 18; pre-registered)
+- **Looking for:** whether the Milky Way's preference for other constants is real.
+- **Found:**
+  - the Milky Way's a₀ is z = −0.2 to +0.5 against SPARC's 0.42 dex spread;
+  - its fractional rms residual at SPARC's best constants is 3.4–4.8% (SPARC percentile 10–15);
+  - with mass-to-light free its own constants are degenerate (a₀ 4–6×10⁻¹¹, g_c 1.2–2.7×10⁻¹⁰, n 2.2–3.9).
+- **Changed:** **no real tension.** The open item is closed; Chapter 16's "the Milky Way prefers n = 2, g_c ≈ 4×10⁻¹⁰" is softened (it relied on mass-to-light fixed at 1).
+
 ## 6. Chiral term and handedness: (λ/M_Pl)·φ·R·R̃
 
 Handedness is HFT's distinctive prediction: matter rotating with the field is pulled more than matter rotating against it, by a factor (1 ± ε_h).
