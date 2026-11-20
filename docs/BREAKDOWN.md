@@ -452,6 +452,13 @@ The Lagrangian has to reproduce how fast stars and gas orbit in galaxies. These 
   - profiled fits found warm-start path-dependent (up to about 30 acceptance units); a robust multi-start method (`robust_profile.py`) leaves all readings unchanged.
 - **Changed:** the external-field effect, in AQUAL or local form, conflicts with the dwarfs and galaxies in environments while Chae's binaries need it. This is now the sharpest open problem. Loopholes: the e_env definition; dwarf equilibrium.
 
+**The two L1 loopholes** (Chapter 18; pre-registered)
+- **Looking for:** whether Chae's e_env is a Newtonian or a full field; whether R6 survives on dwarfs safe from tides and binary stars.
+- **Found:**
+  - e_env is the full field (ΛCDM, all matter; their Eq. 6 needs the full field). SPARC unaffected: +0.1 (84th percentile +0.3); the colinear extreme is worse (+27).
+  - Clean dwarfs (M_* ≥ 10⁵, σ ≥ 5, r_J ≥ 3 r_h): ×1.39 (limit 1.5). The tidal cut is partly circular.
+- **Changed:** the local force law survives L1 weakly. The three-way conflict is softened to: the field direction in SPARC, and the tidally fragile dwarfs.
+
 ## 6. Chiral term and handedness: (λ/M_Pl)·φ·R·R̃
 
 Handedness is HFT's distinctive prediction: matter rotating with the field is pulled more than matter rotating against it, by a factor (1 ± ε_h).

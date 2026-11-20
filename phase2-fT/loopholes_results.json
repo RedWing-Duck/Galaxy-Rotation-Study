@@ -1353,5 +1353,70 @@
    ]
   }
  },
- "reading_b": "loophole (b) holds"
+ "reading_b": "loophole (b) holds",
+ "a_sparc": {
+  "published": {
+   "isolated": {
+    "chi2": 16994.92069335355,
+    "a0": 8.171504375947506e-11,
+    "check_vs_recheck": 0.0
+   },
+   "LO (median, perpendicular; from robust_recheck)": {
+    "dchi2_over_s": 0.05564447843223102,
+    "n_better": 72,
+    "a0": 8.176714281803522e-11,
+    "not_worse": true
+   },
+   "LOC (median, colinear)": {
+    "chi2": 17132.51728421493,
+    "a0": 8.427758993036895e-11,
+    "dchi2": 137.5965908613798,
+    "dchi2_over_s": 26.7849140813278,
+    "n_better": 78,
+    "not_worse": false,
+    "edge": false
+   },
+   "LO84 (84th pct, perpendicular)": {
+    "chi2": 16996.24384154652,
+    "a0": 8.181599022372172e-11,
+    "dchi2": 1.3231481929688016,
+    "dchi2_over_s": 0.25756750544232265,
+    "n_better": 70,
+    "not_worse": true,
+    "edge": false
+   }
+  },
+  "sparc_best": {
+   "isolated": {
+    "chi2": 16258.892881858548,
+    "a0": 8.13557887519026e-11,
+    "check_vs_recheck": 0.0
+   },
+   "LO (median, perpendicular; from robust_recheck)": {
+    "dchi2_over_s": -0.2424907787201466,
+    "n_better": 72,
+    "a0": 8.140919060594219e-11,
+    "not_worse": true
+   },
+   "LOC (median, colinear)": {
+    "chi2": 16317.375239135295,
+    "a0": 8.455125022120188e-11,
+    "dchi2": 58.48235727674728,
+    "dchi2_over_s": 11.384329401803926,
+    "n_better": 75,
+    "not_worse": false,
+    "edge": false
+   },
+   "LO84 (84th pct, perpendicular)": {
+    "chi2": 16257.974902969563,
+    "a0": 8.146680741880231e-11,
+    "dchi2": -0.9179788889850897,
+    "dchi2_over_s": -0.17869618364825096,
+    "n_better": 71,
+    "not_worse": true,
+    "edge": false
+   }
+  }
+ },
+ "reading_a": "holds only for the median, perpendicular case"
 }
