@@ -1,0 +1,40 @@
+[
+ {
+  "kind": "direction-averaged control, 100 Myr",
+  "mean_sep_change": -0.01115407364088905,
+  "unbound": false
+ },
+ {
+  "kind": "D2, e=0.1, 100 Myr, field at 0 deg",
+  "mean_sep_change": 361.2874067020735,
+  "unbound": true,
+  "cm_drift_over_a": 534.4506956656091
+ },
+ {
+  "kind": "D2, e=0.1, 100 Myr, field at 90 deg",
+  "mean_sep_change": 263.9272644688824,
+  "unbound": true,
+  "cm_drift_over_a": 541.8271970442358
+ },
+ {
+  "kind": "disc star, vz0 = 0.25 vc",
+  "law": {
+   "success": true,
+   "R_range_kpc_first_500Myr": 1.4133194802819427,
+   "R_range_kpc_last_500Myr": 1.415819189173713,
+   "zmax_kpc_first": 0.8575660120333258,
+   "zmax_kpc_last": 0.8551522223359747,
+   "radial_amp_change": 0.0017686792877655844,
+   "vertical_amp_change": -0.0028146984179421297
+  },
+  "newton": {
+   "success": true,
+   "R_range_kpc_first_500Myr": 1.6611577153444772,
+   "R_range_kpc_last_500Myr": 1.6660744973342618,
+   "zmax_kpc_first": 0.8709652489536095,
+   "zmax_kpc_last": 0.8710783506806108,
+   "radial_amp_change": 0.00295985260422138,
+   "vertical_amp_change": 0.00012985791010278191
+  }
+ }
+]

@@ -1,0 +1,38 @@
+{
+ "published": {
+  "D2": {
+   "Q2_s2": -4.9463319295703073e-26,
+   "Q2_fine_grid": -4.9490168241652135e-26,
+   "convergence": 0.0005428051803104683,
+   "null_check_ge_1em16": 3.884905927440588e-30,
+   "cassini_2sigma_pass": false,
+   "abs_over_cassini_2sigma": 5.498907582405793
+  },
+  "QUMOND": {
+   "Q2_s2": -3.554164627839148e-26,
+   "Q2_fine_grid": -3.556427861347637e-26,
+   "convergence": 0.0006367835329748051,
+   "null_check_ge_1em16": 3.89656404560755e-30,
+   "cassini_2sigma_pass": false,
+   "abs_over_cassini_2sigma": 3.9515865126084857
+  }
+ },
+ "sparc_best": {
+  "D2": {
+   "Q2_s2": -4.47713735844299e-26,
+   "Q2_fine_grid": -4.479801567098968e-26,
+   "convergence": 0.0005950696712384573,
+   "null_check_ge_1em16": 4.25665495097854e-30,
+   "cassini_2sigma_pass": false,
+   "abs_over_cassini_2sigma": 4.977557296776631
+  },
+  "QUMOND": {
+   "Q2_s2": -3.052851538970396e-26,
+   "Q2_fine_grid": -3.055202271317668e-26,
+   "convergence": 0.0007700120091869156,
+   "null_check_ge_1em16": 4.268155126441568e-30,
+   "cassini_2sigma_pass": false,
+   "abs_over_cassini_2sigma": 3.3946691903529644
+  }
+ }
+}

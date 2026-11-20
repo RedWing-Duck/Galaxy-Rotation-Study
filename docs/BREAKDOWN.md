@@ -459,6 +459,14 @@ The Lagrangian has to reproduce how fast stars and gas orbit in galaxies. These 
   - Clean dwarfs (M_* ≥ 10⁵, σ ≥ 5, r_J ≥ 3 r_h): ×1.39 (limit 1.5). The tidal cut is partly circular.
 - **Changed:** the local force law survives L1 weakly. The three-way conflict is softened to: the field direction in SPARC, and the tidally fragile dwarfs.
 
+**Step L2: a theory for the local force law** (Chapter 18; pre-registered; theory exploration)
+- **Looking for:** whether D2 conserves energy and momentum; whether modified inertia, an aether, or a local f(T) can produce it.
+- **Found:**
+  - D2's force has a curl when an outside field is present. Wide binaries in the Milky Way's field are pumped apart within about 10 Myr (a direction-averaged control stays bound). Momentum is not conserved for unequal masses. Planets and disc stars are unaffected.
+  - The curl-free (energy-conserving) part of D2 has a Solar System tide Q₂ = −4.9×10⁻²⁶ (QUMOND −3.6×10⁻²⁶; AQUAL +5.1×10⁻²⁶): excluded.
+  - Instantaneous modified inertia = D1 (excluded). The aether: K ∝ (∇Φ)², so AQUAL. Local f(T): all torsion invariants are quadratic in ∇Φ and ∇Ψ, so AQUAL type.
+- **Changed:** no class passes. The local route has no field-theory realisation yet (the plan's decision point). The candidate Lagrangian is unchanged, so there is no new image.
+
 ## 6. Chiral term and handedness: (λ/M_Pl)·φ·R·R̃
 
 Handedness is HFT's distinctive prediction: matter rotating with the field is pulled more than matter rotating against it, by a factor (1 ± ε_h).

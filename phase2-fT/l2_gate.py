@@ -50,44 +50,42 @@ def symbolic():
     net = sp.simplify(m1 * nu1 * Gs * m2 / s**2 - m2 * nu2 * Gs * m1 / s**2)
     out["G0.1_net_internal_force"] = dict(expression=str(net), zero_for_equal_masses=bool(sp.simplify(net.subs(m2, m1)) == 0))
 
-    # C-B: Einstein-aether, static weak field, aether along time
+    # Both C-B and C-C: the quantities (nabla u, torsion) are O(eps); their quadratic invariants to O(eps^2)
+    # therefore need only the O(eps) tensors contracted with the Minkowski metric (exact at this order).
     t, eps = sp.symbols("t epsilon")
     Ph, Ps = sp.Function("Phi")(x, y, z), sp.Function("Psi")(x, y, z)
     X = [t, x, y, z]
+    eta = sp.diag(-1, 1, 1, 1)
+    lin = lambda q: sp.expand(sp.series(q, eps, 0, 2).removeO())
     g = sp.diag(-(1 + 2 * eps * Ph), 1 - 2 * eps * Ps, 1 - 2 * eps * Ps, 1 - 2 * eps * Ps); gi_ = g.inv()
-    Gam = [[[sum(gi_[m, l] * (sp.diff(g[l, a], X[b]) + sp.diff(g[l, b], X[a]) - sp.diff(g[a, b], X[l])) for l in range(4)) / 2
+    Gam = [[[lin(sum(gi_[m, l] * (sp.diff(g[l, a], X[b]) + sp.diff(g[l, b], X[a]) - sp.diff(g[a, b], X[l])) for l in range(4)) / 2)
              for b in range(4)] for a in range(4)] for m in range(4)]
     u = [1 / sp.sqrt(1 + 2 * eps * Ph), 0, 0, 0]
-    Du = [[sp.diff(u[m], X[a]) + sum(Gam[m][a][l] * u[l] for l in range(4)) for m in range(4)] for a in range(4)]   # Du[a][m] = nabla_a u^m
+    Du = [[lin(sp.diff(u[m], X[a]) + sum(Gam[m][a][l] * u[l] for l in range(4))) for m in range(4)] for a in range(4)]   # nabla_a u^m, O(eps)
     c1, c2, c3, c4 = sp.symbols("c1 c2 c3 c4")
-    K1 = sum(gi_[a, b] * g[m, n] * Du[a][m] * Du[b][n] for a in range(4) for b in range(4) for m in range(4) for n in range(4))
+    K1 = sum(eta[a, a] * eta[m, m] * Du[a][m] ** 2 for a in range(4) for m in range(4))
     K2 = sum(Du[a][a] for a in range(4)) ** 2
     K3 = sum(Du[a][b] * Du[b][a] for a in range(4) for b in range(4))
-    ul = [sum(g[m, n] * u[n] for n in range(4)) for m in range(4)]
-    acc = [sum(u[a] * Du[a][m] for a in range(4)) for m in range(4)]
-    K4 = sum(g[m, n] * acc[m] * acc[n] for m in range(4) for n in range(4))
-    K = c1 * K1 + c2 * K2 + c3 * K3 + c4 * K4
-    K2nd = sp.simplify(sp.series(K, eps, 0, 3).removeO())
+    acc = [Du[0][m] for m in range(4)]                      # u^a nabla_a u^m with u^a = (1,0,0,0) at zeroth order
+    K4 = sum(eta[m, m] * acc[m] ** 2 for m in range(4))
+    K2nd = sp.expand(c1 * K1 + c2 * K2 + c3 * K3 + c4 * K4)
     out["C-B_K_weak_field"] = dict(K_to_second_order=str(sp.factor(K2nd)),
-                                   depends_only_on_grad_Phi=bool(not K2nd.has(Ps) and all(not K2nd.has(sp.Derivative(Ph, v, 2)) for v in (x, y, z))))
+                                   depends_only_on_grad_Phi=bool(not K2nd.has(Ps) and all(not K2nd.has(sp.Derivative(Ph, v, 2)) for v in (x, y, z))),
+                                   aether_acceleration=str([acc[m] for m in range(4)]))
 
-    # C-C: torsion invariants of the diagonal static weak-field tetrad (Weitzenbock gauge)
-    e = sp.diag(1 + eps * Ph, 1 - eps * Ps, 1 - eps * Ps, 1 - eps * Ps); E = e.inv()   # e[A, mu]; E[mu, A]
-    T = [[[sum(E[r_, A] * (sp.diff(e[A, nu_], X[mu]) - sp.diff(e[A, mu], X[nu_])) for A in range(4)) for nu_ in range(4)] for mu in range(4)] for r_ in range(4)]
-    def low(r_, mu, nu_): return sum(g[r_, s_] * T[s_][mu][nu_] for s_ in range(4))
-    def up(r_, mu, nu_): return sum(gi_[mu, a] * gi_[nu_, b] * T[r_][a][b] for a in range(4) for b in range(4))
-    I1 = sum(low(r_, m, n) * up(r_, m, n) for r_ in range(4) for m in range(4) for n in range(4))
-    I2 = sum(low(r_, m, n) * sum(gi_[n, a] * gi_[m, b] * sum(gi_[r_, c] * low(a, b, c) for c in range(4)) for a in range(4) for b in range(4))
-             for r_ in range(4) for m in range(4) for n in range(4))
+    # C-C: torsion of the diagonal static weak-field tetrad (Weitzenbock gauge), O(eps)
+    e = sp.diag(1 + eps * Ph, 1 - eps * Ps, 1 - eps * Ps, 1 - eps * Ps); E = e.inv()
+    T = [[[lin(sum(E[r_, A] * (sp.diff(e[A, n_], X[m]) - sp.diff(e[A, m], X[n_])) for A in range(4))) for n_ in range(4)] for m in range(4)] for r_ in range(4)]
+    I1 = sp.expand(sum(eta[r_, r_] * eta[m, m] * eta[n_, n_] * T[r_][m][n_] ** 2 for r_ in range(4) for m in range(4) for n_ in range(4)))
+    I2 = sp.expand(sum(eta[r_, r_] * eta[m, m] * eta[n_, n_] * T[r_][m][n_] * T[n_][m][r_] for r_ in range(4) for m in range(4) for n_ in range(4)))
     Tv = [sum(T[r_][r_][m] for r_ in range(4)) for m in range(4)]
-    I3 = sum(gi_[m, n] * Tv[m] * Tv[n] for m in range(4) for n in range(4))
-    ser = lambda q: sp.simplify(sp.series(q, eps, 0, 3).removeO())
-    I1s, I2s, I3s = ser(I1), ser(I2), ser(I3)
-    Tsc = ser(I1 / 4 + I2 / 2 - I3)
-    second = any(q.has(sp.Derivative(Ph, v, 2)) or q.has(sp.Derivative(Ps, v, 2)) for q in (I1s, I2s, I3s) for v in (x, y, z))
-    out["C-C_torsion_invariants"] = dict(I1=str(sp.factor(I1s)), I2=str(sp.factor(I2s)), I3_vector=str(sp.factor(I3s)), T_scalar=str(sp.factor(Tsc)),
-                                         axial_part="zero for a diagonal tetrad (totally antisymmetric part vanishes)",
-                                         only_first_derivatives=bool(not second))
+    I3 = sp.expand(sum(eta[m, m] * Tv[m] ** 2 for m in range(4)))
+    ax_ = sp.expand(sum((T[a][b][c] * eta[a, a] + T[b][c][a] * eta[b, b] + T[c][a][b] * eta[c, c]) ** 2
+                        for a in range(4) for b in range(4) for c in range(4) if len({a, b, c}) == 3))
+    Tsc = sp.expand(I1 / 4 + I2 / 2 - I3)
+    second = any(q.has(sp.Derivative(Ph, v, 2)) or q.has(sp.Derivative(Ps, v, 2)) for q in (I1, I2, I3) for v in (x, y, z))
+    out["C-C_torsion_invariants"] = dict(I1=str(sp.factor(I1)), I2=str(sp.factor(I2)), I3_vector=str(sp.factor(I3)), T_scalar=str(sp.factor(Tsc)),
+                                         totally_antisymmetric_part_squared=str(ax_), only_first_derivatives=bool(not second))
     return out
 
 
