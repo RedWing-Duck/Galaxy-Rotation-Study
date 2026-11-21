@@ -1,0 +1,41 @@
+{
+ "source": "Shull, Smith & Danforth 2012, arXiv:1112.2706 abstract: collapsed phase (galaxies, groups, clusters, circumgalactic gas) 18 +/- 4%; Ly-a forest 28 +/- 11%; O VI/BLA WHIM 25 +/- 8%; shortfall 29 +/- 13%",
+ "f_bound": 0.18,
+ "f_bound_err": 0.04,
+ "Omega_b": 0.049309230511847414,
+ "Omega_c": 0.264156592027754,
+ "runs": {
+  "published": {
+   "central": {
+    "Omega_ph": 0.21319338904102347,
+    "ratio": 0.807072
+   },
+   "low (-1 sigma)": {
+    "Omega_ph": 0.16581708036524048,
+    "ratio": 0.6277226666666667
+   },
+   "high (+1 sigma)": {
+    "Omega_ph": 0.2605696977168065,
+    "ratio": 0.9864213333333335
+   },
+   "reading": "can supply the missing matter"
+  },
+  "sparc_best": {
+   "central": {
+    "Omega_ph": 0.20760172230097998,
+    "ratio": 0.785904
+   },
+   "low (-1 sigma)": {
+    "Omega_ph": 0.16146800623409555,
+    "ratio": 0.6112586666666667
+   },
+   "high (+1 sigma)": {
+    "Omega_ph": 0.25373543836786444,
+    "ratio": 0.9605493333333335
+   },
+   "reading": "partial"
+  }
+ },
+ "reading_primary": "can supply the missing matter",
+ "threshold_f_bound_for_can": 0.17842274295230168
+}

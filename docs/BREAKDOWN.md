@@ -840,6 +840,12 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
   - the bound-baryon fraction needed is 22%; all baryons give 1.18.
 - **Changed:** galaxies alone cannot supply the missing matter; a sourced baryon census decides whether bound hot gas closes the gap.
 
+**Baryon census** (E4b; pre-registered)
+- **Found:**
+  - Shull et al. 2012: collapsed phase 18 ± 4%, Lyman-α 28 ± 11%, WHIM 25 ± 8%, missing 29 ± 13%;
+  - Ω_ph = 0.0493 × 0.18 × 24.0 = 0.213 = 0.81 Ω_c (0.63–0.99 within ±1σ); SPARC-best 0.79.
+- **Changed:** E4 settled as a near-match ("can", on the line). Caveats: the averaging assumption, the cluster boost, and late formation (the early universe relies on E2).
+
 ## What is still needed
 
 - **A term for the two-disk effect** (section 7), and a rule for which way the field points.
