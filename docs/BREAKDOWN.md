@@ -789,6 +789,16 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
   - repulsion inside the attraction range for ρ/T, below it for ρ alone.
 - **Changed:** a density switch (not heat) remains possible and would act in the early universe. Next hurdles: Bullet Cluster, CMB, star-dominated galaxies.
 
+**Closing note: a natural density switch?** (Chapter 20; exploration; `clinton-field/DENSITY-SWITCH-NOTE.md`)
+- **Found:**
+  - a density/heat coupling fits naturally as f(T, 𝒯), with 𝒯 = −(ρc² − 3P). It vanishes for radiation ("off at high heat");
+  - 3P/(ρc²) ≤ 5×10⁻⁵ in every screened environment, so 𝒯 ≈ ρc² and the 15-decade density separation carries over.
+- **Obstacle:**
+  - **place-based:** interplanetary near-vacuum would switch on (Cassini);
+  - **matter-based:** star-dominated galaxies and the Bullet Cluster.
+  - **The standard way out** is screening (a density-dependent mass for the field).
+- **Changed:** the next natural form is a screened, trace-coupled torsion field. Not yet written down or tested.
+
 ## What is still needed
 
 - **A term for the two-disk effect** (section 7), and a rule for which way the field points.

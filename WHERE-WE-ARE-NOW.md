@@ -2558,6 +2558,13 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 - **A density-based switch is not ruled out, and unlike the present switch it would turn on in the early universe.**
 - **The next hurdles:** the Bullet Cluster, the microwave background, and star-dominated galaxies.
 
+**Closing note: does this point to a density switch naturally?** (`clinton-field/DENSITY-SWITCH-NOTE.md`; exploration)
+- **Yes, in one natural place.** HFT's framework can be extended so the twist couples to matter's "trace" (density minus three times the pressure). That combines density and heat, and it switches off by itself for radiation, the hottest case.
+- **In practice the trace equals the density everywhere we checked** (heat changes it by under 0.01%).
+- **The obstacle:** a switch that reads the local density would turn on in the near-vacuum between the planets. The known fix is "screening", where dense bodies hide the extra field from their neighbourhood.
+- **A screened, trace-coupled twist field is therefore the natural next form,** if pursued. Nothing further is planned until John decides.
+
+
 
 
 
