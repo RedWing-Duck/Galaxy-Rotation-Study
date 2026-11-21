@@ -710,6 +710,18 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
   - √(ℓ_P c²/a₀) = 0.13 mm and (ħc·8πG/a₀²)^{1/4} = 0.30 mm, where Yukawa |α| < 0.012 and < 0.0035.
 - **Changed:** nothing in the Lagrangian. Every measurable Planck-strength form is excluded; the remainder needs a quantum layer the theory does not have.
 
+**Clinton's "field underneath" statement and a whole-field rule** (Chapter 20; **theory exploration**; part 2 pre-registered)
+- **Looking for:**
+  - which parts of the statement are testable;
+  - whether "retuning the whole instrument" can escape L2's dead end.
+- **Found:**
+  - 8 claims: "gravity is twist" = teleparallel (already HFT); "instant everywhere" conflicts with GW170817 (speed of gravity equal to light's to about 10⁻¹⁵) and the Hulse–Taylor pulsar (0.9983 ± 0.0016 of GR); "collisions accumulate twist" conflicts with cosmic rays above LHC energies; a CERN-timing resonance is open (future study).
+  - **Rule W** (surroundings enter only as a strength per bound system; QUMOND-form inside): energy conserved; Q₂ = 0; SPARC environments +0.02 to +0.06; clean dwarfs ×1.39–1.46; wide binaries 1.48–1.67.
+- **Changed:**
+  - the L2 conflict is removed by construction;
+  - the open problem is now defining "a system" (plus causality, light and R8);
+  - a new prediction: wide binaries get the same boost in every orientation.
+
 ## What is still needed
 
 - **A term for the two-disk effect** (section 7), and a rule for which way the field points.

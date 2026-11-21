@@ -2418,6 +2418,37 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 
 **So far, every Planck-strength form that can be measured is excluded.** What remains is untestable or not yet derived from the theory.
 
+## 20. Theory exploration: Clinton's "field underneath", and a whole-field rule
+
+`clinton-field/`; **theory exploration**; part 2 pre-registered.
+
+**What prompted it.** A recent statement from Clinton:
+- gravity is "what the twist looks like from the outside";
+- collisions "pluck" an underlying field;
+- the field responds as "a retuning of the whole instrument at once", like strings sharing a guitar body.
+
+**What we did.**
+1. **Translated his statement into eight precise claims** (`CLAIMS-TRANSLATION.md`):
+   - **"Gravity is twist"** is already HFT's basis (teleparallel gravity).
+   - **"The field responds instantly everywhere"** in its literal form conflicts with measurements. Gravitational waves arrived with light from a merger 130 million light-years away (speed equal to light's to about 10⁻¹⁵), and the Hulse–Taylor pulsar loses energy exactly as finite-speed gravity predicts.
+   - **"Collisions build up twist"** conflicts with cosmic rays, which have produced higher-energy collisions than CERN's for billions of years.
+   - **A resonance tuned to CERN's precise timing** is still open, and is noted as a future study (`CERN-RESONANCE-FUTURE-STUDY.md`).
+2. **Tested the "whole instrument" idea** as a precise rule (W). Each bound system is treated as one instrument. It feels its surroundings only as a strength, a single number, never as a direction.
+
+**What we found.**
+- **Rule W passes every measured check computed in this study,** for both choices of shape and both constant sets:
+  - energy conserved (a wide binary stays bound for 1 Gyr);
+  - **no Galactic tide** (zero to numerical precision);
+  - planets fine;
+  - galaxies in their environments unchanged;
+  - the dwarfs within the limit on the clean subset (×1.39–1.46);
+  - wide binaries 1.48–1.67× (Chae's camp with SPARC's best constants).
+
+**What it means.**
+- **This removes the conflict step L2 found.** The tide came from the surroundings' *direction*; using only their *strength* removes it while keeping the outside-field effect.
+- **The cost is that the rule must know which masses form "a system".** That definition, and making it respect the speed of light and bend light correctly, is now the concrete open problem.
+- **A testable difference from the AQUAL type:** wide binaries should get the same boost in every orientation to the Galactic field (Gaia test, step L3).
+
 ## Where things stand
 
 | Question | Answer | Where |
@@ -2487,6 +2518,7 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 | Do SPARC and the Milky Way really need different constants? | **No:** the Milky Way's a₀ is within 0.5σ of SPARC's spread; at SPARC's best constants its curve is matched to 3–5% (better than ~88% of SPARC). The apparent tension came from its small error bars with mass-to-light fixed | Ch. 18 |
 | Does a local force law (no Galactic tide) fit everything? | **Weakly yes, after the two loopholes:** passes the Solar System. With Chae's environment fields read correctly (as the full outside pull), SPARC galaxies are unaffected (+0.1; +27 if the field lies along each disc). Equilibrium-safe dwarfs are ×1.39 worse (limit 1.5; the cut is partly circular). Wide binaries 1.55–1.67×. Only form still standing (AQUAL fails Cassini) | Ch. 18 |
 | Can the local force law come from a consistent theory? | **No (step L2).** As a bare law it is not energy-conserving: wide binaries are pumped apart in about 10 Myr. Its energy-conserving version brings back the Galactic tide (−4.9×10⁻²⁶, about AQUAL's). Modified inertia = the naive law (excluded); the aether and local f(T) reduce to AQUAL. No class passes | Ch. 18 |
+| Can a 'whole-field' rule (Clinton's 'retune the whole instrument') fix the local route? | **Yes, as a rule (Ch. 20; exploration):** surroundings enter only as a strength per bound system. Energy conserved, no Galactic tide (Q₂ = 0), SPARC environments unchanged (+0.02 to +0.06), clean dwarfs ×1.39–1.46, wide binaries 1.48–1.67. Open: defining 'a system', causality, light, large scales | Ch. 20 |
 | Wide binaries, full nonlinear solution? | ⟨γ⟩ = 1.32–1.34: Chae camp consistent, Banik excluded (published constants) | Ch. 18 |
 | Could the Planck length or Planck time be HFT's reference or time step? *(theory exploration)* | Not for galaxies: alone it is 61 orders too large; with the cosmic scale it gives exactly c·H₀ (already tested). As a time step, its only measurable trace is light dispersion; the simple linear Planck-scale version is disfavoured by Fermi burst timing. Needs a formula from the theory | Ch. 19 |
 | Which Planck-scale light/length effects survive published limits? *(theory exploration)* | Linear (necessarily handed) light step: excluded (polarisation < 10⁻¹⁶; timing < 0.1). Quadratic step: allowed. 47/88 μm force: allowed only below ~0.5/0.04 of gravity. Shear jitter: excluded; rotational (helix-like) jitter: untested | Ch. 19 |
