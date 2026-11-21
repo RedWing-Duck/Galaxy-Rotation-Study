@@ -754,6 +754,21 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
   - the law's own KiDS fit is poor (gap 10).
 - **Changed:** W disfavoured by KiDS at a typical field. The Local Group (needs a strong field) and the lensing (needs a weak one) conflict by about 15–20× within W.
 
+**The candidate in the cosmic expansion** (R8-3; pre-registered; theory)
+- **Looking for:**
+  - the torsion scalar of an expanding universe and the f(T) Friedmann equation (sympy);
+  - the size and sign of the modification against the dark-matter term.
+- **Found:**
+  - T_FRW = +6H²/c², the same sign as the static T;
+  - g_cos = √3·cH₀ = 13.6 a₀ = 4.9 g_c;
+  - the modification term is −0.044 to −0.078 H₀² over z = 0–3 (ΔH/H −2.2% to −0.2%);
+  - the dark-matter term is 0.26–17 H₀²;
+  - baryons only vs DESI BAO: 16.4σ.
+  - **Disclosed:** the action-sign convention was corrected after the f = T check failed.
+- **Changed:**
+  - "cosmology stays GR-like" (step 4c) holds only to about 2%;
+  - **the candidate cannot replace dark matter in the expansion, the sharpest large-scale problem.**
+
 ## What is still needed
 
 - **A term for the two-disk effect** (section 7), and a rule for which way the field points.
