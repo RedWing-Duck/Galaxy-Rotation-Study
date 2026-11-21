@@ -815,6 +815,17 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
   - **Disclosed:** an index bug in the first run, fixed.
 - **Changed:** no blind switch within HFT's twist invariants. Routes left: a preferred frame, f(T, B), other tetrads.
 
+**Cosmic reference for the switch** (E1, E3, E5b; Chapter 20; pre-registered; exploration)
+- **Found:**
+  - **E1:** the rest-frame switch X_F (dropping T^i_0j) gives 0 on the expansion and = T on static masses; for a moving mass X_F − T = −6β²q², a fractional −3β²/(1+3β²) (−3.3×10⁻⁵ at 1,000 km/s).
+  - **E3:** X_Λ = 6(H² − H_Λ²)/c² gives G_eff/G = 1 for z ≥ 10; G_eff/G = 1.43 today (baryons-only).
+  - **E5b:** Ω_Λ = (2πa₀/cH₀)² is 0.61–0.91 from rotation-curve a₀ (needed a₀ 8.63×10⁻¹¹); the lensing a₀ gives > 1.
+  - **Disclosed:** a substitution bug in E1(d), fixed with a β = 0 check.
+- **Changed:**
+  - the rest frame is the viable reference (next: E2, the fluctuations at recombination);
+  - the Λ reference cannot help early;
+  - a₀ and Ω_Λ are compatible (weak, post-hoc).
+
 ## What is still needed
 
 - **A term for the two-disk effect** (section 7), and a rule for which way the field points.

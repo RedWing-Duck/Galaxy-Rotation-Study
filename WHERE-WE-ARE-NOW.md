@@ -2579,6 +2579,11 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
   - a different choice of tetrad.
 - **The plan's later steps stop here** unless John re-plans.
 
+**A cosmic reference for the switch (E1, E3, E5b; `clinton-field/E1-E3-E5B-REPORT.md`; pre-registered).**
+- **The rest frame of the microwave background works as a reference.** A switch that leaves out the expansion-type part of the twist (as seen from that frame) ignores the expansion, keeps light bending, and depends on motion only at the level (v/c)², about 3×10⁻⁵ at 1,000 km/s. That is negligible in the approximation used.
+- **The cosmological-constant reference does not help the early universe.** It turns the switch into a reading of the matter density, which was high then. It switches on only late (strongly in a baryons-only universe).
+- **John's "negative pull as dark energy" passes a first, weak check.** If the repulsion's rate is set by a₀ (as 2π·a₀/c), the study's rotation-curve a₀ values predict Ω_Λ = 0.61–0.91, against the measured 0.685. That form was chosen after the coincidence was noticed.
+
 
 
 
@@ -2656,6 +2661,7 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 | Could a density/heat switch decide where the extra pull acts? | **Not excluded by a screen:** ρ/T separates ordinary from needs-more by 10 decades (density alone 15; temperature alone fails). Today's cosmic repulsion sits below all attraction cases by density only. Untested: Bullet Cluster, CMB, star-dominated galaxies | Ch. 20 |
 | Can chameleon-type masking help? | **No:** body masking has no window (Earth and Moon shallower than every galaxy, overlap 6 decades); density masking has a window but only removes pull, while R8's failures need more. The lever is the acceleration switch's response to the expansion's torsion | Ch. 20 |
 | Can HFT's switch be made blind to the expansion's twist? | **No, within its twist invariants (S1):** light bending (η = 1) forces the switch to be ∝ T around static masses, and then it equals 6H²κ on the expanding universe. A preferred frame, second-derivative terms or other tetrads would be needed | Ch. 20 |
+| Can a cosmic reference make the switch blind to the expansion? | **Rest frame: yes (E1)**, light bending kept, frame effect −3β²/(1+3β²) ≈ 3×10⁻⁵ at 1,000 km/s (no frame-dragging terms yet). **Λ reference: stays off early (E3)**, on only late. **a₀ predicts Ω_Λ 0.61–0.91 vs 0.685 (E5b, post-hoc form)** | Ch. 20 |
 | Does the external-field rule help the dwarf spheroidals? | **No, it worsens them:** median miss 3.7 → 9.3 | Ch. 18 |
 | Does the Solar System allow the external-field tide? | **No:** Q₂ = 5×10⁻²⁶ s⁻² predicted vs Cassini (3 ± 3)×10⁻²⁷ (≈16σ); the f(T)/AQUAL form with this μ is excluded unless the switch is steeper or the equation is not AQUAL | Ch. 18 |
 | Can a steeper or shifted switch pass Cassini while fitting galaxies? | **No:** galaxy-acceptable switches give Q₂ = 2.9–6.0×10⁻²⁶ (rising with steepness); the 25 that pass Cassini are rejected by galaxies at Δχ²/s ≥ 137 | Ch. 18 |
