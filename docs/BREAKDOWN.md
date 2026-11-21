@@ -846,6 +846,13 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
   - Ω_ph = 0.0493 × 0.18 × 24.0 = 0.213 = 0.81 Ω_c (0.63–0.99 within ±1σ); SPARC-best 0.79.
 - **Changed:** E4 settled as a near-match ("can", on the line). Caveats: the averaging assumption, the cluster boost, and late formation (the early universe relies on E2).
 
+**Masked negative branch** (E5a, E5c, E5d; pre-registered)
+- **Found:**
+  - E5a: SPARC outskirts ≥ 111× the cosmic mean, but lensing radii only 1–2× (assumed δ), so no window;
+  - E5c: on/off is not testable;
+  - E5d (107 galaxies): emptiest quartile +0.040 ± 0.030 dex vs the rest; Spearman −0.08 (p = 0.44), W's sign.
+- **Changed:** local density masking of the repulsion is ruled out. A uniform (Λ-like) version and the a₀–Ω_Λ coincidence survive.
+
 ## What is still needed
 
 - **A term for the two-disk effect** (section 7), and a rule for which way the field points.
