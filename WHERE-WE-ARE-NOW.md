@@ -2524,6 +2524,25 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 - **The present HFT candidate cannot reproduce the measured expansion history without dark matter or some other matter-like component.**
 - **This is the sharpest large-scale problem found so far.**
 
+### Galaxy clusters and the growth of structure (R8-4, R8-5)
+
+`r8-large-scales/R8-4-REPORT.md` and `R8-5-REPORT.md`; pre-registered.
+
+**What we tested.**
+- The masses of 10 relaxed X-ray clusters (Vikhlinin et al. 2006), against the law.
+- How strongly gravity acts on cosmic perturbations in the candidate.
+- How much structure can grow after the universe became transparent.
+
+**What we found.**
+- **Clusters:** the law predicts about **1.9× too little mass** at r₅₀₀. Every cluster falls short, by 1.6–2.1×. The shortfall is still 1.6× with a generous allowance for stars, and about 3× further in. Rule W makes no difference.
+- **Perturbations:** gravity on cosmic scales is ordinary to within 1% today and exactly ordinary at early times. So the candidate behaves like ordinary gravity with only ordinary matter.
+- **Growth:** at most **42%** of what the standard model gives, from recombination to today. That is a lenient comparison, so the true shortfall is larger.
+- **The microwave-background check was not run.** It needs the CAMB code, whose installation was refused by this session's permissions.
+
+**What it means.**
+- **At cluster and cosmic scales, the present candidate needs an extra matter-like component.** That is the main open problem at large scales.
+
+
 
 
 ## Where things stand
@@ -2591,6 +2610,8 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 | Does the whole-field rule W fix the Local Group's turnaround? | **Improves, does not fix (R8-1):** 1.20–1.41 Mpc (sourced outside field) vs 0.96 ± 0.03 measured; isolated law 2.05–2.31. Would need about 3× stronger surroundings than sourced | Ch. 20 |
 | Is W consistent with weak lensing around isolated galaxies? | **Disfavoured by KiDS at the SPARC-typical outside field (Δχ² +23.5; GAMA +0.7); consistent if the lenses' field is about 3× weaker (R8-2).** At the Local Group's required field, Δχ² +162: W cannot satisfy both with sourced fields | Ch. 20 |
 | Can the candidate f(T) reproduce the cosmic expansion without dark matter? | **No (R8-3):** the modification is about 2% in H today, nearly constant (absorbed by Λ) and of the opposite sign to dark matter. Baryons only (Ω_m = 0.049) vs DESI 0.295 ± 0.015: about 16σ | Ch. 20 |
+| Does the law predict galaxy-cluster masses? | **No (R8-4):** 1.9× too little at r₅₀₀ (10 clusters, all 1.6–2.1×); 1.6× with 30% stars; about 3× at r₂₅₀₀. W no help | Ch. 20 |
+| Can the candidate grow structure without dark matter? | **Not enough (R8-5):** gravity on cosmic perturbations is ordinary (G_eff/G = 1.011 today, 1 at recombination); growth after recombination at most 42% of ΛCDM (lenient). Microwave-background check not run (CAMB not installable here) | Ch. 20 |
 | Does the external-field rule help the dwarf spheroidals? | **No, it worsens them:** median miss 3.7 → 9.3 | Ch. 18 |
 | Does the Solar System allow the external-field tide? | **No:** Q₂ = 5×10⁻²⁶ s⁻² predicted vs Cassini (3 ± 3)×10⁻²⁷ (≈16σ); the f(T)/AQUAL form with this μ is excluded unless the switch is steeper or the equation is not AQUAL | Ch. 18 |
 | Can a steeper or shifted switch pass Cassini while fitting galaxies? | **No:** galaxy-acceptable switches give Q₂ = 2.9–6.0×10⁻²⁶ (rising with steepness); the 25 that pass Cassini are rejected by galaxies at Δχ²/s ≥ 137 | Ch. 18 |

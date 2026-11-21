@@ -769,6 +769,17 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
   - "cosmology stays GR-like" (step 4c) holds only to about 2%;
   - **the candidate cannot replace dark matter in the expansion, the sharpest large-scale problem.**
 
+**Galaxy clusters** (R8-4; pre-registered; Vikhlinin et al. 2006)
+- **Found:** hydrostatic ÷ law-predicted mass: median 1.90 at r₅₀₀ (10 clusters, 1.64–2.08); 1.61 with 30% stars; 2.99 at r₂₅₀₀; W identical.
+- **Changed:** cluster missing mass about 2× confirmed with a sourced sample (consistent with the Bullet Cluster result).
+
+**Structure growth and the microwave background** (R8-5, limited; pre-registered)
+- **Found:**
+  - G_eff/G = 1/μ(√3·cH): 1.011 (z = 0), 1.0026 (z = 1), 1 (z ≥ 100);
+  - growth from z = 1,100 to 0: ΛCDM 775, baryons-only 325, candidate 326 (42%, lenient);
+  - the microwave-background part was **not run** (CAMB installation refused by the session's permission check).
+- **Changed:** at cosmic scales the candidate is ordinary gravity with only ordinary matter; it needs a matter-like component.
+
 ## What is still needed
 
 - **A term for the two-disk effect** (section 7), and a rule for which way the field points.

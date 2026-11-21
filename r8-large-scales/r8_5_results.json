@@ -1,0 +1,42 @@
+{
+ "A2_Geff": {
+  "0": {
+   "H_over_H0": 1.0,
+   "g_cos": 1.1341944722229646e-09,
+   "Geff_over_G": 1.0109613166291473
+  },
+  "1": {
+   "H_over_H0": 1.7906283813231603,
+   "g_cos": 2.030920811902283e-09,
+   "Geff_over_G": 1.0025737682797191
+  },
+  "3": {
+   "H_over_H0": 4.568145137799367,
+   "g_cos": 5.181164963604255e-09,
+   "Geff_over_G": 1.0002488285844222
+  },
+  "10": {
+   "H_over_H0": 20.524804505768138,
+   "g_cos": 2.3279119813899216e-08,
+   "Geff_over_G": 1.0000058223482982
+  },
+  "100": {
+   "H_over_H0": 577.8502712641052,
+   "g_cos": 6.553945834402887e-07,
+   "Geff_over_G": 1.000000001384501
+  },
+  "1100": {
+   "H_over_H0": 23508.685720303467,
+   "g_cos": 2.6663421393195134e-05,
+   "Geff_over_G": 1.0000000000001312
+  }
+ },
+ "A3_growth_D0_over_D1100": {
+  "LCDM": 774.7868127378646,
+  "baryons_GR": 324.4989307893554,
+  "baryons_candidate": 325.93652958974
+ },
+ "A3_fraction_of_LCDM": 0.42067898450410884,
+ "A3_reading": "partial",
+ "B_cmb": "NOT RUN: CAMB is not installed; installing it (pip install camb) was refused by this session's permission check on 2026-11-21"
+}
