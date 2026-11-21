@@ -805,6 +805,16 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
   - density masking: window of 15 decades, but it only removes pull.
 - **Changed:** masking cannot fix the expansion, microwave-background or cluster failures. The lever is the g_c switch seeing the expansion torsion (about 5 g_c today).
 
+**Blind-switch gate** (S1; Chapter 20; pre-registered; sympy)
+- **Looking for:** X = αI₁ + βI₂ + γI_vec with X = 0 on the expanding universe and X = T around static masses.
+- **Found:**
+  - expanding universe: I₁ = −6H², I₂ = −3H², I_vec = −9H², T = 6H²;
+  - static field: I₁ = 2p² + 4q², I₂ = p² + 2q², I_vec = p² − 4pq + 4q²;
+  - η = 1 forces X ∝ T (static); then X = 6H²κ on the expansion, so no solution;
+  - I₁ − 2I₂ vanishes on both.
+  - **Disclosed:** an index bug in the first run, fixed.
+- **Changed:** no blind switch within HFT's twist invariants. Routes left: a preferred frame, f(T, B), other tetrads.
+
 ## What is still needed
 
 - **A term for the two-disk effect** (section 7), and a rule for which way the field points.
