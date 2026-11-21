@@ -1,0 +1,88 @@
+{
+ "n_clusters": 157,
+ "Vc=230 (primary)": {
+  "N": {
+   "Upsilon_star": 1.9057014424791536,
+   "rms": 0.16724802703083544,
+   "spearman_resid_vs_log_g": 0.1046552379361797,
+   "spearman_resid_vs_log_rho": 0.06393973538102585
+  },
+  "A": {
+   "Upsilon_star": 1.4920488943080121,
+   "rms": 0.2863547266101441,
+   "spearman_resid_vs_log_g": 0.5439719918878188,
+   "spearman_resid_vs_log_rho": 0.5165764383815847
+  },
+  "D": {
+   "Upsilon_star": 1.3569697512881405,
+   "rms": 0.2807028934114865,
+   "spearman_resid_vs_log_g": 0.6859721589918856,
+   "spearman_resid_vs_log_rho": 0.6681040398351544
+  },
+  "delta_rms_D_minus_A": {
+   "value": -0.005651833198657585,
+   "ci95": [
+    -0.01152611189830451,
+    0.0010538400766688632
+   ]
+  },
+  "reading": "not decisive",
+  "n_density_on": 90,
+  "n": 157,
+  "median_boost": {
+   "A": 1.0316483645505972,
+   "D": 1.3251712347819398
+  }
+ },
+ "no external field": {
+  "N": {
+   "Upsilon_star": 1.9057014424791536,
+   "rms": 0.16724802703083544,
+   "spearman_resid_vs_log_g": 0.1046552379361797,
+   "spearman_resid_vs_log_rho": 0.06393973538102585
+  },
+  "A": {
+   "Upsilon_star": 1.256041621791895,
+   "rms": 0.3580057286321936,
+   "spearman_resid_vs_log_g": 0.7126160544285192,
+   "spearman_resid_vs_log_rho": 0.6728895018321422
+  },
+  "D": {
+   "Upsilon_star": 1.1703896441191455,
+   "rms": 0.3529202673666472,
+   "spearman_resid_vs_log_g": 0.7827585566244057,
+   "spearman_resid_vs_log_rho": 0.759584231773927
+  },
+  "delta_rms_D_minus_A": {
+   "value": -0.005085461265546376,
+   "ci95": [
+    -0.009753040638560247,
+    4.619850198767807e-05
+   ]
+  },
+  "reading": "not decisive",
+  "n_density_on": 90,
+  "n": 157,
+  "median_boost": {
+   "A": 1.0839366566417052,
+   "D": 1.4209986650087365
+  }
+ },
+ "posthoc_NRV_ge_20": {
+  "n": 126,
+  "rms": {
+   "N": 0.12097644138925938,
+   "A": 0.23255204313337385,
+   "D": 0.23229345782597124
+  },
+  "delta": {
+   "value": -0.000258585307402609,
+   "ci95": [
+    -0.006451836710117334,
+    0.007848056162572297
+   ]
+  },
+  "reading": "not decisive",
+  "note": "post-hoc robustness check, not pre-registered: clusters with at least 20 radial velocities"
+ }
+}
