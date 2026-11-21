@@ -38,3 +38,4 @@ phase2-fT/steep_switch_galaxy_cache.json
 phase2-fT/shapes_sparc_cache.json
 l3-gaia/data/all_columns_catalog.fits.gz
 l3-gaia/data/*.fits
+l3-gaia/data/curl.log
