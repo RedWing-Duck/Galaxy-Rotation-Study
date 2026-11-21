@@ -1,0 +1,59 @@
+{
+ "counts": {
+  "catalogue": 1817594,
+  "1 parallax": 113230,
+  "2 chance alignment": 108784,
+  "3 RUWE": 63343,
+  "4 separation > 2 arcsec": 53699,
+  "5 main sequence": 32226,
+  "5b masses available": 32226,
+  "6 velocity error < 10% of v_N": 21815,
+  "7 field mostly in the sky plane (|g_perp| > 0.7)": 15676
+ },
+ "mamajek": {
+  "n_ms": 63,
+  "n_mass": 72,
+  "MG_range": [
+   -1.19,
+   17.3
+  ]
+ },
+ "bins": {
+  "low": {
+   "n_bin": 503,
+   "n_aligned": 172,
+   "n_across": 172,
+   "R": 1.0114353985530808,
+   "sigma": 0.08739318634832177,
+   "median_vt_aligned": 0.6116628319322572,
+   "median_vt_across": 0.6047473054703025,
+   "median_vt_all": 0.6042851182993064,
+   "median_s_AU": 11617.650528841512,
+   "median_Mtot": 1.1939743385968733
+  },
+  "mid": {
+   "n_bin": 2287,
+   "n_aligned": 757,
+   "n_across": 766,
+   "R": 0.997623077440363,
+   "sigma": 0.03276587439257883,
+   "median_vt_aligned": 0.5524249277597414,
+   "median_vt_across": 0.5537411275379852,
+   "median_vt_all": 0.5524561610097478,
+   "median_s_AU": 3844.078712527523,
+   "median_Mtot": 1.0960767529433983
+  },
+  "control": {
+   "n_bin": 10298,
+   "n_aligned": 3393,
+   "n_across": 3486,
+   "R": 0.9795745267629463,
+   "sigma": 0.016946463959738367,
+   "median_vt_aligned": 0.5555337290725113,
+   "median_vt_across": 0.5671173697302039,
+   "median_vt_all": 0.5577183510534134,
+   "median_s_AU": 606.5386686398958,
+   "median_Mtot": 0.8834540547350154
+  }
+ }
+}

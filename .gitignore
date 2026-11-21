@@ -39,3 +39,5 @@ phase2-fT/shapes_sparc_cache.json
 l3-gaia/data/all_columns_catalog.fits.gz
 l3-gaia/data/*.fits
 l3-gaia/data/curl.log
+l3-gaia/__pycache__/
+clinton-field/__pycache__/
