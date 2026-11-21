@@ -799,6 +799,12 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
   - **The standard way out** is screening (a density-dependent mass for the field).
 - **Changed:** the next natural form is a screened, trace-coupled torsion field. Not yet written down or tested.
 
+**Chameleon masking** (Chapter 20; exploration; pre-registered)
+- **Found:**
+  - thin-shell masking: no window (Moon 3.1×10⁻¹¹, Earth 7.0×10⁻¹⁰ vs SPARC 1.3×10⁻⁸ to 1.2×10⁻⁶, dSph from 6.4×10⁻¹¹, clusters up to 4.7×10⁻⁵; overlap 6.2 decades);
+  - density masking: window of 15 decades, but it only removes pull.
+- **Changed:** masking cannot fix the expansion, microwave-background or cluster failures. The lever is the g_c switch seeing the expansion torsion (about 5 g_c today).
+
 ## What is still needed
 
 - **A term for the two-disk effect** (section 7), and a rule for which way the field points.

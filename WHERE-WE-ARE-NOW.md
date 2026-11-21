@@ -2564,6 +2564,13 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 - **The obstacle:** a switch that reads the local density would turn on in the near-vacuum between the planets. The known fix is "screening", where dense bodies hide the extra field from their neighbourhood.
 - **A screened, trace-coupled twist field is therefore the natural next form,** if pursued. Nothing further is planned until John decides.
 
+**Chameleon masking (exploration; `clinton-field/CHAMELEON-REPORT.md`; pre-registered).**
+- **Masking by a body's own potential is impossible.** The Moon (3×10⁻¹¹) and Earth (7×10⁻¹⁰) have shallower potentials than every one of 170 galaxies, dwarfs and clusters that need the extra pull.
+- **Masking by surrounding density is possible but does nothing useful.** Every place that needs more pull already sits far below any sensible threshold, and masking can only remove pull.
+- **The real lever is HFT's acceleration switch (g_c).** It turns the extra pull off in the expanding universe because the expansion itself carries torsion equivalent to about 5 g_c today.
+- **The concrete open question:** can the switch respond only to bound structures' torsion, not the expansion's?
+
+
 
 
 
@@ -2638,6 +2645,7 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 | Can the candidate grow structure without dark matter? | **Not enough (R8-5):** gravity on cosmic perturbations is ordinary (G_eff/G = 1.011 today, 1 at recombination); growth after recombination at most 42% of ΛCDM (lenient) | Ch. 20 |
 | Does the candidate fit the cosmic microwave background? | **No (R8-5B):** at recombination it is GR with baryons only. Δχ² ≈ 72,800 against Planck's binned TT spectrum (first peak at ℓ 294 vs 220). Only the amplitude was fitted | Ch. 20 |
 | Could a density/heat switch decide where the extra pull acts? | **Not excluded by a screen:** ρ/T separates ordinary from needs-more by 10 decades (density alone 15; temperature alone fails). Today's cosmic repulsion sits below all attraction cases by density only. Untested: Bullet Cluster, CMB, star-dominated galaxies | Ch. 20 |
+| Can chameleon-type masking help? | **No:** body masking has no window (Earth and Moon shallower than every galaxy, overlap 6 decades); density masking has a window but only removes pull, while R8's failures need more. The lever is the acceleration switch's response to the expansion's torsion | Ch. 20 |
 | Does the external-field rule help the dwarf spheroidals? | **No, it worsens them:** median miss 3.7 → 9.3 | Ch. 18 |
 | Does the Solar System allow the external-field tide? | **No:** Q₂ = 5×10⁻²⁶ s⁻² predicted vs Cassini (3 ± 3)×10⁻²⁷ (≈16σ); the f(T)/AQUAL form with this μ is excluded unless the switch is steeper or the equation is not AQUAL | Ch. 18 |
 | Can a steeper or shifted switch pass Cassini while fitting galaxies? | **No:** galaxy-acceptable switches give Q₂ = 2.9–6.0×10⁻²⁶ (rising with steepness); the 25 that pass Cassini are rejected by galaxies at Δχ²/s ≥ 137 | Ch. 18 |
