@@ -737,6 +737,15 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
 - **Found:** weak-pull R = 1.001 ± 0.033 (2,321 binaries); AQUAL 1.077 (published, z = −2.3) or 1.058 (profiled, z = −1.7); W 0.996; mid bin 0.992 ± 0.016; control 1.004 ± 0.009.
 - **Changed:** isotropic weakly favoured (pre-registered rule with published constants). This holds only if contamination by hidden triples is small (not modelled).
 
+**Local Group turnaround under W** (R8-1; pre-registered)
+- **Looking for:** the turnaround radius with W's boost tuned by the sourced outside field (Chae et al. e_env of 24 galaxies at 1.5–5 Mpc, full field inverted to E = 1.4–2.0×10⁻¹³ m/s²).
+- **Found:**
+  - 1.20–1.41 Mpc against 0.96 ± 0.03 (the isolated law: 2.05–2.31);
+  - matching would need E about 1.3×10⁻¹² (e_env ≈ 0.097, about 3× the sourced value);
+  - the Newtonian reading of e_env gives 0.76–0.89.
+  - **Disclosed:** an inversion-tolerance bug in the first run, fixed and rerun.
+- **Changed:** W halves the Local Group problem; it is still a miss.
+
 ## What is still needed
 
 - **A term for the two-disk effect** (section 7), and a rule for which way the field points.

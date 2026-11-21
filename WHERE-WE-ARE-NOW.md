@@ -2478,6 +2478,22 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
   - **This weakly favours "no direction effect"**: the whole-field rule W, or Newton.
   - **It holds only if hidden triple stars are few,** because they would dilute a real effect. That is not yet modelled.
 
+### Large scales under the whole-field rule: the Local Group (R8-1)
+
+`r8-large-scales/R8-1-REPORT.md`; pre-registered (plan: `R8-PLAN.md`, approved by John).
+
+**What we tested.** Whether W fixes the Local Group's turnaround radius, which the law alone predicts 2.1× too large.
+- **How:** under W, the Local Group's boost is tuned by the strength of the large-scale field around it. That field is taken from Chae et al.'s values for 24 nearby galaxies.
+
+**What we found.**
+- **The predicted turnaround drops from 2.05–2.31 Mpc to 1.20–1.41 Mpc.** The measured value is 0.96 ± 0.03.
+- **Matching 0.96 would need an outside field about 3 times stronger** than the sources give.
+- **Disclosed:** a code bug in the first run (a numerical tolerance) was found and fixed before this reading.
+
+**What it means.**
+- **W roughly halves the Local Group problem but does not solve it.**
+- **It is the first large-scale result where W does better than the law alone.**
+
 ## Where things stand
 
 | Question | Answer | Where |
@@ -2540,6 +2556,7 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 | Does it switch off at the turnaround radius (0.9–1.5 Mpc)? | **Not sharply:** lensing beyond it is ~10σ too strong (even with 50% satellites). A gradual taper to ~2–3 Mpc is only marginally disfavoured | Ch. 18 |
 | What rule do small systems inside larger ones follow (wide binaries)? | **Derived from the f(T) equation (AQUAL-type external field):** ⟨γ⟩ = 1.35 (published constants), 1.58 along / 1.25 across the Galactic field. Consistent with Chae's low-pull results; excluded if Banik's Newtonian result holds (12.7σ). Profiled constants: one Chae point off by 3.5σ | Ch. 18 |
 | Does the law predict the Local Group's turnaround radius? | **No:** 2.05–2.31 Mpc predicted vs 0.96 ± 0.03 measured (2.1×) | Ch. 18 |
+| Does the whole-field rule W fix the Local Group's turnaround? | **Improves, does not fix (R8-1):** 1.20–1.41 Mpc (sourced outside field) vs 0.96 ± 0.03 measured; isolated law 2.05–2.31. Would need about 3× stronger surroundings than sourced | Ch. 20 |
 | Does the external-field rule help the dwarf spheroidals? | **No, it worsens them:** median miss 3.7 → 9.3 | Ch. 18 |
 | Does the Solar System allow the external-field tide? | **No:** Q₂ = 5×10⁻²⁶ s⁻² predicted vs Cassini (3 ± 3)×10⁻²⁷ (≈16σ); the f(T)/AQUAL form with this μ is excluded unless the switch is steeper or the equation is not AQUAL | Ch. 18 |
 | Can a steeper or shifted switch pass Cassini while fitting galaxies? | **No:** galaxy-acceptable switches give Q₂ = 2.9–6.0×10⁻²⁶ (rising with steepness); the 25 that pass Cassini are rejected by galaxies at Δχ²/s ≥ 137 | Ch. 18 |
