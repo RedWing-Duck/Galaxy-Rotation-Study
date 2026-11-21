@@ -875,6 +875,14 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
   - the switch is an acceleration switch;
   - globular clusters challenge the law itself (direct profile fit pending).
 
+**Direct dispersion test of diffuse globular clusters** (B3b; pre-registered)
+- **Found:**
+  - 9 clusters: Newton Σχ² 37.7/12, law 45.0/12 (both excluded);
+  - within 2σ: Newton 6/9, law 7/9;
+  - Pal 4 and Pal 14 are below the law; Arp 2, Crater, Pal 3, Pal 13 and Pyxis are above Newton;
+  - the catalogue masses do not reproduce the measured σ.
+- **Changed (correction to B3):** globular clusters do not show the extra pull to be absent; the data (small N, binaries) limit the test; Pal 4 and Pal 14 remain tensions.
+
 ## What is still needed
 
 - **A term for the two-disk effect** (section 7), and a rule for which way the field points.
