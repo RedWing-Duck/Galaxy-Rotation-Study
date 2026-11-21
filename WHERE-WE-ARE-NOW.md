@@ -2633,6 +2633,23 @@ Plan: `next-phase/A0-AND-SWITCH-PLAN.md` (approved by John).
 - **The geometry does not fix a₀;** Part A closes.
 - **One flagged curiosity, noticed after the results:** the same helix would make g_c/a₀ = π, and the measured ratio (2.3–4.0) brackets π. It is worth keeping as a direction, not as a result.
 
+### Acceleration switch or density switch? (B1, B2, B3; `next-phase/B1-B2-B3-REPORT.md`; pre-registered)
+
+**What we tested.**
+- **B1:** whether the switch-off in galaxies follows acceleration or density (or potential depth), with 153 SPARC galaxies.
+- **B2:** where the two kinds of switch would disagree.
+- **B3:** globular clusters, using Baumgardt's catalogue of 165 Milky Way clusters.
+
+**What we found.**
+- **Galaxies: the switch follows acceleration.** Every density or potential version is worse by 100–160 units of the acceptance scale. Most of them can do no better than having no switch at all. The best switch point is about g_c.
+- **Only wide binaries and globular clusters could tell the two apart.** In galaxies, galaxy clusters and the early universe, both say "on".
+- **Globular clusters fit ordinary gravity far better than either switch.** The diffuse outer-halo clusters (Pal 3, Pal 4, Pal 14, Crater, Eridanus) should be boosted 5–8× even allowing for the Milky Way's field. Instead their mass-to-light ratios are ordinary (0.7–1.7).
+
+**What it means.**
+- **The switch is an acceleration switch; the density version does not describe galaxies.**
+- **Globular clusters are a new problem for the working law itself:** the extra pull is missing where the law says it should be strong. **A direct fit of their velocity profiles is the next check.**
+
+
 
 ## Where things stand
 
@@ -2711,6 +2728,8 @@ Plan: `next-phase/A0-AND-SWITCH-PLAN.md` (approved by John).
 | Can the repulsion be masked by local density (twist-made dark energy)? | **No (E5a, E5d):** lensing shows extra attraction at 1–2× the cosmic mean baryon density, so no window; the emptiest SPARC environments show +0.04 ± 0.03 dex more boost (not less). Voids untestable for an on/off rule (E5c) | Ch. 20 |
 | Is a₀ tied to a cosmic rate? | **Not to the changing H(t)** (excluded at 11.6σ / 3.8σ, step 4); **the closeness to c·H_Λ/2π (3.3%) is not surprising** (62% chance among 84 simple combinations) | Ch. 21 |
 | Does HFT's geometry fix a₀ or g_c from Λ? | **No (A4, exploratory):** the singled-out twist-equality scale √3·c·H_Λ is 11× a₀ and 2.4–4.9× g_c; only free-choice helix forms match. Curiosity: helix forms imply g_c/a₀ = π, inside the measured 2.3–4.0 | Ch. 21 |
+| Does the switch follow acceleration or density? | **Acceleration (B1):** density/potential versions worse by 100–160 s in SPARC, best switch point ≈ g_c | Ch. 21 |
+| Do globular clusters show the extra pull? | **No (B3):** Newton fits M/L far better (0.17 vs 0.28–0.29 dex; 0.12 vs 0.23 with ≥ 20 RVs); diffuse outer clusters predicted 5–8× boost, observed ordinary M/L. A direct profile fit is pending | Ch. 21 |
 | Does the external-field rule help the dwarf spheroidals? | **No, it worsens them:** median miss 3.7 → 9.3 | Ch. 18 |
 | Does the Solar System allow the external-field tide? | **No:** Q₂ = 5×10⁻²⁶ s⁻² predicted vs Cassini (3 ± 3)×10⁻²⁷ (≈16σ); the f(T)/AQUAL form with this μ is excluded unless the switch is steeper or the equation is not AQUAL | Ch. 18 |
 | Can a steeper or shifted switch pass Cassini while fitting galaxies? | **No:** galaxy-acceptable switches give Q₂ = 2.9–6.0×10⁻²⁶ (rising with steepness); the 25 that pass Cassini are rejected by galaxies at Δχ²/s ≥ 137 | Ch. 18 |

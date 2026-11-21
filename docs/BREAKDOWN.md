@@ -866,6 +866,15 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
   - C4 c·H_Λ/2 = 2.71×10⁻¹⁰ (matches g_c; free choice).
 - **Changed:** not fixed by the geometry. The flagged curiosity g_c/a₀ = π vs the measured 2.34–4.01 is kept as an exploratory direction.
 
+**Acceleration or density switch; globular clusters** (B1–B3; Chapter 21; pre-registered)
+- **Found:**
+  - **B1:** χ² acceleration 17,015 (switch at 2.8×10⁻¹⁰); mean density 17,528; local density 17,582 (edge); potential 17,835 (edge); no switch about 17,583. So acceleration organises the switch.
+  - **B2:** the switches disagree only for wide binaries (acceleration on / density off) and globular clusters at half-mass (acceleration off / density on).
+  - **B3 (157 clusters, Baumgardt v4):** rms Newton 0.167, acceleration 0.286, density 0.281 (≥ 20 RVs: 0.121 / 0.233 / 0.232). Between switches not decisive; outer clusters are predicted 5–8× boost but show M/L 0.7–1.7.
+- **Changed:**
+  - the switch is an acceleration switch;
+  - globular clusters challenge the law itself (direct profile fit pending).
+
 ## What is still needed
 
 - **A term for the two-disk effect** (section 7), and a rule for which way the field points.
