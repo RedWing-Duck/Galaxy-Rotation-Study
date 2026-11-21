@@ -2449,6 +2449,28 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 - **The cost is that the rule must know which masses form "a system".** That definition, and making it respect the speed of light and bend light correctly, is now the concrete open problem.
 - **A testable difference from the AQUAL type:** wide binaries should get the same boost in every orientation to the Galactic field (Gaia test, step L3).
 
+### Do wide binaries feel the Galaxy's pull with a direction? (step L3)
+
+`l3-gaia/L3-REPORT.md`; pre-registered.
+
+**What we tested.**
+- **The AQUAL type** (HFT's present f(T) form) predicts that wide binaries separated *along* the Milky Way's pull move about 8% faster than those separated *across* it.
+- **The whole-field rule W** (Chapter 20) and Newton predict no difference.
+- **The data:** about 15,700 clean Gaia wide binaries from El-Badry et al.'s catalogue.
+
+**What we found.**
+- **The ratio in the weak-pull bin is 1.01 ± 0.09,** from 172 binaries per group. That is consistent with both "no difference" and AQUAL's 1.08.
+- **Tight binaries** (where every theory predicts 1) give 0.98 ± 0.02. So the method has no large built-in bias.
+- **Disclosed:** the data were analysed before all the predictions had finished computing. A background job ran early; nothing in the predictions was changed.
+
+**What it means.**
+- **Not decisive yet:** the weak-pull sample is too small to separate an 8% effect.
+- **A clear answer needs about 5–20 times more weak-pull binaries:**
+  - looser but still clean cuts;
+  - combining bins;
+  - a future Gaia release.
+- **This remains the cleanest way to tell HFT's present form from the whole-field rule.**
+
 ## Where things stand
 
 | Question | Answer | Where |
@@ -2519,6 +2541,7 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 | Does a local force law (no Galactic tide) fit everything? | **Weakly yes, after the two loopholes:** passes the Solar System. With Chae's environment fields read correctly (as the full outside pull), SPARC galaxies are unaffected (+0.1; +27 if the field lies along each disc). Equilibrium-safe dwarfs are ×1.39 worse (limit 1.5; the cut is partly circular). Wide binaries 1.55–1.67×. Only form still standing (AQUAL fails Cassini) | Ch. 18 |
 | Can the local force law come from a consistent theory? | **No (step L2).** As a bare law it is not energy-conserving: wide binaries are pumped apart in about 10 Myr. Its energy-conserving version brings back the Galactic tide (−4.9×10⁻²⁶, about AQUAL's). Modified inertia = the naive law (excluded); the aether and local f(T) reduce to AQUAL. No class passes | Ch. 18 |
 | Can a 'whole-field' rule (Clinton's 'retune the whole instrument') fix the local route? | **Yes, as a rule (Ch. 20; exploration):** surroundings enter only as a strength per bound system. Energy conserved, no Galactic tide (Q₂ = 0), SPARC environments unchanged (+0.02 to +0.06), clean dwarfs ×1.39–1.46, wide binaries 1.48–1.67. Open: defining 'a system', causality, light, large scales | Ch. 20 |
+| Do wide binaries get a direction-dependent boost (AQUAL type) or the same boost every way (W, Newton)? | **Not decisive (L3):** ratio along/across 1.01 ± 0.09 (172 + 172 weak-pull binaries); AQUAL predicts 1.06–1.08, isotropic 1.00. Control 0.98 ± 0.02. About 5–20× more weak-pull binaries are needed | Ch. 20 |
 | Wide binaries, full nonlinear solution? | ⟨γ⟩ = 1.32–1.34: Chae camp consistent, Banik excluded (published constants) | Ch. 18 |
 | Could the Planck length or Planck time be HFT's reference or time step? *(theory exploration)* | Not for galaxies: alone it is 61 orders too large; with the cosmic scale it gives exactly c·H₀ (already tested). As a time step, its only measurable trace is light dispersion; the simple linear Planck-scale version is disfavoured by Fermi burst timing. Needs a formula from the theory | Ch. 19 |
 | Which Planck-scale light/length effects survive published limits? *(theory exploration)* | Linear (necessarily handed) light step: excluded (polarisation < 10⁻¹⁶; timing < 0.1). Quadratic step: allowed. 47/88 μm force: allowed only below ~0.5/0.04 of gravity. Shear jitter: excluded; rotational (helix-like) jitter: untested | Ch. 19 |

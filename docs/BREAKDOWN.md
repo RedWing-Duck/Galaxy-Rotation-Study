@@ -722,6 +722,17 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
   - the open problem is now defining "a system" (plus causality, light and R8);
   - a new prediction: wide binaries get the same boost in every orientation.
 
+**Wide-binary orientation test with Gaia** (step L3; pre-registered)
+- **Looking for:** whether binaries separated along the Galactic field move faster than those across it. AQUAL type: R = 1.06–1.08 (mocks with the validated solver); W and Newton: 1.00.
+- **Found:**
+  - weak-pull bin R = 1.011 ± 0.087 (172 + 172 binaries of 15,676 clean ones);
+  - mid 0.998 ± 0.033;
+  - control 0.980 ± 0.017.
+- **Disclosed:**
+  - the data step ran before the mocks finished (no mock changes);
+  - a mass-column fix before any data run.
+- **Changed:** nothing decided. The power limit was stated in advance. A decisive test needs about 2,300–9,500 weak-pull binaries.
+
 ## What is still needed
 
 - **A term for the two-disk effect** (section 7), and a rule for which way the field points.
