@@ -902,6 +902,13 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
   - B5: law 6–9σ above Pal 4 (Frank 2012) and Pal 14 (Jordi 2009).
 - **Changed:** rule W is not viable as a theory (3 of 4 viability conditions fail). Small-scale conflict: wide binaries and remote globular clusters lack the law's boost.
 
+**Trace coupling f(T, 𝒯) and the CERN decision** (Chapter 23; stage 2b pre-registered)
+- **Found:**
+  - the linear λ𝒯 term is an exact rescaling of the dust matter action, (1 − λ/2κ), in the expanding universe and in static fields alike;
+  - DESI DR2 BAO: Ω_m = 0.2975 ± 0.0085, so the boost needed is k = 5.03;
+  - a sixfold gas boost in SPARC gives Δχ² ≈ 853,000.
+- **Changed:** the trace-coupled matter route (A4) is closed. The CERN resonance study is not needed now (stage 4 rule). The Lagrangian candidate is unchanged, so no new image.
+
 ## What is still needed
 
 - **A term for the two-disk effect** (section 7), and a rule for which way the field points.

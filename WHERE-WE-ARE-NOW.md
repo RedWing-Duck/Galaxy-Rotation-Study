@@ -1,6 +1,6 @@
 # Where We Are Right Now: Testing Helix Field Theory Against the Sky
 
-*Status as of 17 November 2026, including Chapter 18 steps 1–3, Phases 3a, 1d, 3b and 4, the once-over checks, the Chapter 16 gap checks and the Chapter 17 new-territory tests (first edition 8 November; Chapters 8–11 added 12 November; Chapters 12–14 added 13 November; replication and updated Lagrangian 14 November). Prepared for John Holder. Theory by Clinton Desveaux.*
+*Status as of 21 November 2026 (Chapters 18–23 added 18–21 November), including Chapter 18 steps 1–3, Phases 3a, 1d, 3b and 4, the once-over checks, the Chapter 16 gap checks and the Chapter 17 new-territory tests (first edition 8 November; Chapters 8–11 added 12 November; Chapters 12–14 added 13 November; replication and updated Lagrangian 14 November). Prepared for John Holder. Theory by Clinton Desveaux.*
 
 ## The short version
 
@@ -2698,6 +2698,24 @@ Plan: `next-phase/A0-AND-SWITCH-PLAN.md` (approved by John).
 - **Rule W fails the pre-set viability check on three of four counts. It is recorded as a working rule, not pursued as a theory.**
 - **The extra pull the law needs in galaxies is missing in the weakest-pull systems inside the Milky Way.** That is now the sharpest small-scale problem.
 
+## 23. Combined plan, stages 2b and 4: cosmic matter from a trace coupling, and the CERN decision
+
+`next-phase/STAGE2B-REPORT.md` (pre-registered), `next-phase/STAGE4-CERN-DECISION.md`.
+
+**What we tested.**
+- Whether coupling gravity to the trace of matter (f(T, 𝒯)) can supply the missing cosmic matter. Radiation is traceless, so such a coupling switches off "at high heat", as John suggested.
+- Whether the CERN resonance study is still needed, by the rule fixed in advance.
+
+**What we found.**
+- **A linear trace coupling only relabels G.** For ordinary matter it rescales gravity by the same factor in the expanding universe and around a static mass. Since G is measured locally, it adds no cosmic matter; it only changes how radiation gravitates.
+- **The universe needs matter about 6 times the baryons.** DESI DR2 alone gives Ω_m = 0.2975 ± 0.0085, matching DESI's published value, so k = 5.03.
+- **A density-dependent version would have to boost diffuse gas about sixfold.** SPARC rotation curves reject that overwhelmingly: χ² rises from 152,044 to 1,004,991, and re-fitting a₀ still leaves it three times worse.
+- **The CERN study is not needed now.** No surviving part of the theory has a global response that a resonance could act on.
+
+**What it means.**
+- **No HFT ingredient tested here supplies the universe's missing matter.** A separate ingredient that behaves like cold matter would be new structure (not tested).
+- **The CERN note stays as a future study,** to be planned only if a concrete prediction is supplied first: which frequency, which quantity, and what size.
+
 ## Where things stand
 
 | Question | Answer | Where |
@@ -2781,6 +2799,8 @@ Plan: `next-phase/A0-AND-SWITCH-PLAN.md` (approved by John).
 | Does the wide-binary boost match rule W? | **No (stage 2, B2):** L3b upper bound γ_rel = 1.135 ± 0.031; W predicts 1.56 (13.5σ) | Ch. 22 |
 | Is g_c/a₀ = π? | **No (B1):** best 2.15 (n = 2) / 2.28 (n = 1.5); secondary minimum near 4.0; π at the worst part of the scan | Ch. 22 |
 | Is rule W viable as a theory? | **No (stage 3 decision):** fails on wide binaries, Pal 4/Pal 14 (6–9σ), switch form; budget marginal | Ch. 22 |
+| Can a trace coupling f(T, 𝒯) supply the missing cosmic matter? | **No (stage 2b):** the linear form rescales G equally in the cosmos and locally; a gas-only sixfold boost (k = 5.03 from DESI DR2, Ω_m = 0.2975 ± 0.0085) is rejected by SPARC (Δχ² ≈ 853,000) | Ch. 23 |
+| Is the CERN resonance study still needed? | **Not now (stage 4):** no surviving global mechanism; kept as a future study pending a concrete prediction | Ch. 23 |
 | Does the external-field rule help the dwarf spheroidals? | **No, it worsens them:** median miss 3.7 → 9.3 | Ch. 18 |
 | Does the Solar System allow the external-field tide? | **No:** Q₂ = 5×10⁻²⁶ s⁻² predicted vs Cassini (3 ± 3)×10⁻²⁷ (≈16σ); the f(T)/AQUAL form with this μ is excluded unless the switch is steeper or the equation is not AQUAL | Ch. 18 |
 | Can a steeper or shifted switch pass Cassini while fitting galaxies? | **No:** galaxy-acceptable switches give Q₂ = 2.9–6.0×10⁻²⁶ (rising with steepness); the 25 that pass Cassini are rejected by galaxies at Δχ²/s ≥ 137 | Ch. 18 |
@@ -2972,4 +2992,7 @@ Plan: `next-phase/A0-AND-SWITCH-PLAN.md` (approved by John).
 | Ch. 18 | `docs/MAGNETIC-TORSION-PLAN.md`, `docs/COSMIC-FRAME-PLAN.md`, `docs/COMBINED-PLAN-MAGNETIC-AND-COSMIC-FRAME.md`, `phase2-fT/STEPS-1-3-PREREGISTRATION.md`, `STEPS-1-3-REPORT.md`, `steps_1_3.py`, `STEP4-PREREGISTRATION.md`, `STEP4-REPORT.md`, `step4_highz.py`, `step4_sensitivity.py`, `step4_trend_only.py`, `STEP4B-PREREGISTRATION.md`, `STEP4B-REPORT.md`, `step4b_lambda.py`, `STEP4C-PREREGISTRATION.md`, `STEP4C-REPORT.md`, `step4c_tetrad.py`, `STEPS-5-8-PREREGISTRATION.md`, `STEP5-REPORT.md`, `step5_alignment.py`, `STEPS-6-7-PREREGISTRATION.md`, `STEPS-6-7-REPORT.md`, `steps_6_7.py`, `STEP8-REPORT.md`, `step8_cmbframe.py`, `EDGE-LENSING-PREREGISTRATION.md`, `EDGE-LENSING-REPORT.md`, `edge_lensing.py`, `edge_lensing_binavg.py`, `TURNAROUND-AND-EFE-PREREGISTRATION.md`, `TURNAROUND-AND-EFE-REPORT.md`, `turnaround_lensing.py`, `efe_wide_binaries.py`, `FOUR-TESTS-PREREGISTRATION.md`, `FOUR-TESTS-REPORT.md`, `lg_turnaround.py`, `dwarfs_efe.py`, `aqual_efe.py`, `solar_q2_binaries.py`, `STEEP-SWITCH-PREREGISTRATION.md`, `STEEP-SWITCH-REPORT.md`, `steep_switch.py`, `steep_switch_post.py`, `SHAPES-EXPLORATION-PLAN.md`, `SHAPES-EXPLORATION-REPORT.md`, `shapes_harness.py`, `shapes_run.py`, `MW-TENSION-PREREGISTRATION.md`, `MW-TENSION-REPORT.md`, `mw_tension.py`, `LOCAL-EQUATION-PLAN.md`, `L1-PREREGISTRATION.md`, `L1-REPORT.md`, `l1_local_force_law.py`, `LOOPHOLES-PREREGISTRATION.md`, `LOOPHOLES-REPORT.md`, `loopholes.py`, `L2-PREREGISTRATION.md`, `L2-REPORT.md`, `l2_gate.py`, `l2_projection.py`, `l2_controls.py`, `robust_profile.py`, `robust_recheck.py`; `data/cf4/` (Cosmicflows-4); `data/highz/` (RC100 Table 3, `SOURCE.md`) |
 | Ch. 19 (exploration) | `planck-exploration/` (`PLANCK-EXPLORATION.md`, `planck_numbers.py`, `PLANCK-TESTS-PROPOSAL.md`, `STEP0-AND-LOW-EFFORT-PREREGISTRATION.md`, `STEP0-AND-LOW-EFFORT-REPORT.md`, `step0_low_effort.py`, `s1_readoff.py`, `NEXT-STEPS-PREREGISTRATION.md`, `NEXT-STEPS-REPORT.md`, `next_steps.py`) |
 | Whole study in one document | `HFT-STUDY-COMPLETE-OVERVIEW.md` (with every formula), `HFT-STUDY-DATA-APPENDIX.md` (data sources; written 10 November) |
+| Ch. 20 | `clinton-field/` (claims, whole-field rule W, heat ratio, chameleon, S1, E1–E5), `r8-large-scales/` (R8-1 to R8-5B), `l3-gaia/` (L3, L3B) |
+| Ch. 21–23 | `next-phase/` (A0-AND-SWITCH-PLAN, A3-A2, A4, B1–B4, COMBINED-PLAN, STAGE1-DATA-STATUS, STAGE2-AC, STAGE2B, STAGE4-CERN-DECISION); `data/desi_dr2/` |
+| Formal consolidated status (stage 5) | `WHERE-WE-ARE-NOW-FORMAL.md` |
 | Results we have not checked | `external/2026-11-06-simulations-handoff/` |
