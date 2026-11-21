@@ -1,0 +1,50 @@
+{
+ "Pal 14": {
+  "source": "Jordi et al. 2009, arXiv:0903.4448",
+  "sigma_obs": 0.38,
+  "err": 0.12,
+  "radius_pc": 27.510676072043246,
+  "predictions": {
+   "ups 1.4": {
+    "newton": 0.499723594868539,
+    "law": 1.1304489247350955,
+    "law_above_obs_sigma": 6.253741039459129,
+    "newton_minus_obs_sigma": 0.9976966239044918
+   },
+   "ups 2.5": {
+    "newton": 0.6677837428875348,
+    "law": 1.5027056251692084,
+    "law_above_obs_sigma": 9.355880209743402,
+    "newton_minus_obs_sigma": 2.3981978573961236
+   }
+  },
+  "law_above_by_more_than_2sigma_for_all": true
+ },
+ "Pal 4": {
+  "source": "Frank et al. 2012, arXiv:1205.2693",
+  "sigma_obs": 0.87,
+  "err": 0.18,
+  "radius_pc": 13.129357380069328,
+  "predictions": {
+   "ups 1.4": {
+    "newton": 0.8966010836626174,
+    "law": 2.0413606499340045,
+    "law_above_obs_sigma": 6.507559166300024,
+    "newton_minus_obs_sigma": 0.1477837981256521
+   },
+   "ups 2.5": {
+    "newton": 1.1981335955984833,
+    "law": 2.4783237078948344,
+    "law_above_obs_sigma": 8.935131710526857,
+    "newton_minus_obs_sigma": 1.822964419991574
+   },
+   "Frank stellar mass": {
+    "newton": 0.9517878743900244,
+    "law": 2.1271357251470486,
+    "law_above_obs_sigma": 6.984087361928047,
+    "newton_minus_obs_sigma": 0.45437707994458026
+   }
+  },
+  "law_above_by_more_than_2sigma_for_all": true
+ }
+}
