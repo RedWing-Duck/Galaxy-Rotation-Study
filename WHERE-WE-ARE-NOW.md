@@ -2676,6 +2676,28 @@ Plan: `next-phase/A0-AND-SWITCH-PLAN.md` (approved by John).
 
 
 
+## 22. Combined plan, stage 2: the switch's form and rule W's inputs
+
+`next-phase/STAGE2-AC-REPORT.md`; pre-registered. Plan: `next-phase/COMBINED-PLAN.md`; data status: `STAGE1-DATA-STATUS.md`.
+
+**What we tested.**
+- Whether any switch can leave gravitational waves alone.
+- Whether g_c/a₀ = π.
+- How lensing compares with rotation.
+- **And the measurements that decide rule W:** the size of the wide-binary boost, the missing-matter budget, and the remote clusters Pal 4 and Pal 14.
+
+**What we found.**
+- **No switch built from HFT's twist can reproduce galaxies, ignore the expansion and leave gravitational waves alone.**
+- **g_c/a₀ is about 2.2 (or about 4.0), not π.**
+- **Lensing sees 1.4–1.8× more extra pull than rotation curves at large radii,** with a significant trend.
+- **The wide binaries' boost is at most 1.135 ± 0.031** (an upper bound). **Rule W predicts 1.56, excluded at 13.5σ.**
+- **The law overshoots the published velocity spreads of Pal 4 and Pal 14 by 6–9σ.**
+- **The missing-matter budget falls to 63% if groups and clusters sit in stronger surroundings.**
+
+**What it means.**
+- **Rule W fails the pre-set viability check on three of four counts. It is recorded as a working rule, not pursued as a theory.**
+- **The extra pull the law needs in galaxies is missing in the weakest-pull systems inside the Milky Way.** That is now the sharpest small-scale problem.
+
 ## Where things stand
 
 | Question | Answer | Where |
@@ -2756,6 +2778,9 @@ Plan: `next-phase/A0-AND-SWITCH-PLAN.md` (approved by John).
 | Does the switch follow acceleration or density? | **Acceleration (B1):** density/potential versions worse by 100–160 s in SPARC, best switch point ≈ g_c | Ch. 21 |
 | Do globular clusters show the extra pull? | **Not settled (B3, corrected by B3b):** catalogue M/L favoured Newton, but for diffuse clusters those M/L do not follow their measured spreads. Direct fits: law fits 7/9, Newton 6/9, both excluded overall; Pal 4 and Pal 14 sit below the law, five sit above Newton | Ch. 21 |
 | Can the rest-frame (expansion-blind) switch be a theory? | **No (B4):** as an action it gives gravitational waves speed √μ·c (0.1–0.65 c in intergalactic fields), excluded by GW170817; the original T-switch keeps c | Ch. 21 |
+| Does the wide-binary boost match rule W? | **No (stage 2, B2):** L3b upper bound γ_rel = 1.135 ± 0.031; W predicts 1.56 (13.5σ) | Ch. 22 |
+| Is g_c/a₀ = π? | **No (B1):** best 2.15 (n = 2) / 2.28 (n = 1.5); secondary minimum near 4.0; π at the worst part of the scan | Ch. 22 |
+| Is rule W viable as a theory? | **No (stage 3 decision):** fails on wide binaries, Pal 4/Pal 14 (6–9σ), switch form; budget marginal | Ch. 22 |
 | Does the external-field rule help the dwarf spheroidals? | **No, it worsens them:** median miss 3.7 → 9.3 | Ch. 18 |
 | Does the Solar System allow the external-field tide? | **No:** Q₂ = 5×10⁻²⁶ s⁻² predicted vs Cassini (3 ± 3)×10⁻²⁷ (≈16σ); the f(T)/AQUAL form with this μ is excluded unless the switch is steeper or the equation is not AQUAL | Ch. 18 |
 | Can a steeper or shifted switch pass Cassini while fitting galaxies? | **No:** galaxy-acceptable switches give Q₂ = 2.9–6.0×10⁻²⁶ (rising with steepness); the 25 that pass Cassini are rejected by galaxies at Δχ²/s ≥ 137 | Ch. 18 |

@@ -892,6 +892,16 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
   - the Solar System tide is inherited.
 - **Changed:** the expansion-blind switch fails as a theory (GW170817). Both blind routes (S1, B4) are closed; a tensor-preserving switch would be new structure.
 
+**Combined plan, stage 2a/2c and the stage 3 decision** (Chapter 22; pre-registered)
+- **Found:**
+  - A1: no tensor-preserving blind switch in the 6-invariant basis;
+  - B1: g_c/a₀ = 2.15 (n = 2), π excluded;
+  - B3: lensing/rotation extra = 1.35 ± 0.05, trend 5.3σ;
+  - B2: γ_rel ≤ 1.135 ± 0.031 vs W 1.56 (13.5σ);
+  - B4: budget 0.63 at E × 2;
+  - B5: law 6–9σ above Pal 4 (Frank 2012) and Pal 14 (Jordi 2009).
+- **Changed:** rule W is not viable as a theory (3 of 4 viability conditions fail). Small-scale conflict: wide binaries and remote globular clusters lack the law's boost.
+
 ## What is still needed
 
 - **A term for the two-disk effect** (section 7), and a rule for which way the field points.
