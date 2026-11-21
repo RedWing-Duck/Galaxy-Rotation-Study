@@ -826,6 +826,12 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
   - the Λ reference cannot help early;
   - a₀ and Ω_Λ are compatible (weak, post-hoc).
 
+**Rest-frame switch at recombination** (E2; Chapter 20; pre-registered; CAMB)
+- **Found:**
+  - baryons-only: g_band (k = 0.01–0.2 Mpc⁻¹) = 8.5×10⁻¹¹ = 1.02 a₀, ν = 2.5; per-k from 1.55 a₀ (k = 0.01) to 0.006 a₀ (k = 0.2);
+  - ΛCDM: 17 a₀ (ν = 1.006).
+- **Changed:** with the rest-frame reference the candidate is not GR + baryons at recombination. R8-5B's exclusion does not carry over; a nonlinear MG calculation (S5) is needed.
+
 ## What is still needed
 
 - **A term for the two-disk effect** (section 7), and a rule for which way the field points.
