@@ -2494,6 +2494,22 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 - **W roughly halves the Local Group problem but does not solve it.**
 - **It is the first large-scale result where W does better than the law alone.**
 
+### Large scales under the whole-field rule: lensing (R8-2)
+
+`r8-large-scales/R8-2-REPORT.md`; pre-registered.
+
+**What we tested.** W predicts that a galaxy's extra pull stops growing where its own pull falls below the outside field's. Does that conflict with the weak-lensing measurements around isolated galaxies?
+
+**What we found.**
+- **With the outside field typical of SPARC galaxies,** W makes the fit to the KiDS lensing data worse by Δχ² = 23.5. On GAMA it changes almost nothing.
+- **With a field one-third as strong,** W is consistent with both.
+- **At the field the Local Group would need (R8-1),** KiDS excludes W outright (Δχ² = 162).
+
+**What it means.**
+- **Within W, with sourced fields, the Local Group and the lensing pull in opposite directions,** by a factor of about 15–20 in the outside field strength.
+- **That is a real tension for W at large scales.** It is not decisive, because the lens galaxies' own surroundings are not measured.
+
+
 ## Where things stand
 
 | Question | Answer | Where |
@@ -2557,6 +2573,7 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 | What rule do small systems inside larger ones follow (wide binaries)? | **Derived from the f(T) equation (AQUAL-type external field):** ⟨γ⟩ = 1.35 (published constants), 1.58 along / 1.25 across the Galactic field. Consistent with Chae's low-pull results; excluded if Banik's Newtonian result holds (12.7σ). Profiled constants: one Chae point off by 3.5σ | Ch. 18 |
 | Does the law predict the Local Group's turnaround radius? | **No:** 2.05–2.31 Mpc predicted vs 0.96 ± 0.03 measured (2.1×) | Ch. 18 |
 | Does the whole-field rule W fix the Local Group's turnaround? | **Improves, does not fix (R8-1):** 1.20–1.41 Mpc (sourced outside field) vs 0.96 ± 0.03 measured; isolated law 2.05–2.31. Would need about 3× stronger surroundings than sourced | Ch. 20 |
+| Is W consistent with weak lensing around isolated galaxies? | **Disfavoured by KiDS at the SPARC-typical outside field (Δχ² +23.5; GAMA +0.7); consistent if the lenses' field is about 3× weaker (R8-2).** At the Local Group's required field, Δχ² +162: W cannot satisfy both with sourced fields | Ch. 20 |
 | Does the external-field rule help the dwarf spheroidals? | **No, it worsens them:** median miss 3.7 → 9.3 | Ch. 18 |
 | Does the Solar System allow the external-field tide? | **No:** Q₂ = 5×10⁻²⁶ s⁻² predicted vs Cassini (3 ± 3)×10⁻²⁷ (≈16σ); the f(T)/AQUAL form with this μ is excluded unless the switch is steeper or the equation is not AQUAL | Ch. 18 |
 | Can a steeper or shifted switch pass Cassini while fitting galaxies? | **No:** galaxy-acceptable switches give Q₂ = 2.9–6.0×10⁻²⁶ (rising with steepness); the 25 that pass Cassini are rejected by galaxies at Δχ²/s ≥ 137 | Ch. 18 |

@@ -746,6 +746,14 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
   - **Disclosed:** an inversion-tolerance bug in the first run, fixed and rerun.
 - **Changed:** W halves the Local Group problem; it is still a miss.
 
+**Weak lensing under W** (R8-2; pre-registered)
+- **Looking for:** whether W's weak-pull fall-off conflicts with Brouwer et al. 2021's lensing relation (g_bar ≥ 10⁻¹³; a₀ profiled; E from the SPARC e_env distribution).
+- **Found:**
+  - KiDS Δχ² (W − law): +8.6 / **+23.5** / +41.5 at E percentiles 16/50/84; +3.5 at median/3; +162 at the Local Group's required E;
+  - GAMA +0.1 / +0.7 / +1.8;
+  - the law's own KiDS fit is poor (gap 10).
+- **Changed:** W disfavoured by KiDS at a typical field. The Local Group (needs a strong field) and the lensing (needs a weak one) conflict by about 15–20× within W.
+
 ## What is still needed
 
 - **A term for the two-disk effect** (section 7), and a rule for which way the field points.
