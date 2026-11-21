@@ -777,7 +777,7 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
 - **Found:**
   - G_eff/G = 1/μ(√3·cH): 1.011 (z = 0), 1.0026 (z = 1), 1 (z ≥ 100);
   - growth from z = 1,100 to 0: ΛCDM 775, baryons-only 325, candidate 326 (42%, lenient);
-  - the microwave-background part was **not run** (CAMB installation refused by the session's permission check).
+  - **the microwave background** (Part B, run after John approved CAMB): ΛCDM χ² = 78.8 for 83 Planck bins; baryons only (the candidate at recombination) χ² = 72,845 (amplitude fitted); first peak at ℓ 294 vs 220; Δχ² ≈ 72,800, **excluded**.
 - **Changed:** at cosmic scales the candidate is ordinary gravity with only ordinary matter; it needs a matter-like component.
 
 ## What is still needed
