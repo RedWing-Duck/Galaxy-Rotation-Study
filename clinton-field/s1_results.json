@@ -1,0 +1,35 @@
+{
+ "E": {
+  "I1": "-6*H**2",
+  "I2": "-3*H**2",
+  "Ivec": "-9*H**2",
+  "T": "6*H**2"
+ },
+ "S_quadratic_forms_in_p=Phi'_q=Psi'": {
+  "I1": "2*p**2 + 4*q**2",
+  "I2": "p**2 + 2*q**2",
+  "Ivec": "p**2 - 4*p*q + 4*q**2",
+  "T": "4*p*q - 2*q**2"
+ },
+ "G1_G2_solution": [],
+ "G2_family": [
+  {
+   "alpha": "1/2 - beta/2",
+   "gamma": "-1"
+  }
+ ],
+ "general": {
+  "family_with_X_S_equal_kappa_T_S": {
+   "alpha": "-beta/2 + kappa/2",
+   "gamma": "-kappa"
+  },
+  "X_on_E": "6*H**2*kappa",
+  "blind_requires": "[0]",
+  "eta_general": "(-B*k - 4)/(2*(C*k - 2))",
+  "eta_equals_1_iff": "[-2*C]",
+  "degenerate_direction_I1_minus_2I2": {
+   "on_S": "0",
+   "on_E": "0"
+  }
+ }
+}
