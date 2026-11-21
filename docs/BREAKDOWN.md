@@ -832,6 +832,14 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
   - ΛCDM: 17 a₀ (ν = 1.006).
 - **Changed:** with the rest-frame reference the candidate is not GR + baryons at recombination. R8-5B's exclusion does not carry over; a nonlinear MG calculation (S5) is needed.
 
+**Missing-matter budget** (E4; Chapter 20; pre-registered)
+- **Found:**
+  - Ω_* = 0.0017 (GAMA), Ω_gas = 0.0005 (ALFALFA ×1.33), galaxies 4.6% of baryons;
+  - ⟨ν(E) − 1⟩ = 24.0 (16–84%: 17.9–30.0);
+  - Ω_ph = 0.054 = 0.20 Ω_c (fails, < 1/3);
+  - the bound-baryon fraction needed is 22%; all baryons give 1.18.
+- **Changed:** galaxies alone cannot supply the missing matter; a sourced baryon census decides whether bound hot gas closes the gap.
+
 ## What is still needed
 
 - **A term for the two-disk effect** (section 7), and a rule for which way the field points.

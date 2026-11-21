@@ -1,0 +1,52 @@
+{
+ "Omega_star": 0.0017063203957216366,
+ "rho_star_Msun_Mpc3": 215101462.13409874,
+ "Omega_atomic_gas": 0.0005387091988130564,
+ "Omega_b_galaxies": 0.002245029594534693,
+ "fraction_of_baryons_in_galaxies": 0.045529601075305466,
+ "Omega_b": 0.049309230511847414,
+ "Omega_c": 0.264156592027754,
+ "runs": {
+  "published|W-Q": {
+   "mean_nu_minus_1": 24.015757513234714,
+   "median": 22.052556823644426,
+   "p16": 17.92679608822149,
+   "p84": 29.97465045864593,
+   "Omega_phantom": 0.05391608635238084,
+   "ratio_to_Omega_c": 0.2041065336984514,
+   "upper_all_baryons": 1.184198523136722,
+   "bound_fraction_needed": 0.2230678276207035
+  },
+  "published|W-A": {
+   "mean_nu_minus_1": 24.015757513234714,
+   "median": 22.052556823644426,
+   "p16": 17.92679608822149,
+   "p84": 29.974650458645925,
+   "Omega_phantom": 0.05391608635238084,
+   "ratio_to_Omega_c": 0.2041065336984514,
+   "upper_all_baryons": 1.184198523136722,
+   "bound_fraction_needed": 0.2230678276207035
+  },
+  "sparc_best|W-Q": {
+   "mean_nu_minus_1": 23.386329030450618,
+   "median": 21.4765812313375,
+   "p16": 17.461993536539524,
+   "p84": 29.184301515452045,
+   "Omega_phantom": 0.052503000780887474,
+   "ratio_to_Omega_c": 0.1987571098561537,
+   "upper_all_baryons": 1.1531618889883986,
+   "bound_fraction_needed": 0.22907155929293077
+  },
+  "sparc_best|W-A": {
+   "mean_nu_minus_1": 23.386329030450614,
+   "median": 21.4765812313375,
+   "p16": 17.461993536539527,
+   "p84": 29.18430151545204,
+   "Omega_phantom": 0.05250300078088747,
+   "ratio_to_Omega_c": 0.19875710985615366,
+   "upper_all_baryons": 1.1531618889883983,
+   "bound_fraction_needed": 0.22907155929293083
+  }
+ },
+ "reading": "fails: short by more than 3x"
+}

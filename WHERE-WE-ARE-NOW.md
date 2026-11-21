@@ -2586,6 +2586,9 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 - **With the rest-frame reference, the switch is on at recombination (E2, `clinton-field/E2-REPORT.md`; pre-registered; CAMB).**
   - Without dark matter, the fluctuations' pull at recombination is about a₀ itself (1.02 a₀ across the acoustic band), so the extra pull switches on: about 2.5× on large scales and far more on small ones. In ΛCDM the pull is about 17 a₀ (off).
   - **So the microwave-background exclusion (R8-5B) does not apply to this variant.** Deciding it needs a nonlinear modified-gravity calculation.
+- **The missing-matter budget (E4, `clinton-field/E4-REPORT.md`; pre-registered; GAMA and ALFALFA sources).**
+  - Galaxies hold only 4.6% of all baryons. With rule W's far-out boost (about 24×), their extra mass is Ω = 0.054, **a fifth of the missing matter (fails the pre-set test).**
+  - **The budget would balance if about 22% of all baryons sat in bound systems with that boost.** A sourced census of where the baryons are decides whether this is a failure or a near-miss.
 
 
 
@@ -2666,6 +2669,7 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 | Can HFT's switch be made blind to the expansion's twist? | **No, within its twist invariants (S1):** light bending (η = 1) forces the switch to be ∝ T around static masses, and then it equals 6H²κ on the expanding universe. A preferred frame, second-derivative terms or other tetrads would be needed | Ch. 20 |
 | Can a cosmic reference make the switch blind to the expansion? | **Rest frame: yes (E1)**, light bending kept, frame effect −3β²/(1+3β²) ≈ 3×10⁻⁵ at 1,000 km/s (no frame-dragging terms yet). **Λ reference: stays off early (E3)**, on only late. **a₀ predicts Ω_Λ 0.61–0.91 vs 0.685 (E5b, post-hoc form)** | Ch. 20 |
 | Is the rest-frame switch on at recombination? | **Yes, strongly (E2):** fluctuation pull 1.02 a₀ (band rms, baryons-only), boost 2.5; small scales down to 0.006 a₀ (nonlinear). R8-5B's CMB exclusion does not apply to this variant; needs a nonlinear MG calculation | Ch. 20 |
+| Does the extra mass of bound structures add up to the missing matter? | **Galaxies alone: no (E4):** Ω_ph = 0.054 vs Ω_c = 0.264 (0.20). Balances if about 22% of baryons are in bound systems with W's boost (galaxies hold 4.6%); all baryons would give 1.18 | Ch. 20 |
 | Does the external-field rule help the dwarf spheroidals? | **No, it worsens them:** median miss 3.7 → 9.3 | Ch. 18 |
 | Does the Solar System allow the external-field tide? | **No:** Q₂ = 5×10⁻²⁶ s⁻² predicted vs Cassini (3 ± 3)×10⁻²⁷ (≈16σ); the f(T)/AQUAL form with this μ is excluded unless the switch is steeper or the equation is not AQUAL | Ch. 18 |
 | Can a steeper or shifted switch pass Cassini while fitting galaxies? | **No:** galaxy-acceptable switches give Q₂ = 2.9–6.0×10⁻²⁶ (rising with steepness); the 25 that pass Cassini are rejected by galaxies at Δχ²/s ≥ 137 | Ch. 18 |
