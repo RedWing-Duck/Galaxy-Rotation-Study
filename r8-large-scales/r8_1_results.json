@@ -1,0 +1,819 @@
+{
+ "t0_Gyr": 13.795285727453892,
+ "observed": 0.96,
+ "samples": {
+  "primary 1.5-5 Mpc": {
+   "n": 24,
+   "names": [
+    "CamB",
+    "DDO154",
+    "DDO168",
+    "ESO444-G084",
+    "IC2574",
+    "NGC0055",
+    "NGC0247",
+    "NGC0300",
+    "NGC2403",
+    "NGC2915",
+    "NGC2976",
+    "NGC3741",
+    "NGC4068",
+    "NGC6789",
+    "NGC7793",
+    "UGC04483",
+    "UGC07232",
+    "UGC07524",
+    "UGC07559",
+    "UGC07577",
+    "UGC07603",
+    "UGC07866",
+    "UGC08490",
+    "UGCA442"
+   ],
+   "median": 0.033,
+   "p16": 0.02968,
+   "p84": 0.036
+  },
+  "secondary <8 Mpc": {
+   "n": 44,
+   "names": [
+    "CamB",
+    "D631-7",
+    "DDO064",
+    "DDO154",
+    "DDO161",
+    "DDO168",
+    "ESO444-G084",
+    "IC2574",
+    "KK98-251",
+    "NGC0024",
+    "NGC0055",
+    "NGC0247",
+    "NGC0300",
+    "NGC2403",
+    "NGC2903",
+    "NGC2915",
+    "NGC2976",
+    "NGC3109",
+    "NGC3521",
+    "NGC3741",
+    "NGC4068",
+    "NGC5585",
+    "NGC6503",
+    "NGC6789",
+    "NGC6946",
+    "NGC7793",
+    "UGC01281",
+    "UGC04483",
+    "UGC05721",
+    "UGC05764",
+    "UGC05918",
+    "UGC07151",
+    "UGC07232",
+    "UGC07524",
+    "UGC07559",
+    "UGC07577",
+    "UGC07603",
+    "UGC07866",
+    "UGC08286",
+    "UGC08490",
+    "UGC08550",
+    "UGC08837",
+    "UGCA442",
+    "UGCA444"
+   ],
+   "median": 0.033,
+   "p16": 0.03,
+   "p84": 0.037
+  }
+ },
+ "runs": {
+  "published|primary 1.5-5 Mpc|full field (inverted; primary)|W-Q|p16|low": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.0465385895678128
+  },
+  "published|primary 1.5-5 Mpc|full field (inverted; primary)|W-Q|p16|mid": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.13611444733377
+  },
+  "published|primary 1.5-5 Mpc|full field (inverted; primary)|W-Q|p16|high": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.215746397154555
+  },
+  "published|primary 1.5-5 Mpc|full field (inverted; primary)|W-Q|median|low": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.0465385895678128
+  },
+  "published|primary 1.5-5 Mpc|full field (inverted; primary)|W-Q|median|mid": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.13611444733377
+  },
+  "published|primary 1.5-5 Mpc|full field (inverted; primary)|W-Q|median|high": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.215746397154555
+  },
+  "published|primary 1.5-5 Mpc|full field (inverted; primary)|W-Q|p84|low": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.0465385895678128
+  },
+  "published|primary 1.5-5 Mpc|full field (inverted; primary)|W-Q|p84|mid": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.13611444733377
+  },
+  "published|primary 1.5-5 Mpc|full field (inverted; primary)|W-Q|p84|high": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.215746397154555
+  },
+  "published|primary 1.5-5 Mpc|full field (inverted; primary)|W-A|p16|low": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.0465385895683297
+  },
+  "published|primary 1.5-5 Mpc|full field (inverted; primary)|W-A|p16|mid": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.1361144473342093
+  },
+  "published|primary 1.5-5 Mpc|full field (inverted; primary)|W-A|p16|high": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.2157463971549345
+  },
+  "published|primary 1.5-5 Mpc|full field (inverted; primary)|W-A|median|low": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.0465385895683297
+  },
+  "published|primary 1.5-5 Mpc|full field (inverted; primary)|W-A|median|mid": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.1361144473342093
+  },
+  "published|primary 1.5-5 Mpc|full field (inverted; primary)|W-A|median|high": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.2157463971549345
+  },
+  "published|primary 1.5-5 Mpc|full field (inverted; primary)|W-A|p84|low": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.0465385895683297
+  },
+  "published|primary 1.5-5 Mpc|full field (inverted; primary)|W-A|p84|mid": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.1361144473342093
+  },
+  "published|primary 1.5-5 Mpc|full field (inverted; primary)|W-A|p84|high": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.2157463971549345
+  },
+  "published|primary 1.5-5 Mpc|Newtonian (secondary)|W-Q|p16|low": {
+   "E": 3.5616e-12,
+   "nu_E": 5.841947667978631,
+   "R_ta": 0.783332478568682
+  },
+  "published|primary 1.5-5 Mpc|Newtonian (secondary)|W-Q|p16|mid": {
+   "E": 3.5616e-12,
+   "nu_E": 5.841947667978631,
+   "R_ta": 0.8290793639244328
+  },
+  "published|primary 1.5-5 Mpc|Newtonian (secondary)|W-Q|p16|high": {
+   "E": 3.5616e-12,
+   "nu_E": 5.841947667978631,
+   "R_ta": 0.870254420445603
+  },
+  "published|primary 1.5-5 Mpc|Newtonian (secondary)|W-Q|median|low": {
+   "E": 3.96e-12,
+   "nu_E": 5.591666846378718,
+   "R_ta": 0.7720233250455806
+  },
+  "published|primary 1.5-5 Mpc|Newtonian (secondary)|W-Q|median|mid": {
+   "E": 3.96e-12,
+   "nu_E": 5.591666846378718,
+   "R_ta": 0.8171164905983965
+  },
+  "published|primary 1.5-5 Mpc|Newtonian (secondary)|W-Q|median|high": {
+   "E": 3.96e-12,
+   "nu_E": 5.591666846378718,
+   "R_ta": 0.8576933342374773
+  },
+  "published|primary 1.5-5 Mpc|Newtonian (secondary)|W-Q|p84|low": {
+   "E": 4.319999999999999e-12,
+   "nu_E": 5.395937622209467,
+   "R_ta": 0.7629635215651926
+  },
+  "published|primary 1.5-5 Mpc|Newtonian (secondary)|W-Q|p84|mid": {
+   "E": 4.319999999999999e-12,
+   "nu_E": 5.395937622209467,
+   "R_ta": 0.8075069740344168
+  },
+  "published|primary 1.5-5 Mpc|Newtonian (secondary)|W-Q|p84|high": {
+   "E": 4.319999999999999e-12,
+   "nu_E": 5.395937622209467,
+   "R_ta": 0.84759937891651
+  },
+  "published|primary 1.5-5 Mpc|Newtonian (secondary)|W-A|p16|low": {
+   "E": 3.5616e-12,
+   "nu_E": 5.841947667978631,
+   "R_ta": 0.7834730949317348
+  },
+  "published|primary 1.5-5 Mpc|Newtonian (secondary)|W-A|p16|mid": {
+   "E": 3.5616e-12,
+   "nu_E": 5.841947667978631,
+   "R_ta": 0.8292360684659396
+  },
+  "published|primary 1.5-5 Mpc|Newtonian (secondary)|W-A|p16|high": {
+   "E": 3.5616e-12,
+   "nu_E": 5.841947667978631,
+   "R_ta": 0.8704263930579759
+  },
+  "published|primary 1.5-5 Mpc|Newtonian (secondary)|W-A|median|low": {
+   "E": 3.96e-12,
+   "nu_E": 5.591666846378718,
+   "R_ta": 0.7721512839421234
+  },
+  "published|primary 1.5-5 Mpc|Newtonian (secondary)|W-A|median|mid": {
+   "E": 3.96e-12,
+   "nu_E": 5.591666846378718,
+   "R_ta": 0.8172590235321473
+  },
+  "published|primary 1.5-5 Mpc|Newtonian (secondary)|W-A|median|high": {
+   "E": 3.96e-12,
+   "nu_E": 5.591666846378718,
+   "R_ta": 0.8578497134980834
+  },
+  "published|primary 1.5-5 Mpc|Newtonian (secondary)|W-A|p84|low": {
+   "E": 4.319999999999999e-12,
+   "nu_E": 5.395937622209467,
+   "R_ta": 0.7630820425526378
+  },
+  "published|primary 1.5-5 Mpc|Newtonian (secondary)|W-A|p84|mid": {
+   "E": 4.319999999999999e-12,
+   "nu_E": 5.395937622209467,
+   "R_ta": 0.807638846896079
+  },
+  "published|primary 1.5-5 Mpc|Newtonian (secondary)|W-A|p84|high": {
+   "E": 4.319999999999999e-12,
+   "nu_E": 5.395937622209467,
+   "R_ta": 0.8477440389592665
+  },
+  "published|secondary <8 Mpc|full field (inverted; primary)|W-Q|p16|low": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.0465385895678128
+  },
+  "published|secondary <8 Mpc|full field (inverted; primary)|W-Q|p16|mid": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.13611444733377
+  },
+  "published|secondary <8 Mpc|full field (inverted; primary)|W-Q|p16|high": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.215746397154555
+  },
+  "published|secondary <8 Mpc|full field (inverted; primary)|W-Q|median|low": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.0465385895678128
+  },
+  "published|secondary <8 Mpc|full field (inverted; primary)|W-Q|median|mid": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.13611444733377
+  },
+  "published|secondary <8 Mpc|full field (inverted; primary)|W-Q|median|high": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.215746397154555
+  },
+  "published|secondary <8 Mpc|full field (inverted; primary)|W-Q|p84|low": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.0465385895678128
+  },
+  "published|secondary <8 Mpc|full field (inverted; primary)|W-Q|p84|mid": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.13611444733377
+  },
+  "published|secondary <8 Mpc|full field (inverted; primary)|W-Q|p84|high": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.215746397154555
+  },
+  "published|secondary <8 Mpc|full field (inverted; primary)|W-A|p16|low": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.0465385895683297
+  },
+  "published|secondary <8 Mpc|full field (inverted; primary)|W-A|p16|mid": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.1361144473342093
+  },
+  "published|secondary <8 Mpc|full field (inverted; primary)|W-A|p16|high": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.2157463971549345
+  },
+  "published|secondary <8 Mpc|full field (inverted; primary)|W-A|median|low": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.0465385895683297
+  },
+  "published|secondary <8 Mpc|full field (inverted; primary)|W-A|median|mid": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.1361144473342093
+  },
+  "published|secondary <8 Mpc|full field (inverted; primary)|W-A|median|high": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.2157463971549345
+  },
+  "published|secondary <8 Mpc|full field (inverted; primary)|W-A|p84|low": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.0465385895683297
+  },
+  "published|secondary <8 Mpc|full field (inverted; primary)|W-A|p84|mid": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.1361144473342093
+  },
+  "published|secondary <8 Mpc|full field (inverted; primary)|W-A|p84|high": {
+   "E": 1e-20,
+   "nu_E": 91401.21881811881,
+   "R_ta": 2.2157463971549345
+  },
+  "published|secondary <8 Mpc|Newtonian (secondary)|W-Q|p16|low": {
+   "E": 3.6e-12,
+   "nu_E": 5.816029576557715,
+   "R_ta": 0.7821768330625171
+  },
+  "published|secondary <8 Mpc|Newtonian (secondary)|W-Q|p16|mid": {
+   "E": 3.6e-12,
+   "nu_E": 5.816029576557715,
+   "R_ta": 0.8278567730443464
+  },
+  "published|secondary <8 Mpc|Newtonian (secondary)|W-Q|p16|high": {
+   "E": 3.6e-12,
+   "nu_E": 5.816029576557715,
+   "R_ta": 0.8689708724471107
+  },
+  "published|secondary <8 Mpc|Newtonian (secondary)|W-Q|median|low": {
+   "E": 3.96e-12,
+   "nu_E": 5.591666846378718,
+   "R_ta": 0.7720233250455806
+  },
+  "published|secondary <8 Mpc|Newtonian (secondary)|W-Q|median|mid": {
+   "E": 3.96e-12,
+   "nu_E": 5.591666846378718,
+   "R_ta": 0.8171164905983965
+  },
+  "published|secondary <8 Mpc|Newtonian (secondary)|W-Q|median|high": {
+   "E": 3.96e-12,
+   "nu_E": 5.591666846378718,
+   "R_ta": 0.8576933342374773
+  },
+  "published|secondary <8 Mpc|Newtonian (secondary)|W-Q|p84|low": {
+   "E": 4.44e-12,
+   "nu_E": 5.336039659012268,
+   "R_ta": 0.760144269894791
+  },
+  "published|secondary <8 Mpc|Newtonian (secondary)|W-Q|p84|mid": {
+   "E": 4.44e-12,
+   "nu_E": 5.336039659012268,
+   "R_ta": 0.8045193392662481
+  },
+  "published|secondary <8 Mpc|Newtonian (secondary)|W-Q|p84|high": {
+   "E": 4.44e-12,
+   "nu_E": 5.336039659012268,
+   "R_ta": 0.8445101182580286
+  },
+  "published|secondary <8 Mpc|Newtonian (secondary)|W-A|p16|low": {
+   "E": 3.6e-12,
+   "nu_E": 5.816029576557715,
+   "R_ta": 0.782316113425084
+  },
+  "published|secondary <8 Mpc|Newtonian (secondary)|W-A|p16|mid": {
+   "E": 3.6e-12,
+   "nu_E": 5.816029576557715,
+   "R_ta": 0.8280119820401973
+  },
+  "published|secondary <8 Mpc|Newtonian (secondary)|W-A|p16|high": {
+   "E": 3.6e-12,
+   "nu_E": 5.816029576557715,
+   "R_ta": 0.8691411986920439
+  },
+  "published|secondary <8 Mpc|Newtonian (secondary)|W-A|median|low": {
+   "E": 3.96e-12,
+   "nu_E": 5.591666846378718,
+   "R_ta": 0.7721512839421234
+  },
+  "published|secondary <8 Mpc|Newtonian (secondary)|W-A|median|mid": {
+   "E": 3.96e-12,
+   "nu_E": 5.591666846378718,
+   "R_ta": 0.8172590235321473
+  },
+  "published|secondary <8 Mpc|Newtonian (secondary)|W-A|median|high": {
+   "E": 3.96e-12,
+   "nu_E": 5.591666846378718,
+   "R_ta": 0.8578497134980834
+  },
+  "published|secondary <8 Mpc|Newtonian (secondary)|W-A|p84|low": {
+   "E": 4.44e-12,
+   "nu_E": 5.336039659012268,
+   "R_ta": 0.7602599605296463
+  },
+  "published|secondary <8 Mpc|Newtonian (secondary)|W-A|p84|mid": {
+   "E": 4.44e-12,
+   "nu_E": 5.336039659012268,
+   "R_ta": 0.8046480241875793
+  },
+  "published|secondary <8 Mpc|Newtonian (secondary)|W-A|p84|high": {
+   "E": 4.44e-12,
+   "nu_E": 5.336039659012268,
+   "R_ta": 0.8446512756331446
+  },
+  "profiled|primary 1.5-5 Mpc|full field (inverted; primary)|W-Q|p16|low": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.1368466651741445
+  },
+  "profiled|primary 1.5-5 Mpc|full field (inverted; primary)|W-Q|p16|mid": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.230313190941494
+  },
+  "profiled|primary 1.5-5 Mpc|full field (inverted; primary)|W-Q|p16|high": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.313391647345511
+  },
+  "profiled|primary 1.5-5 Mpc|full field (inverted; primary)|W-Q|median|low": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.1368466651741445
+  },
+  "profiled|primary 1.5-5 Mpc|full field (inverted; primary)|W-Q|median|mid": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.230313190941494
+  },
+  "profiled|primary 1.5-5 Mpc|full field (inverted; primary)|W-Q|median|high": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.313391647345511
+  },
+  "profiled|primary 1.5-5 Mpc|full field (inverted; primary)|W-Q|p84|low": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.1368466651741445
+  },
+  "profiled|primary 1.5-5 Mpc|full field (inverted; primary)|W-Q|p84|mid": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.230313190941494
+  },
+  "profiled|primary 1.5-5 Mpc|full field (inverted; primary)|W-Q|p84|high": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.313391647345511
+  },
+  "profiled|primary 1.5-5 Mpc|full field (inverted; primary)|W-A|p16|low": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.1368466651746933
+  },
+  "profiled|primary 1.5-5 Mpc|full field (inverted; primary)|W-A|p16|mid": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.2303131909420144
+  },
+  "profiled|primary 1.5-5 Mpc|full field (inverted; primary)|W-A|p16|high": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.3133916473460583
+  },
+  "profiled|primary 1.5-5 Mpc|full field (inverted; primary)|W-A|median|low": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.1368466651746933
+  },
+  "profiled|primary 1.5-5 Mpc|full field (inverted; primary)|W-A|median|mid": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.2303131909420144
+  },
+  "profiled|primary 1.5-5 Mpc|full field (inverted; primary)|W-A|median|high": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.3133916473460583
+  },
+  "profiled|primary 1.5-5 Mpc|full field (inverted; primary)|W-A|p84|low": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.1368466651746933
+  },
+  "profiled|primary 1.5-5 Mpc|full field (inverted; primary)|W-A|p84|mid": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.2303131909420144
+  },
+  "profiled|primary 1.5-5 Mpc|full field (inverted; primary)|W-A|p84|high": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.3133916473460583
+  },
+  "profiled|primary 1.5-5 Mpc|Newtonian (secondary)|W-Q|p16|low": {
+   "E": 3.5616e-12,
+   "nu_E": 6.28670689988557,
+   "R_ta": 0.8027498139334578
+  },
+  "profiled|primary 1.5-5 Mpc|Newtonian (secondary)|W-Q|p16|mid": {
+   "E": 3.5616e-12,
+   "nu_E": 6.28670689988557,
+   "R_ta": 0.8496100823841439
+  },
+  "profiled|primary 1.5-5 Mpc|Newtonian (secondary)|W-Q|p16|high": {
+   "E": 3.5616e-12,
+   "nu_E": 6.28670689988557,
+   "R_ta": 0.8918305168408812
+  },
+  "profiled|primary 1.5-5 Mpc|Newtonian (secondary)|W-Q|median|low": {
+   "E": 3.96e-12,
+   "nu_E": 6.0136271005237125,
+   "R_ta": 0.7909980569002594
+  },
+  "profiled|primary 1.5-5 Mpc|Newtonian (secondary)|W-Q|median|mid": {
+   "E": 3.96e-12,
+   "nu_E": 6.0136271005237125,
+   "R_ta": 0.837207914105149
+  },
+  "profiled|primary 1.5-5 Mpc|Newtonian (secondary)|W-Q|median|high": {
+   "E": 3.96e-12,
+   "nu_E": 6.0136271005237125,
+   "R_ta": 0.8787784213495847
+  },
+  "profiled|primary 1.5-5 Mpc|Newtonian (secondary)|W-Q|p84|low": {
+   "E": 4.319999999999999e-12,
+   "nu_E": 5.800092533879435,
+   "R_ta": 0.781555017801623
+  },
+  "profiled|primary 1.5-5 Mpc|Newtonian (secondary)|W-Q|p84|mid": {
+   "E": 4.319999999999999e-12,
+   "nu_E": 5.800092533879435,
+   "R_ta": 0.8272037476868711
+  },
+  "profiled|primary 1.5-5 Mpc|Newtonian (secondary)|W-Q|p84|high": {
+   "E": 4.319999999999999e-12,
+   "nu_E": 5.800092533879435,
+   "R_ta": 0.8682897710020919
+  },
+  "profiled|primary 1.5-5 Mpc|Newtonian (secondary)|W-A|p16|low": {
+   "E": 3.5616e-12,
+   "nu_E": 6.28670689988557,
+   "R_ta": 0.8028898371928045
+  },
+  "profiled|primary 1.5-5 Mpc|Newtonian (secondary)|W-A|p16|mid": {
+   "E": 3.5616e-12,
+   "nu_E": 6.28670689988557,
+   "R_ta": 0.8497661449205695
+  },
+  "profiled|primary 1.5-5 Mpc|Newtonian (secondary)|W-A|p16|high": {
+   "E": 3.5616e-12,
+   "nu_E": 6.28670689988557,
+   "R_ta": 0.8920016624410111
+  },
+  "profiled|primary 1.5-5 Mpc|Newtonian (secondary)|W-A|median|low": {
+   "E": 3.96e-12,
+   "nu_E": 6.0136271005237125,
+   "R_ta": 0.7911256041170938
+  },
+  "profiled|primary 1.5-5 Mpc|Newtonian (secondary)|W-A|median|mid": {
+   "E": 3.96e-12,
+   "nu_E": 6.0136271005237125,
+   "R_ta": 0.8373500441878616
+  },
+  "profiled|primary 1.5-5 Mpc|Newtonian (secondary)|W-A|median|high": {
+   "E": 3.96e-12,
+   "nu_E": 6.0136271005237125,
+   "R_ta": 0.8789342044811048
+  },
+  "profiled|primary 1.5-5 Mpc|Newtonian (secondary)|W-A|p84|low": {
+   "E": 4.319999999999999e-12,
+   "nu_E": 5.800092533879435,
+   "R_ta": 0.7816731652354401
+  },
+  "profiled|primary 1.5-5 Mpc|Newtonian (secondary)|W-A|p84|mid": {
+   "E": 4.319999999999999e-12,
+   "nu_E": 5.800092533879435,
+   "R_ta": 0.8273352792765459
+  },
+  "profiled|primary 1.5-5 Mpc|Newtonian (secondary)|W-A|p84|high": {
+   "E": 4.319999999999999e-12,
+   "nu_E": 5.800092533879435,
+   "R_ta": 0.8684339927228515
+  },
+  "profiled|secondary <8 Mpc|full field (inverted; primary)|W-Q|p16|low": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.1368466651741445
+  },
+  "profiled|secondary <8 Mpc|full field (inverted; primary)|W-Q|p16|mid": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.230313190941494
+  },
+  "profiled|secondary <8 Mpc|full field (inverted; primary)|W-Q|p16|high": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.313391647345511
+  },
+  "profiled|secondary <8 Mpc|full field (inverted; primary)|W-Q|median|low": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.1368466651741445
+  },
+  "profiled|secondary <8 Mpc|full field (inverted; primary)|W-Q|median|mid": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.230313190941494
+  },
+  "profiled|secondary <8 Mpc|full field (inverted; primary)|W-Q|median|high": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.313391647345511
+  },
+  "profiled|secondary <8 Mpc|full field (inverted; primary)|W-Q|p84|low": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.1368466651741445
+  },
+  "profiled|secondary <8 Mpc|full field (inverted; primary)|W-Q|p84|mid": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.230313190941494
+  },
+  "profiled|secondary <8 Mpc|full field (inverted; primary)|W-Q|p84|high": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.313391647345511
+  },
+  "profiled|secondary <8 Mpc|full field (inverted; primary)|W-A|p16|low": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.1368466651746933
+  },
+  "profiled|secondary <8 Mpc|full field (inverted; primary)|W-A|p16|mid": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.2303131909420144
+  },
+  "profiled|secondary <8 Mpc|full field (inverted; primary)|W-A|p16|high": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.3133916473460583
+  },
+  "profiled|secondary <8 Mpc|full field (inverted; primary)|W-A|median|low": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.1368466651746933
+  },
+  "profiled|secondary <8 Mpc|full field (inverted; primary)|W-A|median|mid": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.2303131909420144
+  },
+  "profiled|secondary <8 Mpc|full field (inverted; primary)|W-A|median|high": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.3133916473460583
+  },
+  "profiled|secondary <8 Mpc|full field (inverted; primary)|W-A|p84|low": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.1368466651746933
+  },
+  "profiled|secondary <8 Mpc|full field (inverted; primary)|W-A|p84|mid": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.2303131909420144
+  },
+  "profiled|secondary <8 Mpc|full field (inverted; primary)|W-A|p84|high": {
+   "E": 1e-20,
+   "nu_E": 99780.75746613137,
+   "R_ta": 2.3133916473460583
+  },
+  "profiled|secondary <8 Mpc|Newtonian (secondary)|W-Q|p16|low": {
+   "E": 3.6e-12,
+   "nu_E": 6.258426445028858,
+   "R_ta": 0.80154897485957
+  },
+  "profiled|secondary <8 Mpc|Newtonian (secondary)|W-Q|p16|mid": {
+   "E": 3.6e-12,
+   "nu_E": 6.258426445028858,
+   "R_ta": 0.8483380838947255
+  },
+  "profiled|secondary <8 Mpc|Newtonian (secondary)|W-Q|p16|high": {
+   "E": 3.6e-12,
+   "nu_E": 6.258426445028858,
+   "R_ta": 0.8904968482180242
+  },
+  "profiled|secondary <8 Mpc|Newtonian (secondary)|W-Q|median|low": {
+   "E": 3.96e-12,
+   "nu_E": 6.0136271005237125,
+   "R_ta": 0.7909980569002594
+  },
+  "profiled|secondary <8 Mpc|Newtonian (secondary)|W-Q|median|mid": {
+   "E": 3.96e-12,
+   "nu_E": 6.0136271005237125,
+   "R_ta": 0.837207914105149
+  },
+  "profiled|secondary <8 Mpc|Newtonian (secondary)|W-Q|median|high": {
+   "E": 3.96e-12,
+   "nu_E": 6.0136271005237125,
+   "R_ta": 0.8787784213495847
+  },
+  "profiled|secondary <8 Mpc|Newtonian (secondary)|W-Q|p84|low": {
+   "E": 4.44e-12,
+   "nu_E": 5.7347508165533565,
+   "R_ta": 0.7786184624297684
+  },
+  "profiled|secondary <8 Mpc|Newtonian (secondary)|W-Q|p84|mid": {
+   "E": 4.44e-12,
+   "nu_E": 5.7347508165533565,
+   "R_ta": 0.8240971291362127
+  },
+  "profiled|secondary <8 Mpc|Newtonian (secondary)|W-Q|p84|high": {
+   "E": 4.44e-12,
+   "nu_E": 5.7347508165533565,
+   "R_ta": 0.8650279366230452
+  },
+  "profiled|secondary <8 Mpc|Newtonian (secondary)|W-A|p16|low": {
+   "E": 3.6e-12,
+   "nu_E": 6.258426445028858,
+   "R_ta": 0.8016876823604812
+  },
+  "profiled|secondary <8 Mpc|Newtonian (secondary)|W-A|p16|mid": {
+   "E": 3.6e-12,
+   "nu_E": 6.258426445028858,
+   "R_ta": 0.8484926764236499
+  },
+  "profiled|secondary <8 Mpc|Newtonian (secondary)|W-A|p16|high": {
+   "E": 3.6e-12,
+   "nu_E": 6.258426445028858,
+   "R_ta": 0.8906663730069561
+  },
+  "profiled|secondary <8 Mpc|Newtonian (secondary)|W-A|median|low": {
+   "E": 3.96e-12,
+   "nu_E": 6.0136271005237125,
+   "R_ta": 0.7911256041170938
+  },
+  "profiled|secondary <8 Mpc|Newtonian (secondary)|W-A|median|mid": {
+   "E": 3.96e-12,
+   "nu_E": 6.0136271005237125,
+   "R_ta": 0.8373500441878616
+  },
+  "profiled|secondary <8 Mpc|Newtonian (secondary)|W-A|median|high": {
+   "E": 3.96e-12,
+   "nu_E": 6.0136271005237125,
+   "R_ta": 0.8789342044811048
+  },
+  "profiled|secondary <8 Mpc|Newtonian (secondary)|W-A|p84|low": {
+   "E": 4.44e-12,
+   "nu_E": 5.7347508165533565,
+   "R_ta": 0.7787337962346547
+  },
+  "profiled|secondary <8 Mpc|Newtonian (secondary)|W-A|p84|mid": {
+   "E": 4.44e-12,
+   "nu_E": 5.7347508165533565,
+   "R_ta": 0.8242255143391359
+  },
+  "profiled|secondary <8 Mpc|Newtonian (secondary)|W-A|p84|high": {
+   "E": 4.44e-12,
+   "nu_E": 5.7347508165533565,
+   "R_ta": 0.8651686998906805
+  }
+ },
+ "primary_range_Mpc": [
+  2.0465385895678128,
+  2.215746397154555
+ ],
+ "reading": "no improvement",
+ "E_needed_for_0.96": 1.2750093165800515e-12,
+ "E_needed_as_full_field_e": 0.09662721913800987
+}
