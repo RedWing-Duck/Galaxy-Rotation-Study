@@ -1,0 +1,29 @@
+{
+ "data": {
+  "n_low": 2321,
+  "n_control": 42565,
+  "median_low": 0.6358277036391137,
+  "median_control": 0.5968822599286436,
+  "gamma_rel": 1.1347535514124683,
+  "sigma": 0.03148468978439212
+ },
+ "mocks": {
+  "Newton": {
+   "median_low": 0.5923297844995892,
+   "median_control": 0.5978927701226554,
+   "gamma_rel": 0.9814779304894393,
+   "n_low": 681406,
+   "n_control": 211739
+  },
+  "W": {
+   "median_low": 0.7600915505915862,
+   "median_control": 0.6085618880376367,
+   "gamma_rel": 1.5599917742906189,
+   "n_low": 656990,
+   "n_control": 215914
+  }
+ },
+ "z_W_above_obs": 13.506190652986954,
+ "z_Newton_above_obs": -4.868258889405102,
+ "reading": "W's boost excluded"
+}
