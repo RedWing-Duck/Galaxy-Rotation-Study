@@ -2542,6 +2542,23 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 **What it means.**
 - **At cluster and cosmic scales, the present candidate needs an extra matter-like component.** That is the main open problem at large scales.
 
+### John's density-to-heat idea (screening table; theory exploration)
+
+`clinton-field/HEAT-RATIO-REPORT.md`; pre-registered.
+
+**What we tested.**
+- **The idea:** couple gravity's extra pull to a density-to-heat ratio; also, a twist could repel "while still going forward".
+- **The test:** does a single ratio separate the places where gravity must stay ordinary (Earth, Sun, the first minutes) from the places that need more (galaxies, clusters, the early universe), and where does today's cosmic repulsion sit?
+
+**What we found.**
+- **The ratio separates them, by 10 orders of magnitude.** Density alone does even better (15); temperature alone fails. So it works as a density switch.
+- **With the ratio, today's cosmic repulsion sits among the attraction cases.** With density alone, it sits just below all of them. That leaves room for a twist that attracts at middle densities and repels at the very lowest.
+
+**What it means.**
+- **A density-based switch is not ruled out, and unlike the present switch it would turn on in the early universe.**
+- **The next hurdles:** the Bullet Cluster, the microwave background, and star-dominated galaxies.
+
+
 
 
 
@@ -2613,6 +2630,7 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 | Does the law predict galaxy-cluster masses? | **No (R8-4):** 1.9× too little at r₅₀₀ (10 clusters, all 1.6–2.1×); 1.6× with 30% stars; about 3× at r₂₅₀₀. W no help | Ch. 20 |
 | Can the candidate grow structure without dark matter? | **Not enough (R8-5):** gravity on cosmic perturbations is ordinary (G_eff/G = 1.011 today, 1 at recombination); growth after recombination at most 42% of ΛCDM (lenient) | Ch. 20 |
 | Does the candidate fit the cosmic microwave background? | **No (R8-5B):** at recombination it is GR with baryons only. Δχ² ≈ 72,800 against Planck's binned TT spectrum (first peak at ℓ 294 vs 220). Only the amplitude was fitted | Ch. 20 |
+| Could a density/heat switch decide where the extra pull acts? | **Not excluded by a screen:** ρ/T separates ordinary from needs-more by 10 decades (density alone 15; temperature alone fails). Today's cosmic repulsion sits below all attraction cases by density only. Untested: Bullet Cluster, CMB, star-dominated galaxies | Ch. 20 |
 | Does the external-field rule help the dwarf spheroidals? | **No, it worsens them:** median miss 3.7 → 9.3 | Ch. 18 |
 | Does the Solar System allow the external-field tide? | **No:** Q₂ = 5×10⁻²⁶ s⁻² predicted vs Cassini (3 ± 3)×10⁻²⁷ (≈16σ); the f(T)/AQUAL form with this μ is excluded unless the switch is steeper or the equation is not AQUAL | Ch. 18 |
 | Can a steeper or shifted switch pass Cassini while fitting galaxies? | **No:** galaxy-acceptable switches give Q₂ = 2.9–6.0×10⁻²⁶ (rising with steepness); the 25 that pass Cassini are rejected by galaxies at Δχ²/s ≥ 137 | Ch. 18 |

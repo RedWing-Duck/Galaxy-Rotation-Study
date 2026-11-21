@@ -780,6 +780,15 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
   - **the microwave background** (Part B, run after John approved CAMB): ΛCDM χ² = 78.8 for 83 Planck bins; baryons only (the candidate at recombination) χ² = 72,845 (amplitude fitted); first peak at ℓ 294 vs 220; Δχ² ≈ 72,800, **excluded**.
 - **Changed:** at cosmic scales the candidate is ordinary gravity with only ordinary matter; it needs a matter-like component.
 
+**Density/heat-ratio screen** (Chapter 20; John's idea; pre-registered; exploration)
+- **Looking for:** whether ρ/T separates must-be-ordinary environments (Earth, Sun core, nucleosynthesis) from needs-more environments (galaxy outskirts, cluster gas, equality, recombination), and where today's cosmic repulsion sits.
+- **Found:**
+  - ρ/T separates them (gap 10.1 decades);
+  - ρ alone 15.1 decades;
+  - T alone does not;
+  - repulsion inside the attraction range for ρ/T, below it for ρ alone.
+- **Changed:** a density switch (not heat) remains possible and would act in the early universe. Next hurdles: Bullet Cluster, CMB, star-dominated galaxies.
+
 ## What is still needed
 
 - **A term for the two-disk effect** (section 7), and a rule for which way the field points.

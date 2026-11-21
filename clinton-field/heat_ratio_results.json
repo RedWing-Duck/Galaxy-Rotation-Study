@@ -1,0 +1,2330 @@
+{
+ "z_eq": 3402.9467719232857,
+ "rho_b0": 4.207613210987997e-31,
+ "rows": [
+  {
+   "group": "O",
+   "name": "Sun core",
+   "rho_g_cm3": 162.2,
+   "T_K": 15710000.0,
+   "rho_over_T": 1.0324633991088477e-05
+  },
+  {
+   "group": "O",
+   "name": "Earth (mean)",
+   "rho_g_cm3": 5.513,
+   "T_K": 288.0,
+   "rho_over_T": 0.01914236111111111
+  },
+  {
+   "group": "O",
+   "name": "nucleosynthesis (T = 1e9 K)",
+   "rho_g_cm3": 2.0782931762134464e-05,
+   "T_K": 1000000000.0,
+   "rho_over_T": 2.0782931762134465e-14
+  },
+  {
+   "group": "A",
+   "name": "matter-radiation equality (z = 3403)",
+   "rho_g_cm3": 1.6595261149431127e-20,
+   "T_K": 9277.388847941476,
+   "rho_over_T": 1.7887857695124404e-24
+  },
+  {
+   "group": "A",
+   "name": "recombination (z = 1090)",
+   "rho_g_cm3": 5.463992087883313e-22,
+   "T_K": 2973.49868,
+   "rho_over_T": 1.8375633137605135e-25
+  },
+  {
+   "group": "A",
+   "name": "cluster gas A133",
+   "rho_g_cm3": 4.288470061719039e-28,
+   "T_K": 48158675.00000001,
+   "rho_over_T": 8.904875521843236e-36
+  },
+  {
+   "group": "A",
+   "name": "cluster gas A383",
+   "rho_g_cm3": 6.9957280738954535e-28,
+   "T_K": 55701600.0,
+   "rho_over_T": 1.2559294659211681e-35
+  },
+  {
+   "group": "A",
+   "name": "cluster gas A478",
+   "rho_g_cm3": 5.949363044892869e-28,
+   "T_K": 92255775.0,
+   "rho_over_T": 6.4487703288958e-36
+  },
+  {
+   "group": "A",
+   "name": "cluster gas A907",
+   "rho_g_cm3": 6.6089403240583065e-28,
+   "T_K": 69162820.0,
+   "rho_over_T": 9.555625875373946e-36
+  },
+  {
+   "group": "A",
+   "name": "cluster gas A1413",
+   "rho_g_cm3": 5.446986232127388e-28,
+   "T_K": 85641210.0,
+   "rho_over_T": 6.360239693165695e-36
+  },
+  {
+   "group": "A",
+   "name": "cluster gas A1795",
+   "rho_g_cm3": 4.927158673101859e-28,
+   "T_K": 70787450.0,
+   "rho_over_T": 6.960497479569978e-36
+  },
+  {
+   "group": "A",
+   "name": "cluster gas A1991",
+   "rho_g_cm3": 4.796730381064242e-28,
+   "T_K": 30055655.0,
+   "rho_over_T": 1.595949374939339e-35
+  },
+  {
+   "group": "A",
+   "name": "cluster gas A2029",
+   "rho_g_cm3": 6.168615686950417e-28,
+   "T_K": 98174070.00000001,
+   "rho_over_T": 6.283345171439277e-36
+  },
+  {
+   "group": "A",
+   "name": "cluster gas A2390",
+   "rho_g_cm3": 7.992586929539009e-28,
+   "T_K": 103280050.0,
+   "rho_over_T": 7.738751994735682e-36
+  },
+  {
+   "group": "A",
+   "name": "cluster gas MKW4",
+   "rho_g_cm3": 2.9426334374878983e-28,
+   "T_K": 19147425.0,
+   "rho_over_T": 1.5368298543996898e-35
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts CamB (T=300K)",
+   "rho_g_cm3": 1.8631228782608798e-25,
+   "T_K": 300.0,
+   "rho_over_T": 6.210409594202932e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts CamB (T=1e4K)",
+   "rho_g_cm3": 1.8631228782608798e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 1.8631228782608797e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts D512-2 (T=300K)",
+   "rho_g_cm3": 6.839351681664702e-26,
+   "T_K": 300.0,
+   "rho_over_T": 2.279783893888234e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts D512-2 (T=1e4K)",
+   "rho_g_cm3": 6.839351681664702e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 6.839351681664702e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts D564-8 (T=300K)",
+   "rho_g_cm3": 3.1419058727008597e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.0473019575669532e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts D564-8 (T=1e4K)",
+   "rho_g_cm3": 3.1419058727008597e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 3.14190587270086e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts D631-7 (T=300K)",
+   "rho_g_cm3": 2.4173516503821867e-26,
+   "T_K": 300.0,
+   "rho_over_T": 8.057838834607289e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts D631-7 (T=1e4K)",
+   "rho_g_cm3": 2.4173516503821867e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 2.4173516503821866e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts DDO064 (T=300K)",
+   "rho_g_cm3": 2.705791694329722e-25,
+   "T_K": 300.0,
+   "rho_over_T": 9.01930564776574e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts DDO064 (T=1e4K)",
+   "rho_g_cm3": 2.705791694329722e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 2.705791694329722e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts DDO154 (T=300K)",
+   "rho_g_cm3": 2.832127337482663e-26,
+   "T_K": 300.0,
+   "rho_over_T": 9.440424458275544e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts DDO154 (T=1e4K)",
+   "rho_g_cm3": 2.832127337482663e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 2.8321273374826633e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts DDO161 (T=300K)",
+   "rho_g_cm3": 1.819460082191598e-26,
+   "T_K": 300.0,
+   "rho_over_T": 6.06486694063866e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts DDO161 (T=1e4K)",
+   "rho_g_cm3": 1.819460082191598e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 1.8194600821915977e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts DDO168 (T=300K)",
+   "rho_g_cm3": 1.4410147158589353e-25,
+   "T_K": 300.0,
+   "rho_over_T": 4.803382386196451e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts DDO168 (T=1e4K)",
+   "rho_g_cm3": 1.4410147158589353e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 1.4410147158589355e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts DDO170 (T=300K)",
+   "rho_g_cm3": 1.8104817251047608e-26,
+   "T_K": 300.0,
+   "rho_over_T": 6.034939083682535e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts DDO170 (T=1e4K)",
+   "rho_g_cm3": 1.8104817251047608e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 1.810481725104761e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts ESO079-G014 (T=300K)",
+   "rho_g_cm3": 1.2648417037478833e-25,
+   "T_K": 300.0,
+   "rho_over_T": 4.216139012492945e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts ESO079-G014 (T=1e4K)",
+   "rho_g_cm3": 1.2648417037478833e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 1.2648417037478832e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts ESO116-G012 (T=300K)",
+   "rho_g_cm3": 8.548026243893864e-26,
+   "T_K": 300.0,
+   "rho_over_T": 2.8493420812979544e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts ESO116-G012 (T=1e4K)",
+   "rho_g_cm3": 8.548026243893864e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 8.548026243893864e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts ESO444-G084 (T=300K)",
+   "rho_g_cm3": 4.672422571260675e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.5574741904202251e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts ESO444-G084 (T=1e4K)",
+   "rho_g_cm3": 4.672422571260675e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 4.672422571260675e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts ESO563-G021 (T=300K)",
+   "rho_g_cm3": 4.4560898938335475e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.485363297944516e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts ESO563-G021 (T=1e4K)",
+   "rho_g_cm3": 4.4560898938335475e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 4.456089893833547e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts F565-V2 (T=300K)",
+   "rho_g_cm3": 4.4118274648809924e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.4706091549603308e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts F565-V2 (T=1e4K)",
+   "rho_g_cm3": 4.4118274648809924e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 4.4118274648809926e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts F568-3 (T=300K)",
+   "rho_g_cm3": 3.160910349396163e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.0536367831320545e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts F568-3 (T=1e4K)",
+   "rho_g_cm3": 3.160910349396163e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 3.160910349396163e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts F568-V1 (T=300K)",
+   "rho_g_cm3": 2.2319918407353303e-26,
+   "T_K": 300.0,
+   "rho_over_T": 7.439972802451101e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts F568-V1 (T=1e4K)",
+   "rho_g_cm3": 2.2319918407353303e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 2.2319918407353303e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts F571-8 (T=300K)",
+   "rho_g_cm3": 2.584489703331358e-26,
+   "T_K": 300.0,
+   "rho_over_T": 8.614965677771193e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts F571-8 (T=1e4K)",
+   "rho_g_cm3": 2.584489703331358e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 2.584489703331358e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts F571-V1 (T=300K)",
+   "rho_g_cm3": 2.4057424840271322e-26,
+   "T_K": 300.0,
+   "rho_over_T": 8.019141613423774e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts F571-V1 (T=1e4K)",
+   "rho_g_cm3": 2.4057424840271322e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 2.4057424840271322e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts F574-1 (T=300K)",
+   "rho_g_cm3": 5.11298922421395e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.70432974140465e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts F574-1 (T=1e4K)",
+   "rho_g_cm3": 5.11298922421395e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 5.11298922421395e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts F583-1 (T=300K)",
+   "rho_g_cm3": 2.4301489223500883e-26,
+   "T_K": 300.0,
+   "rho_over_T": 8.100496407833627e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts F583-1 (T=1e4K)",
+   "rho_g_cm3": 2.4301489223500883e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 2.4301489223500884e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts F583-4 (T=300K)",
+   "rho_g_cm3": 6.489622913723776e-26,
+   "T_K": 300.0,
+   "rho_over_T": 2.163207637907925e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts F583-4 (T=1e4K)",
+   "rho_g_cm3": 6.489622913723776e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 6.489622913723776e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts IC2574 (T=300K)",
+   "rho_g_cm3": 3.681270023494242e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.227090007831414e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts IC2574 (T=1e4K)",
+   "rho_g_cm3": 3.681270023494242e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 3.6812700234942416e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts IC4202 (T=300K)",
+   "rho_g_cm3": 1.2273097320282036e-25,
+   "T_K": 300.0,
+   "rho_over_T": 4.091032440094012e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts IC4202 (T=1e4K)",
+   "rho_g_cm3": 1.2273097320282036e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 1.2273097320282037e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts KK98-251 (T=300K)",
+   "rho_g_cm3": 1.4595150081052923e-25,
+   "T_K": 300.0,
+   "rho_over_T": 4.865050027017641e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts KK98-251 (T=1e4K)",
+   "rho_g_cm3": 1.4595150081052923e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 1.4595150081052923e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC0024 (T=300K)",
+   "rho_g_cm3": 3.617610911206719e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.205870303735573e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC0024 (T=1e4K)",
+   "rho_g_cm3": 3.617610911206719e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 3.617610911206719e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC0055 (T=300K)",
+   "rho_g_cm3": 4.703226223091461e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.5677420743638203e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC0055 (T=1e4K)",
+   "rho_g_cm3": 4.703226223091461e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 4.703226223091461e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC0100 (T=300K)",
+   "rho_g_cm3": 5.1663215945054394e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.7221071981684798e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC0100 (T=1e4K)",
+   "rho_g_cm3": 5.1663215945054394e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 5.1663215945054394e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC0247 (T=300K)",
+   "rho_g_cm3": 4.131608482398099e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.3772028274660328e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC0247 (T=1e4K)",
+   "rho_g_cm3": 4.131608482398099e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 4.131608482398099e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC0289 (T=300K)",
+   "rho_g_cm3": 3.739670767603526e-27,
+   "T_K": 300.0,
+   "rho_over_T": 1.2465569225345086e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC0289 (T=1e4K)",
+   "rho_g_cm3": 3.739670767603526e-27,
+   "T_K": 10000.0,
+   "rho_over_T": 3.7396707676035263e-31
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC0300 (T=300K)",
+   "rho_g_cm3": 2.945744885910779e-26,
+   "T_K": 300.0,
+   "rho_over_T": 9.819149619702597e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC0300 (T=1e4K)",
+   "rho_g_cm3": 2.945744885910779e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 2.945744885910779e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC0801 (T=300K)",
+   "rho_g_cm3": 1.7836305690646416e-26,
+   "T_K": 300.0,
+   "rho_over_T": 5.945435230215472e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC0801 (T=1e4K)",
+   "rho_g_cm3": 1.7836305690646416e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 1.7836305690646416e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC0891 (T=300K)",
+   "rho_g_cm3": 2.8260771449071637e-25,
+   "T_K": 300.0,
+   "rho_over_T": 9.420257149690545e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC0891 (T=1e4K)",
+   "rho_g_cm3": 2.8260771449071637e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 2.8260771449071637e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC1003 (T=300K)",
+   "rho_g_cm3": 7.778048647763573e-27,
+   "T_K": 300.0,
+   "rho_over_T": 2.5926828825878576e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC1003 (T=1e4K)",
+   "rho_g_cm3": 7.778048647763573e-27,
+   "T_K": 10000.0,
+   "rho_over_T": 7.778048647763573e-31
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC1090 (T=300K)",
+   "rho_g_cm3": 3.4804238748689745e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.1601412916229916e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC1090 (T=1e4K)",
+   "rho_g_cm3": 3.4804238748689745e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 3.480423874868974e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC2403 (T=300K)",
+   "rho_g_cm3": 2.2824521633908448e-26,
+   "T_K": 300.0,
+   "rho_over_T": 7.608173877969483e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC2403 (T=1e4K)",
+   "rho_g_cm3": 2.2824521633908448e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 2.2824521633908446e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC2683 (T=300K)",
+   "rho_g_cm3": 1.713696305821704e-26,
+   "T_K": 300.0,
+   "rho_over_T": 5.71232101940568e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC2683 (T=1e4K)",
+   "rho_g_cm3": 1.713696305821704e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 1.713696305821704e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC2841 (T=300K)",
+   "rho_g_cm3": 1.0931515567272298e-26,
+   "T_K": 300.0,
+   "rho_over_T": 3.643838522424099e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC2841 (T=1e4K)",
+   "rho_g_cm3": 1.0931515567272298e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 1.0931515567272298e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC2903 (T=300K)",
+   "rho_g_cm3": 4.884928974955252e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.6283096583184173e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC2903 (T=1e4K)",
+   "rho_g_cm3": 4.884928974955252e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 4.884928974955252e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC2915 (T=300K)",
+   "rho_g_cm3": 1.9949770770220238e-26,
+   "T_K": 300.0,
+   "rho_over_T": 6.649923590073412e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC2915 (T=1e4K)",
+   "rho_g_cm3": 1.9949770770220238e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 1.9949770770220238e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC2955 (T=300K)",
+   "rho_g_cm3": 8.28273166900394e-26,
+   "T_K": 300.0,
+   "rho_over_T": 2.7609105563346465e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC2955 (T=1e4K)",
+   "rho_g_cm3": 8.28273166900394e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 8.28273166900394e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC2976 (T=300K)",
+   "rho_g_cm3": 2.627491084359541e-24,
+   "T_K": 300.0,
+   "rho_over_T": 8.758303614531802e-27
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC2976 (T=1e4K)",
+   "rho_g_cm3": 2.627491084359541e-24,
+   "T_K": 10000.0,
+   "rho_over_T": 2.627491084359541e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC2998 (T=300K)",
+   "rho_g_cm3": 2.650448749405238e-26,
+   "T_K": 300.0,
+   "rho_over_T": 8.834829164684126e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC2998 (T=1e4K)",
+   "rho_g_cm3": 2.650448749405238e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 2.6504487494052378e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC3109 (T=300K)",
+   "rho_g_cm3": 4.121214769705347e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.373738256568449e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC3109 (T=1e4K)",
+   "rho_g_cm3": 4.121214769705347e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 4.121214769705347e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC3198 (T=300K)",
+   "rho_g_cm3": 8.096921544766053e-27,
+   "T_K": 300.0,
+   "rho_over_T": 2.698973848255351e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC3198 (T=1e4K)",
+   "rho_g_cm3": 8.096921544766053e-27,
+   "T_K": 10000.0,
+   "rho_over_T": 8.096921544766053e-31
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC3521 (T=300K)",
+   "rho_g_cm3": 1.5093444045905473e-25,
+   "T_K": 300.0,
+   "rho_over_T": 5.031148015301825e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC3521 (T=1e4K)",
+   "rho_g_cm3": 1.5093444045905473e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 1.5093444045905474e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC3726 (T=300K)",
+   "rho_g_cm3": 2.3001128546248868e-26,
+   "T_K": 300.0,
+   "rho_over_T": 7.667042848749623e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC3726 (T=1e4K)",
+   "rho_g_cm3": 2.3001128546248868e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 2.3001128546248867e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC3741 (T=300K)",
+   "rho_g_cm3": 1.430077873951933e-26,
+   "T_K": 300.0,
+   "rho_over_T": 4.7669262465064435e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC3741 (T=1e4K)",
+   "rho_g_cm3": 1.430077873951933e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 1.430077873951933e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC3769 (T=300K)",
+   "rho_g_cm3": 5.684569224697598e-27,
+   "T_K": 300.0,
+   "rho_over_T": 1.8948564082325328e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC3769 (T=1e4K)",
+   "rho_g_cm3": 5.684569224697598e-27,
+   "T_K": 10000.0,
+   "rho_over_T": 5.684569224697598e-31
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC3877 (T=300K)",
+   "rho_g_cm3": 5.517389513494055e-25,
+   "T_K": 300.0,
+   "rho_over_T": 1.8391298378313517e-27
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC3877 (T=1e4K)",
+   "rho_g_cm3": 5.517389513494055e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 5.517389513494055e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC3893 (T=300K)",
+   "rho_g_cm3": 9.417690340923273e-26,
+   "T_K": 300.0,
+   "rho_over_T": 3.139230113641091e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC3893 (T=1e4K)",
+   "rho_g_cm3": 9.417690340923273e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 9.417690340923273e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC3917 (T=300K)",
+   "rho_g_cm3": 8.363774535312923e-26,
+   "T_K": 300.0,
+   "rho_over_T": 2.7879248451043076e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC3917 (T=1e4K)",
+   "rho_g_cm3": 8.363774535312923e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 8.363774535312922e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC3949 (T=300K)",
+   "rho_g_cm3": 1.0685027891570663e-24,
+   "T_K": 300.0,
+   "rho_over_T": 3.561675963856888e-27
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC3949 (T=1e4K)",
+   "rho_g_cm3": 1.0685027891570663e-24,
+   "T_K": 10000.0,
+   "rho_over_T": 1.0685027891570663e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC3953 (T=300K)",
+   "rho_g_cm3": 3.871089280054198e-25,
+   "T_K": 300.0,
+   "rho_over_T": 1.2903630933513993e-27
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC3953 (T=1e4K)",
+   "rho_g_cm3": 3.871089280054198e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 3.871089280054198e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC3972 (T=300K)",
+   "rho_g_cm3": 2.5563010188402613e-25,
+   "T_K": 300.0,
+   "rho_over_T": 8.521003396134205e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC3972 (T=1e4K)",
+   "rho_g_cm3": 2.5563010188402613e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 2.5563010188402614e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC3992 (T=300K)",
+   "rho_g_cm3": 2.3843264774657865e-26,
+   "T_K": 300.0,
+   "rho_over_T": 7.947754924885955e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC3992 (T=1e4K)",
+   "rho_g_cm3": 2.3843264774657865e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 2.3843264774657864e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC4010 (T=300K)",
+   "rho_g_cm3": 1.784665370337855e-25,
+   "T_K": 300.0,
+   "rho_over_T": 5.94888456779285e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC4010 (T=1e4K)",
+   "rho_g_cm3": 1.784665370337855e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 1.7846653703378552e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC4013 (T=300K)",
+   "rho_g_cm3": 2.6218009939609e-26,
+   "T_K": 300.0,
+   "rho_over_T": 8.739336646536333e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC4013 (T=1e4K)",
+   "rho_g_cm3": 2.6218009939609e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 2.6218009939609e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC4051 (T=300K)",
+   "rho_g_cm3": 3.9980626854281066e-25,
+   "T_K": 300.0,
+   "rho_over_T": 1.3326875618093688e-27
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC4051 (T=1e4K)",
+   "rho_g_cm3": 3.9980626854281066e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 3.9980626854281067e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC4068 (T=300K)",
+   "rho_g_cm3": 4.49817595320063e-25,
+   "T_K": 300.0,
+   "rho_over_T": 1.4993919844002099e-27
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC4068 (T=1e4K)",
+   "rho_g_cm3": 4.49817595320063e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 4.4981759532006296e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC4085 (T=300K)",
+   "rho_g_cm3": 1.007391780717596e-24,
+   "T_K": 300.0,
+   "rho_over_T": 3.357972602391987e-27
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC4085 (T=1e4K)",
+   "rho_g_cm3": 1.007391780717596e-24,
+   "T_K": 10000.0,
+   "rho_over_T": 1.007391780717596e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC4088 (T=300K)",
+   "rho_g_cm3": 1.1514103513538765e-25,
+   "T_K": 300.0,
+   "rho_over_T": 3.838034504512922e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC4088 (T=1e4K)",
+   "rho_g_cm3": 1.1514103513538765e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 1.1514103513538765e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC4100 (T=300K)",
+   "rho_g_cm3": 5.1169569478019304e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.7056523159339768e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC4100 (T=1e4K)",
+   "rho_g_cm3": 5.1169569478019304e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 5.1169569478019304e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC4138 (T=300K)",
+   "rho_g_cm3": 6.730402067228575e-26,
+   "T_K": 300.0,
+   "rho_over_T": 2.2434673557428583e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC4138 (T=1e4K)",
+   "rho_g_cm3": 6.730402067228575e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 6.730402067228575e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC4157 (T=300K)",
+   "rho_g_cm3": 4.2154627286738065e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.4051542428912688e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC4157 (T=1e4K)",
+   "rho_g_cm3": 4.2154627286738065e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 4.2154627286738064e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC4183 (T=300K)",
+   "rho_g_cm3": 2.1198125261049045e-26,
+   "T_K": 300.0,
+   "rho_over_T": 7.066041753683015e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC4183 (T=1e4K)",
+   "rho_g_cm3": 2.1198125261049045e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 2.1198125261049046e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC4217 (T=300K)",
+   "rho_g_cm3": 2.1349949533586453e-25,
+   "T_K": 300.0,
+   "rho_over_T": 7.116649844528818e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC4217 (T=1e4K)",
+   "rho_g_cm3": 2.1349949533586453e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 2.1349949533586452e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC4559 (T=300K)",
+   "rho_g_cm3": 4.099425771648762e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.366475257216254e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC4559 (T=1e4K)",
+   "rho_g_cm3": 4.099425771648762e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 4.099425771648762e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC5005 (T=300K)",
+   "rho_g_cm3": 1.1592668658325061e-24,
+   "T_K": 300.0,
+   "rho_over_T": 3.864222886108354e-27
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC5005 (T=1e4K)",
+   "rho_g_cm3": 1.1592668658325061e-24,
+   "T_K": 10000.0,
+   "rho_over_T": 1.1592668658325061e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC5033 (T=300K)",
+   "rho_g_cm3": 1.481566878057175e-26,
+   "T_K": 300.0,
+   "rho_over_T": 4.938556260190584e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC5033 (T=1e4K)",
+   "rho_g_cm3": 1.481566878057175e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 1.481566878057175e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC5055 (T=300K)",
+   "rho_g_cm3": 9.729200940545194e-27,
+   "T_K": 300.0,
+   "rho_over_T": 3.243066980181731e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC5055 (T=1e4K)",
+   "rho_g_cm3": 9.729200940545194e-27,
+   "T_K": 10000.0,
+   "rho_over_T": 9.729200940545194e-31
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC5371 (T=300K)",
+   "rho_g_cm3": 3.274458028056847e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.0914860093522823e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC5371 (T=1e4K)",
+   "rho_g_cm3": 3.274458028056847e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 3.274458028056847e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC5585 (T=300K)",
+   "rho_g_cm3": 5.201830486651646e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.7339434955505485e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC5585 (T=1e4K)",
+   "rho_g_cm3": 5.201830486651646e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 5.201830486651646e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC5907 (T=300K)",
+   "rho_g_cm3": 1.763184315597573e-26,
+   "T_K": 300.0,
+   "rho_over_T": 5.87728105199191e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC5907 (T=1e4K)",
+   "rho_g_cm3": 1.763184315597573e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 1.763184315597573e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC5985 (T=300K)",
+   "rho_g_cm3": 6.048017827382388e-26,
+   "T_K": 300.0,
+   "rho_over_T": 2.0160059424607962e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC5985 (T=1e4K)",
+   "rho_g_cm3": 6.048017827382388e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 6.048017827382388e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC6015 (T=300K)",
+   "rho_g_cm3": 1.717234276100386e-26,
+   "T_K": 300.0,
+   "rho_over_T": 5.724114253667954e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC6015 (T=1e4K)",
+   "rho_g_cm3": 1.717234276100386e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 1.717234276100386e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC6195 (T=300K)",
+   "rho_g_cm3": 8.556137240944168e-26,
+   "T_K": 300.0,
+   "rho_over_T": 2.852045746981389e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC6195 (T=1e4K)",
+   "rho_g_cm3": 8.556137240944168e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 8.556137240944168e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC6503 (T=300K)",
+   "rho_g_cm3": 1.2506402039379484e-26,
+   "T_K": 300.0,
+   "rho_over_T": 4.168800679793162e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC6503 (T=1e4K)",
+   "rho_g_cm3": 1.2506402039379484e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 1.2506402039379484e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC6674 (T=300K)",
+   "rho_g_cm3": 6.303853614197865e-27,
+   "T_K": 300.0,
+   "rho_over_T": 2.101284538065955e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC6674 (T=1e4K)",
+   "rho_g_cm3": 6.303853614197865e-27,
+   "T_K": 10000.0,
+   "rho_over_T": 6.303853614197866e-31
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC6789 (T=300K)",
+   "rho_g_cm3": 2.7517207764611927e-24,
+   "T_K": 300.0,
+   "rho_over_T": 9.172402588203976e-27
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC6789 (T=1e4K)",
+   "rho_g_cm3": 2.7517207764611927e-24,
+   "T_K": 10000.0,
+   "rho_over_T": 2.7517207764611926e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC6946 (T=300K)",
+   "rho_g_cm3": 8.027651427422542e-26,
+   "T_K": 300.0,
+   "rho_over_T": 2.6758838091408475e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC6946 (T=1e4K)",
+   "rho_g_cm3": 8.027651427422542e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 8.027651427422542e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC7331 (T=300K)",
+   "rho_g_cm3": 5.233029525516988e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.7443431751723293e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC7331 (T=1e4K)",
+   "rho_g_cm3": 5.233029525516988e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 5.233029525516988e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC7793 (T=300K)",
+   "rho_g_cm3": 1.9399268840621982e-25,
+   "T_K": 300.0,
+   "rho_over_T": 6.466422946873994e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC7793 (T=1e4K)",
+   "rho_g_cm3": 1.9399268840621982e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 1.939926884062198e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC7814 (T=300K)",
+   "rho_g_cm3": 1.1123784911369227e-25,
+   "T_K": 300.0,
+   "rho_over_T": 3.707928303789742e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts NGC7814 (T=1e4K)",
+   "rho_g_cm3": 1.1123784911369227e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 1.1123784911369227e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC00128 (T=300K)",
+   "rho_g_cm3": 2.237493689490148e-27,
+   "T_K": 300.0,
+   "rho_over_T": 7.458312298300493e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC00128 (T=1e4K)",
+   "rho_g_cm3": 2.237493689490148e-27,
+   "T_K": 10000.0,
+   "rho_over_T": 2.2374936894901477e-31
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC00191 (T=300K)",
+   "rho_g_cm3": 6.212723107255514e-26,
+   "T_K": 300.0,
+   "rho_over_T": 2.0709077024185046e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC00191 (T=1e4K)",
+   "rho_g_cm3": 6.212723107255514e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 6.212723107255514e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC00634 (T=300K)",
+   "rho_g_cm3": 1.9867982435660157e-26,
+   "T_K": 300.0,
+   "rho_over_T": 6.622660811886719e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC00634 (T=1e4K)",
+   "rho_g_cm3": 1.9867982435660157e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 1.9867982435660156e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC00731 (T=300K)",
+   "rho_g_cm3": 4.2936274461146534e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.4312091487048846e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC00731 (T=1e4K)",
+   "rho_g_cm3": 4.2936274461146534e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 4.293627446114653e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC00891 (T=300K)",
+   "rho_g_cm3": 3.979265182629835e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.3264217275432784e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC00891 (T=1e4K)",
+   "rho_g_cm3": 3.979265182629835e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 3.979265182629835e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC01281 (T=300K)",
+   "rho_g_cm3": 8.82282690443799e-26,
+   "T_K": 300.0,
+   "rho_over_T": 2.94094230147933e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC01281 (T=1e4K)",
+   "rho_g_cm3": 8.82282690443799e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 8.82282690443799e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC02259 (T=300K)",
+   "rho_g_cm3": 6.937864026590477e-26,
+   "T_K": 300.0,
+   "rho_over_T": 2.3126213421968254e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC02259 (T=1e4K)",
+   "rho_g_cm3": 6.937864026590477e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 6.937864026590477e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC02487 (T=300K)",
+   "rho_g_cm3": 9.6863782455221e-27,
+   "T_K": 300.0,
+   "rho_over_T": 3.2287927485073666e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC02487 (T=1e4K)",
+   "rho_g_cm3": 9.6863782455221e-27,
+   "T_K": 10000.0,
+   "rho_over_T": 9.686378245522101e-31
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC02885 (T=300K)",
+   "rho_g_cm3": 1.446476342365303e-26,
+   "T_K": 300.0,
+   "rho_over_T": 4.8215878078843433e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC02885 (T=1e4K)",
+   "rho_g_cm3": 1.446476342365303e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 1.446476342365303e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC02916 (T=300K)",
+   "rho_g_cm3": 3.719324521331084e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.2397748404436947e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC02916 (T=1e4K)",
+   "rho_g_cm3": 3.719324521331084e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 3.719324521331084e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC02953 (T=300K)",
+   "rho_g_cm3": 1.0073663717021491e-26,
+   "T_K": 300.0,
+   "rho_over_T": 3.3578879056738305e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC02953 (T=1e4K)",
+   "rho_g_cm3": 1.0073663717021491e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 1.0073663717021492e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC03205 (T=300K)",
+   "rho_g_cm3": 1.9938501637003817e-26,
+   "T_K": 300.0,
+   "rho_over_T": 6.646167212334606e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC03205 (T=1e4K)",
+   "rho_g_cm3": 1.9938501637003817e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 1.9938501637003816e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC03546 (T=300K)",
+   "rho_g_cm3": 4.054467077192852e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.3514890257309505e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC03546 (T=1e4K)",
+   "rho_g_cm3": 4.054467077192852e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 4.054467077192852e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC03580 (T=300K)",
+   "rho_g_cm3": 1.2317836180836563e-26,
+   "T_K": 300.0,
+   "rho_over_T": 4.105945393612188e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC03580 (T=1e4K)",
+   "rho_g_cm3": 1.2317836180836563e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 1.2317836180836563e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC04278 (T=300K)",
+   "rho_g_cm3": 1.7389963275711341e-25,
+   "T_K": 300.0,
+   "rho_over_T": 5.796654425237114e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC04278 (T=1e4K)",
+   "rho_g_cm3": 1.7389963275711341e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 1.738996327571134e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC04325 (T=300K)",
+   "rho_g_cm3": 2.271435304478746e-25,
+   "T_K": 300.0,
+   "rho_over_T": 7.571451014929153e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC04325 (T=1e4K)",
+   "rho_g_cm3": 2.271435304478746e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 2.271435304478746e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC04483 (T=300K)",
+   "rho_g_cm3": 4.588773816747401e-25,
+   "T_K": 300.0,
+   "rho_over_T": 1.5295912722491337e-27
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC04483 (T=1e4K)",
+   "rho_g_cm3": 4.588773816747401e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 4.588773816747401e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC04499 (T=300K)",
+   "rho_g_cm3": 8.926144011160772e-26,
+   "T_K": 300.0,
+   "rho_over_T": 2.9753813370535908e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC04499 (T=1e4K)",
+   "rho_g_cm3": 8.926144011160772e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 8.926144011160772e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC05005 (T=300K)",
+   "rho_g_cm3": 8.517964934235533e-27,
+   "T_K": 300.0,
+   "rho_over_T": 2.8393216447451774e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC05005 (T=1e4K)",
+   "rho_g_cm3": 8.517964934235533e-27,
+   "T_K": 10000.0,
+   "rho_over_T": 8.517964934235533e-31
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC05253 (T=300K)",
+   "rho_g_cm3": 1.4061921403075202e-26,
+   "T_K": 300.0,
+   "rho_over_T": 4.6873071343584006e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC05253 (T=1e4K)",
+   "rho_g_cm3": 1.4061921403075202e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 1.4061921403075203e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC05414 (T=300K)",
+   "rho_g_cm3": 2.5229061117590703e-25,
+   "T_K": 300.0,
+   "rho_over_T": 8.4096870391969e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC05414 (T=1e4K)",
+   "rho_g_cm3": 2.5229061117590703e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 2.5229061117590703e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC05716 (T=300K)",
+   "rho_g_cm3": 2.163207191781993e-26,
+   "T_K": 300.0,
+   "rho_over_T": 7.21069063927331e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC05716 (T=1e4K)",
+   "rho_g_cm3": 2.163207191781993e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 2.163207191781993e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC05721 (T=300K)",
+   "rho_g_cm3": 6.423357870329482e-26,
+   "T_K": 300.0,
+   "rho_over_T": 2.1411192901098274e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC05721 (T=1e4K)",
+   "rho_g_cm3": 6.423357870329482e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 6.423357870329482e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC05750 (T=300K)",
+   "rho_g_cm3": 1.2366881866010837e-26,
+   "T_K": 300.0,
+   "rho_over_T": 4.1222939553369456e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC05750 (T=1e4K)",
+   "rho_g_cm3": 1.2366881866010837e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 1.2366881866010837e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC05764 (T=300K)",
+   "rho_g_cm3": 1.2835371728343843e-25,
+   "T_K": 300.0,
+   "rho_over_T": 4.278457242781281e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC05764 (T=1e4K)",
+   "rho_g_cm3": 1.2835371728343843e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 1.2835371728343844e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC05829 (T=300K)",
+   "rho_g_cm3": 1.1025336514804718e-25,
+   "T_K": 300.0,
+   "rho_over_T": 3.6751121716015725e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC05829 (T=1e4K)",
+   "rho_g_cm3": 1.1025336514804718e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 1.1025336514804719e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC05918 (T=300K)",
+   "rho_g_cm3": 7.341453479559689e-26,
+   "T_K": 300.0,
+   "rho_over_T": 2.44715115985323e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC05918 (T=1e4K)",
+   "rho_g_cm3": 7.341453479559689e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 7.341453479559688e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC05986 (T=300K)",
+   "rho_g_cm3": 8.276737033240364e-26,
+   "T_K": 300.0,
+   "rho_over_T": 2.7589123444134545e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC05986 (T=1e4K)",
+   "rho_g_cm3": 8.276737033240364e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 8.276737033240365e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC06399 (T=300K)",
+   "rho_g_cm3": 9.106491795310278e-26,
+   "T_K": 300.0,
+   "rho_over_T": 3.0354972651034258e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC06399 (T=1e4K)",
+   "rho_g_cm3": 9.106491795310278e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 9.106491795310278e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC06446 (T=300K)",
+   "rho_g_cm3": 4.776542133256337e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.5921807110854456e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC06446 (T=1e4K)",
+   "rho_g_cm3": 4.776542133256337e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 4.776542133256337e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC06614 (T=300K)",
+   "rho_g_cm3": 7.983817713038923e-27,
+   "T_K": 300.0,
+   "rho_over_T": 2.6612725710129745e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC06614 (T=1e4K)",
+   "rho_g_cm3": 7.983817713038923e-27,
+   "T_K": 10000.0,
+   "rho_over_T": 7.983817713038924e-31
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC06667 (T=300K)",
+   "rho_g_cm3": 5.403250559205085e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.8010835197350282e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC06667 (T=1e4K)",
+   "rho_g_cm3": 5.403250559205085e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 5.403250559205085e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC06786 (T=300K)",
+   "rho_g_cm3": 1.9968983460358132e-26,
+   "T_K": 300.0,
+   "rho_over_T": 6.656327820119378e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC06786 (T=1e4K)",
+   "rho_g_cm3": 1.9968983460358132e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 1.9968983460358133e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC06787 (T=300K)",
+   "rho_g_cm3": 2.217770969649547e-26,
+   "T_K": 300.0,
+   "rho_over_T": 7.392569898831823e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC06787 (T=1e4K)",
+   "rho_g_cm3": 2.217770969649547e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 2.217770969649547e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC06818 (T=300K)",
+   "rho_g_cm3": 8.027153582010142e-26,
+   "T_K": 300.0,
+   "rho_over_T": 2.6757178606700474e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC06818 (T=1e4K)",
+   "rho_g_cm3": 8.027153582010142e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 8.027153582010142e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC06917 (T=300K)",
+   "rho_g_cm3": 1.086411425323692e-25,
+   "T_K": 300.0,
+   "rho_over_T": 3.62137141774564e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC06917 (T=1e4K)",
+   "rho_g_cm3": 1.086411425323692e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 1.0864114253236921e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC06923 (T=300K)",
+   "rho_g_cm3": 3.239083112757221e-25,
+   "T_K": 300.0,
+   "rho_over_T": 1.0796943709190736e-27
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC06923 (T=1e4K)",
+   "rho_g_cm3": 3.239083112757221e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 3.2390831127572206e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC06930 (T=300K)",
+   "rho_g_cm3": 3.996352157383059e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.3321173857943528e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC06930 (T=1e4K)",
+   "rho_g_cm3": 3.996352157383059e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 3.996352157383059e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC06983 (T=300K)",
+   "rho_g_cm3": 3.677622468711006e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.225874156237002e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC06983 (T=1e4K)",
+   "rho_g_cm3": 3.677622468711006e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 3.677622468711006e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC07089 (T=300K)",
+   "rho_g_cm3": 7.755254255711764e-26,
+   "T_K": 300.0,
+   "rho_over_T": 2.5850847519039213e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC07089 (T=1e4K)",
+   "rho_g_cm3": 7.755254255711764e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 7.755254255711764e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC07125 (T=300K)",
+   "rho_g_cm3": 1.6465917636771593e-26,
+   "T_K": 300.0,
+   "rho_over_T": 5.488639212257198e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC07125 (T=1e4K)",
+   "rho_g_cm3": 1.6465917636771593e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 1.6465917636771595e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC07151 (T=300K)",
+   "rho_g_cm3": 2.4158043540717434e-25,
+   "T_K": 300.0,
+   "rho_over_T": 8.052681180239145e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC07151 (T=1e4K)",
+   "rho_g_cm3": 2.4158043540717434e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 2.4158043540717435e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC07232 (T=300K)",
+   "rho_g_cm3": 2.560689389383812e-24,
+   "T_K": 300.0,
+   "rho_over_T": 8.53563129794604e-27
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC07232 (T=1e4K)",
+   "rho_g_cm3": 2.560689389383812e-24,
+   "T_K": 10000.0,
+   "rho_over_T": 2.560689389383812e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC07261 (T=300K)",
+   "rho_g_cm3": 1.2625833660968908e-25,
+   "T_K": 300.0,
+   "rho_over_T": 4.208611220322969e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC07261 (T=1e4K)",
+   "rho_g_cm3": 1.2625833660968908e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 1.2625833660968908e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC07323 (T=300K)",
+   "rho_g_cm3": 2.969530636980326e-25,
+   "T_K": 300.0,
+   "rho_over_T": 9.898435456601087e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC07323 (T=1e4K)",
+   "rho_g_cm3": 2.969530636980326e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 2.969530636980326e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC07399 (T=300K)",
+   "rho_g_cm3": 1.1345842105121363e-25,
+   "T_K": 300.0,
+   "rho_over_T": 3.7819473683737876e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC07399 (T=1e4K)",
+   "rho_g_cm3": 1.1345842105121363e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 1.1345842105121363e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC07524 (T=300K)",
+   "rho_g_cm3": 6.340238868887709e-26,
+   "T_K": 300.0,
+   "rho_over_T": 2.113412956295903e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC07524 (T=1e4K)",
+   "rho_g_cm3": 6.340238868887709e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 6.34023886888771e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC07559 (T=300K)",
+   "rho_g_cm3": 2.2905198936577405e-25,
+   "T_K": 300.0,
+   "rho_over_T": 7.635066312192468e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC07559 (T=1e4K)",
+   "rho_g_cm3": 2.2905198936577405e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 2.2905198936577406e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC07577 (T=300K)",
+   "rho_g_cm3": 2.0206923438605954e-25,
+   "T_K": 300.0,
+   "rho_over_T": 6.735641146201984e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC07577 (T=1e4K)",
+   "rho_g_cm3": 2.0206923438605954e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 2.0206923438605953e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC07603 (T=300K)",
+   "rho_g_cm3": 1.1416595850213715e-25,
+   "T_K": 300.0,
+   "rho_over_T": 3.8055319500712385e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC07603 (T=1e4K)",
+   "rho_g_cm3": 1.1416595850213715e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 1.1416595850213714e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC07690 (T=300K)",
+   "rho_g_cm3": 2.17340258490043e-25,
+   "T_K": 300.0,
+   "rho_over_T": 7.244675283001433e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC07690 (T=1e4K)",
+   "rho_g_cm3": 2.17340258490043e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 2.17340258490043e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC07866 (T=300K)",
+   "rho_g_cm3": 2.3682178232138443e-25,
+   "T_K": 300.0,
+   "rho_over_T": 7.894059410712815e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC07866 (T=1e4K)",
+   "rho_g_cm3": 2.3682178232138443e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 2.3682178232138442e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC08286 (T=300K)",
+   "rho_g_cm3": 6.207900754780946e-26,
+   "T_K": 300.0,
+   "rho_over_T": 2.0693002515936486e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC08286 (T=1e4K)",
+   "rho_g_cm3": 6.207900754780946e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 6.207900754780946e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC08490 (T=300K)",
+   "rho_g_cm3": 2.650151753505238e-26,
+   "T_K": 300.0,
+   "rho_over_T": 8.833839178350794e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC08490 (T=1e4K)",
+   "rho_g_cm3": 2.650151753505238e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 2.6501517535052382e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC08550 (T=300K)",
+   "rho_g_cm3": 7.93703566899547e-26,
+   "T_K": 300.0,
+   "rho_over_T": 2.6456785563318233e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC08550 (T=1e4K)",
+   "rho_g_cm3": 7.93703566899547e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 7.93703566899547e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC08699 (T=300K)",
+   "rho_g_cm3": 3.4867110593736537e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.162237019791218e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC08699 (T=1e4K)",
+   "rho_g_cm3": 3.4867110593736537e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 3.4867110593736535e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC08837 (T=300K)",
+   "rho_g_cm3": 1.8310779077231775e-25,
+   "T_K": 300.0,
+   "rho_over_T": 6.103593025743925e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC08837 (T=1e4K)",
+   "rho_g_cm3": 1.8310779077231775e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 1.8310779077231775e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC09037 (T=300K)",
+   "rho_g_cm3": 4.66897451279363e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.5563248375978767e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC09037 (T=1e4K)",
+   "rho_g_cm3": 4.66897451279363e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 4.66897451279363e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC09133 (T=300K)",
+   "rho_g_cm3": 2.871484027030697e-27,
+   "T_K": 300.0,
+   "rho_over_T": 9.571613423435656e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC09133 (T=1e4K)",
+   "rho_g_cm3": 2.871484027030697e-27,
+   "T_K": 10000.0,
+   "rho_over_T": 2.8714840270306967e-31
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC09992 (T=300K)",
+   "rho_g_cm3": 1.3682074501538747e-25,
+   "T_K": 300.0,
+   "rho_over_T": 4.560691500512915e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC09992 (T=1e4K)",
+   "rho_g_cm3": 1.3682074501538747e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 1.3682074501538748e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC10310 (T=300K)",
+   "rho_g_cm3": 9.927982829605617e-26,
+   "T_K": 300.0,
+   "rho_over_T": 3.3093276098685393e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC10310 (T=1e4K)",
+   "rho_g_cm3": 9.927982829605617e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 9.927982829605617e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC11455 (T=300K)",
+   "rho_g_cm3": 5.0255431942522806e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.6751810647507603e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC11455 (T=1e4K)",
+   "rho_g_cm3": 5.0255431942522806e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 5.0255431942522806e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC11557 (T=300K)",
+   "rho_g_cm3": 1.4286310218695143e-25,
+   "T_K": 300.0,
+   "rho_over_T": 4.762103406231715e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC11557 (T=1e4K)",
+   "rho_g_cm3": 1.4286310218695143e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 1.4286310218695143e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC11820 (T=300K)",
+   "rho_g_cm3": 2.0953279759501248e-26,
+   "T_K": 300.0,
+   "rho_over_T": 6.984426586500416e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC11820 (T=1e4K)",
+   "rho_g_cm3": 2.0953279759501248e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 2.0953279759501247e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC11914 (T=300K)",
+   "rho_g_cm3": 1.4351852013958565e-24,
+   "T_K": 300.0,
+   "rho_over_T": 4.783950671319522e-27
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC11914 (T=1e4K)",
+   "rho_g_cm3": 1.4351852013958565e-24,
+   "T_K": 10000.0,
+   "rho_over_T": 1.4351852013958566e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC12506 (T=300K)",
+   "rho_g_cm3": 2.0442023229392618e-26,
+   "T_K": 300.0,
+   "rho_over_T": 6.814007743130873e-29
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC12506 (T=1e4K)",
+   "rho_g_cm3": 2.0442023229392618e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 2.044202322939262e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC12632 (T=300K)",
+   "rho_g_cm3": 4.442722431207826e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.4809074770692753e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC12632 (T=1e4K)",
+   "rho_g_cm3": 4.442722431207826e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 4.4427224312078265e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC12732 (T=300K)",
+   "rho_g_cm3": 3.394355020826123e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.1314516736087077e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGC12732 (T=1e4K)",
+   "rho_g_cm3": 3.394355020826123e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 3.3943550208261234e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGCA442 (T=300K)",
+   "rho_g_cm3": 3.1592346629905395e-26,
+   "T_K": 300.0,
+   "rho_over_T": 1.0530782209968465e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGCA442 (T=1e4K)",
+   "rho_g_cm3": 3.1592346629905395e-26,
+   "T_K": 10000.0,
+   "rho_over_T": 3.159234662990539e-30
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGCA444 (T=300K)",
+   "rho_g_cm3": 1.1191875986872702e-25,
+   "T_K": 300.0,
+   "rho_over_T": 3.7306253289575675e-28
+  },
+  {
+   "group": "A",
+   "name": "galaxy outskirts UGCA444 (T=1e4K)",
+   "rho_g_cm3": 1.1191875986872702e-25,
+   "T_K": 10000.0,
+   "rho_over_T": 1.1191875986872702e-29
+  },
+  {
+   "group": "R",
+   "name": "today, cosmic mean (T = CMB)",
+   "rho_g_cm3": 4.207613210987997e-31,
+   "T_K": 2.72548,
+   "rho_over_T": 1.5438063060407696e-31
+  },
+  {
+   "group": "R",
+   "name": "today, cosmic mean (T = 1e4 K, illustrative)",
+   "rho_g_cm3": 4.207613210987997e-31,
+   "T_K": 10000.0,
+   "rho_over_T": 4.207613210987997e-35
+  }
+ ],
+ "rho/T": {
+  "separates": true,
+  "side": "O above A",
+  "gap_decades": 10.065148480428817,
+  "O": [
+   2.0782931762134465e-14,
+   0.01914236111111111
+  ],
+  "A": [
+   6.283345171439277e-36,
+   1.7887857695124404e-24
+  ],
+  "R_values": [
+   1.5438063060407696e-31,
+   4.207613210987997e-35
+  ],
+  "R_inside_A_range": [
+   true,
+   true
+  ]
+ },
+ "rho": {
+  "separates": true,
+  "side": "O above A",
+  "gap_decades": 15.097722720643228,
+  "O": [
+   2.0782931762134464e-05,
+   162.2
+  ],
+  "A": [
+   2.9426334374878983e-28,
+   1.6595261149431127e-20
+  ],
+  "R_values": [
+   4.207613210987997e-31,
+   4.207613210987997e-31
+  ],
+  "R_inside_A_range": [
+   false,
+   false
+  ]
+ },
+ "T": {
+  "separates": false,
+  "O": [
+   288.0,
+   1000000000.0
+  ],
+  "A": [
+   300.0,
+   103280050.0
+  ],
+  "R_values": [
+   2.72548,
+   10000.0
+  ],
+  "R_inside_A_range": [
+   false,
+   true
+  ]
+ },
+ "reading_separation": "rho/T separates O from A",
+ "reading_repulsion": "R sits inside A's range"
+}
