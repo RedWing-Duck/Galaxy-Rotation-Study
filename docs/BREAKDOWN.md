@@ -733,6 +733,10 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
   - a mass-column fix before any data run.
 - **Changed:** nothing decided. The power limit was stated in advance. A decisive test needs about 2,300–9,500 weak-pull binaries.
 
+**Larger orientation test (L3b; pre-registered; cuts chosen by counts only)**
+- **Found:** weak-pull R = 1.001 ± 0.033 (2,321 binaries); AQUAL 1.077 (published, z = −2.3) or 1.058 (profiled, z = −1.7); W 0.996; mid bin 0.992 ± 0.016; control 1.004 ± 0.009.
+- **Changed:** isotropic weakly favoured (pre-registered rule with published constants). This holds only if contamination by hidden triples is small (not modelled).
+
 ## What is still needed
 
 - **A term for the two-disk effect** (section 7), and a rule for which way the field points.

@@ -2471,6 +2471,13 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
   - a future Gaia release.
 - **This remains the cleanest way to tell HFT's present form from the whole-field rule.**
 
+**The larger repeat (L3b, `l3-gaia/L3B-REPORT.md`, pre-registered).**
+- **The sample:** looser but still clean cuts (out to 1 kpc), chosen by counts alone, giving 2,321 weak-pull binaries. Predictions were run first this time, as planned.
+- **The result:** the ratio is **1.00 ± 0.03**. AQUAL predicts 1.08 (published constants; 2.3σ away) or 1.06 (profiled; 1.7σ). The control is clean (1.004 ± 0.009).
+- **What it means:**
+  - **This weakly favours "no direction effect"**: the whole-field rule W, or Newton.
+  - **It holds only if hidden triple stars are few,** because they would dilute a real effect. That is not yet modelled.
+
 ## Where things stand
 
 | Question | Answer | Where |
@@ -2541,7 +2548,7 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 | Does a local force law (no Galactic tide) fit everything? | **Weakly yes, after the two loopholes:** passes the Solar System. With Chae's environment fields read correctly (as the full outside pull), SPARC galaxies are unaffected (+0.1; +27 if the field lies along each disc). Equilibrium-safe dwarfs are ×1.39 worse (limit 1.5; the cut is partly circular). Wide binaries 1.55–1.67×. Only form still standing (AQUAL fails Cassini) | Ch. 18 |
 | Can the local force law come from a consistent theory? | **No (step L2).** As a bare law it is not energy-conserving: wide binaries are pumped apart in about 10 Myr. Its energy-conserving version brings back the Galactic tide (−4.9×10⁻²⁶, about AQUAL's). Modified inertia = the naive law (excluded); the aether and local f(T) reduce to AQUAL. No class passes | Ch. 18 |
 | Can a 'whole-field' rule (Clinton's 'retune the whole instrument') fix the local route? | **Yes, as a rule (Ch. 20; exploration):** surroundings enter only as a strength per bound system. Energy conserved, no Galactic tide (Q₂ = 0), SPARC environments unchanged (+0.02 to +0.06), clean dwarfs ×1.39–1.46, wide binaries 1.48–1.67. Open: defining 'a system', causality, light, large scales | Ch. 20 |
-| Do wide binaries get a direction-dependent boost (AQUAL type) or the same boost every way (W, Newton)? | **Not decisive (L3):** ratio along/across 1.01 ± 0.09 (172 + 172 weak-pull binaries); AQUAL predicts 1.06–1.08, isotropic 1.00. Control 0.98 ± 0.02. About 5–20× more weak-pull binaries are needed | Ch. 20 |
+| Do wide binaries get a direction-dependent boost (AQUAL type) or the same boost every way (W, Newton)? | **Weakly isotropic (L3b):** ratio along/across 1.00 ± 0.03 (2,321 weak-pull binaries); AQUAL predicts 1.06–1.08 (2.3σ / 1.7σ away), isotropic 1.00; control 1.004 ± 0.009. Caveat: hidden triples would dilute a real effect (not modelled). L3 (smaller, 1.01 ± 0.09) is a subset | Ch. 20 |
 | Wide binaries, full nonlinear solution? | ⟨γ⟩ = 1.32–1.34: Chae camp consistent, Banik excluded (published constants) | Ch. 18 |
 | Could the Planck length or Planck time be HFT's reference or time step? *(theory exploration)* | Not for galaxies: alone it is 61 orders too large; with the cosmic scale it gives exactly c·H₀ (already tested). As a time step, its only measurable trace is light dispersion; the simple linear Planck-scale version is disfavoured by Fermi burst timing. Needs a formula from the theory | Ch. 19 |
 | Which Planck-scale light/length effects survive published limits? *(theory exploration)* | Linear (necessarily handed) light step: excluded (polarisation < 10⁻¹⁶; timing < 0.1). Quadratic step: allowed. 47/88 μm force: allowed only below ~0.5/0.04 of gravity. Shear jitter: excluded; rotational (helix-like) jitter: untested | Ch. 19 |
