@@ -44,3 +44,23 @@ Written 2026-11-21 at John's request ("replan around a few exploratory measureme
 3. **E4 last.** It decides the expansion-history problem for any surviving route.
 
 **Waiting for John's approval.**
+
+## Addendum (2026-11-21): E5, a chameleon-masked negative branch (approved by John)
+
+John: "What if we consider this extra negative pull to also be chameleon in nature." Then: "Yes, add E5 and start with E1, E3 and E5b."
+
+**The idea:**
+- with the Λ reference, the switch reading goes negative wherever the pull is weak;
+- the negative (repelling) branch is masked wherever matter is dense enough, so it acts only in the diffuse cosmos (average universe, voids);
+- **that is a twist-made dark energy.**
+
+| # | Check | Rules it out if… |
+|---|---|---|
+| **E5a. Window** | a masking density between today's cosmic mean (4×10⁻³¹ g/cm³) and the most diffuse place that needs attraction (local, not mean, outskirts densities; dwarfs in voids) | the window closes |
+| **E5b. Size, set without inserting Λ** | the repulsion's rate set by a₀ via H_Λ = 2π·a₀/c, so Ω_Λ = (2π·a₀/(c·H₀))². Compared with Planck and DESI, using the study's own a₀ determinations | the prediction misses beyond a₀'s uncertainty. **Disclosed:** the 2π form was chosen after noticing the coincidence, so this is exploratory, not blind |
+| **E5c. Voids** | repulsion stronger in emptier regions, so faster void expansion | void-outflow data disagree (catalogue availability to be checked) |
+| **E5d. Dwarfs in voids** | the faintest, most isolated galaxies may partly feel the repulsion | SPARC galaxies in the weakest environments show no reduced boost |
+
+**Caveat (stated):** this addresses dark energy, not the missing attraction (E4).
+
+**Order:** E1, E3 and E5b first; then the rest as approved.
