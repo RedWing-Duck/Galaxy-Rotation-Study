@@ -853,6 +853,12 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
   - E5d (107 galaxies): emptiest quartile +0.040 ± 0.030 dex vs the rest; Spearman −0.08 (p = 0.44), W's sign.
 - **Changed:** local density masking of the repulsion is ruled out. A uniform (Λ-like) version and the a₀–Ω_Λ coincidence survive.
 
+**The a₀ coincidence** (A3, A2; Chapter 21; pre-registered)
+- **Found:**
+  - A3 (from step 4): a₀ ∝ H(t) excluded (11.6σ; trend-only 3.8σ); constant consistent;
+  - A2: 84 candidates; ±3%: 1 match (c·H₀/8, −2.0%); c·H_Λ/2π is 3.3% off; chance of a ±3% match 0.62 (±10%: 0.92).
+- **Changed:** the coincidence is not evidence; Part A stops per the plan. a₀ is constant in time (robust).
+
 ## What is still needed
 
 - **A term for the two-disk effect** (section 7), and a rule for which way the field points.

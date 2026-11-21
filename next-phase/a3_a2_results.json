@@ -1,0 +1,58 @@
+{
+ "A2": {
+  "H0=67.4": {
+   "n_candidates": 84,
+   "tol_3pct": {
+    "matches": {
+     "c H0 x 1/8": 8.185343548141426e-11
+    },
+    "n_matches": 1,
+    "chance_probability": 0.61886
+   },
+   "tol_10pct": {
+    "matches": {
+     "c H0 x 1/8": 8.185343548141426e-11,
+     "c H_L x 1/(2pi)": 8.625659620629454e-11,
+     "c H_L x 1/6": 9.032769632178537e-11,
+     "c H0 sqrt(Om) x 1/4": 9.188025345055738e-11
+    },
+    "n_matches": 4,
+    "chance_probability": 0.91799
+   },
+   "reading": "not surprising"
+  },
+  "H0=73.0": {
+   "n_candidates": 84,
+   "tol_3pct": {
+    "matches": {},
+    "n_matches": 0,
+    "chance_probability": 0.62381
+   },
+   "tol_10pct": {
+    "matches": {
+     "c^2 sqrt(Lambda) = sqrt3 c H_L x 1/(4pi)": 8.090696527863216e-11,
+     "c H0 x 1/8": 8.865431439381664e-11
+    },
+    "n_matches": 2,
+    "chance_probability": 0.91794
+   },
+   "reading": "not surprising"
+  }
+ },
+ "A3": {
+  "source": "phase2-fT/STEP4-REPORT.md (pre-registered RC100 test)",
+  "primary_published": {
+   "best_p": 0.07,
+   "p0_off_sigma": 1.0,
+   "p1_off_sigma": 11.6
+  },
+  "trend_only": {
+   "best_p": 0.02,
+   "p_err": 0.25,
+   "p0_off_sigma": 0.1,
+   "p1_off_sigma": 3.8
+  },
+  "version_H_of_t": "p = 1: excluded (11.6 sigma primary; 3.8 sigma trend-only)",
+  "version_H_Lambda": "p = 0: consistent (1.0 sigma primary; 0.1 sigma trend-only)"
+ }
+}

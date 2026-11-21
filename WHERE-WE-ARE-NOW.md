@@ -2603,6 +2603,24 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 
 
 
+## 21. Next phase: the a₀ coincidence, and acceleration or density switch
+
+Plan: `next-phase/A0-AND-SWITCH-PLAN.md` (approved by John).
+
+### Is a₀ tied to a cosmic rate? (A3, A2; `next-phase/A3-A2-REPORT.md`; pre-registered)
+
+**What we tested.**
+- **A3:** whether a₀ follows today's changing expansion rate or a constant one (like the cosmological constant's). This used Chapter 18's existing high-redshift test.
+- **A2:** whether a₀'s closeness to c·H_Λ/2π is surprising.
+
+**What we found.**
+- **A3:** a₀ tied to the changing rate is **excluded** (11.6σ; 3.8σ in the calibration-proof check). A constant tie is consistent.
+- **A2:** a₀ is actually 3.3% from c·H_Λ/2π. A random galaxy-scale value matches at least one of 84 simple cosmic combinations within ±3% **62% of the time**, so **the closeness is not surprising.**
+
+**What it means.**
+- **The a₀ coincidence is not evidence on its own.** Only a derivation from HFT's geometry, fixing the factor in advance, could change that.
+- **What is robust:** a₀ has not changed over the last 10 billion years.
+
 ## Where things stand
 
 | Question | Answer | Where |
@@ -2678,6 +2696,7 @@ Steps 1–3 done (`phase2-fT/STEPS-1-3-REPORT.md`).
 | Is the rest-frame switch on at recombination? | **Yes, strongly (E2):** fluctuation pull 1.02 a₀ (band rms, baryons-only), boost 2.5; small scales down to 0.006 a₀ (nonlinear). R8-5B's CMB exclusion does not apply to this variant; needs a nonlinear MG calculation | Ch. 20 |
 | Does the extra mass of bound structures add up to the missing matter? | **Roughly yes, on the line (E4, E4b):** galaxies alone 0.20 of Ω_c; with the census's 18 ± 4% of baryons bound (Shull et al. 2012), Ω_ph = 0.21 = 0.81 Ω_c (0.63–0.99). Assumes averaging; late-forming, so not for the early universe | Ch. 20 |
 | Can the repulsion be masked by local density (twist-made dark energy)? | **No (E5a, E5d):** lensing shows extra attraction at 1–2× the cosmic mean baryon density, so no window; the emptiest SPARC environments show +0.04 ± 0.03 dex more boost (not less). Voids untestable for an on/off rule (E5c) | Ch. 20 |
+| Is a₀ tied to a cosmic rate? | **Not to the changing H(t)** (excluded at 11.6σ / 3.8σ, step 4); **the closeness to c·H_Λ/2π (3.3%) is not surprising** (62% chance among 84 simple combinations) | Ch. 21 |
 | Does the external-field rule help the dwarf spheroidals? | **No, it worsens them:** median miss 3.7 → 9.3 | Ch. 18 |
 | Does the Solar System allow the external-field tide? | **No:** Q₂ = 5×10⁻²⁶ s⁻² predicted vs Cassini (3 ± 3)×10⁻²⁷ (≈16σ); the f(T)/AQUAL form with this μ is excluded unless the switch is steeper or the equation is not AQUAL | Ch. 18 |
 | Can a steeper or shifted switch pass Cassini while fitting galaxies? | **No:** galaxy-acceptable switches give Q₂ = 2.9–6.0×10⁻²⁶ (rising with steepness); the 25 that pass Cassini are rejected by galaxies at Δχ²/s ≥ 137 | Ch. 18 |
