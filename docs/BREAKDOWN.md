@@ -883,6 +883,15 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
   - the catalogue masses do not reproduce the measured σ.
 - **Changed (correction to B3):** globular clusters do not show the extra pull to be absent; the data (small N, binaries) limit the test; Pal 4 and Pal 14 remain tensions.
 
+**Rest-frame switch as an action** (B4; pre-registered; sympy)
+- **Found:**
+  - the covariant X_F matches E1;
+  - plane gravitational wave: T → (−ḣ² + h′²)/2, X_F → h′²/2, so the candidate gives (−ḣ² + μh′²)/2, i.e. c_g² = μc²;
+  - μ = 0.012 / 0.098 / 0.42 at g = 10⁻¹² / 10⁻¹¹ / 10⁻¹⁰, so c_g/c = 0.11 / 0.31 / 0.65;
+  - the T-scalar control gives c;
+  - the Solar System tide is inherited.
+- **Changed:** the expansion-blind switch fails as a theory (GW170817). Both blind routes (S1, B4) are closed; a tensor-preserving switch would be new structure.
+
 ## What is still needed
 
 - **A term for the two-disk effect** (section 7), and a rule for which way the field points.
