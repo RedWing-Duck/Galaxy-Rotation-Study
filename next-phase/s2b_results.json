@@ -1,0 +1,41 @@
+{
+ "G1": {
+  "factor_expanding": "(kappa - lambda/2)/kappa",
+  "factor_static": "(kappa - lambda/2)/kappa",
+  "same": true,
+  "note": "for dust with L_m = -rho, Trace = L_m, so the lam*Trace term is an exact rescaling of the matter action; radiation (Trace = 0) is not rescaled"
+ },
+ "G2": {
+  "Omega_m": 0.2975,
+  "err_lo": 0.008499999999999952,
+  "err_hi": 0.008500000000000008,
+  "chi2_min": 10.27106063758909,
+  "n": 13,
+  "chi2_baryons_only": 4059.9169020951526,
+  "Omega_b": 0.0493,
+  "k": 5.0344827586206895,
+  "k_range": [
+   4.862068965517243,
+   5.206896551724138
+  ]
+ },
+ "G3": {
+  "chi2_gas_x1": 152044.40144099575,
+  "chi2_gas_x1pk": 1004991.1847390521,
+  "delta": 852946.7832980563,
+  "delta_over_s": 166039.86437571666,
+  "threshold": 30.770629999999997,
+  "fails": true,
+  "supplementary_a0_refit": {
+   "x1.00": {
+    "a0": 8.347624664708567e-11,
+    "chi2": 152044.62587392455
+   },
+   "x6.03": {
+    "a0": 2.395891143088217e-11,
+    "chi2": 459181.8383212518
+   }
+  }
+ },
+ "reading": "a trace coupling cannot supply the missing matter"
+}
