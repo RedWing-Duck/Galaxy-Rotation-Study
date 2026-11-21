@@ -1,0 +1,50 @@
+{
+ "H_Lambda": 1.8078045776945872e-18,
+ "constructions": {
+  "C1 twist equality sqrt3 c H_L (singled out)": {
+   "value": 9.38712956159908e-10,
+   "singled_out": true,
+   "ratio_to_published_a0": 11.236688486472444,
+   "ratio_to_published_gc": 4.090074315541406,
+   "matches_a0_range": false,
+   "matches_gc_range": false
+  },
+  "C2 helix c H_L": {
+   "value": 5.419661779307122e-10,
+   "singled_out": false,
+   "ratio_to_published_a0": 6.4875051224648335,
+   "ratio_to_published_gc": 2.361405507083405,
+   "matches_a0_range": false,
+   "matches_gc_range": false
+  },
+  "C3a helix 2pi c H_L": {
+   "value": 3.4052739261625285e-09,
+   "singled_out": false,
+   "ratio_to_published_a0": 40.76219686572335,
+   "ratio_to_published_gc": 14.83714838639941,
+   "matches_a0_range": false,
+   "matches_gc_range": false
+  },
+  "C3b helix c H_L / 2pi": {
+   "value": 8.625659620629454e-11,
+   "singled_out": false,
+   "ratio_to_published_a0": 1.0325185085742703,
+   "ratio_to_published_gc": 0.3758293590967476,
+   "matches_a0_range": true,
+   "matches_gc_range": false
+  },
+  "C4 max-twist helix c H_L / 2": {
+   "value": 2.709830889653561e-10,
+   "singled_out": false,
+   "ratio_to_published_a0": 3.2437525612324167,
+   "ratio_to_published_gc": 1.1807027535417025,
+   "matches_a0_range": false,
+   "matches_gc_range": true
+  }
+ },
+ "C1_over_gc_range": [
+  2.353902946813882,
+  4.937995561072635
+ ],
+ "reading": "not fixed by the geometry"
+}

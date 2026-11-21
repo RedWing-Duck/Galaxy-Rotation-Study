@@ -2621,6 +2621,19 @@ Plan: `next-phase/A0-AND-SWITCH-PLAN.md` (approved by John).
 - **The a₀ coincidence is not evidence on its own.** Only a derivation from HFT's geometry, fixing the factor in advance, could change that.
 - **What is robust:** a₀ has not changed over the last 10 billion years.
 
+### Can HFT's geometry fix a₀? (A4, exploratory; `next-phase/A4-REPORT.md`; pre-registered)
+
+**What we tested.** Five geometric ways of turning the cosmological constant's rate into an acceleration, and whether HFT's own equations single one out.
+
+**What we found.**
+- **The construction HFT's equations single out** (the point where a system's twist equals the twist of a Λ-only universe) **gives 9.4×10⁻¹⁰ m/s²:** 11× a₀ and 2.4–4.9× g_c. **No match.**
+- **Only helix constructions with free choices match:** a₀ as c·H_Λ/2π, and g_c as c·H_Λ/2.
+
+**What it means.**
+- **The geometry does not fix a₀;** Part A closes.
+- **One flagged curiosity, noticed after the results:** the same helix would make g_c/a₀ = π, and the measured ratio (2.3–4.0) brackets π. It is worth keeping as a direction, not as a result.
+
+
 ## Where things stand
 
 | Question | Answer | Where |
@@ -2697,6 +2710,7 @@ Plan: `next-phase/A0-AND-SWITCH-PLAN.md` (approved by John).
 | Does the extra mass of bound structures add up to the missing matter? | **Roughly yes, on the line (E4, E4b):** galaxies alone 0.20 of Ω_c; with the census's 18 ± 4% of baryons bound (Shull et al. 2012), Ω_ph = 0.21 = 0.81 Ω_c (0.63–0.99). Assumes averaging; late-forming, so not for the early universe | Ch. 20 |
 | Can the repulsion be masked by local density (twist-made dark energy)? | **No (E5a, E5d):** lensing shows extra attraction at 1–2× the cosmic mean baryon density, so no window; the emptiest SPARC environments show +0.04 ± 0.03 dex more boost (not less). Voids untestable for an on/off rule (E5c) | Ch. 20 |
 | Is a₀ tied to a cosmic rate? | **Not to the changing H(t)** (excluded at 11.6σ / 3.8σ, step 4); **the closeness to c·H_Λ/2π (3.3%) is not surprising** (62% chance among 84 simple combinations) | Ch. 21 |
+| Does HFT's geometry fix a₀ or g_c from Λ? | **No (A4, exploratory):** the singled-out twist-equality scale √3·c·H_Λ is 11× a₀ and 2.4–4.9× g_c; only free-choice helix forms match. Curiosity: helix forms imply g_c/a₀ = π, inside the measured 2.3–4.0 | Ch. 21 |
 | Does the external-field rule help the dwarf spheroidals? | **No, it worsens them:** median miss 3.7 → 9.3 | Ch. 18 |
 | Does the Solar System allow the external-field tide? | **No:** Q₂ = 5×10⁻²⁶ s⁻² predicted vs Cassini (3 ± 3)×10⁻²⁷ (≈16σ); the f(T)/AQUAL form with this μ is excluded unless the switch is steeper or the equation is not AQUAL | Ch. 18 |
 | Can a steeper or shifted switch pass Cassini while fitting galaxies? | **No:** galaxy-acceptable switches give Q₂ = 2.9–6.0×10⁻²⁶ (rising with steepness); the 25 that pass Cassini are rejected by galaxies at Δχ²/s ≥ 137 | Ch. 18 |

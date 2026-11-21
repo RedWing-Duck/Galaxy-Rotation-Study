@@ -859,6 +859,13 @@ Handedness is HFT's distinctive prediction: matter rotating with the field is pu
   - A2: 84 candidates; ±3%: 1 match (c·H₀/8, −2.0%); c·H_Λ/2π is 3.3% off; chance of a ±3% match 0.62 (±10%: 0.92).
 - **Changed:** the coincidence is not evidence; Part A stops per the plan. a₀ is constant in time (robust).
 
+**Geometric constructions** (A4; exploratory; pre-registered)
+- **Found:**
+  - C1 √3·c·H_Λ = 9.39×10⁻¹⁰ (singled out; no match);
+  - C3b c·H_Λ/2π = 8.63×10⁻¹¹ (matches a₀; free choice);
+  - C4 c·H_Λ/2 = 2.71×10⁻¹⁰ (matches g_c; free choice).
+- **Changed:** not fixed by the geometry. The flagged curiosity g_c/a₀ = π vs the measured 2.34–4.01 is kept as an exploratory direction.
+
 ## What is still needed
 
 - **A term for the two-disk effect** (section 7), and a rule for which way the field points.
