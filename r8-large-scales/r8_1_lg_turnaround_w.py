@@ -41,7 +41,7 @@ def R_turn(pull):
 
 
 def invert(nu, gfull):                                  # Newtonian part of a full field: g_law(x) = gfull
-    return brentq(lambda x: x * nu(x) - gfull, 1e-20, gfull)
+    return brentq(lambda x: x * nu(x) - gfull, 1e-20, gfull, xtol=1e-30, rtol=1e-12)   # absolute xtol must be far below the root (~1e-13); fixed after first run
 
 
 def e_env_sample(dmin, dmax):
