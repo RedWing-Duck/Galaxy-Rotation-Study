@@ -13,8 +13,11 @@ GNE = 1.165e-10; SI = 1e6 / 3.0856775814913673e19; S_SCALE = 5.137092859196462
 XG, WG = np.polynomial.legendre.leggauss(24)
 
 
-def nu_fn(a0, gc, n):
-    return lambda x: 1 + np.sqrt(a0 / x) / (1 + (x / gc) ** n)
+class nu_fn:
+    """The working law's nu(x) = 1 + m1(x); m1 kept separately so tiny anomalies are not lost to rounding."""
+    def __init__(self, a0, gc, n): self.a0, self.gc, self.n = a0, gc, n
+    def m1(self, x): return np.sqrt(self.a0 / x) / (1 + (x / self.gc) ** self.n)
+    def __call__(self, x): return 1 + self.m1(x)
 
 
 def nuW(nu, kind):
@@ -23,9 +26,10 @@ def nuW(nu, kind):
     def avg(g, E):                                        # (1/2) int_{|g-E|}^{g+E} nu(x) x dx / (g E)
         g = np.atleast_1d(np.asarray(g, float)); E = float(E)
         if E <= 0: return nu(g)
-        lo, hi = np.abs(g - E), g + E
-        x = 0.5 * (hi - lo)[:, None] * XG[None, :] + 0.5 * (hi + lo)[:, None]
-        return 0.5 * np.sum(WG[None, :] * nu(x) * x, axis=1) * 0.5 * (hi - lo) / (g * E)
+        mn, mx = np.minimum(g, E), np.maximum(g, E)               # |g-E| .. g+E  written as mx -/+ mn (no cancellation)
+        x = mx[:, None] + mn[:, None] * XG[None, :]
+        # the "1" integrates to exactly 1; average only the anomaly nu - 1
+        return 1 + 0.5 * np.sum(WG[None, :] * nu.m1(x) * x, axis=1) * mn / (g * E)
     return avg
 
 
@@ -72,7 +76,7 @@ def p2_q2(nu, kind, E=GNE, nr=1200, nt=400):
 def p3_iorio(nu, kind):
     f = nuW(nu, kind); ex = {}
     for name, ra in (("Mars", 1.524), ("Saturn", 9.583)):
-        gs = GM_SUN / (ra * AU) ** 2; ex[name] = float((np.atleast_1d(f(gs, GNE))[0] - 1) * gs)
+        gs = GM_SUN / (ra * AU) ** 2; ex[name] = float(((np.atleast_1d(f(gs, GNE))[0] - 1) if kind == 'A' else nu.m1(np.sqrt(gs**2 + GNE**2))) * gs)
     worst = max(ex["Mars"] / 1e-15, ex["Saturn"] / 1e-14)
     return dict(extra_m_s2=ex, reading="ALLOWED" if worst < 1 / 3 else ("EXCLUDED" if worst > 3 else "MARGINAL"))
 
@@ -114,6 +118,10 @@ def p5_dwarfs(nu, kind, sname):
     return out
 
 
+def p1_job(s, k):
+    return p1_binary(nu_fn(*SETS[s]), k)
+
+
 def quick():
     res = {}
     for sname, c in SETS.items():
@@ -125,7 +133,7 @@ def quick():
                   r["P4_binaries"]["reading"], "dwarfs all x%.2f clean x%.2f" % (r["P5_dwarfs"]["all"]["factor"], r["P5_dwarfs"]["clean"]["factor"]), flush=True)
     from multiprocessing import Pool
     with Pool(4) as pool:
-        jobs = {(s, k): pool.apply_async(p1_binary, (nu_fn(*SETS[s]), k)) for s in SETS for k in ("Q", "A")}
+        jobs = {(s, k): pool.apply_async(p1_job, (s, k)) for s in SETS for k in ("Q", "A")}
         for (s, k), j in jobs.items():
             res[s]["W-" + k]["P1_conservation"] = j.get(); print(s, "W-" + k, "P1", res[s]["W-" + k]["P1_conservation"], flush=True)
     return res
