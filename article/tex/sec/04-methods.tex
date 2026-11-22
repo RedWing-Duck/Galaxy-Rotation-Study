@@ -10,7 +10,7 @@ For all \val{prereg.docs.total} pre-registration documents, the commit that adde
 The record shows this order and nothing more: git does not show that no analysis was run before a pre-registration was committed.
 Because the analyses were run by an AI system (\cref{sec:methods:ai}), pre-registration and result often followed within minutes: across the \val{timing.n} tests the median gap between the two commits is \val{timing.medians}\,s, \val{timing.nunder60s} gaps are shorter than a minute, \val{timing.nunder120s} shorter than two minutes and \val{timing.nunder600s} shorter than ten minutes, while \val{timing.nover1h} exceed an hour (shortest \val{timing.mins}\,s, longest \val{timing.maxs}\,s; none negative).
 For some tests the result commit also contains the analysis code.
-Commit times are set by the committing machine; all pre-registration commits are on the branch pushed to the hosting service, and an archived snapshot \pending{John: archive DOI} would fix only the date of the archive, not the order of the work.
+Commit times are set by the committing machine; all pre-registration commits are on the branch pushed to the hosting service, and an archived snapshot (\hb{Zenodo DOI: to be added on publication}) would fix only the date of the archive, not the order of the work.
 The commits were made by the AI system that ran the analyses.
 
 \paragraph{Prior knowledge of the data.}
@@ -125,6 +125,6 @@ After four proposed terms were found, only after being run, to have no measurabl
 \subsection{Reproducibility and the use of AI}\label{sec:methods:ai}
 The data retrieval, all analysis code, the runs, the symbolic derivations, the pre-registration texts (drafted to the author's requests), the reports and the commits were produced by an AI system, Claude (Anthropic), used through Claude Code, under the direction of the author, who chose the questions and their order, approved each plan, pre-registration and software installation, asked for the checks and decided each stage.
 This article was drafted by a separate instance of the same system from the committed record.
-Checks built into the work were mock recoveries, symbolic limits and sanity gates; an independent review of the study was carried out midway \pending{John: state whether the review and any re-computation were done by people or by AI; do not claim human re-computation unless confirmed}.
+Checks built into the work were mock recoveries, symbolic limits and sanity gates. \hb{Every analysis, run and report was produced by Claude (Anthropic) via Claude Code under the author's direction; the author directed the work and reviewed the reports. Midway, an independent review of the study's methods was carried out (its findings and the resulting tests are in the registry, \cref{app:registry}). The article draft was reviewed by two independent AI review passes, whose findings and resolutions are kept with the study's files. No result in this article was re-computed by a person. This Final-Draft will be independently reviewed by ChatGPT, Gemini and the author before publication.}
 Every number in this article is read by script from committed result files and reports, and every reference was checked against arXiv or its DOI record by script.
-C.~Desveaux supplied the theory and did not take part in the analyses \pending{John to confirm}.
+\hb{C.~Desveaux supplied the theory and his statements; he did not run or review the analyses.}
