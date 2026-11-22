@@ -36,7 +36,7 @@ def main():
             if not block.startswith("### ") or section.startswith("disclosures"): continue
             m = re.match(r"### ([A-Z0-9][A-Za-z0-9.\-]*): (.+)", block.splitlines()[0])
             if not m: continue
-            fld = dict(re.findall(r"(?m)^- ([a-z ]+): (.+)$", block))
+            fld = dict(re.findall(r"(?m)^- ([a-z ()]+): (.+)$", block))
             oc = fld.get("outcome", "").strip().lower()
             if oc not in OUTCOMES: raise SystemExit(f"{os.path.basename(f)} {m.group(1)}: bad outcome '{oc}'")
             path_of = lambda v: (v.strip().split() or ["none"])[0].strip("`;,")   # first token is the path; the rest is a note
@@ -47,13 +47,24 @@ def main():
                              question=m.group(2).strip(), outcome=oc, exploratory="yes" if section.startswith("exploratory") else "no",
                              prereg_file=path_of(fld.get("prereg", "none")), prereg_commit=ph, prereg_utc=pt,
                              result_file=path_of(fld.get("result", "none")), result_commit=rh, result_utc=rt,
-                             erratum="no" if fld.get("erratum", "none").strip() == "none" else "yes"))
+                             erratum="no" if fld.get("erratum", "none").strip() == "none" else "yes",
+                             rule=fld.get("rule (verbatim)", "").strip()))
+    hyp = os.path.join(ROOT, "article", "packets", "hypotheses.csv")      # test_id, hypothesis, hyp_type (drafted by the article agent, reviewed by the coordinator)
+    H = {r["test_id"]: r for r in csv.DictReader(open(hyp))} if os.path.exists(hyp) else {}
+    for r in rows:
+        h = H.get(r["test_id"], {})
+        r["hypothesis"] = h.get("hypothesis", ""); r["hyp_type"] = h.get("hyp_type", "")
+        if h.get("rule") and (not r["rule"] or r["rule"].startswith("[")):          # verbatim rule extracted from the pre-registration file
+            q = h["rule"].strip().strip('"')
+            if q not in open(os.path.join(ROOT, r["prereg_file"]), encoding="utf-8").read():
+                raise SystemExit(f"{r['test_id']}: rule text not found verbatim in {r['prereg_file']}")
+            r["rule"] = h["rule"]
     ids = [r["test_id"] for r in rows]
     dup = {i for i in ids if ids.count(i) > 1}
     if dup: raise SystemExit(f"duplicate test IDs: {sorted(dup)}")
     with open(OUT, "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=["test_id", "packet", "chapter", "scale", "question", "outcome", "exploratory", "prereg_file",
-                                           "prereg_commit", "prereg_utc", "result_file", "result_commit", "result_utc", "erratum"])
+                                           "prereg_commit", "prereg_utc", "result_file", "result_commit", "result_utc", "erratum", "hyp_type", "hypothesis", "rule"])
         w.writeheader(); w.writerows(rows)
     print(f"{len(rows)} tests -> {OUT}")
 

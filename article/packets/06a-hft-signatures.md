@@ -185,6 +185,22 @@ ledger keys introduced: about 35 (`p9.t6.*`, `gas.*`, `mem.*`, `lmc.*`, `p11s1.*
 - novelty hint: H
 - erratum: none
 
+### PH14-COS: Does any angle shape (including the cos watch item) predict held-out galaxies better than no angle term?
+- chapter: 11
+- scale: disks
+- model(s): cos, sin, sin + cos, the motor curve, harmonics
+- data: D-MANGA, plate-half hold-out
+- prereg: phase14-8d-light/PHASE14-PREREGISTRATION.md
+- rule (verbatim): "**A shape counts as better than another only if** its held-out score is lower in **both** directions, under **every** correction (b), (c) and (d) with k = 1, 2, 3, with the improvement in each case larger than twice its bootstrap error"
+- result: phase14-8d-light/PHASE14-8D-LIGHT-REPORT.md
+- outcome: not supported
+- key numbers: no shape passes. The cos watch item improves the held-out prediction in one half (`ph14.cos.half1` = 2.4σ) but not the other (`ph14.cos.half2` = 0.9σ) at k = 2
+- deviations from the rule: none
+- **reading note:** this is the card that records the later failure of PH13-COS. The other is DT2-POLAR (settled counter-rotators equal to aligned).
+- figure data: phase14-8d-light/ (held-out score tables in the report)
+- novelty hint: H
+- erratum: none
+
 ### DT2-POLAR: Does settled gas at about 90° (polar rings) rotate more slowly than the mass–speed relation predicts?
 - chapter: 11
 - scale: disks
@@ -291,6 +307,8 @@ ledger keys introduced: about 35 (`p9.t6.*`, `gas.*`, `mem.*`, `lmc.*`, `p11s1.*
 - novelty hint: John
 - erratum: none
 
+## Exploratory results
+
 ### TIMED-SIGNAL: Can a timed (early-arrival) signal test the theory?
 - chapter: 6
 - scale: method
@@ -298,14 +316,14 @@ ledger keys introduced: about 35 (`p9.t6.*`, `gas.*`, `mem.*`, `lmc.*`, `p11s1.*
 - data: D-GW170817 timing (calculator only)
 - prereg: none for a test; PHASE10B is a feasibility report
 - result: phase10-time-data/PHASE10B-TIMED-SIGNAL-REPORT.md
-- outcome: blocked
+- outcome: exploratory
+- finding: not run (blocked): no test is possible without a value for f and a statement of where it applies
 - key numbers: no test was possible without a value for f and a statement of where it applies
 - deviations from the rule: none
 - figure data: none
 - novelty hint: H
 - erratum: none
 
-## Exploratory results
 
 ### X-BOTT: Is there room for eight discrete classes (Bott / eightfold)?
 - chapter: 4

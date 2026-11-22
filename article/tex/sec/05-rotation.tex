@@ -154,11 +154,11 @@ The worldline law with its SPARC constants fails ($\chi^2_\nu=\val{mw.p9.m2sparc
 \paragraph{The switched law.}
 With the published constants and no refitting, the switched law gives $\chi^2_\nu=\val{sw.mw.oub2.chi2nu}$ on the primary data, \val{sw.mw.oucm.chi2nu} with the alternative baryons and \val{sw.mw.jiaob2.chi2nu} on the \textcite{Jiao2023} curve, missing the pre-registered criterion for a good fit (\testid{SW-MW}; \notsupported).
 A later pre-registered test asked whether this misfit is more than ordinary galaxy-to-galaxy scatter.
-With the mass-to-light ratio profiled, the Milky Way's own $a_0$ is \valu{mwt.a0}, within the SPARC distribution ($z=+\val{mwt.z}$), and the same holds in all four data and baryon combinations: the tension is ordinary scatter (\testid{MW-TENSION}; \supported).
+With the mass-to-light ratio profiled and the profiled switch constants (\cref{tab:constants}), the Milky Way's own $a_0$ is \valu{mwt.a0}, within the SPARC distribution ($z=+\val{mwt.z}$), and the same holds in all four data and baryon combinations: the tension is ordinary scatter (\testid{MW-TENSION}; \supported).
 
 \paragraph{The outer drop\expl.}
-In exploratory analyses\expl, the steep outer decline survives when only data within \SI{22}{kpc}\pending{key 22 kpc} are used: the extra drop beyond $r_\ast=\valu{mw.drop.rstar}$ is \valpm{mw.drop.extra}, steeper than in \val{mw.drop.pct}\,\% of comparable SPARC galaxies (\val{mw.drop.pct_lo}--\val{mw.drop.pct_hi}\,\% across data and baryon variants).\pending{coordinator: exact definition of the ``extra drop'' and of $r_\ast$}
-It is not a universal edge: a drop at $r_\ast$ worsens SPARC ($\chi^2$/point \val{esc.chi2.rstar}, against \val{esc.chi2.none} with no drop, over \val{esc.nbeyond} galaxies with data beyond $r_\ast$), and it is not tied to galaxy type (\val{type.n} galaxies).
+In exploratory analyses\expl, the steep outer decline survives when only data within \SI{22}{kpc}\pending{key 22 kpc} are used: the extra drop beyond $r_\ast=\valu{mw.drop.rstar}$ is \valpm{mw.drop.extra}, and only \val{mw.drop.pct}\,\% of comparable SPARC galaxies have a steeper one (\val{mw.drop.pct_lo}--\val{mw.drop.pct_hi}\,\% across data and baryon variants).\pending{coordinator: exact definition of the ``extra drop'' and of $r_\ast$}
+It is not a universal edge: a drop at $r_\ast$ worsens SPARC ($\chi^2$/point \val{esc.chi2.rstar}, against \val{esc.chi2.none} with no drop, over \val{esc.nbeyond} galaxies with data beyond $r_\ast$), and galaxy type does not explain it: Milky-Way-like spirals do not show it, and the weak dependence on type across \val{type.n} galaxies (Kruskal--Wallis $p=\val{type.p}$) points the other way.
 The one pre-registered test of a cause, the galaxy's environment, found none: grouped minus isolated galaxies differ by \valpm{env.grouped.diff} in extra drop and strongly minus weakly tidally perturbed ones by \valpm{env.tidal.diff}, against \val{env.mw.extra} for the Milky Way (\testid{ENV-DROP}; \val{env.n} galaxies; \notdetected).
 The pre-registered match to MaNGA yielded too few galaxies, so the pre-registered substitute group catalogue \parencite{Kourkchi2017} was used.
 The Milky Way's outer drop therefore remains unexplained by type or environment; it is listed among the open observations in \cref{sec:discussion}.
@@ -173,8 +173,8 @@ Adding the AQUAL-type external field of the Milky Way or M31 makes the dwarf sph
 This tension between MOND's external-field effect and some dwarf spheroidals is known \parencite{McGaugh2013a,McGaugh2013b}.\pending{Phase D: confirm these discuss the EFE tension}
 
 \paragraph{The slow rotating dwarfs.}
-Seven gas-rich dwarfs in SPARC rotate more slowly than the law predicts.
-Their environment's external field, from the catalogue of \textcite{Chae2020}, explains \val{ph3a.n_explained} of them, short of the pre-registered five (\testid{PH3A-EFE}; \notsupported); the control sample improved by \val{ph3a.control.rel}\,\% at the time, but that improvement did not survive profiling (\cref{sec:rot:switched}).
+Seven dwarfs in SPARC (the ``slow dwarfs'') rotate more slowly than the law predicts.
+Their environment's external field, from the catalogue of \textcite{Chae2020}, explains \val{ph3a.n_explained} of them, short of the pre-registered five (\testid{PH3A-EFE}; \notsupported); the control sample's held-out score changed by \val{ph3a.control.rel}\,\% at the time, an improvement, but that improvement did not survive profiling (\cref{sec:rot:switched}).
 Corrections for pressure support (asymmetric drift) explain \val{oo4.n_explained} of the seven (\testid{OO4-PRESSURE}; \notsupported), and adding the external field brings at most three\pending{key the 3 of 7}.
 UGC~7577 and CamB remain far from the law; distance, inclination and non-circular motions have not been checked for them.
 

@@ -2277,5 +2277,329 @@
   "sig": 2,
   "kind": "ratio",
   "test": "CAND2-EFE"
+ },
+ "lens.disk.a0": {
+  "scale": 1e-11,
+  "unit": "m.s^{-2}",
+  "sig": 2,
+  "kind": "fit",
+  "test": "LENS-DISK",
+  "src": "torsion-tests/GAPS-9-11-REPORT.md#re:\\|\\ \\*\\*Disk\\-like\\ \\(low\\ S\u00e9rsic\\ index\\)\\*\\*\\ \\|\\ \\*\\*([\u2212+-]?[0-9][0-9.,]*)\u00d710\u207b\u00b9\u00b9\\*\\*\\ \\|\\ \\*\\*\u03c7\u00b2\\ =\\ 5\\.5\\ for\\ 7\\ bins,\\ p\\ =\\ 0\\.60:\\ fits\\*\\*\\ \\|"
+ },
+ "lens.disk.chi2": {
+  "sig": 2,
+  "kind": "fit",
+  "test": "LENS-DISK",
+  "src": "torsion-tests/GAPS-9-11-REPORT.md#re:\\*\\*\u03c7\u00b2\\ =\\ ([\u2212+-]?[0-9][0-9.,]*)\\ for\\ 7\\ bins,\\ p\\ =\\ 0\\.60:\\ fits\\*\\*\\ \\|"
+ },
+ "lens.disk.p": {
+  "sig": 2,
+  "kind": "ratio",
+  "test": "LENS-DISK",
+  "src": "torsion-tests/GAPS-9-11-REPORT.md#re:for\\ 7\\ bins,\\ p\\ =\\ ([\u2212+-]?[0-9][0-9.,]*):\\ fits\\*\\*\\ \\|"
+ },
+ "lens.early.factor": {
+  "sig": 2,
+  "kind": "ratio",
+  "test": "LENS-DISK",
+  "src": "torsion-tests/GAPS-9-11-REPORT.md#re:\\*\\*Early\\-type\\ galaxies\\ need\\ about\\ ([\u2212+-]?[0-9][0-9.,]*)\\ times\\ more:\\*\\*"
+ },
+ "wb.ownpull.lo": {
+  "unit": "\\percent",
+  "sig": 2,
+  "kind": "prediction",
+  "test": "WB-OWNPULL",
+  "src": "torsion-tests/GAPS-9-11-REPORT.md#re:It\\ predicts\\ orbits\\ ([\u2212+-]?[0-9][0-9.,]*)\u201365%\\ faster\\ than\\ Newton"
+ },
+ "wb.ownpull.hi": {
+  "unit": "\\percent",
+  "sig": 2,
+  "kind": "prediction",
+  "test": "WB-OWNPULL",
+  "src": "torsion-tests/GAPS-9-11-REPORT.md#re:It\\ predicts\\ orbits\\ 40\u2013([\u2212+-]?[0-9][0-9.,]*)%\\ faster\\ than\\ Newton"
+ },
+ "light.eta": {
+  "sig": 2,
+  "kind": "fit",
+  "test": "LIGHT-ETA",
+  "src": "phase12b-sweep/LIGHT-REPORT.md#re:\\|\\ \\*\\*Disk\\-like\\ \\(low\\ S\u00e9rsic\\ index\\),\\ primary\\*\\*\\ \\|\\ \\*\\*([\u2212+-]?[0-9][0-9.,]*)\\ \u00b1\\ 0\\.09\\ \u00b1\\ 0\\.04\\*\\*\\ \\|",
+  "err": "phase12b-sweep/LIGHT-REPORT.md#re:\\|\\ \\*\\*Disk\\-like\\ \\(low\\ S\u00e9rsic\\ index\\),\\ primary\\*\\*\\ \\|\\ \\*\\*0\\.96\\ \u00b1\\ ([\u2212+-]?[0-9][0-9.,]*)\\ \u00b1\\ 0\\.04\\*\\*\\ \\|"
+ },
+ "light.eta.sys": {
+  "sig": 1,
+  "kind": "fit",
+  "test": "LIGHT-ETA",
+  "src": "phase12b-sweep/LIGHT-REPORT.md#re:\\|\\ \\*\\*Disk\\-like\\ \\(low\\ S\u00e9rsic\\ index\\),\\ primary\\*\\*\\ \\|\\ \\*\\*0\\.96\\ \u00b1\\ 0\\.09\\ \u00b1\\ ([\u2212+-]?[0-9][0-9.,]*)\\*\\*\\ \\|"
+ },
+ "cosmo.a0_over_ch0.lo": {
+  "sig": 2,
+  "kind": "ratio",
+  "test": "STEPS13-SCALE",
+  "src": "phase2-fT/STEPS-1-3-REPORT.md#re:\\*\\*a\u2080\\ is\\ about\\ ([\u2212+-]?[0-9][0-9.,]*)\u20130\\.15\\ of\\ c\u00b7H\u2080,\\*\\*"
+ },
+ "cosmo.a0_over_ch0.hi": {
+  "sig": 2,
+  "kind": "ratio",
+  "test": "STEPS13-SCALE",
+  "src": "phase2-fT/STEPS-1-3-REPORT.md#re:\\*\\*a\u2080\\ is\\ about\\ 0\\.12\u2013([\u2212+-]?[0-9][0-9.,]*)\\ of\\ c\u00b7H\u2080,\\*\\*"
+ },
+ "hz.p": {
+  "sig": 1,
+  "kind": "fit",
+  "test": "HZ-A0",
+  "src": "phase2-fT/STEP4-REPORT.md#re:\\|\\ All\\ \\|\\ 100\\ \\|\\ \\*\\*([\u2212+-]?[0-9][0-9.,]*)\\*\\*\\ \\(\u22120\\.00\\ to\\ 0\\.15\\)\\ \\|\\ 1\\.18\\ \\|\\ 117\\.6\\ \\|\\ 261\\.4\\ \\|\\ 1\\.0\u03c3\\ \\|\\ \\*\\*11\\.6\u03c3\\*\\*\\ \\|"
+ },
+ "hz.p1sigma": {
+  "sig": 3,
+  "kind": "sigma",
+  "test": "HZ-A0",
+  "src": "phase2-fT/STEP4-REPORT.md#re:\\|\\ All\\ \\|\\ 100\\ \\|\\ \\*\\*0\\.07\\*\\*\\ \\(\u22120\\.00\\ to\\ 0\\.15\\)\\ \\|\\ 1\\.18\\ \\|\\ 117\\.6\\ \\|\\ 261\\.4\\ \\|\\ 1\\.0\u03c3\\ \\|\\ \\*\\*([\u2212+-]?[0-9][0-9.,]*)\u03c3\\*\\*\\ \\|"
+ },
+ "hz.trendonly": {
+  "sig": 2,
+  "kind": "sigma",
+  "test": "HZ-A0",
+  "src": "phase2-fT/STEP4-REPORT.md#re:\\*\\*p\\ =\\ 1\\ is\\ disfavoured\\ at\\ ([\u2212+-]?[0-9][0-9.,]*)\u03c3;\\*\\*"
+ },
+ "lambda.chance": {
+  "unit": "\\percent",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "LAMBDA-REF",
+  "src": "phase2-fT/STEP4B-REPORT.md#re:\\|\\ \u03bb\\ against\\ c\u00b7H_\u039b\\ \\|\\ 1/2\u03c0,\\ 1/6\\ \\|\\ \\*\\*([\u2212+-]?[0-9][0-9.,]*)%\\*\\*\\ \\|"
+ },
+ "cmbframe.angle": {
+  "unit": "\\degree",
+  "sig": 2,
+  "kind": "measurement",
+  "test": "CMB-FRAME",
+  "src": "phase2-fT/STEP8-REPORT.md#re:\\|\\ Angle\\ to\\ the\\ CMB\\ dipole\\ \\|\\ ([\u2212+-]?[0-9][0-9.,]*)\u00b0\\ \\(chance"
+ },
+ "cmbframe.p": {
+  "sig": 2,
+  "kind": "ratio",
+  "test": "CMB-FRAME",
+  "src": "phase2-fT/STEP8-REPORT.md#re:\\*\\*\\+0\\.10\\ \u00b1\\ 0\\.10\\ dex,\\ p\\ =\\ ([\u2212+-]?[0-9][0-9.,]*)\\*\\*\\ \\(2000\\ permutations\\)"
+ },
+ "cmbframe.n": {
+  "kind": "count",
+  "test": "CMB-FRAME",
+  "src": "phase2-fT/STEP8-REPORT.md#re:\\-\\ \\*\\*Matched:\\ ([\u2212+-]?[0-9][0-9.,]*)\\ of\\ 153\\.\\*\\*"
+ },
+ "edge.gama.bound": {
+  "unit": "Mpc",
+  "sig": 2,
+  "kind": "bound95",
+  "test": "EDGE-LENS",
+  "src": "phase2-fT/EDGE-LENSING-REPORT.md#re:which\\ is\\ \\*\\*\u2265\\ ([\u2212+-]?[0-9][0-9.,]*)\\ Mpc\\*\\*\\ for\\ GAMA's\\ mean\\ galaxy"
+ },
+ "turn.sigma": {
+  "sig": 2,
+  "kind": "sigma",
+  "test": "TURN-LENS",
+  "src": "phase2-fT/TURNAROUND-AND-EFE-REPORT.md#re:too\\ strong\\ for\\ it,\\ by\\ about\\ ([\u2212+-]?[0-9][0-9.,]*)\u03c3,\\ even\\ if\\ half"
+ },
+ "efe.wb.gamma": {
+  "sig": 3,
+  "kind": "prediction",
+  "test": "EFE-WB",
+  "src": "phase2-fT/TURNAROUND-AND-EFE-REPORT.md#re:\\|\\ \\*\\*Published\\*\\*\\ \\|\\ 0\\.632\\ \\|\\ 0\\.598\\ \\|\\ 1\\.58\\ \\|\\ 1\\.25\\ \\|\\ \\*\\*([\u2212+-]?[0-9][0-9.,]*)\\*\\*\\ \\|"
+ },
+ "efe.wb.along": {
+  "sig": 3,
+  "kind": "prediction",
+  "test": "EFE-WB",
+  "src": "phase2-fT/TURNAROUND-AND-EFE-REPORT.md#re:\\|\\ \\*\\*Published\\*\\*\\ \\|\\ 0\\.632\\ \\|\\ 0\\.598\\ \\|\\ ([\u2212+-]?[0-9][0-9.,]*)\\ \\|\\ 1\\.25\\ \\|\\ \\*\\*1\\.35\\*\\*\\ \\|"
+ },
+ "efe.wb.across": {
+  "sig": 3,
+  "kind": "prediction",
+  "test": "EFE-WB",
+  "src": "phase2-fT/TURNAROUND-AND-EFE-REPORT.md#re:\\|\\ \\*\\*Published\\*\\*\\ \\|\\ 0\\.632\\ \\|\\ 0\\.598\\ \\|\\ 1\\.58\\ \\|\\ ([\u2212+-]?[0-9][0-9.,]*)\\ \\|\\ \\*\\*1\\.35\\*\\*\\ \\|"
+ },
+ "efe.wb.banik": {
+  "sig": 3,
+  "kind": "sigma",
+  "test": "EFE-WB",
+  "src": "phase2-fT/TURNAROUND-AND-EFE-REPORT.md#re:\\|\\ \\*\\*Banik\\ 2024\\*\\*\\ \\(\u03b1_grav\\ =\\ \u22120\\.021\\)\\ \\|\\ Newtonian\\ \\|\\ \u2717\\ \\(([\u2212+-]?[0-9][0-9.,]*)\u03c3\\)\\ \\|"
+ },
+ "lg.pred.lo": {
+  "unit": "Mpc",
+  "sig": 3,
+  "kind": "prediction",
+  "test": "LG-TURN",
+  "src": "phase2-fT/FOUR-TESTS-REPORT.md#re:\\|\\ Law\\ predicts\\ ([\u2212+-]?[0-9][0-9.,]*)\u20132\\.31\\ Mpc;\\ measured"
+ },
+ "lg.pred.hi": {
+  "unit": "Mpc",
+  "sig": 3,
+  "kind": "prediction",
+  "test": "LG-TURN",
+  "src": "phase2-fT/FOUR-TESTS-REPORT.md#re:\\|\\ Law\\ predicts\\ 2\\.05\u2013([\u2212+-]?[0-9][0-9.,]*)\\ Mpc;\\ measured"
+ },
+ "lg.obs": {
+  "unit": "Mpc",
+  "sig": 2,
+  "kind": "measurement",
+  "test": "LG-TURN",
+  "src": "phase2-fT/FOUR-TESTS-REPORT.md#re:\\-\\ \\*\\*Measured:\\*\\*\\ ([\u2212+-]?[0-9][0-9.,]*)\\ \u00b1\\ 0\\.03\\ Mpc\\ \\(Karachentsev\\ et\\ al\\.\\ 2009\\)\\.",
+  "err": "phase2-fT/FOUR-TESTS-REPORT.md#re:\\-\\ \\*\\*Measured:\\*\\*\\ 0\\.96\\ \u00b1\\ ([\u2212+-]?[0-9][0-9.,]*)\\ Mpc\\ \\(Karachentsev\\ et\\ al\\.\\ 2009\\)\\."
+ },
+ "q2.pred": {
+  "scale": 1e-26,
+  "unit": "s^{-2}",
+  "sig": 2,
+  "kind": "prediction",
+  "test": "Q2-CASSINI",
+  "src": "phase2-fT/FOUR-TESTS-REPORT.md#re:\\|\\ Q\u2082\\ =\\ \\*\\*([\u2212+-]?[0-9][0-9.,]*)\u00d710\u207b\u00b2\u2076\\ s\u207b\u00b2\\*\\*\\ \\(published\\ constants\\)"
+ },
+ "q2.cassini": {
+  "scale": 1e-27,
+  "unit": "s^{-2}",
+  "sig": 1,
+  "kind": "measurement",
+  "test": "Q2-CASSINI",
+  "src": "phase2-fT/FOUR-TESTS-REPORT.md#re:\\-\\ \\*\\*Cassini\\ \\(Hees\\ et\\ al\\.\\ 2014\\):\\*\\*\\ Q\u2082\\ =\\ \\(([\u2212+-]?[0-9][0-9.,]*)\\ \u00b1\\ 3\\)\u00d710\u207b\u00b2\u2077\\ s\u207b\u00b2\\.",
+  "err": "phase2-fT/FOUR-TESTS-REPORT.md#re:\\-\\ \\*\\*Cassini\\ \\(Hees\\ et\\ al\\.\\ 2014\\):\\*\\*\\ Q\u2082\\ =\\ \\(3\\ \u00b1\\ ([\u2212+-]?[0-9][0-9.,]*)\\)\u00d710\u207b\u00b2\u2077\\ s\u207b\u00b2\\."
+ },
+ "q2.sigma": {
+  "sig": 2,
+  "kind": "sigma",
+  "test": "Q2-CASSINI",
+  "src": "phase2-fT/FOUR-TESTS-REPORT.md#re:The\\ prediction\\ is\\ about\\ ([\u2212+-]?[0-9][0-9.,]*)\u03c3\\ above"
+ },
+ "wb.nonlin.lo": {
+  "sig": 3,
+  "kind": "prediction",
+  "test": "WB-NONLIN",
+  "src": "phase2-fT/FOUR-TESTS-REPORT.md#re:\\|\\ \u27e8\u03b3\u27e9\\ =\\ ([\u2212+-]?[0-9][0-9.,]*)\\ /\\ 1\\.34\\ \\(published\\)\\ \\|"
+ },
+ "wb.nonlin.hi": {
+  "sig": 3,
+  "kind": "prediction",
+  "test": "WB-NONLIN",
+  "src": "phase2-fT/FOUR-TESTS-REPORT.md#re:\\|\\ \u27e8\u03b3\u27e9\\ =\\ 1\\.32\\ /\\ ([\u2212+-]?[0-9][0-9.,]*)\\ \\(published\\)\\ \\|"
+ },
+ "steep.q2.lo": {
+  "scale": 1e-26,
+  "unit": "s^{-2}",
+  "sig": 2,
+  "kind": "prediction",
+  "test": "STEEP-CASSINI",
+  "src": "phase2-fT/STEEP-SWITCH-REPORT.md#re:\\|\\ 21\u2013210\\ \\|\\ \\*\\*([\u2212+-]?[0-9][0-9.,]*)\\ to\\ 6\\.0\\ \u00d710\u207b\u00b2\u2076\\*\\*\\ \\|\\ all\\ fail\\ \\|"
+ },
+ "steep.q2.hi": {
+  "scale": 1e-26,
+  "unit": "s^{-2}",
+  "sig": 2,
+  "kind": "prediction",
+  "test": "STEEP-CASSINI",
+  "src": "phase2-fT/STEEP-SWITCH-REPORT.md#re:\\|\\ 21\u2013210\\ \\|\\ \\*\\*2\\.9\\ to\\ ([\u2212+-]?[0-9][0-9.,]*)\\ \u00d710\u207b\u00b2\u2076\\*\\*\\ \\|\\ all\\ fail\\ \\|"
+ },
+ "steep.npass": {
+  "kind": "count",
+  "test": "STEEP-CASSINI",
+  "src": "phase2-fT/STEEP-SWITCH-REPORT.md#re:\\-\\ \\*\\*([\u2212+-]?[0-9][0-9.,]*)\\ pass\\ at\\ 2\u03c3\\ \\(two\\-sided\\);"
+ },
+ "steep.best.dchi2s": {
+  "sig": 3,
+  "kind": "fit",
+  "test": "STEEP-CASSINI",
+  "src": "phase2-fT/STEEP-SWITCH-REPORT.md#re:Q\u2082\\ =\\ 6\\.8\u00d710\u207b\u00b2\u2077,\\ \u0394\u03c7\u00b2/s\\ =\\ \\*\\*([\u2212+-]?[0-9][0-9.,]*)\\*\\*\\."
+ },
+ "loop.dwarf.factor": {
+  "sig": 3,
+  "kind": "ratio",
+  "test": "LOOP-DWARF",
+  "src": "phase2-fT/LOOPHOLES-REPORT.md#re:\\*\\*Holds\\*\\*\\ \\(factor\\ ([\u2212+-]?[0-9][0-9.,]*)\\ on\\ the\\ clean\\ subset;\\ limit\\ 1\\.5\\)"
+ },
+ "l1.r6.factor": {
+  "sig": 3,
+  "kind": "ratio",
+  "test": "L1-LOCAL",
+  "src": "phase2-fT/L1-REPORT.md#re:\\|\\ 2\\.82\\ \u2192\\ \\*\\*7\\.61\\*\\*\\ \\(\u00d7([\u2212+-]?[0-9][0-9.,]*)\\)\\ \\|\\ 2\\.86\\ \u2192\\ 7\\.71"
+ },
+ "l1.r9.dchi2s": {
+  "kind": "count",
+  "test": "L1-LOCAL",
+  "src": "phase2-fT/L1-REPORT.md#re:\\|\\ \\*\\*\\+([\u2212+-]?[0-9][0-9.,]*)\\*\\*\\ \\(perpendicular,\\ primary\\);\\ \\+893\\ colinear;"
+ },
+ "l1.r9.observed": {
+  "sig": 1,
+  "kind": "fit",
+  "test": "L1-LOCAL",
+  "src": "phase2-fT/L1-REPORT.md#re:\\+893\\ colinear;\\ \\*\\*\\+([\u2212+-]?[0-9][0-9.,]*)\\*\\*\\ \"observed\\-field\"\\ reading"
+ },
+ "switch.n.lo": {
+  "sig": 2,
+  "kind": "bound95",
+  "test": "GAP3-N",
+  "src": "phase12b-sweep/GAPS-REPORT.md#re:The\\ data\\ allow\\ n\\ between\\ about\\ ([\u2212+-]?[0-9][0-9.,]*)\\ and\\ 3,\\ with\\ g_c"
+ },
+ "switch.n.hi": {
+  "sig": 1,
+  "kind": "bound95",
+  "test": "GAP3-N",
+  "src": "phase12b-sweep/GAPS-REPORT.md#re:The\\ data\\ allow\\ n\\ between\\ about\\ 1\\.5\\ and\\ ([\u2212+-]?[0-9][0-9.,]*),\\ with\\ g_c"
+ },
+ "switch.gc.lo": {
+  "scale": 1e-10,
+  "unit": "m.s^{-2}",
+  "sig": 1,
+  "kind": "bound95",
+  "test": "GAP3-N",
+  "src": "phase12b-sweep/GAPS-REPORT.md#re:with\\ g_c\\ between\\ about\\ ([\u2212+-]?[0-9][0-9.,]*)\\ and\\ 4\u00d710\u207b\u00b9\u2070\\ m/s\u00b2,"
+ },
+ "switch.gc.hi": {
+  "scale": 1e-10,
+  "unit": "m.s^{-2}",
+  "sig": 1,
+  "kind": "bound95",
+  "test": "GAP3-N",
+  "src": "phase12b-sweep/GAPS-REPORT.md#re:with\\ g_c\\ between\\ about\\ 2\\ and\\ ([\u2212+-]?[0-9][0-9.,]*)\u00d710\u207b\u00b9\u2070\\ m/s\u00b2,"
+ },
+ "mw.drop.rlimit": {
+  "unit": "kpc",
+  "sig": 2,
+  "kind": "constant",
+  "test": "X-MWDROP",
+  "src": "WHERE-WE-ARE-NOW.md#re:\\-\\ The\\ measurement\\ was\\ repeated\\ using\\ only\\ radii\\ \u2264\\ ([\u2212+-]?[0-9][0-9.,]*)\\ kpc,\\ where\\ Gaia\\ systematics\\ are\\ small\\."
+ },
+ "oo4.n_with_efe": {
+  "kind": "count",
+  "prereg": false,
+  "test": "OO4-PRESSURE",
+  "src": "WHERE-WE-ARE-NOW.md#re:\\-\\ \\*\\*Exploratory:\\*\\*\\ with\\ the\\ measured\\ external\\ field\\ added\\ as\\ well,\\ ([\u2212+-]?[0-9][0-9.,]*)\\ of\\ 7\\ pass"
+ },
+ "fs.b.nshuffle": {
+  "kind": "count",
+  "test": "FS-B",
+  "src": "failure-set-classes/PREREGISTRATION.md#re:best\\-repair\\ table\\ \\(([\u2212+-]?[0-9][0-9.,]*)\\ shuffles\\ of\\ the\\ class\\ labels"
+ },
+ "mw.p9.decline.lo": {
+  "unit": "kpc",
+  "sig": 2,
+  "kind": "constant",
+  "test": "P9-T5-MW",
+  "src": "PREREGISTRATION.md#re:reproduces\\ the\\ decline\\ from\\ \\~([\u2212+-]?[0-9][0-9.,]*)\\ to\\ \\~27\\ kpc\\."
+ },
+ "mw.p9.decline.hi": {
+  "unit": "kpc",
+  "sig": 2,
+  "kind": "constant",
+  "test": "P9-T5-MW",
+  "src": "PREREGISTRATION.md#re:reproduces\\ the\\ decline\\ from\\ \\~19\\ to\\ \\~([\u2212+-]?[0-9][0-9.,]*)\\ kpc\\."
+ },
+ "ph14.cos.half1": {
+  "sig": 2,
+  "kind": "sigma",
+  "test": "PH14-COS",
+  "src": "phase14-8d-light/PHASE14-8D-LIGHT-REPORT.md#re:It\\ improves\\ the\\ held\\-out\\ prediction\\ in\\ one\\ half\\ \\(([\u2212+-]?[0-9][0-9.,]*)\u03c3\\)\\ but\\ not\\ the\\ other\\ \\(0\\.9\u03c3\\)\\."
+ },
+ "ph14.cos.half2": {
+  "sig": 1,
+  "kind": "sigma",
+  "test": "PH14-COS",
+  "src": "phase14-8d-light/PHASE14-8D-LIGHT-REPORT.md#re:It\\ improves\\ the\\ held\\-out\\ prediction\\ in\\ one\\ half\\ \\(2\\.4\u03c3\\)\\ but\\ not\\ the\\ other\\ \\(([\u2212+-]?[0-9][0-9.,]*)\u03c3\\)\\."
  }
 }
