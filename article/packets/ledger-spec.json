@@ -1885,5 +1885,226 @@
   "kind": "fit",
   "prereg": false,
   "test": "X-MOG"
+ },
+ "p9.t6.n4550.gap": {
+  "src": "results/results.json#/T6/0/gap",
+  "err": "results/results.json#/T6/0/gap_err",
+  "unit": "km.s^{-1}",
+  "sig": 2,
+  "kind": "measurement",
+  "test": "P9-T6"
+ },
+ "p9.t6.n4550.pred": {
+  "src": "results/results.json#/T6/0/pred_gap_M2",
+  "unit": "km.s^{-1}",
+  "sig": 2,
+  "kind": "prediction",
+  "test": "P9-T6"
+ },
+ "gas.n": {
+  "src": "explore/gas_test_results.json#/n_after_cuts",
+  "kind": "count",
+  "test": "GAS-HAND-DET"
+ },
+ "gas.deficit": {
+  "src": "WHERE-WE-ARE-NOW.md#re:Counter-rotating gas rotates a median ([\u2212-][0-9.]+) dex slower",
+  "unit": "dex",
+  "sig": 2,
+  "kind": "measurement",
+  "test": "GAS-HAND-DET"
+ },
+ "mem.n": {
+  "src": "explore/memory_results.json#/n_settled",
+  "kind": "count",
+  "test": "MEMORY"
+ },
+ "mem.limit_lo": {
+  "src": "WHERE-WE-ARE-NOW.md#re:any extra speed from inherited wakes is below about ([0-9]+)\u2013[0-9]+%",
+  "unit": "\\percent",
+  "sig": 1,
+  "kind": "bound95",
+  "test": "MEMORY"
+ },
+ "mem.limit_hi": {
+  "src": "WHERE-WE-ARE-NOW.md#re:any extra speed from inherited wakes is below about [0-9]+\u2013([0-9]+)%",
+  "unit": "\\percent",
+  "sig": 1,
+  "kind": "bound95",
+  "test": "MEMORY"
+ },
+ "p11s1.epsh": {
+  "src": "phase11-handedness/PHASE11-STEP1-STELLAR-DISKS-REPORT.md#re:\u03b5_h = \\*\\*([\u2212-][0-9.]+) \u00b1 [0-9.]+\\*\\*",
+  "err": "phase11-handedness/PHASE11-STEP1-STELLAR-DISKS-REPORT.md#re:\u03b5_h = \\*\\*[\u2212-][0-9.]+ \u00b1 ([0-9.]+)\\*\\*",
+  "sig": 2,
+  "kind": "fit",
+  "test": "P11-S1"
+ },
+ "p11s1.ci_lo": {
+  "src": "phase11-handedness/PHASE11-STEP1-STELLAR-DISKS-REPORT.md#re:95% interval of \\*\\*\\[([\u2212-][0-9.]+),",
+  "sig": 2,
+  "kind": "bound95",
+  "test": "P11-S1"
+ },
+ "p11s1.ci_hi": {
+  "src": "phase11-handedness/PHASE11-STEP1-STELLAR-DISKS-REPORT.md#re:95% interval of \\*\\*\\[[\u2212-][0-9.]+, \\+([0-9.]+)\\]",
+  "sig": 2,
+  "kind": "bound95",
+  "test": "P11-S1"
+ },
+ "p11s1.ngal": {
+  "src": "phase11-handedness/PHASE11-STEP1-STELLAR-DISKS-REPORT.md#re:in all ([0-9]+) MaNGA galaxies",
+  "kind": "count",
+  "test": "P11-S1"
+ },
+ "p11s1.gas.epsh": {
+  "src": "phase11-handedness/PHASE11-STEP1-STELLAR-DISKS-REPORT.md#re:\u03b5_h = \\*\\*\\+([0-9.]+) \u00b1 [0-9.]+\\*\\* \\[",
+  "err": "phase11-handedness/PHASE11-STEP1-STELLAR-DISKS-REPORT.md#re:\u03b5_h = \\*\\*\\+[0-9.]+ \u00b1 ([0-9.]+)\\*\\* \\[",
+  "sig": 2,
+  "kind": "fit",
+  "test": "P11-S1"
+ },
+ "p11s3.bound": {
+  "src": "phase11-handedness/PHASE11-STEP3-COSMIC-AXIS-REPORT.md#re:\\|\u03b5_h\\| < ([0-9.]+) at 95%",
+  "sig": 2,
+  "kind": "bound95",
+  "test": "P11-S3"
+ },
+ "p11s3.p": {
+  "src": "phase11-handedness/PHASE11-STEP3-COSMIC-AXIS-REPORT.md#re:so the global p = ([0-9.]+)\\.",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "P11-S3"
+ },
+ "p11s3.n": {
+  "src": "phase11-handedness/PHASE11-STEP3-COSMIC-AXIS-REPORT.md#re:outer gas rotation speeds for ([0-9,]+) MaNGA galaxies",
+  "kind": "count",
+  "test": "P11-S3"
+ },
+ "p11s3.nspin": {
+  "src": "phase11-handedness/PHASE11-STEP3-COSMIC-AXIS-REPORT.md#re:([0-9,]+) galaxies have a usable 3-D spin direction",
+  "kind": "count",
+  "test": "P11-S3"
+ },
+ "ph13.sin.coef": {
+  "src": "phase13-reafference-angle/PHASE13-REAFFERENCE-ANGLE-REPORT.md#re:The sin coefficient falls to ([0-9.]+) \u00b1 [0-9.]+ \\(",
+  "err": "phase13-reafference-angle/PHASE13-REAFFERENCE-ANGLE-REPORT.md#re:The sin coefficient falls to [0-9.]+ \u00b1 ([0-9.]+) \\(",
+  "sig": 2,
+  "kind": "fit",
+  "test": "PH13-SIN"
+ },
+ "ph13.sin.sigma": {
+  "src": "phase13-reafference-angle/PHASE13-REAFFERENCE-ANGLE-REPORT.md#re:The sin coefficient falls to [0-9.]+ \u00b1 [0-9.]+ \\(([0-9.]+)\u03c3\\)",
+  "sig": 2,
+  "kind": "sigma",
+  "test": "PH13-SIN"
+ },
+ "ph13.cos.coef": {
+  "src": "phase13-reafference-angle/PHASE13-REAFFERENCE-ANGLE-REPORT.md#re:and ([0-9.]+) \u00b1 [0-9.]+ \\([0-9.]+\u03c3\\) after the pressure correction",
+  "err": "phase13-reafference-angle/PHASE13-REAFFERENCE-ANGLE-REPORT.md#re:and [0-9.]+ \u00b1 ([0-9.]+) \\([0-9.]+\u03c3\\) after the pressure correction",
+  "sig": 2,
+  "kind": "fit",
+  "test": "PH13-COS"
+ },
+ "ph13.cos.sigma": {
+  "src": "phase13-reafference-angle/PHASE13-REAFFERENCE-ANGLE-REPORT.md#re:and [0-9.]+ \u00b1 [0-9.]+ \\(([0-9.]+)\u03c3\\) after the pressure correction",
+  "sig": 2,
+  "kind": "sigma",
+  "test": "PH13-COS"
+ },
+ "dt2.d95": {
+  "src": "decisive-tests/DECISIVE-TESTS-REPORT.md#re:One-sided 95% upper bound D\u2089\u2085 \\| \\*\\*([0-9.]+) dex\\*\\*",
+  "unit": "dex",
+  "sig": 2,
+  "kind": "bound95",
+  "test": "DT2-POLAR"
+ },
+ "dt2.median": {
+  "src": "decisive-tests/DECISIVE-TESTS-REPORT.md#re:The median offset is ([\u2212-][0-9.]+) dex",
+  "unit": "dex",
+  "sig": 2,
+  "kind": "measurement",
+  "test": "DT2-POLAR"
+ },
+ "dt2.cr": {
+  "src": "decisive-tests/DECISIVE-TESTS-REPORT.md#re:Counter-rotators equal to aligned \\(([\u2212-][0-9.]+) \u00b1 [0-9.]+",
+  "err": "decisive-tests/DECISIVE-TESTS-REPORT.md#re:Counter-rotators equal to aligned \\([\u2212-][0-9.]+ \u00b1 ([0-9.]+)",
+  "unit": "dex",
+  "sig": 2,
+  "kind": "measurement",
+  "test": "DT2-POLAR"
+ },
+ "rt4.pmin": {
+  "src": "russell-tests/TEST4-REPORT.md#re:the lowest chance probability is ([0-9.]+)\\.",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "RT4-BALANCE"
+ },
+ "ta.n4.rel": {
+  "src": "torsion-tests/A-REPORT.md#re:misfit ([0-9.]+)% higher",
+  "unit": "\\percent",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "TA-TORSION"
+ },
+ "ta.nfree": {
+  "src": "torsion-tests/A-REPORT.md#re:the data choose ([0-9.]+), close to the 2",
+  "sig": 3,
+  "kind": "fit",
+  "test": "TA-TORSION"
+ },
+ "ta.tc": {
+  "src": "torsion-tests/A-REPORT.md#re:T_c = ([0-9.]+)\u00d710\u207b\u2075\u2074",
+  "scale": 1e-54,
+  "unit": "m^{-2}",
+  "sig": 2,
+  "kind": "fit",
+  "test": "TA-TORSION"
+ },
+ "lmc.kg.asym": {
+  "src": "phase10-time-data/PHASE10-NEXT-1-2-REPORT.md#re:The \\*\\*handed asymmetry is about ([0-9.]+)\u03c3\\*\\*",
+  "sig": 2,
+  "kind": "sigma",
+  "test": "LMC-KG"
+ },
+ "lmc.kg.n": {
+  "src": "phase10-time-data/PHASE10-NEXT-1-2-REPORT.md#re:\\*\\*Data:\\*\\* ([0-9,]+) stars",
+  "kind": "count",
+  "test": "LMC-KG"
+ },
+ "lmc.rrl.n": {
+  "src": "phase10-time-data/PHASE10-OPTIONS-2-3-REPORT.md#re:and ([0-9,]+) survive the masks",
+  "kind": "count",
+  "test": "LMC-RRL"
+ },
+ "p11s1.erratum.epsh": {
+  "src": "WHERE-WE-ARE-NOW.md#re:With the corrected formula, \u03b5_h = ([\u2212-][0-9.]+) \u00b1 [0-9.]+ \\(95%",
+  "err": "WHERE-WE-ARE-NOW.md#re:With the corrected formula, \u03b5_h = [\u2212-][0-9.]+ \u00b1 ([0-9.]+) \\(95%",
+  "sig": 2,
+  "kind": "fit",
+  "test": "P11-S1"
+ },
+ "p11s1.erratum.lo": {
+  "src": "WHERE-WE-ARE-NOW.md#re:With the corrected formula, \u03b5_h = [\u2212-][0-9.]+ \u00b1 [0-9.]+ \\(95% range ([\u2212-][0-9.]+) to",
+  "sig": 2,
+  "kind": "bound95",
+  "test": "P11-S1"
+ },
+ "p11s1.erratum.hi": {
+  "src": "WHERE-WE-ARE-NOW.md#re:With the corrected formula, \u03b5_h = [\u2212-][0-9.]+ \u00b1 [0-9.]+ \\(95% range [\u2212-][0-9.]+ to \\+([0-9.]+)\\)",
+  "sig": 2,
+  "kind": "bound95",
+  "test": "P11-S1"
+ },
+ "rt4.growing.bound": {
+  "src": "russell-tests/TEST4-REPORT.md#re:  - growing: ([0-9.]+);",
+  "sig": 1,
+  "kind": "bound95",
+  "test": "RT4-BALANCE"
+ },
+ "rt3.rho": {
+  "src": "russell-tests/TEST3-REPORT.md#re:rank correlation of its size with imbalance is ([\u2212-][0-9.]+) \\(p",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "RT3-CANCEL"
  }
 }

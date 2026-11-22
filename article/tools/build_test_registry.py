@@ -39,13 +39,14 @@ def main():
             fld = dict(re.findall(r"(?m)^- ([a-z ]+): (.+)$", block))
             oc = fld.get("outcome", "").strip().lower()
             if oc not in OUTCOMES: raise SystemExit(f"{os.path.basename(f)} {m.group(1)}: bad outcome '{oc}'")
-            ph, pt = first(fld.get("prereg", "none").strip().strip("`"))
-            rh, rt = first(fld.get("result", "none").strip().strip("`"))
+            path_of = lambda v: (v.strip().split() or ["none"])[0].strip("`;,")   # first token is the path; the rest is a note
+            ph, pt = first(path_of(fld.get("prereg", "none")))
+            rh, rt = first(path_of(fld.get("result", "none")))
             if ph and rt and pt > rt: raise SystemExit(f"{m.group(1)}: pre-registration committed after result")
             rows.append(dict(test_id=m.group(1), packet=os.path.basename(f)[:2], chapter=fld.get("chapter", ""), scale=fld.get("scale", ""),
                              question=m.group(2).strip(), outcome=oc, exploratory="yes" if section.startswith("exploratory") else "no",
-                             prereg_file=fld.get("prereg", ""), prereg_commit=ph, prereg_utc=pt,
-                             result_file=fld.get("result", ""), result_commit=rh, result_utc=rt,
+                             prereg_file=path_of(fld.get("prereg", "none")), prereg_commit=ph, prereg_utc=pt,
+                             result_file=path_of(fld.get("result", "none")), result_commit=rh, result_utc=rt,
                              erratum="no" if fld.get("erratum", "none").strip() == "none" else "yes"))
     ids = [r["test_id"] for r in rows]
     dup = {i for i in ids if ids.count(i) > 1}
