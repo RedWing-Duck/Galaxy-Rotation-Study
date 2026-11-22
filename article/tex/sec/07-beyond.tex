@@ -1,1 +1,62 @@
-% 07-beyond -- placeholder (Phase C will fill this; no prose yet)
+% 07-beyond.tex -- Section 7 (article agent). DRAFT. Sources: packets 07a, 07b. Condensed by design.
+
+The switched law was fitted to rotation curves.
+This section asks where it stops working, using its published constants with nothing adjusted unless stated, from the weakest pulls in the Solar neighbourhood to the scale of the universe (\cref{fig:ladder,tab:beyond}).
+Two versions of the law appear.
+As a point-by-point (algebraic) law it describes rotation curves; as the weak-field limit of the teleparallel action (the AQUAL form, \cref{eq:aqual}) it also implies an external-field effect, the dependence of a system's internal dynamics on the field of its surroundings.
+A third, ``rule~$\mathcal{W}$'' (\cref{eq:wholefield}), lets the surroundings enter only as one field strength per bound system; it was constructed to remove the external-field tide that the AQUAL form produces (\cref{sec:disc:routes}).
+
+\subsection{Weak gravitational lensing}\label{sec:beyond:lensing}
+The weak-lensing radial acceleration relation of isolated KiDS lenses \parencite{Brouwer2021} probes the extra pull far beyond the last rotation-curve point.
+For disk-like lenses the law predicts it with nothing adjusted: the acceleration scale that lensing prefers, $a_0=\valu{lens.disk.a0}$, lies within the rotation-curve range, and the fit is acceptable ($\chi^2=\val{lens.disk.chi2}$ for seven bins, $p=\val{lens.disk.p}$; \testid{LENS-DISK}; \supported).
+Early-type lenses need about \val{lens.early.factor} times more extra pull.
+Light is deflected as much as matter is pulled: the lensing efficiency of the extra pull is $\eta=\valpm{light.eta}$ (statistical) $\pm\,\val{light.eta.sys}$ (systematic), consistent with one (\testid{LIGHT-ETA}; \supported); a pure modification of inertia ($\eta=0$) is excluded.
+The early-type excess also appears in rotation curves, although the report calls the agreement fragile (\testid{LIGHT-TYPE}; \supported).
+Lensing sees more extra pull than rotation at large radii: the ratio is \valpm{lensrot.mean} on average, with a slope of \valpm{lensrot.slope} per dex of pull ($\val{lensrot.slopesig}\sigmaunit$), so no single efficiency reconciles the two (\testid{S2-B3}; \notsupported).
+Correcting for hot gas lowers the trend's significance to $\val{lensrot.hot.slopesig}\sigmaunit$ but does not remove it.
+The extra pull does not switch off at the edge of a galaxy's bound region (\testid{EDGE-LENS}) or at the turnaround radius (\testid{TURN-LENS}): beyond the turnaround radius the observed signal exceeds a sharp switch-off by about $\val{turn.sigma}\sigmaunit$, and the GAMA lenses require any edge to lie beyond \valu{edge.gama.bound}; both switch-off hypotheses are \notsupported.
+Related lensing measurements of the RAR \parencite{Mistele2024a,Mistele2024b} are compared in \cref{sec:discussion}.\pending{Phase D: novelty check of the lensing/rotation trend against Brouwer 2021 and Mistele 2024}
+
+\subsection{Wide binary stars}\label{sec:beyond:wb}
+Wide binaries in the Solar neighbourhood probe internal pulls of order $a_0$ in the Milky Way's external field \parencite{ElBadry2021}.
+The published analyses disagree: some find a boost over Newtonian orbits at low pull \parencite{Chae2023,Chae2024,Hernandez2023}, others find Newtonian orbits \parencite{Banik2024,Pittordis2023,Cookson2026}; we do not adjudicate between them.
+Taken literally, the law on each pair's own pull predicts orbits \val{wb.ownpull.lo}--\val{wb.ownpull.hi}\,\% faster than Newtonian beyond about ten thousand astronomical units, which every published analysis excludes (\testid{WB-OWNPULL}; \notsupported).
+The AQUAL form, with the Galaxy's external field, predicts a mean boost of \val{efe.wb.gamma}, larger along the Galactic field (\val{efe.wb.along}) than across it (\val{efe.wb.across}): compatible with the low-pull results of \textcite{Chae2023}, and excluded by \textcite{Banik2024} at $\val{efe.wb.banik}\sigmaunit$ (\testid{EFE-WB}; measurement).
+In our own analysis of \val{l3b.n} low-pull pairs from the \textcite{ElBadry2021} catalogue, the ratio of the boost along to across the Galactic field is \valpm{l3b.ratio}, against \val{l3b.aqual.lo}--\val{l3b.aqual.hi} for AQUAL, with a tight-binary control at \valpm{l3b.control}: isotropy is weakly favoured (\testid{L3B-ISO}; \supported), whereas the smaller first sample could not decide (\testid{L3-ISO}; \cannottell).
+The relative boost at low pull, measured against a control at higher pull, is \valpm{wb.boost.gammarel}.
+Rule~$\mathcal{W}$ predicts \val{wb.boost.wpred}, excluded at $\val{wb.boost.zw}\sigmaunit$ (\testid{S2-B2}; \notsupported).
+It lies above a Newtonian mock ($z=\val{wb.boost.zn}$ in the mock-minus-data sense)\pending{confirm sign convention of wb.boost.zn}; hidden triple systems, which were not modelled \parencite{Manchanda2023,Pittordis2025}, could account for it.
+
+\subsection{Remote globular clusters}\label{sec:beyond:gc}
+Pal~14 and Pal~4 sit far out in the Galactic halo, where both the internal and the external pull are weak \parencite{Baumgardt2005}.
+For mass-to-light ratios between 1.4 and 2.5\pending{key the Upsilon range}, the law predicts velocity dispersions of \valu{gc.pal14.u14.law} to \valu{gc.pal14.u25.law} for Pal~14 and \valu{gc.pal4.u14.law} to \valu{gc.pal4.u25.law} for Pal~4, against the measured \valpmu{gc.pal14.obs} \parencite{Jordi2009} and \valpmu{gc.pal4.obs} \parencite{Frank2012}; Newtonian predictions are \valu{gc.pal14.u14.newton}--\valu{gc.pal14.u25.newton} and \valu{gc.pal4.u14.newton}--\valu{gc.pal4.u25.newton}.
+The law is \val{gc.pal14.u14.zlaw}--$\val{gc.pal14.u25.zlaw}\sigmaunit$ (Pal~14) and \val{gc.pal4.u14.zlaw}--$\val{gc.pal4.u25.zlaw}\sigmaunit$ (Pal~4) too high (\testid{S2-B5}; \notsupported); unresolved binaries would only inflate the measured dispersions.
+This test was pre-registered as not decisive by design, but it entered the viability decision for rule~$\mathcal{W}$ (\cref{sec:disc:routes}); earlier MOND analyses of these clusters reached differing conclusions \parencite{Haghi2009,Gentile2010,Kupper2010,Haghi2011}.
+Direct fits to the dispersions of several diffuse clusters exclude both the law and Newtonian dynamics overall (\testid{B3B-GC}; \cannottell).
+
+\subsection{The Solar System}\label{sec:beyond:solar}
+As a point-by-point law the switched law is harmless in the Solar System: its extra acceleration at Saturn is \valu{sw.solar.saturn} (\testid{SW-SOLAR}; \supported).
+The AQUAL form is not, because the Galaxy's external field makes the Sun's own field anisotropic and produces a quadrupole tide \parencite{Milgrom2009,BlanchetNovak2011}.
+It predicts $Q_2=\valu{q2.pred}$, against the Cassini bound $Q_2=\valpmu{q2.cassini}$ \parencite{Hees2014}, about $\val{q2.sigma}\sigmaunit$ away (\testid{Q2-CASSINI}; \notsupported).
+No steeper or shifted switch rescues it: the switches acceptable on galaxies give $Q_2$ from \valu{steep.q2.lo} to \valu{steep.q2.hi}, and the best of the \val{steep.npass} settings that pass Cassini is worse on galaxies by $\Delta\chi^2/s=\val{steep.best.dchi2s}$ (\testid{STEEP-CASSINI}; \notsupported).
+The tension between the RAR and the Solar-System quadrupole in MOND is known \parencite{Hees2016,Desmond2024}.
+
+\subsection{The Local Group}\label{sec:beyond:lg}
+The law predicts a turnaround radius for the Local Group of \valu{lg.pred.lo} to \valu{lg.pred.hi}, against the measured \valpmu{lg.obs} \parencite{Karachentsev2009}: about twice too large (\testid{LG-TURN}; \notsupported).
+Rule~$\mathcal{W}$ reduces it to \valu{r8.lg.w.lo}--\valu{r8.lg.w.hi}, still excluding the measured value (\testid{R8-1-LG}; \notsupported), and it is disfavoured by lensing around isolated galaxies (\testid{R8-2-LENS}; \notsupported).
+
+\subsection{Galaxy clusters}\label{sec:beyond:clusters}
+At $r_{500}$ the law accounts for only part of the mass of ten X-ray clusters \parencite{Vikhlinin2006}: the median ratio of required to predicted mass is \val{r8.cl.q500} (range \valrange{r8.cl.q500}), \val{r8.cl.q500stars} with extra stellar mass, and \val{r8.cl.q2500} at $r_{2500}$ (\testid{R8-4-CLUSTERS}; \notsupported).
+This is the known missing mass of MOND in clusters \parencite{Sanders2003,Pointecouteau2005,Angus2008,KelleherLelli2024}.
+
+\subsection{Cosmology}\label{sec:beyond:cosmo}
+The candidate teleparallel action changes the expansion rate by at most \val{r8.exp.dh}\,\% today, an amount absorbed by the cosmological constant, so a universe with baryons only remains $\val{r8.exp.sigma}\sigmaunit$ from the matter density measured by DESI \parencite{DESI2025} (\testid{R8-3-EXP}; \notsupported).
+Linear structure grows to at most \val{r8.gr.frac}\,\% of the $\Lambda$CDM amplitude (\testid{R8-5-GROWTH}; \cannottell, ``partial''), and the baryons-only temperature spectrum misses Planck's \parencite{Planck2020VI} by $\Delta\chi^2=\val{r8.cmb.dchi2}$, with the first peak at $\ell=\val{r8.cmb.peak}$ (\testid{R8-5B-CMB}; \notsupported), as for other dark-matter-free models \parencite{McGaugh2004,Skordis2006,Dodelson2011}.
+DESI DR2 alone requires $\Omega_m=\valpm{cosmo.desi.omegam}$, so that the matter beyond the baryons amounts to \val{cosmo.trace.k} times the baryon density (\testid{S2B-G2}; measurement); boosting the gas sixfold through a density-dependent trace coupling ruins the rotation curves ($\Delta\chi^2=\val{cosmo.trace.sparc_dchi2}$; \testid{S2B-G3}; \notsupported).
+Whether the extra mass of bound structures could supply the missing matter was tested as a budget: with a census of baryons it reaches \val{e4b.frac} of what is needed, on the pre-registered line (\testid{E4B-BUDGET}; \supported), but in the stronger fields of groups and clusters it falls to \val{budget.e2} (\testid{S2-B4}; \notsupported).
+
+\paragraph{The $a_0$--$cH_0$ coincidence.}
+The fitted $a_0$ is \val{cosmo.a0_over_ch0.lo}--\val{cosmo.a0_over_ch0.hi} times $cH_0$, a long-noted coincidence \parencite{Milgrom1983a,Milgrom2020}.
+In \val{data.rc100.n} star-forming galaxies at high redshift (the RC100 sample; \cite{NestorShachar2023}), the constants do not grow with the expansion rate: a dependence $a_0\propto H(z)^p$ gives $p=\val{hz.p}$\pending{confirm the parametrization}, and $p=1$ is excluded at $\val{hz.p1sigma}\sigmaunit$ ($\val{hz.trendonly}\sigmaunit$ in a test immune to calibration offsets; \testid{HZ-A0}; \notsupported); a constant reference rate is consistent (\testid{A3-HT}; measurement).
+The closeness of $a_0$ to $cH_\Lambda/2\pi$ (offset \val{a2.offset}\,\%) is not surprising: a random galaxy-scale acceleration matches one of the simple cosmic combinations tried as closely \val{a2.chance}\,\% of the time (\testid{A2-COINC}; \notsupported).
+A recent independent analysis also asks whether the RAR scale tracks the expansion rate \parencite{Alcock2026}.\pending{Phase D: read Alcock 2026 and state agreement or tension}

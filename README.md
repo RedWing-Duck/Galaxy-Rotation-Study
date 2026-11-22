@@ -1,4 +1,16 @@
-# HFT — Research Framework H-01, Phase 9
+# Helix Field Theory against the data: study repository
+
+**Start here**
+- **[`STUDY-INDEX.md`](STUDY-INDEX.md):** the whole repository organised by the article's sections (§2 models, §3 data, §4 methods, §5–§8 results). Each test is listed with its pre-registration and result file. Each study folder also has an `INDEX.md` saying where its tests appear in the article.
+- **[`WHERE-WE-ARE-NOW-FORMAL.md`](WHERE-WE-ARE-NOW-FORMAL.md):** the formal consolidated status.
+- **[`WHERE-WE-ARE-NOW.md`](WHERE-WE-ARE-NOW.md):** the full chapter-by-chapter record.
+- **[`article/`](article/):** the article in preparation (plan, information packets, numbers ledger, test registry, LaTeX source).
+
+**Why the folders keep their original names:** the study's folders are named by phase and date. They are not renamed, because the number ledger, the test cards, the reports and the article draft cite those paths. `STUDY-INDEX.md` is regenerated from the test registry by `python3 article/tools/build_index.py`.
+
+---
+
+## Phase 9 (the original setup): HFT — Research Framework H-01
 
 Observational test of the H-01 / H-01W rotation-curve models derived from Clinton Desveaux's
 Helix Field Theory, run on the SPARC database (175 disk galaxies), the Gaia DR3 Milky Way
