@@ -1,34 +1,35 @@
 % 06-signatures.tex -- Section 6 (article agent). DRAFT. Sources: packets 06a, 06b (cards and D-table).
 % Every number is a ledger macro. Outcome words name their hypothesis (packets/hypotheses.csv).
 
-This section reports the tests of the predictions that would distinguish HFT from MOND-type laws (\cref{tab:claims}).
+This section reports the tests of predictions that would distinguish HFT from MOND-type laws (\cref{tab:claims}). They are predictions that we derived: some come from the theory's author, and others from extensions by the present author (a motor-model analogy for the gas--star angle and an eight-dimensional extension), from ideas inspired by W.~Russell, and from a direction-free twist proposed by both; the origin of each is given in \cref{tab:claims}.
 The first two, the always-on inner boost and the constant-pitch peak, were reported in \cref{sec:rot:helix} and are \notsupported.
 The rest concern handedness, the angle between gas and stars, a direction-free twist (``bitorsion''), field memory and the wake of the Large Magellanic Cloud.
-None of them was detected.
+None of them was detected or supported.
 Because the theory does not fix the size of most of these effects, each null result is given as a bound on the effect's size, not as a refutation.
-Handedness is measured by the strength $\epsilon_h$ of the handed term in \cref{eq:law}, $k=1+h\,\epsilon_h$, with $h=+1$ for material rotating with the field and $-1$ against it; $\epsilon_h=0$ means no handedness.
+Handedness is measured by the strength $\epsilon_h$ of the handed term in \cref{eq:law}, $k=1+h\,\epsilon_h$, with $h=+1$ for material rotating with the field and $-1$ against it; $\epsilon_h=0$ means no handedness. This parametrization is ours: the author's handed curvature term is negligible at the Planck-scale coupling he gives, and his torsion terms couple to intrinsic spin, which stars and gas do not carry in bulk (\cref{sec:theories:hft}).
 
 \begin{table}[htbp]
 \centering
 \small
-\caption{Predictions distinctive of HFT and their tests. Bounds are 95\,\%. ``Translation'': the testers' operationalization (\cref{sec:theories:hft}).}
+\caption{Predictions derived from HFT and its extensions, and their tests. Bounds are 95\,\%. Origin: A, the theory's author (as translated by us); H, the present author's extensions; R, ideas inspired by W.~Russell; A+H, both. The outcome words are those of the registry (\cref{app:registry}).}
 \label{tab:claims}
-\begin{tabularx}{\textwidth}{@{}l X X l@{}}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.2\textwidth} l >{\raggedright\arraybackslash}p{0.22\textwidth} X >{\raggedright\arraybackslash}p{0.16\textwidth}@{}}
 \toprule
-Claim & Tests & Result & Outcome\\
+Claim & Origin & Tests & Result & Outcome\\
 \midrule
-Always-on inner boost & \testid{P9-T2} & residual $z=\val{p9.t2.m3.z}$ (M3) & \notsupported\\
-Constant-pitch peak & \testid{P9-T1} & no galaxy shows it & \notsupported\\
-Local handedness & \testid{P11-S1}, \testid{HAND-CLEAN}, \testid{SW-COUNTER} & $\epsilon_h$ from \val{hand.clean.lo} to $+\val{hand.clean.hi}$ & \notdetected\\
-Cosmic handedness & \testid{P11-S3}, \testid{RT4-BALANCE} & $|\epsilon_h|<\val{p11s3.bound}$ & \notdetected\\
-Vertical handed push & \testid{GAIA-HEIGHT}, \testid{GAIA-OO6} & below \val{gaia.bound}\,$a_0$ & \notdetected\\
-Gas--star angle effect & \testid{GAS-HAND-DET}, \testid{PH13-SIN}, \testid{PH13-COS}, \testid{PH14-COS}, \testid{DT2-POLAR} & no shape survives; polar deficit below \valu{dt2.d95} & \notsupported\\
-Field memory & \testid{MEMORY} & below \val{mem.limit_lo}--\val{mem.limit_hi}\,\% in speed & \notdetected\\
-Corkscrew LMC wake & \testid{LMC-KG}, \testid{LMC-RRL}, \testid{MW-REBUILD} & no winding or handed asymmetry & \notdetected\\
-Bitorsion & \testid{BT-ONE}, \testid{BT-SHAPE}, \testid{BT-PHASE4}, \testid{CAND4-BT} & no consistent strength & \notsupported\\
-Eight discrete classes & exploratory\expl & no preference found & ---\\
-Eight-dimensional planes & \testid{PH14-8D} & no effect without a coupling rule & \blocked\\
-Whole-field rule (author's later claim) & \testid{W-RULE}, \testid{S2-B2}, \testid{S2-B5} & meets local requirements; fails wide binaries and Pal~4/Pal~14 & \notsupported\\
+Always-on inner boost & A & \testid{P9-T2} & residual $z=\val{p9.t2.m3.z}$ (M3) & \notsupported\\
+Constant-pitch peak & A, H & \testid{P9-T1} & no galaxy shows it & \notsupported\\
+Local handedness & A & \testid{P11-S1}, \testid{HAND-CLEAN}, \testid{SW-COUNTER} & $\epsilon_h$ from \val{hand.clean.lo} to $+\val{hand.clean.hi}$ & \notdetected; measurement; \notsupported\\
+Cosmic handedness & A, R & \testid{P11-S3}, \testid{RT4-BALANCE} & $|\epsilon_h|<\val{p11s3.bound}$ & \notdetected\\
+Vertical handed push & A & \testid{GAIA-HEIGHT}, \testid{GAIA-OO6} & below \val{gaia.bound}\,$a_0$ & \notdetected\\
+Gas--star angle effect & H, A & \testid{GAS-HAND-DET}, \testid{PH13-SIN}, \testid{PH13-COS}, \testid{PH14-COS}, \testid{DT2-POLAR} & no shape survives; polar deficit below \valu{dt2.d95} & \notsupported; cos watch item later \notsupported; polar \notdetected\\
+Field memory & A & \testid{MEMORY} & below \val{mem.limit_lo}--\val{mem.limit_hi}\,\% in speed & \notdetected\\
+Corkscrew LMC wake & A & \testid{LMC-KG}, \testid{LMC-RRL}, \testid{MW-REBUILD} & no winding or handed asymmetry & \notdetected; rebuild \blocked\\
+Bitorsion & A+H & \testid{BT-ONE}, \testid{BT-SHAPE}, \testid{BT-PHASE4}, \testid{CAND4-BT} & no consistent strength & \notsupported; cleaned: \notdetected\\
+Balance ideas & R & \testid{RT2-SETTLE}, \testid{RT3-CANCEL} & no pile-up at $\gc$; no cancellation & \notsupported; \cannottell\\
+Eight discrete classes & A & exploratory\expl & no preference found & ---\\
+Eight-dimensional planes & H & \testid{PH14-8D} & no effect without a coupling rule & measurement\\
+Whole-field rule (later claim) & A & \testid{W-RULE}, \testid{S2-B2}, \testid{S2-B5} & meets local requirements; fails wide binaries and Pal~4/Pal~14 & \supported\ as a rule; \notsupported\\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -43,12 +44,12 @@ The switched law with its handed term does not predict both gaps within $2\sigma
 In \val{p11s1.ngal} MaNGA galaxies with two separable counter-rotating stellar disks, the joint fit gave $\epsilon_h=\valpm{p11s1.epsh}$ (\testid{P11-S1}; \notdetected).
 After a sign error in the asymmetric-drift correction was found and fixed, it is \valpm{p11s1.erratum.epsh} (95\,\% interval \val{p11s1.erratum.lo} to $+\val{p11s1.erratum.hi}$; \cref{app:errata}).
 Taking the disk that co-rotates with the ionized gas as the reference instead gives \valpm{p11s1.gas.epsh}, of the opposite sign and also not a detection.
-The final local value, from the refit with physical bounds on \val{td.br.n} galaxies, is $\epsilon_h=\valpm{hand.clean.epsh}$, with a 95\,\% interval from \val{hand.clean.lo} to $+\val{hand.clean.hi}$ (\testid{HAND-CLEAN}; a pre-registered measurement): zero lies well inside the range, so no local handedness is detected.
+The final local value, from the refit with physical bounds on \val{td.br.n} galaxies, is $\epsilon_h=\valpm{hand.clean.epsh}$, with a 95\,\% interval from \val{hand.clean.lo} to $+\val{hand.clean.hi}$ (\testid{HAND-CLEAN}; a pre-registered measurement): zero lies well inside the range, so no local handedness is detected. The sign depends on which disk is taken as co-rotating with the field (the brighter disk here; referencing the ionized gas gives the opposite sign), and the value is measured on the same galaxies that show the two-disk effect (\cref{sec:sig:twodisk}), so it is not independent of that effect.
 
 \paragraph{Cosmic handedness.}
-If the field had one handedness across the sky, galaxies spinning one way about some axis would rotate faster at their outer edges than those spinning the other way.
+If the field had one handedness across the sky, galaxies spinning one way about some axis would rotate faster in their outer parts (here, near 1.5 effective radii) than those spinning the other way.
 Combining the Galaxy Zoo spiral-winding classifications \parencite{Lintott2011} with MaNGA velocity maps, \val{p11s3.n} outer speeds were measured, \val{p11s3.nspin} of them with a three-dimensional spin direction.
-No axis shows an effect (global $p=\val{p11s3.p}$), and for any axis $|\epsilon_h|<\val{p11s3.bound}$ at 95\,\% (\testid{P11-S3}; \notdetected).
+No axis shows an effect (global $p=\val{p11s3.p}$), and for any axis $|\epsilon_h|<\val{p11s3.bound}$ at 95\,\% (\testid{P11-S3}; \notdetected). The bound uses stellar masses only (including gas would loosen it slightly), varies modestly between analysis variants, and is about twice as loose for the subsample with the cleanest winding classifications.\pending{keys for the variant range and the clean-winding bound}
 Restricting the search to growing or decaying galaxies, as Russell-inspired ``balance'' ideas suggested, also finds nothing (lowest chance probability \val{rt4.pmin}; $|\epsilon_h|<\val{rt4.growing.bound}$ in growing galaxies; \testid{RT4-BALANCE}; \notdetected).
 Claims of a preferred spin direction in galaxy surveys \parencite{Longo2011,Shamir2020,Shamir2024,Shamir2025} and their critiques \parencite{Land2008,Hayes2017,Iye2021,Patel2024} concern the counts of spin directions; our bound concerns the rotation speed itself.
 
@@ -63,13 +64,13 @@ Read naively, this is the handed signal: the fitted $\epsilon_h$ reached its upp
 But the pre-registered guard overturned it: the deficit is largest near $90^\circ$, not at $180^\circ$, and it tracks the turbulence of the gas, as expected of recently captured, unsettled gas rather than of a handed force (\testid{GAS-HAND-DET}; handedness \notsupported).
 After a pressure-support correction fixed in advance, a sine-shaped angle dependence (peaking at $90^\circ$) is below the detection threshold (\valpm{ph13.sin.coef}, $\val{ph13.sin.sigma}\sigmaunit$; \testid{PH13-SIN}; \notsupported), and its significance depends strongly on the assumed correction.
 A cosine-shaped (handed) dependence met the pre-registered criteria for a watch item (\valpm{ph13.cos.coef}, $\val{ph13.cos.sigma}\sigmaunit$; \testid{PH13-COS}), the strongest outcome that test allowed.
-It did not hold: on held-out halves of the sample it improves the prediction in one half ($\val{ph14.cos.half1}\sigmaunit$) but not in the other ($\val{ph14.cos.half2}\sigmaunit$; \testid{PH14-COS}; \notsupported), and settled counter-rotating gas rotates like aligned gas (\valpm{dt2.cr}).
+It did not hold: on held-out halves of the sample it improves the prediction in one half ($\val{ph14.cos.half1}\sigmaunit$) but not in the other ($\val{ph14.cos.half2}\sigmaunit$; \testid{PH14-COS}; \notsupported), and settled counter-rotating gas rotates like aligned gas (\valpm{dt2.cr}, from counts only; \testid{DT2-POLAR}).
 Settled gas at about $90^\circ$, in polar-ring galaxies \parencite{Whitmore1990,Moiseev2011,Yu2026}, shows no deficit relative to the mass--speed relation: the median offset is \valu{dt2.median}, and a deficit larger than \valu{dt2.d95} is excluded at 95\,\% (\testid{DT2-POLAR}; \notdetected).
 So no dependence of the pull on the gas--star angle survives.
 
 \subsection{The two-disk effect: an unexplained observation}\label{sec:sig:twodisk}
 The two-disk galaxies did reveal one pattern that no tested term produces.
-A pre-registered test of whether evenly matched counter-rotating disks cancel found no cancellation (rank correlation of the speed difference with the imbalance $\rho=\val{rt3.rho}$; \testid{RT3-CANCEL}; \cannottell), but it showed that the brighter of the two disks tends to rotate more slowly.
+A pre-registered test of whether evenly matched counter-rotating disks cancel, written after the two-disk data had been seen, found no cancellation (rank correlation of the speed difference with the imbalance $\rho=\val{rt3.rho}$; \testid{RT3-CANCEL}; \cannottell), but it showed that the brighter of the two disks tends to rotate more slowly.
 Tested on \val{td.repl.n} new galaxies, the trend replicated strongly ($\rho=\val{td.repl.rho}$, $p=\val{td.repl.p}$; \testid{TD-REPL}).
 A later audit found that \val{td.oo1.bad} of the \val{td.oo1.total} stored disk decompositions held an unphysical component; after removing them the correlation is $\rho=\val{td.oo1.rho}$ ($p=\val{td.oo1.p}$, \val{td.oo1.n} galaxies; \testid{TD-OO1}; measurement), substantially weaker.
 The definitive refit, with physical limits built into the two-component fit, gives $\rho=\val{td.br.new.rho}$ ($p=\val{td.br.new.p}$) in the new galaxies alone, which the pre-registered rule reads as ``partly'' replicated (\testid{TD-BOUNDED}; \cannottell), $\val{td.br.orig.rho}$ in the original \val{p11s1.ngal}, and $\val{td.br.pooled.rho}$ ($p=\val{td.br.pooled.p}$) pooled (\cref{fig:twodisk}).
@@ -84,7 +85,7 @@ The definitive refit, with physical limits built into the two-component fit, giv
 Ordinary explanations were tested one by one, each with a rule fixed in advance.
 The decomposition itself does not produce the trend in mock spectra with equal-gravity disks (\testid{TD-MOCK}), nor does a mismatch of stellar templates (\testid{TD-TEMPLATE}); it does not depend on inclination (\testid{TD-INCL}) and is not explained by lopsidedness (\testid{TD-LOPSIDED}): each of these explanations is \notsupported.
 Whether a dynamically heated host disk (\testid{TD-HEAT}), an age difference (\testid{TD-AGES}; the age measurements failed their validation), thickness or anisotropy (\testid{TD-THICK}), or a drift error indicated by the ionized gas (\testid{TD-GASANCHOR}) could explain it, the tests \cannottell; the cleaned trend is borderline under stricter cleaning (\testid{TD-GAP7}; \cannottell), and the light split is its only driver among the variables tried (\testid{CAND3-DRIVERS}; \supported).
-One ordinary explanation remains fully open: an error of a factor of two in the correction for random motions (asymmetric drift), counted as plausible before the test, can remove the trend (\testid{TD-DRIFT}; \supported).
+One ordinary explanation remains fully open: an error of a factor of two in the correction for random motions (asymmetric drift), counted as plausible before the test, can remove the trend (\testid{TD-DRIFT}; \supported). The evidence is not one-sided: a doubled correction removes the trend by adding a term that swamps the measured gaps, the trend follows the light split rather than the dispersions, and the ionized gas suggests, if anything, that the corrections are too large (\testid{TD-GASANCHOR}).
 The two-disk effect is therefore modest, partly replicated and possibly an artefact of the drift correction; it is reported as an observation, not as evidence for any theory.
 Independent decompositions of individual galaxies by other teams also find the brighter disk rotating more slowly where one disk dominates the light \parencite{Coccato2013,Pizzella2018,Bao2024}, but we found no published sample-level correlation (\cref{app:novelty}). Two-disk galaxies with resolved cold gas, which needs no drift correction, would decide it (\cref{sec:discussion}).
 
@@ -101,7 +102,7 @@ If the field kept an imprint of past mergers and neighbours, the settled-gas Tul
 \paragraph{A corkscrew wake.}
 The Large Magellanic Cloud raises a density wake in the Milky Way's outer halo \parencite{GaravitoCamargo2019,Conroy2021}; HFT suggests that the wake should twist.
 In \val{lmc.kg.n} distant K giants the wake is recovered, but there is no winding or helical flow, and the handed asymmetry is $\val{lmc.kg.asym}\sigmaunit$, below the threshold (\testid{LMC-KG}; \notdetected).
-In \val{lmc.rrl.n} Gaia RR Lyrae stars neither a winding nor a handed asymmetry appears (\testid{LMC-RRL}; \notdetected).
+In \val{lmc.rrl.n} Gaia RR Lyrae stars neither a winding nor a handed asymmetry appears (\testid{LMC-RRL}; \notdetected), but the wake itself was not recovered at the pre-registered threshold in this sample, so this null is weak; HFT gives no quantitative prediction for the wake.
 Rebuilding the Milky Way's rotation curve in wedges facing toward and away from the Cloud was \blocked: the substitute distances failed the pre-registered gate of reproducing the published curve (\testid{MW-REBUILD}).
 
 \paragraph{Other proposals.}

@@ -1,19 +1,30 @@
 % 04-methods.tex -- Section 4 (article agent). DRAFT. Sources: packets 00 (registry, caveats), 03 (fitting, s, rules, gate, workflow), 09 (AI record).
 
 \subsection{Pre-registration}\label{sec:methods:prereg}
-Every test was written down before it was run: a pre-registration file stated the question, the data and cuts, the model or models, the statistic and the reading of each possible outcome, and it was committed to a version-controlled repository before the code that applied it was run on data.
-Results were committed afterwards; any later change to a rule was recorded as a deviation in the report concerned (\cref{app:errata}).
-Ideas tried after seeing the data are labelled exploratory, kept apart in \cref{app:exploratory}, marked \expl\ in the text and never counted as evidence.
+For every test, a pre-registration file stated the question, the data and cuts, the model or models, the statistic and the reading of each possible outcome, and it was committed to a version-controlled repository; the result, and usually the code that produced it, were committed afterwards.
+Any later change to a rule was recorded as a deviation in the report concerned (\cref{app:errata}).
+Ideas tried without a pre-registration are labelled exploratory, kept apart in \cref{app:exploratory} and marked \expl\ in the text.
 
+\paragraph{What the record shows.}
 For all \val{prereg.docs.total} pre-registration documents, the commit that added the document precedes the commit that added its results (\val{prereg.docs.before_report} of \val{prereg.docs.total}); \cref{app:registry} lists both commits, with their times, for every test (\cref{fig:timeline}).
-Three caveats apply.
-Commit times are set by the committing machine and are evidence of order, not an independent timestamp; all pre-registration commits are on the branch pushed to the hosting service, whose push record and an archived snapshot \pending{John: archive DOI} provide external anchors.
-All data were public before the study; pre-registration fixed the analysis, not the data, and where summary properties of the data were known in advance this is stated in the pre-registration.
-The commits were made by the AI system that ran the analyses (\cref{sec:methods:ai}).
+The record shows this order and nothing more: git does not show that no analysis was run before a pre-registration was committed.
+Because the analyses were run by an AI system (\cref{sec:methods:ai}), pre-registration and result often followed within minutes: across the \val{timing.n} tests the median gap between the two commits is \val{timing.medians}\,s, \val{timing.nunder60s} gaps are shorter than a minute, \val{timing.nunder120s} shorter than two minutes and \val{timing.nunder600s} shorter than ten minutes, while \val{timing.nover1h} exceed an hour (shortest \val{timing.mins}\,s, longest \val{timing.maxs}\,s; none negative).
+For some tests the result commit also contains the analysis code.
+Commit times are set by the committing machine; all pre-registration commits are on the branch pushed to the hosting service, and an archived snapshot \pending{John: archive DOI} would fix only the date of the archive, not the order of the work.
+The commits were made by the AI system that ran the analyses.
+
+\paragraph{Prior knowledge of the data.}
+All data were public before the study, so pre-registration fixed the analysis, not the data.
+In addition, the pre-registrations themselves state four situations, recorded for each test in \cref{app:registry}:
+\val{tally.prior.strict} tests carry no such statement;
+\val{tally.prior.labelledexpl} come from pre-registrations that call themselves exploratory or theory exploration, although their readings were fixed in advance;
+for \val{tally.prior.partlyseen} the pre-registration states that part of the data had been seen;
+and for \val{tally.prior.priordisclosed} it discloses results already known when it was written.
+These tests are counted in the tally, with their flag (\cref{tab:tally,tab:prior}); readers who wish to rely only on the strict set can do so.
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.9\textwidth]{fig_timeline}
-\caption{Commit times of each pre-registered test's pre-registration (circles) and result (squares), in order of pre-registration. Every result follows its pre-registration. Times are those recorded by git (\cref{sec:methods:prereg}).}\label{fig:timeline}
+\caption{Commit times of each pre-registered test's pre-registration (circles) and result (squares), in order of pre-registration. Every result commit follows its pre-registration commit; for most tests the two are minutes apart. Times are those recorded by git (\cref{sec:methods:prereg}).}\label{fig:timeline}
 \figalt{Timeline over the study period; each test is a short horizontal segment from a circle (pre-registration) to a square (result), always left to right.}
 \end{figure}
 
@@ -58,7 +69,7 @@ Because the outcome word refers to the stated hypothesis, ``supported'' can coun
 \subsection{Number of tests}\label{sec:methods:tally}
 The study ran \val{tally.prereg.total} pre-registered tests and \val{tally.exploratory.total} exploratory analyses.
 \Cref{tab:tally} gives the outcomes by the kind of hypothesis tested: a claim of a model (\val{tally.type.modelclaim}), an ordinary or artefact explanation (\val{tally.type.alternative}), the robustness of an empirical effect (\val{tally.type.effect}), a pre-registered derivation (\val{tally.type.derivation}), a method check (\val{tally.type.method}) or a measurement (\val{tally.type.measurement}).
-With this many tests some outcomes near the thresholds will be due to chance; the decisive results of this article are far from their thresholds, and the marginal ones are identified as such where they are reported.
+With this many tests some outcomes near the thresholds will be due to chance; the decisive results of this article are far from their thresholds, and the marginal ones are identified as such where they are reported. \Cref{tab:prior} splits the same tests by the prior-knowledge flag of \cref{sec:methods:prereg}: in the strict set, \val{tally.prior.strict.supported} tests are supported, \val{tally.prior.strict.modelclaim.supported} of them claims of a model.
 
 \begin{table}[htbp]
 \centering
@@ -80,6 +91,24 @@ All & \val{tally.prereg.total} & \val{tally.outcome.supported} & \val{tally.outc
 \bottomrule
 \end{tabular}
 \end{table}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Outcomes of the pre-registered tests by the prior-knowledge flag stated in their pre-registrations (\cref{sec:methods:prereg}). The last column counts supported claims of a model.}
+\label{tab:prior}
+\begin{tabular}{@{}l r r r r r r r r@{}}
+\toprule
+Flag & Tests & Supp. & Not supp. & Not det. & Cannot tell & Blocked & Meas. & Model claims supp.\\
+\midrule
+No flag (strict) & \val{tally.prior.strict} & \val{tally.prior.strict.supported} & \val{tally.prior.strict.notsupported} & \val{tally.prior.strict.notdetected} & \val{tally.prior.strict.cannottell} & \val{tally.prior.strict.blocked} & \val{tally.prior.strict.measurement} & \val{tally.prior.strict.modelclaim.supported}\\
+Labelled exploratory & \val{tally.prior.labelledexpl} & \val{tally.prior.labelledexpl.supported} & \val{tally.prior.labelledexpl.notsupported} & \val{tally.prior.labelledexpl.notdetected} & \val{tally.prior.labelledexpl.cannottell} & \val{tally.prior.labelledexpl.blocked} & \val{tally.prior.labelledexpl.measurement} & \val{tally.prior.labelledexpl.modelclaim.supported}\\
+Data partly seen & \val{tally.prior.partlyseen} & \val{tally.prior.partlyseen.supported} & \val{tally.prior.partlyseen.notsupported} & \val{tally.prior.partlyseen.notdetected} & \val{tally.prior.partlyseen.cannottell} & \val{tally.prior.partlyseen.blocked} & \val{tally.prior.partlyseen.measurement} & \val{tally.prior.partlyseen.modelclaim.supported}\\
+Prior results disclosed & \val{tally.prior.priordisclosed} & \val{tally.prior.priordisclosed.supported} & \val{tally.prior.priordisclosed.notsupported} & \val{tally.prior.priordisclosed.notdetected} & \val{tally.prior.priordisclosed.cannottell} & \val{tally.prior.priordisclosed.blocked} & \val{tally.prior.priordisclosed.measurement} & \val{tally.prior.priordisclosed.modelclaim.supported}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.95\textwidth]{fig_ladder}
@@ -95,5 +124,5 @@ After four proposed terms were found, only after being run, to have no measurabl
 The data retrieval, all analysis code, the runs, the symbolic derivations, the pre-registration texts (drafted to the author's requests), the reports and the commits were produced by an AI system, Claude (Anthropic), used through Claude Code, under the direction of the author, who chose the questions and their order, approved each plan, pre-registration and software installation, asked for the checks and decided each stage.
 This article was drafted by a separate instance of the same system from the committed record.
 Checks built into the work were mock recoveries, symbolic limits and sanity gates; an independent review of the study was carried out midway \pending{John: state whether the review and any re-computation were done by people or by AI; do not claim human re-computation unless confirmed}.
-Every number in this article is read by script from committed result files, and every reference was checked against arXiv or its DOI record by script.
+Every number in this article is read by script from committed result files and reports, and every reference was checked against arXiv or its DOI record by script.
 C.~Desveaux supplied the theory and did not take part in the analyses \pending{John to confirm}.

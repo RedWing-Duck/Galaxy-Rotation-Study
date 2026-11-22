@@ -120,7 +120,7 @@ HAND-CLEAN,"Pre-registered report of the local handedness strength from the clea
 GAIA-OO6,Prograde and retrograde APOGEE stars sit at different heights (a handed vertical push).,model-claim,| **Bound set** | \|Δz\| < 3σ. The 95% bound is \|Δz\|₉₅ = \|Δz\| + 2σ. |,
 GAIA-HEIGHT,Prograde and retrograde Gaia DR3 stars sit at different heights (a handed vertical push).,model-claim,,
 X-PLANCK,,exploratory,,
-LENS-DISK,The working law predicts galaxy-galaxy lensing around disk-like lenses with nothing adjusted (the lensing a0 agrees with rotation curves and the fit is acceptable).,model-claim,,Early-type lenses need about twice the extra pull: report alongside.
+LENS-DISK,"With nothing adjusted, the working law predicts the weak-lensing radial acceleration relation of isolated lens galaxies (primary KiDS sample; lensing a0 consistent with rotation curves and an acceptable fit).",model-claim,,Pre-registered primary reading INCONSISTENT (shape rejected). The disk-like split fits but was reported without a verdict; early types need about twice the extra pull.
 LIGHT-ETA,Light bends like matter falls for the extra pull (lensing efficiency consistent with one and well above zero).,model-claim,,
 LIGHT-TYPE,The early-type lensing excess also appears in rotation curves (the same type dependence in both).,effect,,The report calls this fragile.
 WB-OWNPULL,Wide binaries follow the law on their own internal pull alone (compatible with the published results).,model-claim,**Compatible** with a quantitative published value if the prediction lies within 2σ of it (statistical and systematic errors in quadrature; asymmetric errors on the relevant side).,
