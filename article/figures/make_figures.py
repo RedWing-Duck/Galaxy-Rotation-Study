@@ -135,6 +135,39 @@ def fig_twodisk():
     save(fig, "fig_twodisk")
 
 
+def fig_examples():
+    """Appendix E (visualization only): the six example galaxies fixed in run_phase9.py (EXAMPLES) before the Phase 9 run,
+    with their committed Run A model curves, plus the Milky Way (Ou + B2) with committed Phase 9 fits and the switched-law curve."""
+    d = json.load(open(os.path.join(ROOT, "results", "results.json")))
+    sw = json.load(open(os.path.join(ROOT, "explore", "switched_results.json")))["mw"]["ou_B2"]
+    names = list(d["curves"].keys())
+    fig, axs = plt.subplots(2, 4, figsize=(7.0, 3.9))
+    axs = axs.ravel()
+    models = [("M0", "visible matter", INK2, ":"), ("M1", "H-01 (per galaxy)", OUTC[3][1], "-"), ("M3", "H-01W, M3", OUTC[1][1], "-"),
+              ("M4", "NFW (per galaxy)", OUTC[2][1], "--"), ("M5", "MOND (RAR)", OUTC[0][1], "-")]
+    for ax, n in zip(axs, names):
+        c = d["curves"][n]
+        ax.errorbar(c["r"], c["vobs"], yerr=c["err"], fmt="o", ms=2.2, color=INK, elinewidth=0.6, capsize=0, zorder=5)
+        for k, lab, col, ls in models:
+            ax.plot(c["r"], c[k], ls, color=col, lw=1.1, label=lab)
+        ax.set_title(n, fontsize=8); ax.tick_params(labelsize=7)
+        for sp in ("top", "right"): ax.spines[sp].set_visible(False)
+    t5 = d["T5"]["ou_B2"]; ax = axs[len(names)]
+    ax.errorbar(t5["data"]["R"], t5["data"]["v"], yerr=t5["data"]["err"], fmt="o", ms=2.2, color=INK, elinewidth=0.6, capsize=0, zorder=5)
+    ax.plot(t5["data"]["R"], t5["baryons"]["vb"], ":", color=INK2, lw=1.1)
+    for k, col, ls in (("M1", OUTC[3][1], "-"), ("M4", OUTC[2][1], "--"), ("M5_refit", OUTC[0][1], "-")):
+        ax.plot(t5["data"]["R"], t5["fits"][k]["v"], ls, color=col, lw=1.1)
+    ax.plot(sw["R"], sw["v"], "-", color=OUTC[5][1], lw=1.4, label="switched law (published constants)")
+    ax.set_title("Milky Way (Ou + B2)", fontsize=8); ax.tick_params(labelsize=7)
+    for sp in ("top", "right"): ax.spines[sp].set_visible(False)
+    axs[-1].axis("off")
+    h, l = axs[0].get_legend_handles_labels(); h2, l2 = ax.get_legend_handles_labels()
+    axs[-1].legend(h + h2, l + l2, fontsize=6.5, frameon=False, loc="center")
+    fig.supxlabel("radius (kpc)", fontsize=8); fig.supylabel("circular speed (km s$^{-1}$)", fontsize=8)
+    fig.tight_layout()
+    save(fig, "fig_examples")
+
+
 if __name__ == "__main__":
-    for f in (fig_ladder, fig_timeline, fig_innerboost, fig_switch, fig_twodisk):
+    for f in (fig_ladder, fig_timeline, fig_innerboost, fig_switch, fig_twodisk, fig_examples):
         f(); print("ok", f.__name__)

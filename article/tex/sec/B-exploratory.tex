@@ -1,3 +1,27 @@
-% B-exploratory.tex -- Appendix B (article agent).
-The analyses below were tried after the data had been seen, or were labelled as exploration in advance. They are leads, not evidence, and are not counted in \cref{tab:tally}. Their findings are summarized where they are mentioned in the text (marked \expl).\pending{add one-line findings per item, with keys, from packets 04a, 04b, 05, 06a, 06b, 07b, 08}
-\input{sec/B-exploratory-table}
+% B-exploratory.tex -- Appendix B (article agent). Findings from the exploratory cards (packets 04a, 04b, 05, 06a, 06b, 07b, 08); numbers are ledger keys.
+The analyses below were tried without a pre-registered reading, or after the data had been seen. They are leads, not evidence, and are not counted in \cref{tab:tally,tab:prior}; they are marked \expl\ where the text mentions them. Where no number is keyed, the finding is given in words from the study's report named in the registry.
+
+\begin{small}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.18\textwidth}>{\raggedright\arraybackslash}p{0.27\textwidth}>{\raggedright\arraybackslash}p{0.47\textwidth}@{}}
+\caption{Exploratory analyses and their findings.}\label{tab:exploratory}\\
+\toprule ID & Idea & Finding\\ \midrule\endfirsthead
+\toprule ID & Idea & Finding\\ \midrule\endhead \bottomrule\endfoot
+\textsf{\footnotesize X-REPAIRS}\expl & Three repairs to H-01W: local source, coherence switch-off, coherence radius & The local source fails; the coherence switch-off fixes the inner boost but SPARC stays poor; the coherence radius fails (SPARC rejects an outer cut-off).\\
+\textsf{\footnotesize X-MOG}\expl & Moffat's MOG as a benchmark & Held-out SPARC $\chi^2$/point \val{mog.published.chi2pt} (published parameters) and \val{mog.refit.chi2pt} (refitted), against MOND's \val{p9.runa.m5.chi2pt}; inner boost passes (\valpmu{mog.refit.inner}); Milky Way $\chi^2_\nu$ \val{mog.published.mw.chi2nu} and \val{mog.refit.mw.chi2nu}, reproducing the decline when refitted.\\
+\textsf{\footnotesize X-SWITCHKEY}\expl & Is the switch keyed to pitch or to inert (bulge) matter? & The pull of visible matter is as good a key as any.\\
+\textsf{\footnotesize X-FT-DERIV}\expl & One teleparallel $f(T)$ reproducing the law in weak spherical fields & A derivation, not a test; it underlies \cref{eq:action,eq:aqual} (erratum E02 in \cref{tab:errata}).\\
+\textsf{\footnotesize X-REVERSED}\expl & ``Reversed'' Born--Infeld and logarithmic forms & One fits galaxies worse; the other breaks the Solar System.\\
+\textsf{\footnotesize X-SWITCHFIX}\expl & In-plane key and QUMOND field-equation variants & Worse than the point-by-point law by \val{switchfix.c.rel}\,\% and \val{switchfix.d.rel}\,\%.\\
+\textsf{\footnotesize X-SHAPES}\expl & Fifteen interpolation shapes & None beats the switched law on SPARC; the closest, the RAR form, is worse by $\Delta\chi^2/s=\val{shapes.rar.dchi2s}$; shapes that pass Cassini are worse by \val{shapes.cassini.lo}--\val{shapes.cassini.hi} units of $s$.\\
+\textsf{\footnotesize X-MWDROP}\expl & Is the Milky Way's outer drop real and unusual? & Real and steep: extra drop \valpm{mw.drop.extra} beyond $r_\ast=\valu{mw.drop.rstar}$, steeper than all but \val{mw.drop.pct}\,\% of comparable SPARC galaxies (\val{mw.drop.pct_lo}--\val{mw.drop.pct_hi}\,\% across variants).\\
+\textsf{\footnotesize X-ESCAPE}\expl & Is the drop a universal edge at $r_\ast$? & No: a drop at $r_\ast$ gives SPARC $\chi^2$/point \val{esc.chi2.rstar}, against \val{esc.chi2.none} with no drop (\val{esc.nbeyond} galaxies with data beyond $r_\ast$).\\
+\textsf{\footnotesize X-TYPE}\expl & Does galaxy type explain the drop? & No: Milky-Way-like spirals do not show it; the weak type dependence (\val{type.n} galaxies, $p=\val{type.p}$) points the other way.\\
+\textsf{\footnotesize TIMED-SIGNAL}\expl & An early-arrival (timed) signal & Not run: no test is possible without a value for the signal's speed parameter and a statement of where it applies.\\
+\textsf{\footnotesize X-BOTT}\expl & Eight discrete classes (Bott periodicity) & No preference for eight classes found (preliminary).\\
+\textsf{\footnotesize X-PIPPITCH}\expl & ``Pitch inside a pitch'' coupling of eight-dimensional planes & The extra dimensions matter and a symmetric part appears, but no left/right preference.\\
+\textsf{\footnotesize X-SINMAP}\expl & A map of the sine-shaped angle effect & Does not change the pre-registered result \testid{PH13-SIN}.\\
+\textsf{\footnotesize X-PLANCK}\expl & The Planck scale as reference or time step & Irrelevant for galaxies on its own; a linear (handed) light step is excluded, a quadratic one allowed.\\
+\textsf{\footnotesize X-A4}\expl & Does HFT's geometry fix $a_0$ or $\gc$ from $\Lambda$? & Not fixed by the geometry; the ratio $\gc/a_0=\pi$ noticed here was later excluded (\testid{S2-B1}).\\
+\textsf{\footnotesize X-E5B}\expl & $\Omega_\Lambda$ from $a_0$ (formula chosen after noticing the coincidence) & The rotation-curve $a_0$ values give $\Omega_\Lambda$ from \val{e5b.lo} to \val{e5b.hi}, including the Planck value; a post-hoc form, and such coincidences are unsurprising (\testid{A2-COINC}).\\
+\end{longtable}
+\end{small}

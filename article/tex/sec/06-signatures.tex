@@ -49,7 +49,7 @@ The final local value, from the refit with physical bounds on \val{td.br.n} gala
 \paragraph{Cosmic handedness.}
 If the field had one handedness across the sky, galaxies spinning one way about some axis would rotate faster in their outer parts (here, near 1.5 effective radii) than those spinning the other way.
 Combining the Galaxy Zoo spiral-winding classifications \parencite{Lintott2011} with MaNGA velocity maps, \val{p11s3.n} outer speeds were measured, \val{p11s3.nspin} of them with a three-dimensional spin direction.
-No axis shows an effect (global $p=\val{p11s3.p}$), and for any axis $|\epsilon_h|<\val{p11s3.bound}$ at 95\,\% (\testid{P11-S3}; \notdetected). The bound uses stellar masses only (including gas would loosen it slightly), varies modestly between analysis variants, and is about twice as loose for the subsample with the cleanest winding classifications.\pending{keys for the variant range and the clean-winding bound}
+No axis shows an effect (global $p=\val{p11s3.p}$), and for any axis $|\epsilon_h|<\val{p11s3.bound}$ at 95\,\% (\testid{P11-S3}; \notdetected). The bound uses stellar masses only (including gas would loosen it slightly), ranges from \val{p11s3.var.lo} to \val{p11s3.var.hi} across analysis variants, and is \val{p11s3.clean.lo}--\val{p11s3.clean.hi} for the subsample with the cleanest winding classifications.
 Restricting the search to growing or decaying galaxies, as Russell-inspired ``balance'' ideas suggested, also finds nothing (lowest chance probability \val{rt4.pmin}; $|\epsilon_h|<\val{rt4.growing.bound}$ in growing galaxies; \testid{RT4-BALANCE}; \notdetected).
 Claims of a preferred spin direction in galaxy surveys \parencite{Longo2011,Shamir2020,Shamir2024,Shamir2025} and their critiques \parencite{Land2008,Hayes2017,Iye2021,Patel2024} concern the counts of spin directions; our bound concerns the rotation speed itself.
 
@@ -91,7 +91,7 @@ Independent decompositions of individual galaxies by other teams also find the b
 
 \subsection{A direction-free twist (bitorsion)}\label{sec:sig:bitorsion}
 A twist that acts on opposed motion regardless of its direction (bitorsion) was tested as a possible source of the two-disk effect.
-On the original decompositions, the two-disk galaxies and the counter-rotating gas required strengths of opposite sign (\testid{BT-ONE}; \notsupported)\pending{key the $\kappa_b$ values}; on the cleaned decompositions no strength is detected at all (\testid{CAND4-BT}; \notdetected).
+On the original decompositions, the two-disk galaxies required a bitorsion strength $\kappa_b\approx+\val{bt.one.kappa}$ ($+\val{bt.one.kappawide}$ on a wider grid), while the counter-rotating gas required the opposite sign (\testid{BT-ONE}; \notsupported); on the cleaned decompositions no strength is detected at all (\testid{CAND4-BT}; \notdetected).
 No bitorsion angle shape fits the gas--star angle data (\testid{BT-SHAPE}; \notsupported).
 Acting on stars only, bitorsion predicts that stars in galaxies with more opposed gas rotate faster; the measured coefficient is $\beta=\valpm{bt.p4.beta}$, \val{bt.p4.sigma}$\sigma$ below the predicted value (\testid{BT-PHASE4}; \notsupported), and the deficit survives matched controls ($\beta=\valpm{bt.oo2.beta}$; \testid{BT-OO2}), although the predicted value was later judged overstated, so that at the cleaned two-disk strength stars-only bitorsion is not excluded.
 
