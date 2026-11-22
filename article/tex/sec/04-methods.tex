@@ -1,1 +1,85 @@
-% 04-methods -- placeholder (Phase C will fill this; no prose yet)
+% 04-methods.tex -- Section 4 (article agent). DRAFT. Sources: packets 00 (registry, caveats), 03 (fitting, s, rules, gate, workflow), 09 (AI record).
+
+\subsection{Pre-registration}\label{sec:methods:prereg}
+Every test was written down before it was run: a pre-registration file stated the question, the data and cuts, the model or models, the statistic and the reading of each possible outcome, and it was committed to a version-controlled repository before the code that applied it was run on data.
+Results were committed afterwards; any later change to a rule was recorded as a deviation in the report concerned (\cref{app:errata}).
+Ideas tried after seeing the data are labelled exploratory, kept apart in \cref{app:exploratory}, marked \expl\ in the text and never counted as evidence.
+
+For all \val{prereg.docs.total} pre-registration documents, the commit that added the document precedes the commit that added its results (\val{prereg.docs.before_report} of \val{prereg.docs.total}); \cref{app:registry} lists both commits, with their times, for every test (\cref{fig:timeline}).
+Three caveats apply.
+Commit times are set by the committing machine and are evidence of order, not an independent timestamp; all pre-registration commits are on the branch pushed to the hosting service, whose push record and an archived snapshot \pending{John: archive DOI} provide external anchors.
+All data were public before the study; pre-registration fixed the analysis, not the data, and where summary properties of the data were known in advance this is stated in the pre-registration.
+The commits were made by the AI system that ran the analyses (\cref{sec:methods:ai}).
+
+\subsection{Fitting}\label{sec:methods:fitting}
+\paragraph{First round.}
+In the first round (Run~A) the mass-to-light ratios were fixed at their nominal values; in Run~B they varied per galaxy under a shared log-normal prior of width \val{method.ups.prior_dex}\,dex.
+The $\chi^2$ is the sum of squared differences between model and observed speeds, in units of the published errors.
+Universal constants were estimated by \val{method.cv.folds}-fold cross-validation by galaxy (fixed random seed \val{method.cv.seed}): fitted on four folds and scored on the fifth, so that every galaxy is scored once by constants it did not help to fit.
+Models with constants per galaxy (M1, M4) were fitted galaxy by galaxy and compared by the Bayesian information criterion.
+
+\paragraph{Profiled benchmark.}
+From the fifteenth chapter of the study on, each galaxy's nuisance parameters were profiled: a distance factor with a Gaussian prior of the published width (floor \val{method.prior.dist_floor}\,\%), the inclination with a Gaussian prior of the published width (floor \ang{\val{method.prior.inc_floor}}), and the logarithms of $\Ups_d$ and $\Ups_b$ with Gaussian priors of width \val{method.ups.prior_dex}\,dex around the nominal values, within bounds of three standard deviations (inclination between \ang{\val{method.profile.inc_lo}} and \ang{\val{method.profile.inc_hi}}; $\log\Ups$ within $\pm\val{method.profile.ups_bound_dex}$).\pending{chapter numbering: replace ``fifteenth chapter'' by a test reference}
+Observed speeds and errors are rescaled with the inclination and the model with the distance.
+Each galaxy is minimized from several fixed starting points, and $a_0$ is scanned on a \val{method.profile.a0grid}-point logarithmic grid refined by a parabola.
+An earlier version warm-started each galaxy from the previous solution, which made the totals depend on the evaluation order; it was replaced before the tests that use it (\cref{app:errata}).
+Profiling absorbs much of the per-galaxy error, so profiled $\chi^2$ values are far below fixed-nuisance ones; models are compared only on the same footing.
+
+\subsection{The acceptance scale}\label{sec:methods:scale}
+Rotation-curve $\chi^2$ values exceed the number of points for every model, including MOND, because some galaxies have very small errors.
+Differences in $\chi^2$ are therefore judged against the scale
+\begin{equation}\label{eq:scale}
+s=\frac{\chi^2_{\min}}{N_{\mathrm{pts}}-3}=\frac{\val{method.sweep.chi2min}}{\val{data.sparc.npts}-3}=\val{method.accept.s},
+\end{equation}
+the reduced $\chi^2$ at the best point of a pre-registered grid over $(\gc, n)$, with $a_0$ profiled at each point (the three fitted constants).
+A difference is ``consistent'' if $\Delta\chi^2\le5.99\,s$, the 95\,\% point for two parameters inflated by the excess scatter; several tests quote $\Delta\chi^2/s$.
+The scale is not calibrated on mocks.
+Mocks were used to validate the measurement of the intrinsic spread of $a_0$: true spreads of 0, 0.1 and 0.2\,dex were recovered as \val{method.sweep.mock0}, \val{method.sweep.mock1} and \val{method.sweep.mock2}\,dex.\pending{key the injected spreads}
+
+\subsection{Decision rules and outcome words}\label{sec:methods:outcomes}
+The first round's outcome rule had four conditions: held-out $\chi^2$/point within \val{method.check1.pct}\,\% of MOND's; no inner shortfall beyond \val{method.check2.nse} standard errors; a Tully--Fisher slope of four within two standard errors; and persistent misfit windows in no more than \val{method.check4.pp} percentage points more galaxies than MOND.
+Later tests stated their own rules; detections generally required $3\sigma$.
+Each pre-registered test is reported with one of six outcome words, each attached to the hypothesis it refers to (\cref{app:registry}):
+\supported\ (the rule's condition for the hypothesis was met);
+\notsupported\ (it was not);
+\notdetected\ (an effect was searched for and not found, and is reported as a bound);
+\cannottell\ (the data could not decide);
+\blocked\ (the test could not be run with the data or inputs available);
+and \emph{measurement} (a pre-registered measurement or derivation without a pass/fail prediction).
+Because the outcome word refers to the stated hypothesis, ``supported'' can count against a model: for example, an ordinary explanation of an effect can be supported (\cref{tab:tally}).
+
+\subsection{Number of tests}\label{sec:methods:tally}
+The study ran \val{tally.prereg.total} pre-registered tests and \val{tally.exploratory.total} exploratory analyses.
+\Cref{tab:tally} gives the outcomes by the kind of hypothesis tested: a claim of a model (\val{tally.type.modelclaim}), an ordinary or artefact explanation (\val{tally.type.alternative}), the robustness of an empirical effect (\val{tally.type.effect}), a pre-registered derivation (\val{tally.type.derivation}), a method check (\val{tally.type.method}) or a measurement (\val{tally.type.measurement}).
+With this many tests some outcomes near the thresholds will be due to chance; the decisive results of this article are far from their thresholds, and the marginal ones are identified as such where they are reported.
+
+\begin{table}[t]
+\centering
+\small
+\caption{Outcomes of the pre-registered tests, by the kind of hypothesis tested. Exploratory analyses (\val{tally.exploratory.total}) are not included.}
+\label{tab:tally}
+\begin{tabular}{@{}l r r r r r r r@{}}
+\toprule
+Hypothesis & Tests & Supp. & Not supp. & Not det. & Cannot tell & Blocked & Meas.\\
+\midrule
+Model claim & \val{tally.type.modelclaim} & \val{tally.type.modelclaim.supported} & \val{tally.type.modelclaim.notsupported} & \val{tally.type.modelclaim.notdetected} & \val{tally.type.modelclaim.cannottell} & \val{tally.type.modelclaim.blocked} & \val{tally.type.modelclaim.measurement}\\
+Alternative explanation & \val{tally.type.alternative} & \val{tally.type.alternative.supported} & \val{tally.type.alternative.notsupported} & \val{tally.type.alternative.notdetected} & \val{tally.type.alternative.cannottell} & \val{tally.type.alternative.blocked} & \val{tally.type.alternative.measurement}\\
+Empirical effect & \val{tally.type.effect} & \val{tally.type.effect.supported} & \val{tally.type.effect.notsupported} & \val{tally.type.effect.notdetected} & \val{tally.type.effect.cannottell} & \val{tally.type.effect.blocked} & \val{tally.type.effect.measurement}\\
+Derivation & \val{tally.type.derivation} & \val{tally.type.derivation.supported} & \val{tally.type.derivation.notsupported} & \val{tally.type.derivation.notdetected} & \val{tally.type.derivation.cannottell} & \val{tally.type.derivation.blocked} & \val{tally.type.derivation.measurement}\\
+Method & \val{tally.type.method} & \val{tally.type.method.supported} & \val{tally.type.method.notsupported} & \val{tally.type.method.notdetected} & \val{tally.type.method.cannottell} & \val{tally.type.method.blocked} & \val{tally.type.method.measurement}\\
+Measurement & \val{tally.type.measurement} & \val{tally.type.measurement.supported} & \val{tally.type.measurement.notsupported} & \val{tally.type.measurement.notdetected} & \val{tally.type.measurement.cannottell} & \val{tally.type.measurement.blocked} & \val{tally.type.measurement.measurement}\\
+\midrule
+All & \val{tally.prereg.total} & \val{tally.outcome.supported} & \val{tally.outcome.notsupported} & \val{tally.outcome.notdetected} & \val{tally.outcome.cannottell} & \val{tally.outcome.blocked} & \val{tally.outcome.measurement}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Symbolic gate}\label{sec:methods:gate}
+After four proposed terms were found, only after being run, to have no measurable effect, a gate was adopted: before any data were opened for a new term, a symbolic calculation had to show that it acts on a measurable quantity in a static, axisymmetric weak field, that its effect is not degenerate with an existing constant, and that every new constant is fixed by the theory or bounded by a sourced measurement.
+
+\subsection{Reproducibility and the use of AI}\label{sec:methods:ai}
+The data retrieval, all analysis code, the runs, the symbolic derivations, the pre-registration texts (drafted to the author's requests), the reports and the commits were produced by an AI system, Claude (Anthropic), used through Claude Code, under the direction of the author, who chose the questions and their order, approved each plan, pre-registration and software installation, asked for the checks and decided each stage.
+This article was drafted by a separate instance of the same system from the committed record.
+Checks built into the work were mock recoveries, symbolic limits and sanity gates; an independent review of the study was carried out midway \pending{John: state whether the review and any re-computation were done by people or by AI; do not claim human re-computation unless confirmed}.
+Every number in this article is read by script from committed result files, and every reference was checked against arXiv or its DOI record by script.
+C.~Desveaux supplied the theory and did not take part in the analyses \pending{John to confirm}.
