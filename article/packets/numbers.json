@@ -55,7 +55,7 @@
   "sig": 2,
   "kind": "count",
   "source": "csv:article/packets/prereg-documents.csv:prereg_before_report=*",
-  "commit": "",
+  "commit": "5450964b102cd6924111e9bad72873b8bf570834",
   "prereg": true,
   "test": "REGISTRY"
  },
@@ -70,7 +70,7 @@
   "sig": 2,
   "kind": "count",
   "source": "csv:article/packets/prereg-documents.csv:prereg_before_report=yes",
-  "commit": "",
+  "commit": "5450964b102cd6924111e9bad72873b8bf570834",
   "prereg": true,
   "test": "REGISTRY"
  },
