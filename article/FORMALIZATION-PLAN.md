@@ -114,3 +114,18 @@ Written 2026-11-22 at John's request. **Purpose:** prepare the findings for poss
 - No silent substitution of data or references; report failures exactly.
 - Existing study files are not changed; all new work goes in `article/`.
 - Nothing is sent, posted or submitted. The draft stays in the repository for John.
+
+## 6. Decisions by John (2026-11-22)
+
+- **Venue and layout: generalized, not tied to one journal.**
+  - **What it is:** a journal-neutral research article (standard article class, author–year citations).
+  - **How it is packaged:** as a **PDF** and as a **web article** (HTML from the same source, with rendered maths).
+  - **For a journalist reviewer:** a plain-language summary, a key-findings list, a "what is new / what is not" box, and a glossary.
+  - **Later:** it can be reformatted into a journal class.
+- **LaTeX approved.** TeX Live is installed by apt in the system, outside the repository, together with poppler-utils. **The visual formatting of the maths is paramount.**
+- **Visual verification required:**
+  - every compiled PDF page is rendered to an image and inspected;
+  - the HTML version is screenshotted and inspected;
+  - checks cover equations, figures, tables and boxes.
+
+  This is slower but required.
