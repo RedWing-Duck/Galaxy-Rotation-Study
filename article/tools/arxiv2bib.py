@@ -28,9 +28,13 @@ def get(url, tries=6):
 
 
 def tex(s):
-    import html
+    import html, re as _re
     s = " ".join(html.unescape(s).split())
-    for a, b in (("&", r"\&"), ("%", r"\%"), ("_", r"\_"), ("#", r"\#")):
+    parts = _re.split(r"(\$[^$]*\$)", s)          # leave inline maths untouched
+    if len(parts) > 1:
+        return "".join(p if p.startswith("$") else (" " if p[:1] == " " else "") + tex(p) + (" " if p[-1:] == " " else "") for p in parts)
+    for a, b in (("Λ", r"{$\Lambda$}"), ("σ", r"{$\sigma$}"), ("α", r"{$\alpha$}"), ("Ω", r"{$\Omega$}"), ("μ", r"{$\mu$}"),
+                 ("&", r"\&"), ("%", r"\%"), ("_", r"\_"), ("#", r"\#")):
         s = s.replace(a, b)
     return s
 

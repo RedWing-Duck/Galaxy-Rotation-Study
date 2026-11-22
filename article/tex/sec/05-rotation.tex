@@ -31,6 +31,13 @@ M3 predicts \valu{p9.t2.m3.pred}, leaving a residual of \valpmu{p9.t2.m3.resid} 
 M2 predicts \valu{p9.t2.m2.pred}, residual \valpmu{p9.t2.m2.resid} ($z=\val{p9.t2.m2.z}$).
 MOND's residual is \valpmu{p9.t2.m5.resid} ($z=\val{p9.t2.m5.z}$).
 The always-on boost is therefore \notsupported\ (\testid{P9-T2}; \cref{fig:innerboost}).
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.7\textwidth]{fig_innerboost}
+\caption{The inner-boost test (\testid{P9-T2}). Points: observed excess $v_{\mathrm{obs}}-v_b$ at the baryon-dominated points of SPARC; band: observed median and its standard error; lines: the median excess predicted by the worldline law with the Tully--Fisher scaling (M3) and with one universal flow speed (M2).}\label{fig:innerboost}
+\figalt{Scatter of observed minus baryonic speed against the Newtonian acceleration on a log axis; the points scatter around zero while two horizontal prediction lines lie well above.}
+\end{figure}
+
 
 \paragraph{The constant-pitch peak (T1).}
 H-01 predicts that the excess $E(r)=v^2-v_b^2$ (\cref{eq:h01}) rises to a single peak at $r=\ell$ and then falls, so that every threshold below the peak is crossed on one interval $(r_-,r_+)$ with $r_-r_+=\ell^2$.
@@ -114,7 +121,14 @@ and $n=2$ (``linear in torsion'') is not singled out, since $n=4$ changes the sc
 \paragraph{The switch: steepness, scale and variable.}
 A grid scan over $(\gc, n)$ with $a_0$ profiled (\cref{fig:switch}) could not pin down $\gc$, whose interval reaches the grid edge (\testid{SWEEP-B-GC}; \cannottell).
 By the rule's wording $n$ was measured (\testid{SWEEP-B-N}; \supported), but its best value lies at the grid edge, $n=\val{sweep.b.n}$; an in-sample preference for a gentler switch did not hold on unseen galaxies, where $n=1.25$ scores \val{gap3.n125.heldout} against \val{gap3.n2.heldout} for $n=2$ and \val{gap3.rar.heldout} for the RAR, a paired difference of \val{gap3.n125.diff} (95\,\% interval from \valrange{gap3.n125.diff}) that is only suggestive (\testid{GAP3-N}; \cannottell).
-Taken with the Milky Way and Solar-System constraints (\cref{sec:beyond}), switch steepnesses between about 1.5 and 3 remain allowed.\pending{key the 1.5--3 range}
+Taken with the Milky Way and Solar-System constraints (\cref{sec:beyond}), switch steepnesses between about \val{switch.n.lo} and \val{switch.n.hi} remain allowed.
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.62\textwidth]{fig_switch}
+\caption{In-sample $\chi^2$ over the switch scale $\gc$ and steepness $n$ on SPARC, with $a_0$ profiled at each grid point, relative to the best point and in units of the acceptance scale $s$ (\cref{eq:scale}). The contour marks $\Delta\chi^2=5.99\,s$. Re-plotted from the pre-registered grid scan (visualization only); the preference for the edge $n$ was not confirmed on held-out galaxies (\testid{GAP3-N}).}\label{fig:switch}
+\figalt{Heat map of chi-squared differences over a grid of switch scale (vertical, log) and steepness (horizontal); the minimum lies at the lowest steepness and lowest switch scale, with a small acceptance contour around it.}
+\end{figure}
+
 The ratio of the switch scale to $a_0$ is better determined.
 With $n=2$ the best ratio is $\gc/a_0=\val{s2b1.n2.ratio}$ (interval \valrange{s2b1.n2.ratio} at $\Delta\chi^2\le4s$), and with $n=1.5$ it is \val{s2b1.n15.ratio} (\valrange{s2b1.n15.ratio}); a secondary minimum lies at \val{s2b1.n2.second.ratio} ($\Delta\chi^2/s=\val{s2b1.n2.second.dchi2s}$).
 The value $\gc/a_0=\pi$, suggested by the helix geometry, is excluded by the pre-registered rule (\testid{S2-B1}; \notsupported).
@@ -143,7 +157,7 @@ The full field equation does not account for the weak features either: \val{ph3b
 The study's reading is that the mass models, rather than the law, are the most likely cause of the weak features.
 
 \subsection{The Milky Way}\label{sec:rot:mw}
-The Milky Way's circular-speed curve from Gaia DR3 \parencite{Ou2024,Jiao2023} is measured to large radii and declines beyond about \SI{19}{kpc}\pending{key or cite the 19--27 kpc decline range}; we use \textcite{Ou2024} with the B2 baryon model as primary and the other combinations as cross-checks.
+The Milky Way's circular-speed curve from Gaia DR3 \parencite{Ou2024,Jiao2023} is measured to large radii and declines between about \valu{mw.p9.decline.lo} and \valu{mw.p9.decline.hi}; we use \textcite{Ou2024} with the B2 baryon model as primary and the other combinations as cross-checks.
 
 \paragraph{The Phase~9 models.}
 The pre-registered Phase~9 comparison was report-only (\testid{P9-T5-MW}; outcome: measurement).
@@ -157,7 +171,7 @@ A later pre-registered test asked whether this misfit is more than ordinary gala
 With the mass-to-light ratio profiled and the profiled switch constants (\cref{tab:constants}), the Milky Way's own $a_0$ is \valu{mwt.a0}, within the SPARC distribution ($z=+\val{mwt.z}$), and the same holds in all four data and baryon combinations: the tension is ordinary scatter (\testid{MW-TENSION}; \supported).
 
 \paragraph{The outer drop\expl.}
-In exploratory analyses\expl, the steep outer decline survives when only data within \SI{22}{kpc}\pending{key 22 kpc} are used: the extra drop beyond $r_\ast=\valu{mw.drop.rstar}$ is \valpm{mw.drop.extra}, and only \val{mw.drop.pct}\,\% of comparable SPARC galaxies have a steeper one (\val{mw.drop.pct_lo}--\val{mw.drop.pct_hi}\,\% across data and baryon variants).\pending{coordinator: exact definition of the ``extra drop'' and of $r_\ast$}
+In exploratory analyses\expl, the steep outer decline survives when only data within \valu{mw.drop.rlimit} are used. Defining the escape-point radius $r_\ast=2\sqrt{GM_b/a_0}$ (\valu{mw.drop.rstar} for the Milky Way) and the extra drop as how much faster the observed curve falls beyond $r_\ast$ than the visible matter implies, measured against MOND's relation as a neutral baseline, the Milky Way's extra drop is \valpm{mw.drop.extra}, and only \val{mw.drop.pct}\,\% of comparable SPARC galaxies have a steeper one (\val{mw.drop.pct_lo}--\val{mw.drop.pct_hi}\,\% across data and baryon variants).
 It is not a universal edge: a drop at $r_\ast$ worsens SPARC ($\chi^2$/point \val{esc.chi2.rstar}, against \val{esc.chi2.none} with no drop, over \val{esc.nbeyond} galaxies with data beyond $r_\ast$), and galaxy type does not explain it: Milky-Way-like spirals do not show it, and the weak dependence on type across \val{type.n} galaxies (Kruskal--Wallis $p=\val{type.p}$) points the other way.
 The one pre-registered test of a cause, the galaxy's environment, found none: grouped minus isolated galaxies differ by \valpm{env.grouped.diff} in extra drop and strongly minus weakly tidally perturbed ones by \valpm{env.tidal.diff}, against \val{env.mw.extra} for the Milky Way (\testid{ENV-DROP}; \val{env.n} galaxies; \notdetected).
 The pre-registered match to MaNGA yielded too few galaxies, so the pre-registered substitute group catalogue \parencite{Kourkchi2017} was used.
@@ -168,14 +182,14 @@ The Milky Way's outer drop therefore remains unexplained by type or environment;
 For the \val{dsph.n} non-rotating dwarfs of the Local Group \parencite{McConnachie2012}, the switched-law pre-registration required the median ratio of observed to predicted mass to lie within a factor of two of unity after the strength $\epsilon_h$ of the handed term had been fixed on the classical dwarfs.
 The median ratio is \val{sw.dwarfs.median}, so the rule is \supported\ (\testid{SW-DWARFS}), with $\epsilon_h=\val{sw.dwarfs.epsh}$ (range \valrange{sw.dwarfs.epsh}).
 The pass depends on this fitted term: without it the median ratio is \val{sw.dwarfs.median_eps0}.
-The rule named 20 classical dwarfs; the coded selection by stellar mass gives \val{sw.dwarfs.nclassical} (\cref{app:errata}).
+The rule read \prerule{Dwarfs (all 34) median observed/predicted between 0.5 and 2 after fixing $\epsilon_h$ on the 20 classical dwarfs.}; the coded selection by stellar mass gives \val{sw.dwarfs.nclassical} classical dwarfs (\cref{app:errata}).
 Adding the AQUAL-type external field of the Milky Way or M31 makes the dwarf spheroidals worse, not better: the median miss rises from \val{dsph.isolated} to \val{dsph.rule}, which meets the pre-registered criterion for ``the external-field rule worsens the dwarfs'', so the external-field rule is \notsupported\ by these systems (\testid{DSPH-EFE}).
 This tension between MOND's external-field effect and some dwarf spheroidals is known \parencite{McGaugh2013a,McGaugh2013b}.\pending{Phase D: confirm these discuss the EFE tension}
 
 \paragraph{The slow rotating dwarfs.}
 Seven dwarfs in SPARC (the ``slow dwarfs'') rotate more slowly than the law predicts.
 Their environment's external field, from the catalogue of \textcite{Chae2020}, explains \val{ph3a.n_explained} of them, short of the pre-registered five (\testid{PH3A-EFE}; \notsupported); the control sample's held-out score changed by \val{ph3a.control.rel}\,\% at the time, an improvement, but that improvement did not survive profiling (\cref{sec:rot:switched}).
-Corrections for pressure support (asymmetric drift) explain \val{oo4.n_explained} of the seven (\testid{OO4-PRESSURE}; \notsupported), and adding the external field brings at most three\pending{key the 3 of 7}.
+Corrections for pressure support (asymmetric drift) explain \val{oo4.n_explained} of the seven (\testid{OO4-PRESSURE}; \notsupported), and adding the external field as well brings at most \val{oo4.n_with_efe} (exploratory\expl).
 UGC~7577 and CamB remain far from the law; distance, inclination and non-circular motions have not been checked for them.
 
 \subsection{What sources the extra pull}\label{sec:rot:source}

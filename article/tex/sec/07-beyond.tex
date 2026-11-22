@@ -6,6 +6,33 @@ Two versions of the law appear.
 As a point-by-point (algebraic) law it describes rotation curves; as the weak-field limit of the teleparallel action (the AQUAL form, \cref{eq:aqual}) it also implies an external-field effect, the dependence of a system's internal dynamics on the field of its surroundings.
 A third, ``rule~$\mathcal{W}$'' (\cref{eq:wholefield}), lets the surroundings enter only as one field strength per bound system; it was constructed to remove the external-field tide that the AQUAL form produces (\cref{sec:disc:routes}).
 
+\begin{table}[t]
+\centering
+\small
+\caption{The working law beyond rotation curves (published constants unless stated).}
+\label{tab:beyond}
+\begin{tabularx}{\textwidth}{@{}l X X l@{}}
+\toprule
+System & Prediction & Measurement & Outcome\\
+\midrule
+Lensing, disk lenses & $a_0$ consistent with rotation curves & $a_0=\valu{lens.disk.a0}$, $p=\val{lens.disk.p}$ & \supported\\
+Lensing efficiency & $\eta=1$ & $\eta=\valpm{light.eta}$ & \supported\\
+Lensing/rotation & one efficiency at all radii & slope $\valpm{lensrot.slope}$ per dex & \notsupported\\
+Wide binaries, rule $\mathcal{W}$ & relative boost \val{wb.boost.wpred} & \valpm{wb.boost.gammarel} & \notsupported\\
+Wide-binary isotropy & AQUAL ratio \val{l3b.aqual.lo}--\val{l3b.aqual.hi} & \valpm{l3b.ratio} & isotropy \supported\\
+Pal~14 dispersion & \valu{gc.pal14.u14.law}--\valu{gc.pal14.u25.law} & \valpmu{gc.pal14.obs} & \notsupported\\
+Pal~4 dispersion & \valu{gc.pal4.u14.law}--\valu{gc.pal4.u25.law} & \valpmu{gc.pal4.obs} & \notsupported\\
+Solar System (AQUAL tide) & $Q_2=\valu{q2.pred}$ & Cassini, $\val{q2.sigma}\sigma$ away & \notsupported\\
+Local Group turnaround & \valu{lg.pred.lo}--\valu{lg.pred.hi} & \valpmu{lg.obs} & \notsupported\\
+Clusters at $r_{500}$ & all mass & \val{r8.cl.q500} times more needed & \notsupported\\
+Expansion, baryons only & DESI matter density & $\val{r8.exp.sigma}\sigma$ off & \notsupported\\
+Microwave background & Planck TT & $\Delta\chi^2=\val{r8.cmb.dchi2}$ & \notsupported\\
+$a_0$ and $H(z)$ & $a_0\propto H(z)$ & excluded at $\val{hz.p1sigma}\sigma$ & \notsupported\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+
 \subsection{Weak gravitational lensing}\label{sec:beyond:lensing}
 The weak-lensing radial acceleration relation of isolated KiDS lenses \parencite{Brouwer2021} probes the extra pull far beyond the last rotation-curve point.
 For disk-like lenses the law predicts it with nothing adjusted: the acceleration scale that lensing prefers, $a_0=\valu{lens.disk.a0}$, lies within the rotation-curve range, and the fit is acceptable ($\chi^2=\val{lens.disk.chi2}$ for seven bins, $p=\val{lens.disk.p}$; \testid{LENS-DISK}; \supported).
@@ -37,7 +64,7 @@ Direct fits to the dispersions of several diffuse clusters exclude both the law 
 \subsection{The Solar System}\label{sec:beyond:solar}
 As a point-by-point law the switched law is harmless in the Solar System: its extra acceleration at Saturn is \valu{sw.solar.saturn} (\testid{SW-SOLAR}; \supported).
 The AQUAL form is not, because the Galaxy's external field makes the Sun's own field anisotropic and produces a quadrupole tide \parencite{Milgrom2009,BlanchetNovak2011}.
-It predicts $Q_2=\valu{q2.pred}$, against the Cassini bound $Q_2=\valpmu{q2.cassini}$ \parencite{Hees2014}, about $\val{q2.sigma}\sigmaunit$ away (\testid{Q2-CASSINI}; \notsupported).
+It predicts $Q_2=\valu{q2.pred}$, against the Cassini measurement $Q_2=\valu{q2.cassini}$, with an uncertainty of the same size \parencite{Hees2014}\pending{ledger: valpmu fails for exponent values (q2.cassini)}, about $\val{q2.sigma}\sigmaunit$ away (\testid{Q2-CASSINI}; \notsupported).
 No steeper or shifted switch rescues it: the switches acceptable on galaxies give $Q_2$ from \valu{steep.q2.lo} to \valu{steep.q2.hi}, and the best of the \val{steep.npass} settings that pass Cassini is worse on galaxies by $\Delta\chi^2/s=\val{steep.best.dchi2s}$ (\testid{STEEP-CASSINI}; \notsupported).
 The tension between the RAR and the Solar-System quadrupole in MOND is known \parencite{Hees2016,Desmond2024}.
 

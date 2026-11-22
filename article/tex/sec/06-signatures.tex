@@ -8,6 +8,32 @@ None of them was detected.
 Because the theory does not fix the size of most of these effects, each null result is given as a bound on the effect's size, not as a refutation.
 Handedness is measured by the strength $\epsilon_h$ of the handed term in \cref{eq:law}, $k=1+h\,\epsilon_h$, with $h=+1$ for material rotating with the field and $-1$ against it; $\epsilon_h=0$ means no handedness.
 
+\begin{table}[t]
+\centering
+\small
+\caption{Predictions distinctive of HFT and their tests. Bounds are 95\,\%. ``Translation'': the testers' operationalization (\cref{sec:theories:hft}).}
+\label{tab:claims}
+\begin{tabularx}{\textwidth}{@{}l X X l@{}}
+\toprule
+Claim & Tests & Result & Outcome\\
+\midrule
+Always-on inner boost & \testid{P9-T2} & residual $z=\val{p9.t2.m3.z}$ (M3) & \notsupported\\
+Constant-pitch peak & \testid{P9-T1} & no galaxy shows it & \notsupported\\
+Local handedness & \testid{P11-S1}, \testid{HAND-CLEAN}, \testid{SW-COUNTER} & $\epsilon_h$ from \val{hand.clean.lo} to $+\val{hand.clean.hi}$ & \notdetected\\
+Cosmic handedness & \testid{P11-S3}, \testid{RT4-BALANCE} & $|\epsilon_h|<\val{p11s3.bound}$ & \notdetected\\
+Vertical handed push & \testid{GAIA-HEIGHT}, \testid{GAIA-OO6} & below \val{gaia.bound}\,$a_0$ & \notdetected\\
+Gas--star angle effect & \testid{GAS-HAND-DET}, \testid{PH13-SIN}, \testid{PH13-COS}, \testid{PH14-COS}, \testid{DT2-POLAR} & no shape survives; polar deficit below \valu{dt2.d95} & \notsupported\\
+Field memory & \testid{MEMORY} & below \val{mem.limit_lo}--\val{mem.limit_hi}\,\% in speed & \notdetected\\
+Corkscrew LMC wake & \testid{LMC-KG}, \testid{LMC-RRL}, \testid{MW-REBUILD} & no winding or handed asymmetry & \notdetected\\
+Bitorsion & \testid{BT-ONE}, \testid{BT-SHAPE}, \testid{BT-PHASE4}, \testid{CAND4-BT} & no consistent strength & \notsupported\\
+Eight discrete classes & exploratory\expl & no preference found & ---\\
+Eight-dimensional planes & \testid{PH14-8D} & no effect without a coupling rule & \blocked\\
+Whole-field rule (author's later claim) & \testid{W-RULE}, \testid{S2-B2}, \testid{S2-B5} & meets local requirements; fails wide binaries and Pal~4/Pal~14 & \notsupported\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+
 \subsection{Handedness}\label{sec:sig:hand}
 
 \paragraph{Two stellar disks in one galaxy.}
@@ -17,7 +43,7 @@ The switched law with its handed term does not predict both gaps within $2\sigma
 In \val{p11s1.ngal} MaNGA galaxies with two separable counter-rotating stellar disks, the joint fit gave $\epsilon_h=\valpm{p11s1.epsh}$ (\testid{P11-S1}; \notdetected).
 After a sign error in the asymmetric-drift correction was found and fixed, it is \valpm{p11s1.erratum.epsh} (95\,\% interval \val{p11s1.erratum.lo} to $+\val{p11s1.erratum.hi}$; \cref{app:errata}).
 Taking the disk that co-rotates with the ionized gas as the reference instead gives \valpm{p11s1.gas.epsh}, of the opposite sign and also not a detection.
-The final local value, from the refit with physical bounds on \val{td.br.n} galaxies, is $\epsilon_h=\valpm{hand.clean.epsh}$, with a 95\,\% interval from \val{hand.clean.lo} to $+\val{hand.clean.hi}$ (\testid{HAND-CLEAN}; a pre-registered measurement): zero lies well inside the range, so no local handedness is detected.\pending{key td.br.n (95 galaxies)}
+The final local value, from the refit with physical bounds on \val{td.br.n} galaxies, is $\epsilon_h=\valpm{hand.clean.epsh}$, with a 95\,\% interval from \val{hand.clean.lo} to $+\val{hand.clean.hi}$ (\testid{HAND-CLEAN}; a pre-registered measurement): zero lies well inside the range, so no local handedness is detected.
 
 \paragraph{Cosmic handedness.}
 If the field had one handedness across the sky, galaxies spinning one way about some axis would rotate faster at their outer edges than those spinning the other way.
@@ -47,6 +73,13 @@ A pre-registered test of whether evenly matched counter-rotating disks cancel fo
 Tested on \val{td.repl.n} new galaxies, the trend replicated strongly ($\rho=\val{td.repl.rho}$, $p=\val{td.repl.p}$; \testid{TD-REPL}).
 A later audit found that \val{td.oo1.bad} of the \val{td.oo1.total} stored disk decompositions held an unphysical component; after removing them the correlation is $\rho=\val{td.oo1.rho}$ ($p=\val{td.oo1.p}$, \val{td.oo1.n} galaxies; \testid{TD-OO1}; measurement), substantially weaker.
 The definitive refit, with physical limits built into the two-component fit, gives $\rho=\val{td.br.new.rho}$ ($p=\val{td.br.new.p}$) in the new galaxies alone, which the pre-registered rule reads as ``partly'' replicated (\testid{TD-BOUNDED}; \cannottell), $\val{td.br.orig.rho}$ in the original \val{p11s1.ngal}, and $\val{td.br.pooled.rho}$ ($p=\val{td.br.pooled.p}$) pooled (\cref{fig:twodisk}).
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.62\textwidth]{fig_twodisk}
+\caption{The two-disk effect in the final, bounded refit: per-galaxy speed-difference parameter against the light split between the two counter-rotating disks, for the pooled sample. Several galaxies lie at the limits of the fitted range. Drawn from the committed refit results (\testid{TD-BOUNDED}).}\label{fig:twodisk}
+\figalt{Scatter of a per-galaxy speed parameter against light split; a weak downward trend with many points at the upper and lower limits of the range.}
+\end{figure}
+
 
 Ordinary explanations were tested one by one, each with a rule fixed in advance.
 The decomposition itself does not produce the trend in mock spectra with equal-gravity disks (\testid{TD-MOCK}), nor does a mismatch of stellar templates (\testid{TD-TEMPLATE}); it does not depend on inclination (\testid{TD-INCL}) and is not explained by lopsidedness (\testid{TD-LOPSIDED}): each of these explanations is \notsupported.

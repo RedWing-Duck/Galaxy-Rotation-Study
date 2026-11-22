@@ -24,7 +24,7 @@ with $H_0=\val{model.nfw.h0}$\,\si{km.s^{-1}.Mpc^{-1}}, $V_{200}$ from \valrange
 g=\frac{\gN}{1-\exp\!\left(-\sqrt{\gN/a_0}\right)},
 \end{equation}
 with one universal acceleration scale $a_0$ \parencite{Milgrom1983a,Famaey2012}.
-In later tests MOND also appears with the ``simple'' interpolation function, $g=\tfrac12\gN\bigl(1+\sqrt{1+4a_0/\gN}\bigr)$ \parencite{FamaeyBinney2005}.\pending{add FamaeyBinney2005 to refs}
+In later tests MOND also appears with the ``simple'' interpolation function, $g=\tfrac12\gN\bigl(1+\sqrt{1+4a_0/\gN}\bigr)$ \parencite{FamaeyBinney2005}.
 The external-field effect, by which a system's internal dynamics depend on the field of its surroundings, follows in MOND from the nonlinear field equation \parencite{Bekenstein1984,Milgrom2010}; its algebraic version used here takes the environmental field of each SPARC galaxy from \textcite{Chae2020}.
 Moffat's scalar--tensor--vector gravity \parencite{Moffat2006,MoffatRahvar2013} was tried as an exploratory benchmark\expl.
 
@@ -73,7 +73,11 @@ The constants fitted on SPARC (``published constants'') are $a_0=\valu{law.publi
 In weak fields the switch can be written as a function of the teleparallel torsion scalar, $T\propto g^2$, so that $n=2$ is a switch linear in $T$ (\testid{TA-TORSION}; \cref{sec:rot:switched}).
 
 \paragraph{Field-equation (AQUAL) form.}
-As the weak-field limit of a teleparallel action $S=-(1/2\kappa)\int e\,f(T)\,\dd^4x$, with $\kappa=8\pi G/c^4$ \parencite{Bengochea2009,Linder2010,Cai2016,Bahamonde2023}, the law becomes an AQUAL-type equation \parencite{Bekenstein1984},
+The law can be read as the weak-field limit of a teleparallel action \parencite{Bengochea2009,Linder2010,Cai2016,Bahamonde2023},
+\begin{equation}\label{eq:action}
+S=-\frac{1}{2\kappa}\int e\,f(T)\,\dd^4x,\qquad \kappa=\frac{8\pi G}{c^4},
+\end{equation}
+where $e$ is the determinant of the tetrad. In that limit it becomes an AQUAL-type equation \parencite{Bekenstein1984},
 \begin{equation}\label{eq:aqual}
 \nabla\cdot\bigl[\mu(|\nabla\Phi|)\,\nabla\Phi\bigr]=4\pi G\rho,
 \end{equation}

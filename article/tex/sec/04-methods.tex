@@ -10,12 +10,19 @@ Three caveats apply.
 Commit times are set by the committing machine and are evidence of order, not an independent timestamp; all pre-registration commits are on the branch pushed to the hosting service, whose push record and an archived snapshot \pending{John: archive DOI} provide external anchors.
 All data were public before the study; pre-registration fixed the analysis, not the data, and where summary properties of the data were known in advance this is stated in the pre-registration.
 The commits were made by the AI system that ran the analyses (\cref{sec:methods:ai}).
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.9\textwidth]{fig_timeline}
+\caption{Commit times of each pre-registered test's pre-registration (circles) and result (squares), in order of pre-registration. Every result follows its pre-registration. Times are those recorded by git (\cref{sec:methods:prereg}).}\label{fig:timeline}
+\figalt{Timeline over the study period; each test is a short horizontal segment from a circle (pre-registration) to a square (result), always left to right.}
+\end{figure}
+
 
 \subsection{Fitting}\label{sec:methods:fitting}
 \paragraph{First round.}
 In the first round (Run~A) the mass-to-light ratios were fixed at their nominal values; in Run~B they varied per galaxy under a shared log-normal prior of width \val{method.ups.prior_dex}\,dex.
 The $\chi^2$ is the sum of squared differences between model and observed speeds, in units of the published errors.
-Universal constants were estimated by \val{method.cv.folds}-fold cross-validation by galaxy (fixed random seed \val{method.cv.seed}): fitted on four folds and scored on the fifth, so that every galaxy is scored once by constants it did not help to fit.
+Universal constants were estimated by \val{method.cv.folds}-fold cross-validation by galaxy (fixed random seed {\sisetup{group-digits=none}\val{method.cv.seed}}): fitted on four folds and scored on the fifth, so that every galaxy is scored once by constants it did not help to fit.
 Models with constants per galaxy (M1, M4) were fitted galaxy by galaxy and compared by the Bayesian information criterion.
 
 \paragraph{Profiled benchmark.}
@@ -73,6 +80,13 @@ All & \val{tally.prereg.total} & \val{tally.outcome.supported} & \val{tally.outc
 \bottomrule
 \end{tabular}
 \end{table}
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{fig_ladder}
+\caption{Outcomes of the \val{tally.prereg.total} pre-registered tests, by the scale of the system tested. Numbers in the bars are counts; the outcome word refers to each test's stated hypothesis, which may be a model's claim or an ordinary explanation (\cref{tab:tally,app:registry}). Drawn from the registry file.}\label{fig:ladder}
+\figalt{Horizontal stacked bars, one per scale from the Solar System to cosmology, showing how many pre-registered tests were supported, not supported, not detected, undecided, blocked or measurements. Disk galaxies have by far the most tests.}
+\end{figure}
+
 
 \subsection{Symbolic gate}\label{sec:methods:gate}
 After four proposed terms were found, only after being run, to have no measurable effect, a gate was adopted: before any data were opened for a new term, a symbolic calculation had to show that it acts on a measurable quantity in a static, axisymmetric weak field, that its effect is not degenerate with an existing constant, and that every new constant is fixed by the theory or bounded by a sourced measurement.

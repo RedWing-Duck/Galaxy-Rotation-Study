@@ -1,1 +1,33 @@
-% 01-introduction -- placeholder (Phase C will fill this; no prose yet)
+% 01-introduction.tex -- Section 1 (article agent). DRAFT.
+
+Disk galaxies rotate faster in their outer parts than their visible stars and gas can account for under Newtonian gravity \parencite{Begeman1991,SandersMcGaugh2002}.
+The discrepancy is not random: at every radius of every rotationally supported galaxy, the observed acceleration $\gobs$ is closely predicted by the Newtonian acceleration $\gN$ of the visible matter alone, the radial acceleration relation \parencite{McGaugh2016,Lelli2017}, and the total visible mass predicts the flat rotation speed through the baryonic Tully--Fisher relation \parencite{McGaugh2000,Lelli2016btfr}.
+Modified Newtonian dynamics (MOND) predicted both relations with one acceleration scale $a_0$ \parencite{Milgrom1983a,Milgrom1983b,Famaey2012,McGaugh2020}; in the standard cosmological model they must emerge from galaxy formation in dark-matter haloes \parencite{Keller2017,Ludlow2017,Navarro2017}.
+Whether $a_0$ is universal \parencite{Li2018,Rodrigues2018,McGaugh2018,Kroupa2018,Marra2020,Stiskalek2023}, what form the relation takes \parencite{Desmond2023}, and how a MOND-type law could arise from a relativistic theory \parencite{Bekenstein2004,Skordis2021,Moffat2006,FinchSaid2018} remain open questions; and beyond galaxies MOND-type laws face long-standing difficulties in clusters, the Solar System and cosmology \parencite{Famaey2012,BanikZhao2022}.
+
+This article reports a set of pre-registered tests of such laws against public data, motivated by one proposal in particular.
+Helix Field Theory (HFT; \cite{Desveaux2026}) holds that space carries a rotating, twisting structure whose torsion contributes to gravity.
+It has not been published with equations or tested before, as far as we could find (\cref{app:novelty}).
+We translated it into rotation laws, tested those against galaxy rotation curves alongside MOND, a dark-matter halo and other models, and, when the helix laws failed, followed the MOND-like working law that replaced them to see where it succeeds and where it fails, from the Solar System to the microwave background.
+Every test was written down and committed before it was run, and every outcome is reported, whether or not it supports the model concerned; in astronomy such pre-registration is rare, though blind analyses are well established \parencite{KleinRoodman2005,Muir2020,Asgari2021,Wong2020}, and a pre-planned analysis of wide binaries is a close precedent \parencite{Banik2021,Banik2024}.
+
+The working theories are defined in \cref{sec:theories}, the data in \cref{sec:data} and the methods, including the pre-registration and its evidence, in \cref{sec:methods}.
+\Cref{sec:rotation} reports the rotation-curve tests, \cref{sec:signatures} the predictions distinctive of HFT, and \cref{sec:beyond} the extensions beyond rotation curves; \cref{sec:discussion} discusses what survives, the attempts at a relativistic completion and the observations that remain unexplained.
+
+\begin{novelbox}
+\textbf{What is new.}
+\begin{itemize}
+\item The first quantitative tests of Helix Field Theory, to our knowledge: its original rotation laws fail, and none of its distinctive predictions is detected; each null result is given as a bound.
+\item A set of \val{tally.prereg.total} tests, each pre-registered with its reading, reported with every outcome.
+\item A MOND-type law with a strong-field cut-off, tested from the Solar System to cosmology, with its constants fixed on rotation curves.
+\item Bounds on galaxy handedness from rotation speeds: local, cosmic ($|\epsilon_h|<\val{p11s3.bound}$) and vertical.
+\item Candidate observations not explained by any tested model: the Milky Way's steep outer decline; a modest, partly replicated two-disk effect; a trend in the ratio of lensing to rotation at large radii.
+\end{itemize}
+\textbf{What is not new.}
+\begin{itemize}
+\item That a MOND-type law fits rotation curves, predicts weak lensing around disk galaxies and needs gas to count fully: these confirm published results.
+\item That such laws fail in clusters, the Local Group and the microwave background, and that the AQUAL form conflicts with the Solar-System quadrupole: these are known problems of MOND.
+\item The two-disk effect may be ordinary: a plausible error in the correction for random motions can explain it (\cref{sec:sig:twodisk}).
+\end{itemize}
+\pending{Phase D: every item to be confirmed by NOVELTY-AUDIT.md before release}
+\end{novelbox}
