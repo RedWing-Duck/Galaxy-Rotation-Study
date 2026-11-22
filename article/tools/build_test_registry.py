@@ -1,0 +1,60 @@
+"""Test registry builder (Phase B). Parses the test cards in article/packets/NN-*.md and writes
+article/packets/test-registry.csv. Commit hashes and UTC times are looked up from git (never typed by hand):
+  prereg commit = first commit that added the card's `prereg:` file; result commit = first commit that added its `result:` file.
+Card format (one per test, under '## Pre-registered results' or '## Exploratory results'):
+  ### <TEST-ID>: <question>
+  - chapter: <WHERE-WE-ARE-NOW chapter number(s)>
+  - scale: <...>
+  - prereg: <path>            (exploratory cards: "none")
+  - result: <path>
+  - outcome: <supported | not supported | not detected | cannot tell | blocked | exploratory>
+  - erratum: <none | text>
+Usage: python3 article/tools/build_test_registry.py"""
+import csv, glob, os, re, subprocess
+ROOT = subprocess.check_output(["git", "rev-parse", "--show-toplevel"], text=True).strip()
+OUT = os.path.join(ROOT, "article", "packets", "test-registry.csv")
+OUTCOMES = {"supported", "not supported", "not detected", "cannot tell", "blocked", "exploratory"}
+
+
+def first(path):
+    if not path or path == "none": return "", ""
+    s = subprocess.check_output(["git", "-C", ROOT, "log", "--diff-filter=A", "--format=%H", "--", path], text=True).split()
+    if not s: raise SystemExit(f"not committed: {path}")
+    h = s[-1]
+    t = subprocess.check_output(["git", "-C", ROOT, "show", "-s", "--date=format-local:%Y-%m-%dT%H:%M:%SZ", "--format=%cd", h],
+                                text=True, env={**os.environ, "TZ": "UTC"}).strip()
+    return h, t
+
+
+def main():
+    rows = []
+    for f in sorted(glob.glob(os.path.join(ROOT, "article", "packets", "[0-9][0-9]*-*.md"))):
+        txt = open(f, encoding="utf-8").read(); section = ""
+        for block in re.split(r"(?m)^(?=## |### )", txt):
+            if block.startswith("## "): section = block.splitlines()[0][3:].strip().lower(); continue
+            if not block.startswith("### ") or section.startswith("disclosures"): continue
+            m = re.match(r"### ([A-Z0-9][A-Za-z0-9.\-]*): (.+)", block.splitlines()[0])
+            if not m: continue
+            fld = dict(re.findall(r"(?m)^- ([a-z ]+): (.+)$", block))
+            oc = fld.get("outcome", "").strip().lower()
+            if oc not in OUTCOMES: raise SystemExit(f"{os.path.basename(f)} {m.group(1)}: bad outcome '{oc}'")
+            ph, pt = first(fld.get("prereg", "none").strip().strip("`"))
+            rh, rt = first(fld.get("result", "none").strip().strip("`"))
+            if ph and rt and pt > rt: raise SystemExit(f"{m.group(1)}: pre-registration committed after result")
+            rows.append(dict(test_id=m.group(1), packet=os.path.basename(f)[:2], chapter=fld.get("chapter", ""), scale=fld.get("scale", ""),
+                             question=m.group(2).strip(), outcome=oc, exploratory="yes" if section.startswith("exploratory") else "no",
+                             prereg_file=fld.get("prereg", ""), prereg_commit=ph, prereg_utc=pt,
+                             result_file=fld.get("result", ""), result_commit=rh, result_utc=rt,
+                             erratum="no" if fld.get("erratum", "none").strip() == "none" else "yes"))
+    ids = [r["test_id"] for r in rows]
+    dup = {i for i in ids if ids.count(i) > 1}
+    if dup: raise SystemExit(f"duplicate test IDs: {sorted(dup)}")
+    with open(OUT, "w", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=["test_id", "packet", "chapter", "scale", "question", "outcome", "exploratory", "prereg_file",
+                                           "prereg_commit", "prereg_utc", "result_file", "result_commit", "result_utc", "erratum"])
+        w.writeheader(); w.writerows(rows)
+    print(f"{len(rows)} tests -> {OUT}")
+
+
+if __name__ == "__main__":
+    main()

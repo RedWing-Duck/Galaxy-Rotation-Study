@@ -129,3 +129,13 @@ Written 2026-11-22 at John's request. **Purpose:** prepare the findings for poss
   - checks cover equations, figures, tables and boxes.
 
   This is slower but required.
+
+## 7. Correction and decisions (2026-11-22, after Phase A)
+
+- **Correction to §1 "Models compared":** the statement that dark-matter halo fits were not done was wrong. The Phase 9 tests (Chapters 1–2, `PREREGISTRATION.md`, `report/phase9_passfail.md`) benchmarked every model against visible matter alone, an NFW halo and the RAR/MOND form. The later chapters (8 onward) compared laws within the MOND-like family and did not refit halos. The article must say exactly that.
+- **John's decisions:**
+  - **Author:** John Holder alone. Clinton Desveaux is credited for the theory in the text and acknowledgements.
+  - **HFT citation:** Desveaux's public essay ("Desveaux's Theory of Helix Fields", Unpublished.ca, 14 Jan 2026). The equations used from the October 2026 version are cited as a private communication, pending Clinton's agreement.
+  - **Pre-registration evidence:** commit hashes and UTC times in an appendix. The article states that the repository will be archived with a DOI (for example Zenodo). Archiving is John's step, and nothing is done now.
+  - **Spelling:** US.
+- **make4ht/tex4ht** (texlive-extra-utils, texlive-plain-generic, tex4ht) is installed by apt, under the LaTeX approval, for the HTML route.

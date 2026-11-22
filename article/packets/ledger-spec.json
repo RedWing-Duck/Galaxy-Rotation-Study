@@ -1,0 +1,10 @@
+{
+ "law.published.a0": {"src": "next-phase/s2_b3_lensing.py#re:A0, GC = ([0-9.e-]+),", "unit": "m.s^{-2}", "sig": 4, "kind": "fit", "test": "MODEL-LAW"},
+ "law.published.gc": {"src": "next-phase/s2_b3_lensing.py#re:A0, GC = [0-9.e-]+, ([0-9.e-]+)", "unit": "m.s^{-2}", "sig": 5, "kind": "fit", "test": "MODEL-LAW"},
+ "method.accept.s": {"src": "next-phase/STAGE2B-PREREGISTRATION.md#re:s = ([0-9.]+)\\)", "sig": 4, "kind": "fit", "test": "METHOD-S"},
+ "prereg.docs.total": {"src": "csv:article/packets/prereg-documents.csv:prereg_before_report=*", "sig": 2, "kind": "count", "test": "REGISTRY"},
+ "prereg.docs.before_report": {"src": "csv:article/packets/prereg-documents.csv:prereg_before_report=yes", "sig": 2, "kind": "count", "test": "REGISTRY"},
+ "cosmo.desi.omegam": {"src": "next-phase/s2b_results.json#/G2/Omega_m", "err_lo": "next-phase/s2b_results.json#/G2/err_lo", "err_hi": "next-phase/s2b_results.json#/G2/err_hi", "sig": 4, "kind": "fit", "test": "S2B-G2"},
+ "wb.boost.gammarel": {"src": "next-phase/s2_b2_results.json#/data/gamma_rel", "err": "next-phase/s2_b2_results.json#/data/sigma", "sig": 4, "kind": "measurement", "test": "S2-B2"},
+ "wb.boost.zw": {"src": "next-phase/s2_b2_results.json#/z_W_above_obs", "sig": 3, "kind": "sigma", "test": "S2-B2"}
+}
