@@ -2601,5 +2601,379 @@
   "kind": "sigma",
   "test": "PH14-COS",
   "src": "phase14-8d-light/PHASE14-8D-LIGHT-REPORT.md#re:It\\ improves\\ the\\ held\\-out\\ prediction\\ in\\ one\\ half\\ \\(2\\.4\u03c3\\)\\ but\\ not\\ the\\ other\\ \\(([\u2212+-]?[0-9][0-9.,]*)\u03c3\\)\\."
+ },
+ "r8.lg.w.lo": {
+  "unit": "Mpc",
+  "sig": 3,
+  "kind": "prediction",
+  "test": "R8-1-LG",
+  "src": "r8-large-scales/R8-1-REPORT.md#re:\\|\\ \\*\\*W,\\ sourced\\ outside\\ field\\ \\(primary\\)\\*\\*\\ \\|\\ \\*\\*([\u2212+-]?[0-9][0-9.,]*)\u20131\\.41\\*\\*\\ \\|"
+ },
+ "r8.lg.w.hi": {
+  "unit": "Mpc",
+  "sig": 3,
+  "kind": "prediction",
+  "test": "R8-1-LG",
+  "src": "r8-large-scales/R8-1-REPORT.md#re:\\|\\ \\*\\*W,\\ sourced\\ outside\\ field\\ \\(primary\\)\\*\\*\\ \\|\\ \\*\\*1\\.20\u2013([\u2212+-]?[0-9][0-9.,]*)\\*\\*\\ \\|"
+ },
+ "r8.lens.kids": {
+  "sig": 3,
+  "kind": "fit",
+  "test": "R8-2-LENS",
+  "src": "r8-large-scales/R8-2-REPORT.md#re:\\|\\ \\*\\*median\\ \\(1\\.72\u00d710\u207b\u00b9\u00b3;\\ primary\\)\\*\\*\\ \\|\\ \\*\\*\\+([\u2212+-]?[0-9][0-9.,]*)\\*\\*\\ \\(\\+13\\.1\\)\\ \\|\\ \\+0\\.7\\ \\(\u22120\\.2\\)\\ \\|"
+ },
+ "r8.lens.gama": {
+  "sig": 1,
+  "kind": "fit",
+  "test": "R8-2-LENS",
+  "src": "r8-large-scales/R8-2-REPORT.md#re:\\|\\ \\*\\*median\\ \\(1\\.72\u00d710\u207b\u00b9\u00b3;\\ primary\\)\\*\\*\\ \\|\\ \\*\\*\\+23\\.5\\*\\*\\ \\(\\+13\\.1\\)\\ \\|\\ \\+([\u2212+-]?[0-9][0-9.,]*)\\ \\(\u22120\\.2\\)\\ \\|"
+ },
+ "r8.lens.lgfield": {
+  "kind": "count",
+  "test": "R8-2-LENS",
+  "src": "r8-large-scales/R8-2-REPORT.md#re:\\|\\ \\*\\*what\\ the\\ Local\\ Group\\ needs\\ \\(R8\\-1\\):\\ 1\\.28\u00d710\u207b\u00b9\u00b2\\*\\*\\ \\|\\ \\*\\*\\+([\u2212+-]?[0-9][0-9.,]*)\\*\\*\\ \\(\\+168\\)"
+ },
+ "r8.exp.dh": {
+  "unit": "\\percent",
+  "sig": 2,
+  "kind": "prediction",
+  "test": "R8-3-EXP",
+  "src": "r8-large-scales/R8-3-REPORT.md#re:It\\ changes\\ H\\ by\\ up\\ to\\ ([\u2212+-]?[0-9][0-9.,]*)%\\ \\(today\\)"
+ },
+ "r8.exp.sigma": {
+  "sig": 3,
+  "kind": "sigma",
+  "test": "R8-3-EXP",
+  "src": "r8-large-scales/R8-3-REPORT.md#re:\\*\\*That\\ is\\ ([\u2212+-]?[0-9][0-9.,]*)\u03c3\\ from\\ DESI's"
+ },
+ "r8.cl.q500": {
+  "sig": 3,
+  "kind": "ratio",
+  "test": "R8-4-CLUSTERS",
+  "src": "r8-large-scales/R8-4-REPORT.md#re:\\|\\ \\*\\*r\u2085\u2080\u2080\\*\\*\\ \\|\\ 10\\ \\|\\ \\*\\*Q\\ =\\ ([\u2212+-]?[0-9][0-9.,]*)\\*\\*\\ \\(range\\ 1\\.64\u20132\\.08\\)\\ \\|",
+  "lo": "r8-large-scales/R8-4-REPORT.md#re:\\|\\ \\*\\*r\u2085\u2080\u2080\\*\\*\\ \\|\\ 10\\ \\|\\ \\*\\*Q\\ =\\ 1\\.90\\*\\*\\ \\(range\\ ([\u2212+-]?[0-9][0-9.,]*)\u20132\\.08\\)\\ \\|",
+  "hi": "r8-large-scales/R8-4-REPORT.md#re:\\|\\ \\*\\*r\u2085\u2080\u2080\\*\\*\\ \\|\\ 10\\ \\|\\ \\*\\*Q\\ =\\ 1\\.90\\*\\*\\ \\(range\\ 1\\.64\u2013([\u2212+-]?[0-9][0-9.,]*)\\)\\ \\|"
+ },
+ "r8.cl.q500stars": {
+  "sig": 3,
+  "kind": "ratio",
+  "test": "R8-4-CLUSTERS",
+  "src": "r8-large-scales/R8-4-REPORT.md#re:\\(range\\ 1\\.64\u20132\\.08\\)\\ \\|\\ ([\u2212+-]?[0-9][0-9.,]*)\\ \\(1\\.40\u20131\\.77\\)\\ \\|"
+ },
+ "r8.cl.q2500": {
+  "sig": 3,
+  "kind": "ratio",
+  "test": "R8-4-CLUSTERS",
+  "src": "r8-large-scales/R8-4-REPORT.md#re:\\|\\ r\u2082\u2085\u2080\u2080\\ \\|\\ 13\\ \\|\\ ([\u2212+-]?[0-9][0-9.,]*)\\ \\(2\\.54\u20133\\.51\\)\\ \\|"
+ },
+ "r8.gr.geff": {
+  "sig": 4,
+  "kind": "prediction",
+  "test": "R8-5-GROWTH",
+  "src": "r8-large-scales/R8-5-REPORT.md#re:\\|\\ G_eff/G\\ =\\ ([\u2212+-]?[0-9][0-9.,]*)\\ today,"
+ },
+ "r8.gr.frac": {
+  "unit": "\\percent",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "R8-5-GROWTH",
+  "src": "r8-large-scales/R8-5-REPORT.md#re:2\\.\\ \\*\\*Growth\\ after\\ decoupling\\ is\\ ([\u2212+-]?[0-9][0-9.,]*)%\\ of\\ \u039bCDM's,\\*\\*"
+ },
+ "r8.cmb.dchi2": {
+  "kind": "count",
+  "test": "R8-5B-CMB",
+  "src": "r8-large-scales/R8-5B-REPORT.md#re:\\|\\ \\*\\*Baryons\\ only\\*\\*\\ \\(the\\ candidate\\ at\\ recombination\\)\\ \\|\\ \\*\\*([\u2212+-]?[0-9][0-9.,]*)\\*\\*\\ \\|"
+ },
+ "r8.cmb.peak": {
+  "kind": "count",
+  "test": "R8-5B-CMB",
+  "src": "r8-large-scales/R8-5B-REPORT.md#re:so\\ the\\ first\\ peak\\ moves\\ from\\ \u2113\\ =\\ 220\\ to\\ ([\u2212+-]?[0-9][0-9.,]*)\\."
+ },
+ "w.dwarfs.wq": {
+  "sig": 3,
+  "kind": "ratio",
+  "test": "W-RULE",
+  "src": "clinton-field/WHOLE-FIELD-REPORT.md#re:\\|\\ \\*\\*P5,\\ dwarfs\\*\\*\\ \\(factor,\\ limit\\ 1\\.5\\):\\ clean\\ 15\\ /\\ all\\ 34\\ \\|\\ \\*\\*([\u2212+-]?[0-9][0-9.,]*)\\*\\*\\ /\\ 2\\.74\\ \\|"
+ },
+ "w.sparc.wa": {
+  "sig": 1,
+  "kind": "fit",
+  "test": "W-RULE",
+  "src": "clinton-field/WHOLE-FIELD-REPORT.md#re:\\|\\ \u22120\\.24\\ \\(\u22120\\.18\\)\\ \\|\\ \\*\\*\\+([\u2212+-]?[0-9][0-9.,]*)\\ \\(new\\)\\*\\*\\ \\|\\ \u22120\\.02\\ \\|\\ \u2264\\ 5\\.99\\ \\|\\ \\*\\*passes\\*\\*\\ \\|"
+ },
+ "w.wb.wq": {
+  "sig": 3,
+  "kind": "prediction",
+  "test": "W-RULE",
+  "src": "clinton-field/WHOLE-FIELD-REPORT.md#re:\u03b3\\ at\\ 10\\^\u221210\\.15\\ /\\ 10\\^\u221210\\.5\\ \\|\\ ([\u2212+-]?[0-9][0-9.,]*)\\ /\\ 1\\.65\\ \\|"
+ },
+ "l3b.n": {
+  "kind": "count",
+  "test": "L3B-ISO",
+  "src": "l3-gaia/L3B-REPORT.md#re:Of\\ these,\\ \\*\\*([\u2212+-]?[0-9][0-9.,]*)\\ fall\\ in\\ the\\ low\\ bin\\*\\*\\."
+ },
+ "l3b.ratio": {
+  "sig": 3,
+  "kind": "measurement",
+  "test": "L3B-ISO",
+  "src": "l3-gaia/L3B-REPORT.md#re:\\ \\ \\-\\ The\\ observed\\ ratio\\ is\\ ([\u2212+-]?[0-9][0-9.,]*)\\ \u00b1\\ 0\\.03,\\ against\\ 1\\.06\u20131\\.08\\ predicted\\.",
+  "err": "l3-gaia/L3B-REPORT.md#re:\\ \\ \\-\\ The\\ observed\\ ratio\\ is\\ 1\\.00\\ \u00b1\\ ([\u2212+-]?[0-9][0-9.,]*),\\ against\\ 1\\.06\u20131\\.08\\ predicted\\."
+ },
+ "l3b.aqual.lo": {
+  "sig": 3,
+  "kind": "prediction",
+  "test": "L3B-ISO",
+  "src": "l3-gaia/L3B-REPORT.md#re:\\ \\ \\-\\ The\\ observed\\ ratio\\ is\\ 1\\.00\\ \u00b1\\ 0\\.03,\\ against\\ ([\u2212+-]?[0-9][0-9.,]*)\u20131\\.08\\ predicted\\."
+ },
+ "l3b.aqual.hi": {
+  "sig": 3,
+  "kind": "prediction",
+  "test": "L3B-ISO",
+  "src": "l3-gaia/L3B-REPORT.md#re:\\ \\ \\-\\ The\\ observed\\ ratio\\ is\\ 1\\.00\\ \u00b1\\ 0\\.03,\\ against\\ 1\\.06\u2013([\u2212+-]?[0-9][0-9.,]*)\\ predicted\\."
+ },
+ "l3b.control": {
+  "sig": 4,
+  "kind": "measurement",
+  "test": "L3B-ISO",
+  "src": "l3-gaia/L3B-REPORT.md#re:\\|\\ \\*\\*control,\\ >\\ 10\\^\u22128\\.5\\*\\*\\ \\|\\ \\*\\*([\u2212+-]?[0-9][0-9.,]*)\\ \u00b1\\ 0\\.009\\*\\*",
+  "err": "l3-gaia/L3B-REPORT.md#re:\\|\\ \\*\\*control,\\ >\\ 10\\^\u22128\\.5\\*\\*\\ \\|\\ \\*\\*1\\.004\\ \u00b1\\ ([\u2212+-]?[0-9][0-9.,]*)\\*\\*"
+ },
+ "e4b.frac": {
+  "sig": 2,
+  "kind": "ratio",
+  "test": "E4B-BUDGET",
+  "src": "clinton-field/E4B-CENSUS-REPORT.md#re:\\|\\ \\*\\*Published\\ constants\\ \\(\u27e8\u03bd\\ \u2212\\ 1\u27e9\\ =\\ 24\\.0\\)\\*\\*\\ \\|\\ \\*\\*18%\\*\\*\\ \\|\\ \\*\\*0\\.213\\*\\*\\ \\|\\ \\*\\*([\u2212+-]?[0-9][0-9.,]*)\\*\\*\\ \\|"
+ },
+ "a2.chance": {
+  "unit": "\\percent",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "A2-COINC",
+  "src": "next-phase/A3-A2-REPORT.md#re:of\\ at\\ least\\ one\\ of\\ 84\\ simple\\ cosmic\\ combinations\\ \\*\\*([\u2212+-]?[0-9][0-9.,]*)%\\*\\*\\ of\\ the\\ time"
+ },
+ "a2.offset": {
+  "unit": "\\percent",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "A2-COINC",
+  "src": "next-phase/A3-A2-REPORT.md#re:The\\ exact\\ figure\\ is\\ \\*\\*([\u2212+-]?[0-9][0-9.,]*)%\\*\\*,\\ just\\ outside"
+ },
+ "wb.boost.wpred": {
+  "src": "next-phase/s2_b2_results.json#/mocks/W/gamma_rel",
+  "sig": 3,
+  "kind": "prediction",
+  "test": "S2-B2"
+ },
+ "wb.boost.npred": {
+  "src": "next-phase/s2_b2_results.json#/mocks/Newton/gamma_rel",
+  "sig": 2,
+  "kind": "prediction",
+  "test": "S2-B2"
+ },
+ "wb.boost.zn": {
+  "src": "next-phase/s2_b2_results.json#/z_Newton_above_obs",
+  "sig": 2,
+  "kind": "sigma",
+  "test": "S2-B2"
+ },
+ "wb.boost.nlow": {
+  "src": "next-phase/s2_b2_results.json#/data/n_low",
+  "kind": "count",
+  "test": "S2-B2"
+ },
+ "wb.boost.nctrl": {
+  "src": "next-phase/s2_b2_results.json#/data/n_control",
+  "kind": "count",
+  "test": "S2-B2"
+ },
+ "lensrot.mean": {
+  "src": "next-phase/s2_b3_results.json#/KiDS isolated/mean",
+  "err": "next-phase/s2_b3_results.json#/KiDS isolated/mean_err",
+  "sig": 3,
+  "kind": "ratio",
+  "test": "S2-B3"
+ },
+ "lensrot.slope": {
+  "src": "next-phase/s2_b3_results.json#/KiDS isolated/slope_per_dex",
+  "err": "next-phase/s2_b3_results.json#/KiDS isolated/slope_err",
+  "sig": 2,
+  "kind": "fit",
+  "test": "S2-B3"
+ },
+ "lensrot.slopesig": {
+  "src": "next-phase/s2_b3_results.json#/KiDS isolated/slope_sigma",
+  "sig": 2,
+  "kind": "sigma",
+  "test": "S2-B3"
+ },
+ "lensrot.hot.mean": {
+  "src": "next-phase/s2_b3_results.json#/KiDS isolated, hot-gas corrected/mean",
+  "err": "next-phase/s2_b3_results.json#/KiDS isolated, hot-gas corrected/mean_err",
+  "sig": 3,
+  "kind": "ratio",
+  "test": "S2-B3"
+ },
+ "lensrot.hot.slopesig": {
+  "src": "next-phase/s2_b3_results.json#/KiDS isolated, hot-gas corrected/slope_sigma",
+  "sig": 2,
+  "kind": "sigma",
+  "test": "S2-B3"
+ },
+ "cosmo.trace.k": {
+  "src": "next-phase/s2b_results.json#/G2/k",
+  "lo": "next-phase/s2b_results.json#/G2/k_range/0",
+  "hi": "next-phase/s2b_results.json#/G2/k_range/1",
+  "sig": 3,
+  "kind": "fit",
+  "test": "S2B-G2"
+ },
+ "cosmo.trace.omegab": {
+  "src": "next-phase/s2b_results.json#/G2/Omega_b",
+  "sig": 3,
+  "kind": "constant",
+  "test": "S2B-G2"
+ },
+ "cosmo.desi.chi2": {
+  "src": "next-phase/s2b_results.json#/G2/chi2_min",
+  "sig": 3,
+  "kind": "fit",
+  "test": "S2B-G2"
+ },
+ "cosmo.desi.n": {
+  "src": "next-phase/s2b_results.json#/G2/n",
+  "kind": "count",
+  "test": "S2B-G2"
+ },
+ "cosmo.trace.chi2_x1": {
+  "src": "next-phase/s2b_results.json#/G3/chi2_gas_x1",
+  "kind": "fit",
+  "format": "int",
+  "test": "S2B-G3"
+ },
+ "cosmo.trace.chi2_x1pk": {
+  "src": "next-phase/s2b_results.json#/G3/chi2_gas_x1pk",
+  "kind": "fit",
+  "format": "int",
+  "test": "S2B-G3"
+ },
+ "gc.pal14.obs": {
+  "src": "next-phase/s2_b5_results.json#/Pal 14/sigma_obs",
+  "err": "next-phase/s2_b5_results.json#/Pal 14/err",
+  "unit": "km.s^{-1}",
+  "sig": 2,
+  "kind": "measurement",
+  "test": "S2-B5"
+ },
+ "gc.pal14.u14.law": {
+  "src": "next-phase/s2_b5_results.json#/Pal 14/predictions/ups 1.4/law",
+  "unit": "km.s^{-1}",
+  "sig": 3,
+  "kind": "prediction",
+  "test": "S2-B5"
+ },
+ "gc.pal14.u14.newton": {
+  "src": "next-phase/s2_b5_results.json#/Pal 14/predictions/ups 1.4/newton",
+  "unit": "km.s^{-1}",
+  "sig": 2,
+  "kind": "prediction",
+  "test": "S2-B5"
+ },
+ "gc.pal14.u14.zlaw": {
+  "src": "next-phase/s2_b5_results.json#/Pal 14/predictions/ups 1.4/law_above_obs_sigma",
+  "sig": 2,
+  "kind": "sigma",
+  "test": "S2-B5"
+ },
+ "gc.pal14.u25.law": {
+  "src": "next-phase/s2_b5_results.json#/Pal 14/predictions/ups 2.5/law",
+  "unit": "km.s^{-1}",
+  "sig": 3,
+  "kind": "prediction",
+  "test": "S2-B5"
+ },
+ "gc.pal14.u25.newton": {
+  "src": "next-phase/s2_b5_results.json#/Pal 14/predictions/ups 2.5/newton",
+  "unit": "km.s^{-1}",
+  "sig": 2,
+  "kind": "prediction",
+  "test": "S2-B5"
+ },
+ "gc.pal14.u25.zlaw": {
+  "src": "next-phase/s2_b5_results.json#/Pal 14/predictions/ups 2.5/law_above_obs_sigma",
+  "sig": 2,
+  "kind": "sigma",
+  "test": "S2-B5"
+ },
+ "gc.pal4.obs": {
+  "src": "next-phase/s2_b5_results.json#/Pal 4/sigma_obs",
+  "err": "next-phase/s2_b5_results.json#/Pal 4/err",
+  "unit": "km.s^{-1}",
+  "sig": 2,
+  "kind": "measurement",
+  "test": "S2-B5"
+ },
+ "gc.pal4.u14.law": {
+  "src": "next-phase/s2_b5_results.json#/Pal 4/predictions/ups 1.4/law",
+  "unit": "km.s^{-1}",
+  "sig": 3,
+  "kind": "prediction",
+  "test": "S2-B5"
+ },
+ "gc.pal4.u14.newton": {
+  "src": "next-phase/s2_b5_results.json#/Pal 4/predictions/ups 1.4/newton",
+  "unit": "km.s^{-1}",
+  "sig": 2,
+  "kind": "prediction",
+  "test": "S2-B5"
+ },
+ "gc.pal4.u14.zlaw": {
+  "src": "next-phase/s2_b5_results.json#/Pal 4/predictions/ups 1.4/law_above_obs_sigma",
+  "sig": 2,
+  "kind": "sigma",
+  "test": "S2-B5"
+ },
+ "gc.pal4.u25.law": {
+  "src": "next-phase/s2_b5_results.json#/Pal 4/predictions/ups 2.5/law",
+  "unit": "km.s^{-1}",
+  "sig": 3,
+  "kind": "prediction",
+  "test": "S2-B5"
+ },
+ "gc.pal4.u25.newton": {
+  "src": "next-phase/s2_b5_results.json#/Pal 4/predictions/ups 2.5/newton",
+  "unit": "km.s^{-1}",
+  "sig": 2,
+  "kind": "prediction",
+  "test": "S2-B5"
+ },
+ "gc.pal4.u25.zlaw": {
+  "src": "next-phase/s2_b5_results.json#/Pal 4/predictions/ups 2.5/law_above_obs_sigma",
+  "sig": 2,
+  "kind": "sigma",
+  "test": "S2-B5"
+ },
+ "gc.pal4.mstar": {
+  "src": "next-phase/s2_b5_pal.py#re:Mstar=([0-9.]+)\\)",
+  "unit": "Msun",
+  "kind": "count",
+  "test": "S2-B5"
+ },
+ "budget.e1": {
+  "src": "next-phase/s2_b4_results.json#/cases/E x 1/ratio",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "S2-B4"
+ },
+ "budget.e2": {
+  "src": "next-phase/s2_b4_results.json#/cases/E x 2/ratio",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "S2-B4"
+ },
+ "budget.e3": {
+  "src": "next-phase/s2_b4_results.json#/cases/E x 3/ratio",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "S2-B4"
  }
 }
