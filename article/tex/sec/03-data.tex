@@ -11,11 +11,12 @@ Dwarf galaxies come from the Local Group compilation of \textcite{McConnachie201
 
 \paragraph{Counter-rotation, gas and handedness.}
 The two-disk galaxies were selected from MaNGA counter-rotator lists of \val{data.crbev.n1} and \val{data.crbev.n2} galaxies \parencite{Bevacqua2022,Bao2026}, with the classic cases NGC~4550 and NGC~3593 from \textcite{Coccato2013}.
-Gas--star angles, settled gas and memory indicators come from MaNGA DR17 maps and value-added catalogues, ATLAS$^{\rm 3D}$ \parencite{Davis2011,Serra2012} and polar-ring galaxies \parencite{Yu2026}.
+Gas--star angles, settled gas and memory indicators come from MaNGA \parencite{Bundy2015} DR17 maps and value-added catalogues \parencite{Abdurrouf2022}, ATLAS$^{\rm 3D}$ \parencite{Cappellari2011,Davis2011,Serra2012}, with H\,I speeds from \textcite{denHeijer2015} and H\,I--star angle classes from \textcite{Serra2014}, and polar-ring galaxies \parencite{Yu2026}.
 Spin directions come from the Galaxy Zoo winding classifications \parencite{Lintott2011} (\val{data.gz1.n} galaxies), environments from the galaxy groups of \textcite{Kourkchi2017} (\val{data.kt17.n} galaxies) and the environmental field of each SPARC galaxy from \textcite{Chae2020}.
+Peculiar velocities for the test of motion relative to the microwave background (\testid{CMB-FRAME}) come from the Cosmicflows-4 groups and galaxies \parencite{Tully2023}, taken from the published tables (VizieR \texttt{J/ApJ/944/94}) on 17 November 2026.
 
 \paragraph{Beyond rotation curves.}
-Weak lensing uses the KiDS-1000 radial acceleration relation of \textcite{Brouwer2021}; wide binaries, the Gaia eDR3 catalogue of \textcite{ElBadry2021} (\val{data.wb.n} pairs); globular clusters, the dispersions of \textcite{Jordi2009} and \textcite{Frank2012}; clusters, the masses of \textcite{Vikhlinin2006}; the Local Group, the zero-velocity radius of \textcite{Karachentsev2009}; the Solar System, the Cassini quadrupole bound of \textcite{Hees2014}; and cosmology, the Planck 2018 binned temperature spectrum (\val{data.planck.nbins} bins; \cite{Planck2020VI}), DESI DR2 baryon acoustic oscillations \parencite{DESI2025} and the RC100 rotation curves of \val{data.rc100.n} galaxies at high redshift \parencite{NestorShachar2023}.
+Weak lensing uses the KiDS-1000 radial acceleration relation of \textcite{Brouwer2021}; wide binaries, the Gaia eDR3 catalogue of \textcite{ElBadry2021} (\val{data.wb.n} pairs in the full catalogue, before the cuts of \cref{sec:beyond:wb}); globular clusters, the dispersions of \textcite{Jordi2009} and \textcite{Frank2012}; clusters, the masses of \textcite{Vikhlinin2006}; the Local Group, the zero-velocity radius of \textcite{Karachentsev2009}; the Solar System, the Cassini quadrupole bound of \textcite{Hees2014}; and cosmology, the Planck 2018 binned temperature spectrum (\val{data.planck.nbins} bins; \cite{Planck2020VI}), DESI DR2 baryon acoustic oscillations \parencite{DESI2025} and the RC100 rotation curves of \val{data.rc100.n} galaxies at high redshift \parencite{NestorShachar2023}.
 The RC100 table was transcribed by hand from the paper and checked by a second reading, by bin counts and by bin medians.
 
 \paragraph{Data not available.}
@@ -34,14 +35,15 @@ SPARC & \val{data.sparc.ngal} disk galaxies, \val{data.sparc.npts} points; core 
 Milky Way & Gaia DR3 circular speeds (\val{data.mwou.npts} points) and baryon model & \textcite{Ou2024,Jiao2023}\\
 Dwarfs & Local Group dwarf spheroidals; LITTLE THINGS & \textcite{McConnachie2012,Oh2015}\\
 Two-disk galaxies & MaNGA counter-rotators (\val{data.crbev.n1} and \val{data.crbev.n2}) & \textcite{Bevacqua2022,Bao2026}\\
-MaNGA, ATLAS$^{\rm 3D}$, polar rings & gas--star angles, settled gas & \textcite{Davis2011,Serra2012,Yu2026}\\
+MaNGA, ATLAS$^{\rm 3D}$, polar rings & gas--star angles, settled gas & \textcite{Bundy2015,Abdurrouf2022,Cappellari2011,Davis2011,Serra2012,Serra2014,denHeijer2015,Yu2026}\\
 Galaxy Zoo 1 & spiral winding (\val{data.gz1.n}) & \textcite{Lintott2011}\\
 Groups & \val{data.kt17.n} galaxies in groups & \textcite{Kourkchi2017}\\
 Environments & external field per SPARC galaxy & \textcite{Chae2020}\\
+Cosmicflows-4 & groups and galaxies; peculiar velocities for the CMB-frame test & \textcite{Tully2023}\\
 Gaia DR3 & retrograde and prograde stars; RR Lyrae & \textcite{Gaia2023}\\
 LMC wake & distant K giants & \textcite{Conroy2021}\\
 KiDS-1000 & weak-lensing RAR & \textcite{Brouwer2021}\\
-Wide binaries & \val{data.wb.n} Gaia eDR3 pairs & \textcite{ElBadry2021}\\
+Wide binaries & \val{data.wb.n} Gaia eDR3 pairs (full catalogue; the study's cuts in \cref{sec:beyond:wb}) & \textcite{ElBadry2021}\\
 Globular clusters & Pal~14, Pal~4 dispersions & \textcite{Jordi2009,Frank2012}\\
 Clusters & X-ray masses & \textcite{Vikhlinin2006}\\
 Local Group & zero-velocity radius & \textcite{Karachentsev2009}\\
