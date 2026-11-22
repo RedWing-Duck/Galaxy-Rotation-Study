@@ -27,6 +27,21 @@
 | C12 | Figs. 1–5 | Legible; axis labels present; Fig. 4 labelled "visualization only"; Fig. 5 is the bounded refit | — | OK |
 | C13 | Equations (1)–(11) | Typeset cleanly; numbered; symbols defined (Table 1) | — | OK |
 
+## C (second pass): re-inspection of the 53-page rebuild after the review fixes
+
+- **C1–C7 and C10:** verified fixed.
+  - Main-text tables 1–10 sit within §2–§8; Table 10 is on p. 28 next to §8.2.
+  - Table 10 shows STEP4C-TETRAD as NOT SUPPORTED.
+  - Table 13 (errata) typesets ε_h, σ_R², M_* and L_top as maths.
+  - Table 4 columns read cleanly.
+- **Headline sections:** the abstract, plain-language summary, key findings and the "What is new" box show the H1 (lensing), H2 (prior-knowledge) and H3 (commit-order) wording.
+- **Table 6 (tally by prior-knowledge flag):** renders correctly.
+- **Still open:**
+  - p. 20: "[keys for the variant range and the clean-winding bound]". Keys now exist: `p11s3.var.lo`/`.hi` and `p11s3.clean.lo`/`.hi`.
+  - p. 22: "[key the ε_h values]" for BT-ONE. Keys `bt.one.kappa` and `bt.one.kappawide` exist; the quantity is κ_b, not ε_h.
+  - Appendix B one-liners and Appendix E: pending.
+  - Items for John and Clinton: pending.
+
 ## K: check_draft.py (dd982ea)
 
 - **Passing:** ledger current; 403 keys, 0 missing; 0 `\prerule` quotes not verbatim.

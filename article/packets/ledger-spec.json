@@ -3989,5 +3989,29 @@
   "kind": "fit",
   "test": "BT-ONE",
   "src": "bitorsion-tests/STEP2-REPORT.md#re:opposed\\ matter\\ must\\ \\*\\*strengthen\\*\\*\\ the\\ pull:\\ \u03ba_b\\ \u2248\\ \\+3,\\ or\\ about\\ \\+([\u2212+-]?[0-9][0-9.,]*(?:e[\u2212+-]?[0-9]+)?)\\ on\\ the\\ wider\\ grid\\."
+ },
+ "p11s3.var.lo": {
+  "sig": 2,
+  "kind": "bound95",
+  "test": "P11-S3",
+  "src": "phase11-handedness/PHASE11-STEP3-COSMIC-AXIS-REPORT.md#re:Across\\ the\\ pre\\-registered\\ variants,\\ the\\ bound\\ is\\ ([\u2212+-]?[0-9][0-9.,]*(?:e[\u2212+-]?[0-9]+)?)\u20130\\.081\\ for\\ the\\ full\\ samples\\ and\\ 0\\.13\u20130\\.17\\ for\\ the\\ 760\\ galaxies\\ with\\ a\\ clean\\ winding\\ only\\."
+ },
+ "p11s3.var.hi": {
+  "sig": 2,
+  "kind": "bound95",
+  "test": "P11-S3",
+  "src": "phase11-handedness/PHASE11-STEP3-COSMIC-AXIS-REPORT.md#re:Across\\ the\\ pre\\-registered\\ variants,\\ the\\ bound\\ is\\ 0\\.062\u2013([\u2212+-]?[0-9][0-9.,]*(?:e[\u2212+-]?[0-9]+)?)\\ for\\ the\\ full\\ samples\\ and\\ 0\\.13\u20130\\.17\\ for\\ the\\ 760\\ galaxies\\ with\\ a\\ clean\\ winding\\ only\\."
+ },
+ "p11s3.clean.lo": {
+  "sig": 2,
+  "kind": "bound95",
+  "test": "P11-S3",
+  "src": "phase11-handedness/PHASE11-STEP3-COSMIC-AXIS-REPORT.md#re:Across\\ the\\ pre\\-registered\\ variants,\\ the\\ bound\\ is\\ 0\\.062\u20130\\.081\\ for\\ the\\ full\\ samples\\ and\\ ([\u2212+-]?[0-9][0-9.,]*(?:e[\u2212+-]?[0-9]+)?)\u20130\\.17\\ for\\ the\\ 760\\ galaxies\\ with\\ a\\ clean\\ winding\\ only\\."
+ },
+ "p11s3.clean.hi": {
+  "sig": 2,
+  "kind": "bound95",
+  "test": "P11-S3",
+  "src": "phase11-handedness/PHASE11-STEP3-COSMIC-AXIS-REPORT.md#re:Across\\ the\\ pre\\-registered\\ variants,\\ the\\ bound\\ is\\ 0\\.062\u20130\\.081\\ for\\ the\\ full\\ samples\\ and\\ 0\\.13\u2013([\u2212+-]?[0-9][0-9.,]*(?:e[\u2212+-]?[0-9]+)?)\\ for\\ the\\ 760\\ galaxies\\ with\\ a\\ clean\\ winding\\ only\\."
  }
 }
