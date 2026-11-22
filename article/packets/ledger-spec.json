@@ -4013,5 +4013,18 @@
   "kind": "bound95",
   "test": "P11-S3",
   "src": "phase11-handedness/PHASE11-STEP3-COSMIC-AXIS-REPORT.md#re:Across\\ the\\ pre\\-registered\\ variants,\\ the\\ bound\\ is\\ 0\\.062\u20130\\.081\\ for\\ the\\ full\\ samples\\ and\\ 0\\.13\u2013([\u2212+-]?[0-9][0-9.,]*(?:e[\u2212+-]?[0-9]+)?)\\ for\\ the\\ 760\\ galaxies\\ with\\ a\\ clean\\ winding\\ only\\."
+ },
+ "lens.mond.chi2red": {
+  "sig": 2,
+  "kind": "fit",
+  "prereg": false,
+  "test": "LENS-DISK",
+  "src": "torsion-tests/GAPS-9-11-REPORT.md#re:the\\ paper's\\ authors\\ find\\ the\\ same\\ for\\ MOND\\ with\\ this\\ sample\\ \\(\u03c7\u00b2_red\\ \u2248\\ ([\u2212+-]?[0-9][0-9.,]*(?:e[\u2212+-]?[0-9]+)?)\\)"
+ },
+ "lens.profiled.chi2": {
+  "sig": 3,
+  "kind": "fit",
+  "test": "LENS-DISK",
+  "src": "torsion-tests/GAPS-9-11-REPORT.md#re:\\|\\ Law\\ with\\ the\\ nuisance\\-profiled\\ constants\\ \\|\\ \u03c7\u00b2\\ =\\ ([\u2212+-]?[0-9][0-9.,]*(?:e[\u2212+-]?[0-9]+)?)\\ for\\ 7\\ bins:\\ rejected\\ \\|"
  }
 }

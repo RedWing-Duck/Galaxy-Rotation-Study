@@ -10638,5 +10638,37 @@
   "commit": "9fc6965862b08d99502976ee16724a07d73bca41",
   "prereg": true,
   "test": "P11-S3"
+ },
+ "lens.mond.chi2red": {
+  "value": 4.6,
+  "err": null,
+  "err_lo": null,
+  "err_hi": null,
+  "lo": null,
+  "hi": null,
+  "unit": "",
+  "sig": 2,
+  "format": "",
+  "kind": "fit",
+  "source": "torsion-tests/GAPS-9-11-REPORT.md#re:the\\ paper's\\ authors\\ find\\ the\\ same\\ for\\ MOND\\ with\\ this\\ sample\\ \\(\u03c7\u00b2_red\\ \u2248\\ ([\u2212+-]?[0-9][0-9.,]*(?:e[\u2212+-]?[0-9]+)?)\\)",
+  "commit": "fc795b7a0751e9fdb4f6a5d0fc61f597fd6cbb3f",
+  "prereg": false,
+  "test": "LENS-DISK"
+ },
+ "lens.profiled.chi2": {
+  "value": 58.9,
+  "err": null,
+  "err_lo": null,
+  "err_hi": null,
+  "lo": null,
+  "hi": null,
+  "unit": "",
+  "sig": 3,
+  "format": "",
+  "kind": "fit",
+  "source": "torsion-tests/GAPS-9-11-REPORT.md#re:\\|\\ Law\\ with\\ the\\ nuisance\\-profiled\\ constants\\ \\|\\ \u03c7\u00b2\\ =\\ ([\u2212+-]?[0-9][0-9.,]*(?:e[\u2212+-]?[0-9]+)?)\\ for\\ 7\\ bins:\\ rejected\\ \\|",
+  "commit": "fc795b7a0751e9fdb4f6a5d0fc61f597fd6cbb3f",
+  "prereg": true,
+  "test": "LENS-DISK"
  }
 }
