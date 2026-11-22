@@ -1,4 +1,11 @@
-# Helix Field Theory against the data: study repository
+# Galaxy Rotation Study: pre-registered tests of helix-field, MOND-type and related laws
+
+**Status: Final-Draft (22 November 2026).** This paper and its information will be independently reviewed by ChatGPT, Gemini and the author, John Holder. The changes from those reviews will produce the Published Version.
+
+- **Article (Final-Draft):** [`article/Final-Draft.pdf`](article/Final-Draft.pdf)
+- **Archived version (Zenodo):** *DOI to be added on publication.*
+- **How to cite:** [`CITATION.cff`](CITATION.cff)
+- **Author:** John Holder, independent researcher. **Theory tested:** Helix Field Theory, by Clinton Desveaux.
 
 **Start here**
 - **[`STUDY-INDEX.md`](STUDY-INDEX.md):** the whole repository organised by the article's sections (§2 models, §3 data, §4 methods, §5–§8 results). Each test is listed with its pre-registration and result file. Each study folder also has an `INDEX.md` saying where its tests appear in the article.

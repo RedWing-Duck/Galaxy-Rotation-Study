@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the archived version of the article (Zenodo DOI to be added on publication)."
+title: "Pre-registered tests of helix-field, MOND-type and related laws against galaxy rotation curves and their extensions"
+version: "Final-Draft"
+date-released: 2026-11-22
+authors:
+  - family-names: Holder
+    given-names: John
+    affiliation: Independent researcher
+repository-code: "https://github.com/RedWing-Duck/Galaxy-Rotation-Study"
+keywords:
+  - galaxy rotation curves
+  - modified gravity
+  - MOND
+  - pre-registration
+  - Helix Field Theory
