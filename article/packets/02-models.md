@@ -152,3 +152,91 @@ none (results are in packets 04–08)
 - **The bridge (BR) solver** uses a fixed-iteration self-consistent scheme (40 iterations) on a 300-point grid (`explore/bridge.py`).
 - **The H₀ in the NFW r₂₀₀ conversion is 73.** Not varied.
 - **Bound deviation (minor):** `PREREGISTRATION.md` gives Γ ∈ [0, 10⁶] (km/s)². The code fits log Γ with a lower bound of 10⁻³ (`hft9/fit.py` line 98), because a log-space fit cannot reach 0. The effect is negligible, but state the implemented bound.
+
+---
+
+## Addendum A (2026-11-22, the article agent's requests on packet 02)
+
+### A.1 New ledger keys
+
+| Key | Meaning |
+|---|---|
+| `model.nfw.h0` | 73 |
+| `model.nfw.v200_bounds` | 1–1000, use `\valrange` |
+| `model.nfw.c_bounds` | 1–100, use `\valrange` |
+| `model.bridge.iter` | 40 |
+| `model.bridge.ngrid` | 300 |
+| `model.efe.gscale` | 1.2×10⁻¹⁰ m s⁻². This is the scale that converts Chae et al. 2020's dimensionless e_env into an acceleration (`torsion-tests/onceover_5_marginal.py`, line 28). Its source is Chae et al. 2020 (arXiv:2009.11525), whose e_env is in units of a₀ = 1.2×10⁻¹⁰ |
+
+**Whitelist confirmed:** the F1–F3 parameter labels (α and δ values) are labels, not results.
+
+### A.2 Torsion conventions, complete
+
+**Units:** c = 1 in the sympy scripts.
+
+**Torsion tensor** (`next-phase/b4_theory.py::covariant_XF`; also `clinton-field` E1):
+
+$$T^{\rho}{}_{\mu\nu} = e_A{}^{\rho}\left(\partial_\mu e^A{}_\nu - \partial_\nu e^A{}_\mu\right)$$
+
+**Quadratic invariants:**
+
+$$I_1 = T_{\rho\mu\nu}T^{\rho\mu\nu},\qquad I_2 = T_{\rho\mu\nu}T^{\nu\mu\rho},\qquad I_{\rm v} = T^{\rho}{}_{\rho\mu}\,T^{\sigma}{}_{\sigma}{}^{\mu}$$
+
+$$\mathbb{T} = \tfrac14 I_1 + \tfrac12 I_2 - I_{\rm v}$$
+
+This is the torsion scalar, called T in the study.
+
+**Rest-frame switch** (B4 gate G1). The observer field and the spatial projector are
+
+$$u^\mu = \left(1/\sqrt{-g_{00}},0,0,0\right),\qquad u_\mu = g_{\mu\nu}u^\nu,\qquad h^\alpha{}_\beta = \delta^\alpha{}_\beta + u^\alpha u_\beta$$
+
+The projected "electric" part of the torsion, the removed piece, and the remaining torsion are
+
+$$E^{\rho}{}_{\nu} = h^{\rho}{}_{\alpha}\,T^{\alpha}{}_{\beta\gamma}\,u^{\beta}\,h^{\gamma}{}_{\nu}$$
+
+$$R^{\rho}{}_{\mu\nu} = -u_\mu E^{\rho}{}_{\nu} + u_\nu E^{\rho}{}_{\mu}$$
+
+$$T'^{\rho}{}_{\mu\nu} = T^{\rho}{}_{\mu\nu} - R^{\rho}{}_{\mu\nu}$$
+
+$$X_F = \tfrac14 I_1' + \tfrac12 I_2' - I_{\rm v}'$$
+
+The primed invariants are built from T′ with the full metric g.
+
+The candidate action in B4 is **S = −(1/2κ) ∫ e [T + F(X_F)] d⁴x**. Its consequences are in packet 08.
+
+**Static weak field** (`phase2-fT/torsion_scalar_check.py`). Tetrad e^A_μ = diag(√(1+2Φ), √(1−2Ψ), √(1−2Ψ), √(1−2Ψ)), that is, ds² = −(1+2Φ)dt² + (1−2Ψ)dx², with Φ and Ψ the dimensionless potentials (Φ/c² and Ψ/c² with c restored). To leading order:
+
+$$\mathbb{T}_{\rm static} = \frac{2\left(2\nabla\Phi\cdot\nabla\Psi - (\nabla\Psi)^2\right)}{c^4}\ \xrightarrow{\ \Phi=\Psi\ }\ \frac{2(\nabla\Phi)^2}{c^4}$$
+
+$$T_\mu T^\mu = \frac{(\nabla\Phi - 2\nabla\Psi)^2}{c^4}$$
+
+**Expanding background:** 𝕋_FRW = +6H²/c² (the sign convention whose action S = −(1/2κ)∫e f gives H² = +κρ/3; disclosed in R8-3).
+
+### A.3 Rule W-A
+
+**Approved: give W-Q as an equation and describe W-A in words.**
+
+W-A averages ν over the directions between the internal field g and the external field E, taken as isotropically oriented. It uses fixed Gauss–Legendre weights over the cosine of the angle (`clinton-field/whole_field.py::nuW`). It returns ν(g) when E = 0, and close to ν(E) when E ≫ g.
+
+### A.4 Symbols for the exploratory models
+
+| Model | Symbol | Meaning |
+|---|---|---|
+| A2 | g_† | the "coherence" acceleration above which v₀ is switched off (free) |
+| A3 | R_c | the coherence radius, R_c = k_c √(G M_b/a₀) |
+| A3 | k_c | a free dimensionless factor |
+| PF-L1 | η | the constant pitch ratio (free) |
+| PF-L2 | g_× | the crossover acceleration (free) |
+| PF-L2 | k | the exponent (free, signed) |
+| PF-L3 | M_× | the mass scale (free) |
+| PF-L3 | β | the mass exponent (free) |
+| PF-L3 | g_c | the switch scale, as in SW |
+| PF | Γ | as in H-01 |
+
+### A.5 Your notation and ID decisions
+
+**Accepted:**
+- **Model IDs:** P0–P6 and R1–R3 in the article, with study IDs in Table 1.
+- **Symbols:** 𝒲 for the whole-field rule; α_M and μ_M for MOG; k_c for A3; ℓ for the pitch.
+
+The packets keep the study IDs.

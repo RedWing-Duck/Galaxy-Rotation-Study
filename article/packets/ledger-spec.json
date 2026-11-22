@@ -14,7 +14,7 @@
   "test": "MODEL-LAW"
  },
  "method.accept.s": {
-  "src": "next-phase/STAGE2B-PREREGISTRATION.md#re:s = ([0-9.]+)\\)",
+  "src": "phase12b-sweep/sweep_results.json#/B/scale",
   "sig": 4,
   "kind": "fit",
   "test": "METHOD-S"
@@ -136,5 +136,48 @@
   "sig": 2,
   "kind": "fit",
   "test": "MODEL-LAW"
+ },
+ "model.nfw.h0": {
+  "src": "hft9/core.py#re:def v_nfw2\\(r, V200, c, H0=([0-9.]+)\\)",
+  "unit": "km.s^{-1}.Mpc^{-1}",
+  "sig": 2,
+  "kind": "constant",
+  "test": "MODELS"
+ },
+ "model.nfw.v200_bounds": {
+  "src": "hft9/fit.py#re:bnds = \\[\\(np.log\\(1.0\\), np.log\\(([0-9.]+)\\)\\), \\(np.log\\(1.0\\), np.log\\(100.0\\)\\)\\]",
+  "lo": "hft9/fit.py#re:bnds = \\[\\(np.log\\(([0-9.]+)\\), np.log\\(1000.0\\)\\), \\(np.log\\(1.0\\), np.log\\(100.0\\)\\)\\]",
+  "hi": "hft9/fit.py#re:bnds = \\[\\(np.log\\(1.0\\), np.log\\(([0-9.]+)\\)\\), \\(np.log\\(1.0\\), np.log\\(100.0\\)\\)\\]",
+  "unit": "km.s^{-1}",
+  "sig": 4,
+  "kind": "constant",
+  "test": "MODELS"
+ },
+ "model.nfw.c_bounds": {
+  "src": "hft9/fit.py#re:\\(np.log\\(1.0\\), np.log\\(([0-9.]+)\\)\\)\\]",
+  "lo": "hft9/fit.py#re:np.log\\(1000.0\\)\\), \\(np.log\\(([0-9.]+)\\), np.log\\(100.0\\)\\)\\]",
+  "hi": "hft9/fit.py#re:\\(np.log\\(1.0\\), np.log\\(([0-9.]+)\\)\\)\\]",
+  "sig": 3,
+  "kind": "constant",
+  "test": "MODELS"
+ },
+ "model.bridge.iter": {
+  "src": "explore/bridge.py#re:iters=([0-9]+)",
+  "sig": 2,
+  "kind": "constant",
+  "test": "MODELS"
+ },
+ "model.bridge.ngrid": {
+  "src": "explore/bridge.py#re:NG = ([0-9]+)",
+  "sig": 3,
+  "kind": "constant",
+  "test": "MODELS"
+ },
+ "model.efe.gscale": {
+  "src": "torsion-tests/onceover_5_marginal.py#re:\\[\"e_env\"\\]\\[0\\] \\* ([0-9.e-]+) / SI",
+  "unit": "m.s^{-2}",
+  "sig": 2,
+  "kind": "constant",
+  "test": "MODELS"
  }
 }

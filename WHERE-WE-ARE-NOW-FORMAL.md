@@ -181,3 +181,10 @@
 | Chapters 22–23: combined plan | `next-phase/COMBINED-PLAN.md`, `STAGE1-DATA-STATUS.md`, `STAGE2-AC-REPORT.md`, `STAGE2B-REPORT.md`, `STAGE4-CERN-DECISION.md` |
 | Data added for stage 2b | `data/desi_dr2/` (DESI DR2 BAO mean and covariance, with `SOURCE.md`) |
 | Lagrangian | `docs/hft_lagrangian_v19.png` (current), `docs/BREAKDOWN.md` |
+
+---
+
+## Erratum (added 2026-11-22)
+
+- **§2 calls the acceptance scale s = 5.137 "mock-calibrated". That is wrong.** s is the reduced χ² at the best point of the Phase 12b (g_c, n) grid, s = χ²_min/(N_pts − 3) (`phase12b-sweep/sweep.py`, line 119). The rule "Δχ² ≤ 5.99·s is consistent" inflates the 95% threshold for two parameters by the excess scatter. The mock calibration in Phase 12b refers to the a₀-universality scatter measurement, not to s.
+- **Found while preparing the article** (`article/packets/03-data-and-methods.md`).
