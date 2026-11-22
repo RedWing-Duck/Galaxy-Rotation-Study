@@ -91,22 +91,32 @@ def tex(out):
             r_err = r["err"]
         errs = [e for e in (r_err, lo_e, hi_e) if e is not None and e > 0]
         fe = lambda x: fmt(x, 2)
-        if errs:                                   # errors to 2 significant figures; value to the same decimal place
+        expo = ""                                  # common exponent for very small/large values with errors: (m ± e)e-27
+        if errs and not isint and not (1e-3 <= abs(r["value"]) < 1e5) and r["value"] != 0:
+            E = int(math.floor(math.log10(abs(r["value"])))); sc = 10.0 ** E; expo = f"e{E}"
+            d = max(-int(math.floor(math.log10(min(errs) / sc))) + 1, 0)
+            fe = lambda x: f"{x / sc:.{d}f}"
+            v = fe(r["value"])
+        elif errs:                                 # errors to 2 significant figures; value to the same decimal place
             d = max(-int(math.floor(math.log10(min(errs)))) + 1, 0)
             fe = (lambda x: str(int(round(x)))) if isint else (lambda x: f"{x:.{d}f}")
             if not isint and 1e-3 <= abs(r["value"]) < 1e5: v = fe(r["value"])
-        u = r["unit"]
-        L.append(rf"\expandafter\def\csname ledger@v@{k}\endcsname{{{v}}}")
+        u = r["unit"].replace("Msun", "\\Msun")
+        vv = v + expo                              # plain value (with exponent if one was factored out)
+        L.append(rf"\expandafter\def\csname ledger@v@{k}\endcsname{{{vv}}}")
         L.append(rf"\expandafter\def\csname ledger@u@{k}\endcsname{{{u}}}")
         if r_err is not None:
-            L.append(rf"\expandafter\def\csname ledger@pm@{k}\endcsname{{\num[uncertainty-mode=separate]{{{v} \pm {fe(r_err)}}}}}")
-            L.append(rf"\expandafter\def\csname ledger@pmu@{k}\endcsname{{\SI[uncertainty-mode=separate]{{{v} \pm {fe(r_err)}}}{{{u}}}}}")
+            L.append(rf"\expandafter\def\csname ledger@pm@{k}\endcsname{{\num[uncertainty-mode=separate]{{{v} \pm {fe(r_err)} {expo}}}}}")
+            L.append(rf"\expandafter\def\csname ledger@pmu@{k}\endcsname{{\SI[uncertainty-mode=separate]{{{v} \pm {fe(r_err)} {expo}}}{{{u}}}}}")
         elif lo_e is not None:
             asym = rf"\num{{{v}}}\sp{{+\num{{{fe(hi_e)}}}}}\sb{{-\num{{{fe(lo_e)}}}}}"
             L.append(rf"\expandafter\def\csname ledger@pm@{k}\endcsname{{\ensuremath{{{asym}}}}}")
             L.append(rf"\expandafter\def\csname ledger@pmu@{k}\endcsname{{\ensuremath{{{asym}\,\si{{{u}}}}}}}")
         if r["lo"] is not None:
-            f2 = (lambda x: str(int(round(x)))) if isint else (lambda x: fmt(x, s))
+            def f2(x):                             # bounds printed as given (shortest form), integers as integers
+                if isint or float(x).is_integer() and abs(x) < 1e5: return str(int(round(x)))
+                g = f"{x:.{max(s, 2)}g}"
+                return g.replace("e+0", "e").replace("e-0", "e-").replace("e+", "e")
             L.append(rf"\expandafter\def\csname ledger@lo@{k}\endcsname{{{f2(r['lo'])}}}")
             L.append(rf"\expandafter\def\csname ledger@hi@{k}\endcsname{{{f2(r['hi'])}}}")
     L.append(r"\makeatother")

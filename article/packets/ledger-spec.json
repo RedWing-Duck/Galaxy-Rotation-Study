@@ -3719,5 +3719,52 @@
   "kind": "count",
   "test": "TD-BOUNDED",
   "src": "bitorsion-tests/BOUNDED-REFIT-REPORT.md#re:\\|\\ \\*\\*New\\ galaxies\\ only\\*\\*\\ \\(the\\ pre\\-registered\\ reading\\)\\ \\|\\ ([\u2212+-]?[0-9][0-9.,]*)\\ \\|"
+ },
+ "method.sweep.true1": {
+  "unit": "dex",
+  "sig": 1,
+  "kind": "constant",
+  "test": "SWEEP-A",
+  "src": "phase12b-sweep/REPORT.md#re:for\\ true\\ scatter\\ of\\ 0,\\ ([\u2212+-]?[0-9][0-9.,]*(?:e[\u2212+-]?[0-9]+)?)\\ and\\ 0\\.2\\ dex,\\ the\\ method\\ recovers"
+ },
+ "method.sweep.true2": {
+  "unit": "dex",
+  "sig": 1,
+  "kind": "constant",
+  "test": "SWEEP-A",
+  "src": "phase12b-sweep/REPORT.md#re:for\\ true\\ scatter\\ of\\ 0,\\ 0\\.1\\ and\\ ([\u2212+-]?[0-9][0-9.,]*(?:e[\u2212+-]?[0-9]+)?)\\ dex,\\ the\\ method\\ recovers"
+ },
+ "gc.ups.lo": {
+  "sig": 2,
+  "kind": "constant",
+  "test": "S2-B5",
+  "src": "next-phase/s2_b5_pal.py#re:for\\ lab,\\ ups\\ in\\ \\(\\(\"ups\\ 1\\.4\",\\ ([\u2212+-]?[0-9][0-9.,]*(?:e[\u2212+-]?[0-9]+)?)\\),\\ \\(\"ups\\ 2\\.5\",\\ 2\\.5\\)\\)"
+ },
+ "gc.ups.hi": {
+  "sig": 2,
+  "kind": "constant",
+  "test": "S2-B5",
+  "src": "next-phase/s2_b5_pal.py#re:for\\ lab,\\ ups\\ in\\ \\(\\(\"ups\\ 1\\.4\",\\ 1\\.4\\),\\ \\(\"ups\\ 2\\.5\",\\ ([\u2212+-]?[0-9][0-9.,]*(?:e[\u2212+-]?[0-9]+)?)\\)\\)"
+ },
+ "b4.pull.g12": {
+  "unit": "m.s^{-2}",
+  "sig": 1,
+  "kind": "constant",
+  "test": "B4-ACTION",
+  "src": "next-phase/b4_theory.py#re:\\ \\ \\ \\ for\\ g\\ in\\ \\(([\u2212+-]?[0-9][0-9.,]*(?:e[\u2212+-]?[0-9]+)?),\\ 1e\\-11,\\ 1e\\-10\\):"
+ },
+ "b4.pull.g11": {
+  "unit": "m.s^{-2}",
+  "sig": 1,
+  "kind": "constant",
+  "test": "B4-ACTION",
+  "src": "next-phase/b4_theory.py#re:\\ \\ \\ \\ for\\ g\\ in\\ \\(1e\\-12,\\ ([\u2212+-]?[0-9][0-9.,]*(?:e[\u2212+-]?[0-9]+)?),\\ 1e\\-10\\):"
+ },
+ "b4.pull.g10": {
+  "unit": "m.s^{-2}",
+  "sig": 1,
+  "kind": "constant",
+  "test": "B4-ACTION",
+  "src": "next-phase/b4_theory.py#re:\\ \\ \\ \\ for\\ g\\ in\\ \\(1e\\-12,\\ 1e\\-11,\\ ([\u2212+-]?[0-9][0-9.,]*(?:e[\u2212+-]?[0-9]+)?)\\):"
  }
 }

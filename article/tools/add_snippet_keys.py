@@ -7,7 +7,7 @@ Usage: python3 article/tools/add_snippet_keys.py entries.json"""
 import json, os, re, subprocess, sys
 ROOT = subprocess.check_output(["git", "rev-parse", "--show-toplevel"], text=True).strip()
 SPEC = os.path.join(ROOT, "article", "packets", "ledger-spec.json")
-NUM = r"([−+-]?[0-9][0-9.,]*)"
+NUM = r"([−+-]?[0-9][0-9.,]*(?:e[−+-]?[0-9]+)?)"
 
 
 def build(entry):
