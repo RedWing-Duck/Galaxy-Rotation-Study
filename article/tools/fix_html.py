@@ -14,5 +14,17 @@ while True:
     if not k: break
 s, n2 = re.subn(r"(</mn></mrow></math>)((?:<!-- l\. \d+ -->)?)(<math display='inline'[^>]*><mstyle mathvariant='normal'>)",
                 r"\1&#8201;\2\3", s)
+# 3. alt text: tex4ht writes alt='PIC'; take each figure's \\figalt{...} text from the LaTeX sources.
+import glob, html as _h, os as _os
+TEXDIR = _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), "tex", "sec")
+alts = {}
+for f in glob.glob(_os.path.join(TEXDIR, "*.tex")):
+    for env in re.findall(r"\\begin\{figure\}(.*?)\\end\{figure\}", open(f, encoding="utf-8").read(), re.S):
+        g = re.search(r"\\includegraphics(?:\[[^\]]*\])?\{([^}]*)\}", env); a = re.search(r"\\figalt\{(.*?)\}\s*$", env, re.S | re.M)
+        if g and a:
+            alts[g.group(1)] = re.sub(r"\s+", " ", a.group(1)).strip()
+n3 = 0
+for name, alt in alts.items():
+    s, k = re.subn(r"<img alt='PIC'([^>]*src='[^']*%s\.png')" % re.escape(name), "<img alt='%s'\\1" % _h.escape(alt, quote=True).replace("\\", ""), s); n3 += k
 open(p, "w", encoding="utf-8").write(s)
-print(f"fix_html: merged {n1} split decimals, spaced {n2} units in {p}")
+print(f"fix_html: merged {n1} split decimals, spaced {n2} units, alt text for {n3} figures in {p}")

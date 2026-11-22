@@ -41,7 +41,7 @@ s=\frac{\chi^2_{\min}}{N_{\mathrm{pts}}-3}=\frac{\val{method.sweep.chi2min}}{\va
 the reduced $\chi^2$ at the best point of a pre-registered grid over $(\gc, n)$, with $a_0$ profiled at each point (the three fitted constants).
 A difference is ``consistent'' if $\Delta\chi^2\le5.99\,s$, the 95\,\% point for two parameters inflated by the excess scatter; several tests quote $\Delta\chi^2/s$.
 The scale is not calibrated on mocks.
-Mocks were used to validate the measurement of the intrinsic spread of $a_0$: true spreads of 0, 0.1 and 0.2\,dex were recovered as \val{method.sweep.mock0}, \val{method.sweep.mock1} and \val{method.sweep.mock2}\,dex.\pending{key the injected spreads}
+Mocks were used to validate the measurement of the intrinsic spread of $a_0$: true spreads of 0, \val{method.sweep.true1} and \val{method.sweep.true2}\,dex were recovered as \val{method.sweep.mock0}, \val{method.sweep.mock1} and \val{method.sweep.mock2}\,dex.
 
 \subsection{Decision rules and outcome words}\label{sec:methods:outcomes}
 The first round's outcome rule had four conditions: held-out $\chi^2$/point within \val{method.check1.pct}\,\% of MOND's; no inner shortfall beyond \val{method.check2.nse} standard errors; a Tully--Fisher slope of four within two standard errors; and persistent misfit windows in no more than \val{method.check4.pp} percentage points more galaxies than MOND.

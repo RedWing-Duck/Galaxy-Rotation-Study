@@ -27,7 +27,7 @@ Local Group turnaround & \valu{lg.pred.lo}--\valu{lg.pred.hi} & \valpmu{lg.obs} 
 Clusters at $r_{500}$ & all mass & \val{r8.cl.q500} times more needed & \notsupported\\
 Expansion, baryons only & DESI matter density & $\val{r8.exp.sigma}\sigma$ off & \notsupported\\
 Microwave background & Planck TT & $\Delta\chi^2=\val{r8.cmb.dchi2}$ & \notsupported\\
-$a_0$ and $H(z)$ & $a_0\propto H(z)$ & excluded at $\val{hz.p1sigma}\sigma$ & \notsupported\\
+$a_0$ and $H(z)$ & $a_0\propto E(z)$ & excluded at $\val{hz.p1sigma}\sigma$ & \notsupported\\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -52,11 +52,11 @@ The AQUAL form, with the Galaxy's external field, predicts a mean boost of \val{
 In our own analysis of \val{l3b.n} low-pull pairs from the \textcite{ElBadry2021} catalogue, the ratio of the boost along to across the Galactic field is \valpm{l3b.ratio}, against \val{l3b.aqual.lo}--\val{l3b.aqual.hi} for AQUAL, with a tight-binary control at \valpm{l3b.control}: isotropy is weakly favoured (\testid{L3B-ISO}; \supported), whereas the smaller first sample could not decide (\testid{L3-ISO}; \cannottell).
 The relative boost at low pull, measured against a control at higher pull, is \valpm{wb.boost.gammarel}.
 Rule~$\mathcal{W}$ predicts \val{wb.boost.wpred}, excluded at $\val{wb.boost.zw}\sigmaunit$ (\testid{S2-B2}; \notsupported).
-It lies above a Newtonian mock ($z=\val{wb.boost.zn}$ in the mock-minus-data sense)\pending{confirm sign convention of wb.boost.zn}; hidden triple systems, which were not modelled \parencite{Manchanda2023,Pittordis2025}, could account for it.
+It lies above a Newtonian mock ($z=\val{wb.boost.zn}$, Newtonian mock minus observed); hidden triple systems, which were not modelled \parencite{Manchanda2023,Pittordis2025}, could account for it.
 
 \subsection{Remote globular clusters}\label{sec:beyond:gc}
 Pal~14 and Pal~4 sit far out in the Galactic halo, where both the internal and the external pull are weak \parencite{Baumgardt2005}.
-For mass-to-light ratios between 1.4 and 2.5\pending{key the Upsilon range}, the law predicts velocity dispersions of \valu{gc.pal14.u14.law} to \valu{gc.pal14.u25.law} for Pal~14 and \valu{gc.pal4.u14.law} to \valu{gc.pal4.u25.law} for Pal~4, against the measured \valpmu{gc.pal14.obs} \parencite{Jordi2009} and \valpmu{gc.pal4.obs} \parencite{Frank2012}; Newtonian predictions are \valu{gc.pal14.u14.newton}--\valu{gc.pal14.u25.newton} and \valu{gc.pal4.u14.newton}--\valu{gc.pal4.u25.newton}.
+For mass-to-light ratios between \val{gc.ups.lo} and \val{gc.ups.hi}, the law predicts velocity dispersions of \valu{gc.pal14.u14.law} to \valu{gc.pal14.u25.law} for Pal~14 and \valu{gc.pal4.u14.law} to \valu{gc.pal4.u25.law} for Pal~4, against the measured \valpmu{gc.pal14.obs} \parencite{Jordi2009} and \valpmu{gc.pal4.obs} \parencite{Frank2012}; Newtonian predictions are \valu{gc.pal14.u14.newton}--\valu{gc.pal14.u25.newton} and \valu{gc.pal4.u14.newton}--\valu{gc.pal4.u25.newton}.
 The law is \val{gc.pal14.u14.zlaw}--$\val{gc.pal14.u25.zlaw}\sigmaunit$ (Pal~14) and \val{gc.pal4.u14.zlaw}--$\val{gc.pal4.u25.zlaw}\sigmaunit$ (Pal~4) too high (\testid{S2-B5}; \notsupported); unresolved binaries would only inflate the measured dispersions.
 This test was pre-registered as not decisive by design, but it entered the viability decision for rule~$\mathcal{W}$ (\cref{sec:disc:routes}); earlier MOND analyses of these clusters reached differing conclusions \parencite{Haghi2009,Gentile2010,Kupper2010,Haghi2011}.
 Direct fits to the dispersions of several diffuse clusters exclude both the law and Newtonian dynamics overall (\testid{B3B-GC}; \cannottell).
@@ -64,7 +64,7 @@ Direct fits to the dispersions of several diffuse clusters exclude both the law 
 \subsection{The Solar System}\label{sec:beyond:solar}
 As a point-by-point law the switched law is harmless in the Solar System: its extra acceleration at Saturn is \valu{sw.solar.saturn} (\testid{SW-SOLAR}; \supported).
 The AQUAL form is not, because the Galaxy's external field makes the Sun's own field anisotropic and produces a quadrupole tide \parencite{Milgrom2009,BlanchetNovak2011}.
-It predicts $Q_2=\valu{q2.pred}$, against the Cassini measurement $Q_2=\valu{q2.cassini}$, with an uncertainty of the same size \parencite{Hees2014}\pending{ledger: valpmu fails for exponent values (q2.cassini)}, about $\val{q2.sigma}\sigmaunit$ away (\testid{Q2-CASSINI}; \notsupported).
+It predicts $Q_2=\valu{q2.pred}$, against the Cassini measurement $Q_2=\valpmu{q2.cassini}$ \parencite{Hees2014}, about $\val{q2.sigma}\sigmaunit$ away (\testid{Q2-CASSINI}; \notsupported).
 No steeper or shifted switch rescues it: the switches acceptable on galaxies give $Q_2$ from \valu{steep.q2.lo} to \valu{steep.q2.hi}, and the best of the \val{steep.npass} settings that pass Cassini is worse on galaxies by $\Delta\chi^2/s=\val{steep.best.dchi2s}$ (\testid{STEEP-CASSINI}; \notsupported).
 The tension between the RAR and the Solar-System quadrupole in MOND is known \parencite{Hees2016,Desmond2024}.
 
@@ -84,6 +84,6 @@ Whether the extra mass of bound structures could supply the missing matter was t
 
 \paragraph{The $a_0$--$cH_0$ coincidence.}
 The fitted $a_0$ is \val{cosmo.a0_over_ch0.lo}--\val{cosmo.a0_over_ch0.hi} times $cH_0$, a long-noted coincidence \parencite{Milgrom1983a,Milgrom2020}.
-In \val{data.rc100.n} star-forming galaxies at high redshift (the RC100 sample; \cite{NestorShachar2023}), the constants do not grow with the expansion rate: a dependence $a_0\propto H(z)^p$ gives $p=\val{hz.p}$\pending{confirm the parametrization}, and $p=1$ is excluded at $\val{hz.p1sigma}\sigmaunit$ ($\val{hz.trendonly}\sigmaunit$ in a test immune to calibration offsets; \testid{HZ-A0}; \notsupported); a constant reference rate is consistent (\testid{A3-HT}; measurement).
+In \val{data.rc100.n} star-forming galaxies at high redshift (the RC100 sample; \cite{NestorShachar2023}), the constants do not grow with the expansion rate: a dependence $a_0,\gc\propto E(z)^p$, with $E(z)=H(z)/H_0$, gives $p=\val{hz.p}$, and $p=1$ is excluded at $\val{hz.p1sigma}\sigmaunit$ ($\val{hz.trendonly}\sigmaunit$ in a test immune to calibration offsets; \testid{HZ-A0}; \notsupported); a constant reference rate is consistent (\testid{A3-HT}; measurement).
 The closeness of $a_0$ to $cH_\Lambda/2\pi$ (offset \val{a2.offset}\,\%) is not surprising: a random galaxy-scale acceleration matches one of the simple cosmic combinations tried as closely \val{a2.chance}\,\% of the time (\testid{A2-COINC}; \notsupported).
 A recent independent analysis also asks whether the RAR scale tracks the expansion rate \parencite{Alcock2026}.\pending{Phase D: read Alcock 2026 and state agreement or tension}
