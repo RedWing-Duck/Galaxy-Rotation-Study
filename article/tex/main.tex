@@ -1,0 +1,29 @@
+% main.tex -- journal-neutral article skeleton (article agent). Build: article/tools/build.sh main
+\documentclass[11pt]{article}
+\input{preamble.tex}
+\addbibresource{../refs.bib}
+\title{Pre-registered tests of helix-field, MOND-type and related laws against galaxy rotation curves and their extensions}
+\author{John Holder\\\small\pending{Independent researcher --- John to confirm wording}}
+\date{\pending{date}}
+\begin{document}
+\maketitle
+\input{sec/00-frontmatter}   % abstract, plain-language summary box, key findings
+\section{Introduction}\label{sec:intro}                 \input{sec/01-introduction}
+\section{Working theories tested}\label{sec:theories}   \input{sec/02-theories}
+\section{Data}\label{sec:data}                          \input{sec/03-data}
+\section{Methods}\label{sec:methods}                    \input{sec/04-methods}
+\section{Rotation curves}\label{sec:rotation}           \input{sec/05-rotation}
+\section{HFT-distinctive signatures}\label{sec:signatures} \input{sec/06-signatures}
+\section{Beyond rotation curves}\label{sec:beyond}      \input{sec/07-beyond}
+\section{Discussion}\label{sec:discussion}              \input{sec/08-discussion}
+\section{Conclusions}\label{sec:conclusions}            \input{sec/09-conclusions}
+\input{sec/90-endmatter}     % acknowledgements (AI-use disclosure), data and code availability
+\printbibliography
+\input{sec/91-glossary}
+\appendix
+\section{Test registry}\label{app:registry}             \input{sec/A-registry}
+\section{Exploratory analyses}\label{app:exploratory}   \input{sec/B-exploratory}
+\section{Deviations and errata}\label{app:errata}       \input{sec/C-errata}
+\section{Novelty classification}\label{app:novelty}     \input{sec/D-novelty}
+\section{Supporting material}\label{app:supporting}     \input{sec/E-supporting}
+\end{document}

@@ -1,9 +1,10 @@
 % macros.tex -- every project macro lives here (article agent).
+% NOTE: use \sb/\sp (not _ ^) inside preamble macros -- tex4ht MathML drops _ ^ tokenised in the preamble (found in the HTML smoke test).
 % --- symbols (fixed notation; see Table 0) ---
-\newcommand{\gN}{g_{\mathrm{N}}}          % Newtonian acceleration of the visible matter
-\newcommand{\gobs}{g_{\mathrm{obs}}}      % observed acceleration
-\newcommand{\azero}{a_{0}}                % MOND-type acceleration scale
-\newcommand{\gc}{g_{\mathrm{c}}}          % switch-off acceleration
+\newcommand{\gN}{g\sb{\mathrm{N}}}          % Newtonian acceleration of the visible matter
+\newcommand{\gobs}{g\sb{\mathrm{obs}}}      % observed acceleration
+\newcommand{\azero}{a\sb{0}}                % MOND-type acceleration scale
+\newcommand{\gc}{g\sb{\mathrm{c}}}          % switch-off acceleration
 \newcommand{\Wsw}{W}                      % switch factor
 \newcommand{\Ups}{\Upsilon}               % mass-to-light ratio
 \newcommand{\dd}{\mathrm{d}}              % upright differential
