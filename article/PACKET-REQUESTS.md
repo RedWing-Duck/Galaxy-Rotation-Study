@@ -86,11 +86,21 @@ The order follows how I will draft: the backbone first (registry, models, method
 | **07** | `07-beyond-rotation` | Chapters 17, 18, 20–23 observational items: weak lensing (incl. η and the lensing/rotation trend), wide binaries (isotropy, boost bound), Pal 4/Pal 14, Cassini Q₂, Local Group turnaround, clusters, expansion, growth, CMB, a₀–cH₀. Figure data for Fig. 9 | §7, Table 5 |
 | **08** | `08-theory-routes` | Formal report §5 in card form: each route to a relativistic completion (AQUAL/f(T), bare local force, its energy-conserving forms, expansion-blind switch and c_g, rule W, chameleon, trace coupling f(T,𝒯)), the hard test each fails, and which items are pre-registered and which exploratory. The status of Lagrangian v19 in one paragraph | §8.2, Table 6 |
 | **09** | `09-disclosures-and-workflow` | (a) All deviations and errata, cumulative, including Chapters 1–16. (b) **The AI-use record:** which AI systems and versions; what they did (analysis code, derivations, report text, this draft); what humans checked and how. (c) The roles of John and Clinton. (d) External items excluded (the 8 simulations) | Appendix C, §4.7, §8.4, Acknowledgements |
+| **09b** | `09b-glossary` | The study's own glossary (the `WHERE-WE-ARE-NOW.md` "Glossary" chapter), as is, plus John's preferred plain wording for the outcome words. I will shorten it to about 40 terms for the article's glossary and the summary box | The science-writer end matter (plan §1) |
 | **10** | `10-novelty-inputs` | For each candidate in plan §D: what exactly was measured, the data, and any literature the study already compared against. I will run the literature searches and write `NOVELTY-AUDIT.md` | Appendix D. Last, because it needs the results settled |
 
 **Pacing.** Please send the packets one at a time. After each, I will reply with either "OK, next" or a short list of repackaging requests (missing keys, unclear outcome words, missing figure data) before you build the next one.
 
-## 4. Things I will not need
+## 4. Equations (packet 02, and any later packet that has them)
+
+The plan makes maths typesetting the top priority, so for each equation please give:
+- the LaTeX form;
+- every symbol in it, with its meaning and unit;
+- the code function and file that implement it (`path::function`, at a named commit).
+
+I will typeset each equation exactly as given. You confirm the typeset form against the code, as a transcription check. I will not re-derive or "tidy" any equation without asking.
+
+## 5. Things I will not need
 
 - The full chapter prose of `WHERE-WE-ARE-NOW.md`: the cards are enough.
 - The CERN study details: one line in §8.5 suffices, unless John wants more.

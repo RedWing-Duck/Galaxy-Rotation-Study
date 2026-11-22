@@ -1,209 +1,268 @@
 # Article layout plan (Phase A, article agent)
 
-Written 2026-11-22. This is a plan only: no article text has been drafted. Nothing here has been submitted, posted or sent.
-Plain-language notes for John are in *italics*.
+Written 2026-11-22. Revised the same day after John's decision: the article is **journal-neutral**, packaged as a PDF and a web article, and reviewable by a science writer.
+
+This is a plan only: no article text has been drafted. Nothing has been submitted, posted or sent. Plain-language notes for John are in *italics*.
 
 ---
 
-## 1. Venue recommendation
+## 1. What the deliverable is
 
-### 1.1 What each venue asks for
+A standalone research article with:
+- an abstract;
+- numbered sections;
+- numbered display equations;
+- figures and tables;
+- an author–year reference list.
 
-All pages were checked on 2026-11-22. A "403" means the site blocked the automated reader; those statements come from search-engine extracts of the page named and are marked [PARTLY UNVERIFIED].
+It is built from **one LaTeX source** (`article/tex/main.tex`) into two outputs:
 
-| | **MNRAS** | **ApJ (AAS)** | **A&A** | **Phys. Rev. D** | **Open J. Astrophys. (OJAp)** | **arXiv astro-ph.GA** |
-|---|---|---|---|---|---|---|
-| **Length** | No page limit ("keep concise"). Abstract ≤250 words, one paragraph. Letters ≤5 pages | No page or word limit found. Abstract ≤250 words. Charges by "digital quanta" | **12 main-body pages + 8 appendix pages.** Each page over the cap costs €150 (policy for submissions from 2 Apr 2025). Letters strictly 4 pages | No limit for regular articles [PARTLY UNVERIFIED; 403] | No limit stated | No limit |
-| **Class** | `mnras.cls` + `mnras.bst` (in TeX Live) | AASTeX (`aastex631`/v7), line numbers required | `aa.cls` (A&A macro package; not in Ubuntu TeX Live). Structured abstract (Aims/Methods/Results mandatory; Context and Conclusions optional), ≤300 words | REVTeX 4.2 (in TeX Live) | Own `openjournal` style. Any arXiv-acceptable format accepted at first submission | Any |
-| **Figures/tables** | Labelled axes with units; borders on all sides; avoid red+green; vector preferred, bitmaps ≥400 dpi; **"Alt text:" required for every figure**; tables use horizontal rules only | Vector EPS/PDF; panels labelled (a), (b); tables use horizontal rules only; tables not split | Usual A&A style | APS style | Journal style | n/a |
-| **Data** | **Data Availability statement mandatory** | Supporting data encouraged; "data behind figures" service | Data deposited at CDS on acceptance | APS policy [UNVERIFIED; 403] | Not stated | n/a |
-| **AI policy** | AI tools "do not qualify as authors". Use must be disclosed in the cover letter **and** in Methods or Acknowledgements | AI cannot be an author. AI-use disclosure statement required at the end of the article (posted 9 Sep 2026). Drafting text allowed only "under close human review"; authors must verify every reference. The policy "makes no recommendation on the use of AI in data analysis or writing code" | AI cannot be an author. Uses other than language, coding and search must be disclosed at submission [PARTLY UNVERIFIED; 403] | Updated June 2026 [PARTLY UNVERIFIED; 403]. Substantive AI use (including data analysis and figures) allowed with disclosure: tool name and version, what it did, how the authors checked it | Allowed. Must be declared in the Acknowledgements. If AI did calculation, analysis or plots, the paper must say how this was **tested and validated**. **Hallucinated references or prompts left in the text mean rejection** | AI cannot be an author; significant use must be reported. **Since May 2026: a one-year ban for "incontrovertible evidence" of unchecked LLM output, such as hallucinated references** |
-| **Cost** | Fully open access. APC £2,356 (2025/26). Waivers at the journal's discretion | Publication charges | Free for authors in sponsoring countries within the caps | APS charges [UNVERIFIED] | **Free** (diamond open access, CC-BY) | Free. **First-time submitters need an endorsement**, tightened 21 Jan 2026: an institutional e-mail address alone no longer qualifies |
-| **Fit** | Home of most recent MOND, RAR and wide-binary papers (Banik+2024, Desmond+2023/2024, Cookson+2026) | Some RAR papers (Lelli+2017) | Brouwer+2021, Li+2018 | Theory-heavy; galaxy data less central | Pittordis & Sutherland 2023 wide-binary MOND test | Preprint only |
-
-URLs checked:
-
-- **MNRAS:** https://academic.oup.com/mnras/pages/general_instructions
-- **AAS:**
-  - https://journals.aas.org/manuscript-preparation/
-  - https://journals.aas.org/author-llm-guidelines
-- **A&A:**
-  - https://www.aanda.org/for-authors/author-information/a-a-statement-on-the-use-of-ai (403)
-  - https://www.aanda.org/news/3046-shaping-a-sustainable-future-for-a-a-new-policy-on-paper-length (403)
-  - https://www.aanda.org/for-authors/author-information/page-charges
-- **APS:**
-  - https://journals.aps.org/authors/appropriate-use-ai-tools (403)
-  - https://www.aps.org/about/news/2026/06/releases-updated-ai-policy-journals (403)
-  - https://journals.aps.org/authors/length-guide (403)
-- **OJAp:** https://astro.theoj.org/for-authors (text read from the page source)
-- **arXiv:**
-  - https://info.arxiv.org/help/moderation/index.html
-  - https://info.arxiv.org/help/endorsement.html
-  - https://blog.arxiv.org/2026/01/21/
-  - The May 2026 ban was reported at https://techcrunch.com/2026/05/16/research-repository-arxiv-will-ban-authors-for-a-year-if-they-let-ai-do-all-the-work [secondary source; arXiv's own policy page not found]
-
-### 1.2 Recommendation
-
-**Recommended: MNRAS (main paper), written in `mnras.cls`.** A matching arXiv astro-ph.GA preprint can follow if John wants one and an endorser is found.
-
-Reasons:
-1. **No length cap.** The article must report about 100 pre-registered tests honestly, so it will be long. A&A's 12-page cap (€150 per extra page) and Letter formats do not fit.
-2. **It is where the debate is.** The current MOND, RAR, Solar-System-quadrupole and wide-binary papers are mostly in MNRAS, so referees there know this ground.
-3. **Its AI policy is workable.** AI use is disclosed in the cover letter and in Methods or Acknowledgements, and it does not bar AI-assisted analysis.
-4. **Its rules suit this study.** The mandatory Data Availability statement and figure alt text fit the open-repository approach.
-5. **The class travels.** `mnras.cls` is in TeX Live, and an MNRAS-formatted paper can go to arXiv and to OJAp unchanged.
-
-**Runner-up: the Open Journal of Astrophysics.** It is free, and its AI policy is the most explicit match to how this study was done. But it requires posting to arXiv first, so it depends on getting an arXiv endorsement. It also has a smaller readership in this subfield.
-
-**Not recommended:**
-- **A&A:** the page cap.
-- **PRD:** galaxy data would be secondary there.
-- **ApJ:** possible, but costlier, with no advantage over MNRAS.
-
-*For John: MNRAS charges about £2,356 to publish (open access) unless a waiver is granted. OJAp is free but needs arXiv posting first, which needs an established author to endorse you. Both are your decision.*
-
----
-
-## 2. What comparable papers do (and what we take from them)
-
-| Paper | Layout learned | Adopted here |
+| Output | How | Notes |
 |---|---|---|
-| McGaugh+2016 PRL; Lelli+2017 ApJ (RAR) | One signature figure: g_obs against g_bar for all points, binned medians, plus a residuals panel. Residuals checked against galaxy properties | Fig. 2 (RAR) with a residual panel. Residuals against properties are moved to the a₀-spread item |
-| Li+2018 A&A (fitting individual SPARC galaxies) | Method section (priors on Υ, distance, inclination). Two example fits in the main text; **all 175 fits in an appendix**; per-galaxy table online; histograms of fitted nuisance parameters | Same pattern: a few example curves in the main text, the full atlas as supplementary material, nuisance-parameter histograms in an appendix |
-| Brouwer+2021 A&A (KiDS lensing RAR) | Sections: Theory (each model's prediction) → Data → **Simulations/mocks that test the method** → Results → Discussion | Our order Models → Data → Methods (with mock calibration) → Results follows this |
-| Banik+2024 MNRAS (wide binaries) | The analysis plan was "prepared in advance" (Banik+2021, arXiv:2109.03827) and the ranges were "fixed in advance". Long systematics section; mocks | The closest precedent for pre-registration in this subfield. Cited as such |
-| Chae 2023/2024; Cookson+2026; Pittordis & Sutherland 2019/2023/2025 | Opposing conclusions from the same Gaia data, driven by sample quality and hidden triples | Our wide-binary paragraph states the split in the literature neutrally, and where our numbers sit |
-| Famaey & McGaugh 2012; Banik & Zhao 2022 (reviews) | Organised by scale: galaxies → groups/clusters → cosmology → relativistic theories | Our "beyond rotation curves" section follows the same scale ladder |
-| Blind analyses: KiDS-1000 (Asgari+2021), DES (Muir+2020), H0LiCOW (Wong+2019); Klein & Roodman 2005 | State the blinding protocol and what changed after unblinding | Methods §4.1 states the protocol. A deviations table lists each change and its reason |
-| Pre-registration (Nosek+2018 PNAS) | Time-stamped plan; deviations reported openly; archival data complicate "before seeing data" | We say plainly that the data were public (archival). Only the *analysis* was fixed in advance |
+| **PDF** | `latexmk -pdf` (pdfLaTeX + biber) | The reference version |
+| **Web article (HTML)** | `make4ht -f html5+mathjax` (tex4ht) from the same source. Figures as SVG, with PNG fallback | tex4ht runs real TeX, so the `\val{}` ledger macros, `siunitx` and custom macros expand exactly as in the PDF. Maths is rendered by MathJax |
+| HTML fallback | pandoc 3.1 + MathJax, after a preprocessing script expands `\val{key}` from `numbers.json` and maps the boxes to `<div>`s | Used only if make4ht output is unsatisfactory |
 
-Pre-registration is rare in astronomy. Searches of arXiv found only Banik+2021/2024 (a pre-planned wide-binary test) and Boufourou 2026 (arXiv:2608.24556, a pre-registered protocol for Gaia DR4). This rarity is worth stating, carefully, as a methodological point (novelty class M), after the Phase D search.
+**Journal neutrality.** The article is built so a journal class can later be swapped in with minimal changes:
+- `article` class;
+- biblatex `authoryear` style;
+- no journal-specific macros;
+- all project macros in one file (`tex/macros.tex`).
+
+The likely journals and their rules are in Appendix X below.
+
+**Reviewable by a science writer.** The technical body stays intact, and the following are added:
+
+- **Plain-language summary box** (after the abstract, about 200 words): the question, what was done, what was found, what it does and does not mean.
+- **Key findings list** (after the summary box): 6–8 numbered one-sentence findings, each pointing to its section. Numbers come from `\val{}`.
+- **"What is new / what is not" box** (end of §1): two columns, linked to the novelty audit:
+  - *new* (classes O/M/H);
+  - *confirms known results* (class R);
+  - *new constraints on known models* (class C).
+- **Glossary** (end matter, about 40 terms): plain definitions of RAR, MOND, a₀, EFE, torsion, pre-registration, σ, dex, held-out validation, the outcome words, and so on.
+
+*For John: a journalist can read the summary box, the key findings and the glossary and get an accurate picture without the equations. The scientists get the full article underneath.*
 
 ---
 
-## 3. Section outline (MNRAS, British spelling)
+## 2. Section outline
 
-Target: about 13,000–15,000 words of main text, about 22–26 MNRAS pages with figures, plus appendices and supplementary material.
+The target is about 13,000–15,000 words of main text (about 30–35 pages at 11 pt in a single column), plus end matter and appendices.
 
 | § | Title | Content | Words |
 |---|---|---|---|
-| — | Abstract | 250 words, one paragraph: what was tested, how (pre-registered), the tally, what survives, where it fails | 250 |
-| 1 | Introduction | The rotation-curve problem; the RAR and the baryonic Tully–Fisher relation; MOND and the ΛCDM explanations; relativistic completions (TeVeS, AeST, f(T), MOG). Why pre-registered tests. HFT introduced neutrally as an untested proposal. Aims and summary of findings | 1,100 |
-| 2 | Working theories tested | 2.1 Newtonian baryons (and halo benchmark: see Q3). 2.2 MOND/RAR (the ν function used, EFE, AQUAL/QUMOND). 2.3 HFT as stated by its author, then **its operationalisations** (H-01, H-01W, switched bridge, bitorsion, …), each marked as the testers' translation. 2.4 The switched working law (W). 2.5 Other models run (MOG, f(T) forms, exploratory shapes). Table 1 | 1,800 |
-| 3 | Data | SPARC, Milky Way (Ou+2024, Jiao+2023), dwarfs (LITTLE THINGS, McConnachie 2012), MaNGA counter-rotators, ATLAS3D, polar rings, Galaxy Zoo, Gaia DR3. Extension data in one paragraph. Table 2 | 900 |
-| 4 | Methods | 4.1 **Pre-registration protocol and evidence** (commit order, deviations). 4.2 Fitting: baryon model, Υ treatment, nuisance parameters, five-fold held-out validation. 4.3 Acceptance scale s (mock-calibrated). 4.4 Outcome words. 4.5 Multiple testing (the tally, expected chance passes and failures). 4.6 Symbolic gate. 4.7 Reproducibility and AI-assisted workflow | 1,700 |
-| 5 | Rotation curves | 5.1 The original helix laws (inner boost, constant-pitch peak, Tully–Fisher). 5.2 The switched law on SPARC (RAR, accuracy per range of pull, gas weight, n, g_c/a₀, a₀ spread). 5.3 Milky Way (fit, outer drop). 5.4 Dwarfs (slow dwarfs, EFE on dSphs). 5.5 What sources the extra pull | 3,200 |
-| 6 | HFT-distinctive signatures | 6.1 Handedness (local, cosmic, Gaia vertical). 6.2 Counter-rotating stellar disks and the two-disk effect (with replication). 6.3 Gas–star angle and polar rings. 6.4 Memory, LMC wake, discrete classes. 6.5 Bitorsion. Each result is given as a bound on effect size | 2,200 |
-| 7 | Beyond rotation curves (condensed) | 7.1 Weak lensing. 7.2 Wide binaries. 7.3 Pal 4/Pal 14. 7.4 Solar System (Cassini). 7.5 Local Group. 7.6 Clusters. 7.7 Expansion, growth, CMB. 7.8 The a₀–cH₀ coincidence. One paragraph each, with Table 5 and Fig. 8 | 1,600 |
-| 8 | Discussion | 8.1 What survives and how it relates to MOND's known successes and failures. 8.2 Attempts at a relativistic completion (condensed; Table 6). 8.3 Unexplained observations (MW drop, two-disk effect, lensing/rotation trend). 8.4 Limitations (single team; archival data; nuisance choices; no halo fits if so; AI-assisted analysis; git timestamps). 8.5 What a theory must supply to be testable | 1,600 |
+| — | Title, authors [TBD], date, abstract | 250-word abstract, one paragraph | 250 |
+| — | **Plain-language summary** (box) | See §1 | 200 |
+| — | **Key findings** (list) | 6–8 findings | 200 |
+| 1 | Introduction | The rotation-curve problem; the RAR and the baryonic Tully–Fisher relation; MOND and ΛCDM explanations; relativistic completions (TeVeS, AeST, f(T), MOG). Why pre-registered tests. HFT introduced neutrally as an untested proposal. Aims and outline. Ends with the **"What is new / what is not" box** | 1,100 |
+| 2 | Working theories tested | 2.1 Newtonian baryons (and halo benchmark: see Q3). 2.2 MOND/RAR (the ν function used, EFE, AQUAL/QUMOND). 2.3 HFT as stated by its author, then **its operationalisations** (H-01, H-01W, switched bridge, bitorsion, …), each marked as the testers' translation. 2.4 The switched working law (W). 2.5 Other models run (MOG, f(T) forms, exploratory shapes). **Table 1** (models). **Table 0** (symbols) | 1,800 |
+| 3 | Data | SPARC, Milky Way (Ou+2024, Jiao+2023), dwarfs, MaNGA counter-rotators, ATLAS3D, polar rings, Galaxy Zoo, Gaia DR3. Extension data in one paragraph. **Table 2** | 900 |
+| 4 | Methods | 4.1 **Pre-registration protocol and evidence.** 4.2 Fitting (baryon model, Υ, nuisance parameters, five-fold held-out validation). 4.3 Mock-calibrated acceptance scale s. 4.4 Outcome words. 4.5 Multiple testing (the tally; expected chance passes and failures). 4.6 Symbolic gate. 4.7 Reproducibility and AI-assisted workflow | 1,700 |
+| 5 | Rotation curves | 5.1 The original helix laws (inner boost, constant-pitch peak, Tully–Fisher). 5.2 The switched law on SPARC (RAR, accuracy per range of pull, gas weight, n, g_c/a₀, a₀ spread). 5.3 Milky Way (fit, outer drop). 5.4 Dwarfs. 5.5 What sources the extra pull | 3,200 |
+| 6 | HFT-distinctive signatures | Handedness; counter-rotating disks and the two-disk effect; gas–star angle and polar rings; memory, LMC wake, discrete classes; bitorsion. Each result is given as a bound | 2,200 |
+| 7 | Beyond rotation curves (condensed) | Lensing; wide binaries; Pal 4/Pal 14; Solar System; Local Group; clusters; expansion, growth, CMB; a₀–cH₀. One paragraph each, plus Table 5 and Fig. 9 | 1,600 |
+| 8 | Discussion | What survives; attempts at a relativistic completion (Table 6); unexplained observations; limitations; what a theory must supply | 1,600 |
 | 9 | Conclusions | Numbered list | 400 |
 | — | Acknowledgements | Data acknowledgements; **AI-use disclosure** | — |
-| — | Data availability | Repository, archive DOI (if John creates one), data sources | — |
-| App. A | Test registry | Every pre-registered test: ID, rule, outcome, key value, pre-registration commit and result commit (hash + UTC time) | long table |
-| App. B | Exploratory analyses | Listed separately, not counted in the tally | — |
-| App. C | Deviations and errata | Every disclosed deviation or erratum, and its effect | — |
-| App. D | Novelty classification | R/C/O/M/H for each result, with the closest prior work | — |
-| App. E | Nuisance-parameter distributions; example fits | Supporting material | — |
-| Suppl. | Full SPARC atlas, machine-readable registry (CSV) | | — |
+| — | Data and code availability | Repository; archive DOI if John creates one; data sources | — |
+| — | References | biblatex authoryear | — |
+| — | **Glossary** | About 40 terms | 1,200 |
+| A | Test registry | Every pre-registered test: ID, rule, outcome, key value, pre-registration commit and result commit (hash + UTC time) | long table |
+| B | Exploratory analyses | Not counted in the tally | — |
+| C | Deviations and errata | — | — |
+| D | Novelty classification | R/C/O/M/H for each result, with the closest prior work | — |
+| E | Nuisance-parameter distributions; example fits | — | — |
+| Suppl. | Full SPARC atlas; machine-readable registry (CSV) | Separate files | — |
 
 **Design rules for honesty:**
 
 - **Equal reporting.**
-  - Each results subsection opens with the pre-registered question and rule, then gives the outcome word, then the numbers.
-  - Supported and unsupported results get the same structure and space.
-- **Exploratory items are kept apart:**
-  - they go in their own sub-subsection headed "Exploratory";
-  - they carry the marker † in all tables;
-  - they never enter the tally or the abstract's counts.
-- **"Not detected" is always given as a bound** (e.g. "|h| < X at 95%"), never as "disproved".
-- **The tally (Table 7 and Fig. 1)** gives the number of pre-registered tests by outcome and by scale. §4.5 states how many chance passes and failures are expected at the thresholds used. Counts come from the ledger.
+  - Every results subsection opens with the pre-registered question and rule, then gives the outcome word, then the numbers.
+  - Supported and unsupported results get the same structure.
+- **Exploratory items are kept apart.** They go in their own sub-subsections headed "Exploratory" and carry the marker † in tables. They never enter the tally, the abstract, the key findings or the summary box.
+- **"Not detected" is always given as a bound** (e.g. "|h| < X at 95 %"), never as "disproved".
+- **The tally (Table 7, Fig. 1)** gives pre-registered tests by outcome and by scale, and the number of chance outcomes expected at the thresholds used. Counts come from the ledger.
 - **HFT is presented fairly:**
   - Its claims are quoted or closely paraphrased from its author's written statement and cited.
-  - Each operationalisation is labelled as a translation by the testers, with the choice points named. This means a failure of H-01W is not overstated as a failure of HFT.
-  - Section 8.5 lists what the theory would need to state to be testable on its own terms.
-  - Clinton should approve the §2.3 wording (Phase F).
-- **MOND and the other models are not straw men.** Each is cited in its standard form, and any variant we used is said to be ours.
+  - Each operationalisation is labelled as the testers' translation, with the choice points named. A failure of H-01W is therefore not overstated as a failure of HFT.
+  - §8 lists what the theory must state to be testable on its own terms.
+  - Clinton should approve the wording of §2.3 (Phase F).
+- **MOND and the other models** are cited in their standard forms, and any variant used is said to be ours.
 - **No comparison is made that was not run.**
+- **The boxes and key findings may only restate** what the body says, with the same `\val{}` numbers and outcome words. `check_draft.py` will verify that each finding has a pointer to its section.
+
+---
+
+## 3. Mathematical typesetting (top priority)
+
+**Packages:**
+- `amsmath`, `amssymb`, `mathtools`, `bm`;
+- `siunitx`: units and uncertainties, e.g. `\SI{8.354e-11}{\metre\per\second\squared}`, but always via `\valu{key}`;
+- `physics` only if it is needed for derivatives. It clashes with some macros, so `mathtools` is preferred and `physics` is not loaded unless required.
+
+**Equations:**
+- Every display equation is numbered (`equation`/`align`) and referenced with `\cref`.
+- The working law, the RAR/ν function, H-01/H-01W, the switch W, the AQUAL/QUMOND field equations, the f(T) action and the χ²/acceptance statistic each get their own number.
+
+**Symbols:**
+- Every symbol is defined in the sentence that first uses it, e.g. "where g_N is the Newtonian acceleration of the baryons".
+- **Table 0 (symbols and equations)** lists each symbol: meaning, unit, the equation where it is defined, and its value if it is a constant (`\val{}`).
+
+**Notation is fixed once, in `tex/macros.tex`:**
+- `\gN`, `\gobs`, `\azero`, `\gc`, `\Ups_d`;
+- vectors bold via `\bm`;
+- the operators `\mathrm{d}` and `\nabla`.
+
+The same symbol never means two things: H-01's pitch *a* is renamed if it clashes with a₀.
+
+**Equations come only from the record.** They are copied from packet 02 (the code-matched forms), never re-derived by me. A transcription check compares each one with the implementing code: the coordinator confirms each equation against the function named in packet 02.
+
+**Two output checks.** The HTML maths is checked against the PDF: every numbered equation must render in MathJax without raw-TeX leakage, and every equation number must match.
 
 ---
 
 ## 4. Figures
 
-All figures are vector PDF, made by scripts in `article/figures/` that read committed data files only. Each figure has a colour-blind-safe palette (no red/green pair), labelled axes with units, and MNRAS alt text.
+All figures are made by Python/matplotlib scripts in `article/figures/` that read committed data files only.
+
+**Output formats:** each figure is written as PDF (vector) for the PDF build, plus SVG and a 200-dpi PNG for the web.
+
+**Style:**
+- a colour-blind-safe palette (no red/green pair);
+- labelled axes with units;
+- fonts at least 8 pt at final size;
+- alt text for each figure, which also goes into the HTML `alt`.
 
 | # | Shows | Data needed (from packets) |
 |---|---|---|
-| 1 | **Where the working law works and fails**: systems placed on an axis of Newtonian pull g_N (Solar System → wide binaries → globular clusters → dwarfs → disks → lensing → groups/clusters → cosmology), each marked supported / not supported / not detected / cannot tell / blocked. The article's summary figure | Ledger verdicts + a representative g_N range per system |
-| 2 | **RAR of SPARC** (153 galaxies, all points): g_obs against g_N, binned medians; curves for the switched law, MOND, and the original helix law; lower panel fractional residual against g_N | Per-point SPARC table (g_N, g_obs, errors) at the fiducial Υ; model curves |
-| 3 | **Example rotation curves** (six galaxies, chosen by a stated rule, e.g. quantiles of baryonic mass): data, baryons, H-01W, MOND, switched law | Per-galaxy curves for the chosen galaxies |
-| 4 | **Inner-boost test**: observed minus baryonic speed in the baryon-dominated regime, against the H-01W prediction (v₀/2) | Inner-point residuals and predicted boost |
-| 5 | **Switch parameters**: Δχ²/s map over (g_c/a₀, n) with the acceptance contour; π marked (excluded); secondary minimum marked | Grid of Δχ² values |
-| 6 | **Milky Way**: (a) rotation curve (Ou+2024, Jiao+2023) with models; (b) outer-drop steepness of the MW among comparable SPARC galaxies | MW curve, model curves, drop statistic distribution |
-| 7 | **HFT-distinctive effects as a forest plot**: each measured effect (handedness local, cosmic, vertical; gas–star angle; polar rings; memory) with its 95% interval, the HFT prediction where one exists, and zero | Ledger values and intervals |
-| 8 | **Two-disk effect**: speed difference against light fraction for the original 17 and the 78 new galaxies (replication), ρ per sample | Per-galaxy two-disk table |
-| 9 | **Beyond rotation curves**: (a) weak-lensing RAR (KiDS/GAMA) with the law; (b) forest plot of measured/predicted for wide binaries, Pal 4, Pal 14, Local Group turnaround, clusters (r₅₀₀), CMB first peak | Lensing g_obs bins; ledger ratios |
-| A1 | **Pre-registration timeline**: for each test, the pre-registration commit time and the result commit time (shows that the plan always came first) | Test registry with timestamps |
-| E1 | Nuisance-parameter histograms (Υ_d, Υ_b, distance, inclination, gas weight) | Fit outputs |
+| 1 | **Where the working law works and fails**: systems on an axis of Newtonian pull g_N (Solar System → wide binaries → GCs → dwarfs → disks → lensing → groups/clusters → cosmology), each marked by outcome word. The summary figure, also used in the summary box | Ledger verdicts + representative g_N range per system |
+| 2 | **SPARC RAR** (153 galaxies, all points) with the switched law, MOND and the original helix law, plus a residual panel | Per-point SPARC table; model curves |
+| 3 | **Example rotation curves** (six galaxies chosen by a stated rule) | Per-galaxy curves |
+| 4 | **Inner-boost test** against the H-01W v₀/2 prediction | Inner-point residuals |
+| 5 | **Switch parameters**: Δχ²/s over (g_c/a₀, n); π and the secondary minimum marked | Δχ² grid |
+| 6 | **Milky Way**: (a) curve with models; (b) outer-drop steepness among comparable SPARC galaxies | MW data, drop statistic |
+| 7 | **HFT-distinctive effects (forest plot)**: estimate and 95 % interval, HFT prediction where one exists, zero line | Ledger |
+| 8 | **Two-disk effect**: original 17 and new 78 galaxies, ρ per sample | Per-galaxy table |
+| 9 | **Beyond rotation curves**: (a) lensing RAR with the law; (b) forest plot of measured/predicted for wide binaries, Pal 4, Pal 14, LG turnaround, clusters, CMB first peak | Lensing bins; ledger ratios |
+| A1 | **Pre-registration timeline**: plan commit before result commit, per test | Test registry |
+| E1 | Nuisance-parameter histograms | Fit outputs |
 
-Ten main figures at most. Fig. 9 is the only figure for §7, to keep that section condensed.
-
-## 5. Tables
+## 5. Tables (booktabs; horizontal rules only)
 
 | # | Content |
 |---|---|
-| 1 | The models: equation, free parameters, fixed constants, origin (HFT operationalisation / MOND / MOG / f(T) / empirical), which tests used it |
-| 2 | Datasets: N, selection cuts, use, reference, licence/acknowledgement |
-| 3 | Rotation-curve benchmark: held-out χ²/point and the four decision checks for each model on SPARC and the MW |
+| 0 | Symbols and equations |
+| 1 | Models: equation number, free parameters, fixed constants, origin, tests used in |
+| 2 | Datasets: N, cuts, use, reference, licence/acknowledgement |
+| 3 | Rotation-curve benchmark: held-out χ²/point and the four decision checks per model |
 | 4 | HFT-distinctive claims: prediction, measurement or bound, outcome |
-| 5 | Beyond rotation curves: system, law prediction, measurement, discrepancy (σ or ratio), outcome |
-| 6 | Relativistic-completion routes tried: route, what it fixes, which hard test it fails (condensed from formal report §5) |
+| 5 | Beyond rotation curves: system, prediction, measurement, discrepancy, outcome |
+| 6 | Relativistic-completion routes and the hard test each fails |
 | 7 | **Tally**: pre-registered tests by scale × outcome; exploratory analyses counted separately |
-| A | Test registry (long table; also as CSV) |
+| A | Test registry (`longtable`; also as CSV) |
 | C | Deviations and errata |
 | D | Novelty classes with the closest prior work |
 
-## 6. Style conventions
+Wide tables use `tabularx`, or rotate to landscape in the PDF; in the HTML they scroll horizontally. No table may overflow the text block. This is checked visually (§8).
+
+## 6. Boxes (tcolorbox)
+
+There are three box types, defined once in `macros.tex`:
+- `summarybox`: plain-language summary;
+- `newbox`: what is new / what is not;
+- `notebox`: optional, for one-line caveats.
+
+Each is a breakable tcolorbox with a light tint that also works in greyscale print. In the HTML, tex4ht maps each box to a `<div class="...">` styled by a small CSS file (`article/web/article.css`) with matching tints. Boxes contain no floats and no display maths, which avoids the known tex4ht/tcolorbox problems.
+
+## 7. Style conventions
 
 - **Numbers.**
-  - Every number in the text, tables and captions is a `\val{key}` macro from `article/tex/numbers.tex`.
-  - Allowed literal constants (equation exponents, "two disks", section numbers) go on a short whitelist for `check_draft.py`.
-  - Uncertainties are 1σ unless marked; intervals are 95%, and the text says so.
-- **Symbols** (defined once, in a notation table in §2):
-  - g_N: Newtonian pull of the visible matter;
-  - g_obs: observed pull;
-  - a₀, g_c, n, W, Υ_d, Υ_b, s.
-- **Units and spelling.** SI for accelerations (m s⁻²), km s⁻¹, kpc, Mpc; British spelling (MNRAS).
-- **Outcome words** are typeset by macros (`\supported`, `\notsupported`, `\notdetected`, `\cannottell`, `\blocked`, `\exploratory`) so they look the same everywhere. They are defined once in §4.4.
-- **Tone.** Neutral and declarative. No "proves", "rules out HFT" or "confirms MOND". The strongest phrasing allowed is "excluded at Nσ under assumption X".
-- **Citations.** natbib author–year (`mnras.bst`). Every entry is checked by URL in Phase D. No reference enters `refs.bib` unverified.
-- **Pre-registration evidence:**
-  - Appendix A gives short hashes (7 characters) with UTC commit times; full hashes go in the CSV.
-  - The text explains that git commit times are set by the committer's machine. They are therefore evidence of order, not independent certification. An archived, DOI-stamped snapshot (e.g. Zenodo) and the GitHub push record are named as the external anchors, if John creates them.
-- **Novelty audit.**
-  - Each result carries an R/C/O/M/H class in Tables 3–5 and Appendix D.
-  - The words "first" or "new" appear only for class O/M/H items, with the literature search behind them cited in `NOVELTY-AUDIT.md`.
-- **AI disclosure.**
-  - A paragraph in Methods (§4.7) and in the Acknowledgements, worded to the chosen venue's rules.
-  - It states which AI systems did which tasks (analysis code, derivations, drafting) and how humans checked them.
-  - The cover-letter disclosure is John's item (Phase F).
+  - Every number is a ledger macro: `\val{key}`, `\valpm{key}`, `\valu{key}` or `\valrange{key}`.
+  - A short whitelist for `check_draft.py` covers literal constants such as exponents and "two disks".
+  - Uncertainties are 1σ unless the text says otherwise; intervals are 95 % and labelled as such.
+- **Units and spelling.** SI (m s⁻²), km s⁻¹, kpc, Mpc. British or US spelling to be decided (Q11); one is used consistently.
+- **Outcome words** are typeset by macros (`\supported`, `\notsupported`, `\notdetected`, `\cannottell`, `\blocked`, `\exploratory`) and defined once in §4.4 and in the Glossary.
+- **Tone.** Neutral. Never "proves", "rules out HFT" or "confirms MOND". The strongest form allowed is "excluded at Nσ under assumption X".
+- **Citations.** biblatex `authoryear` + biber. Every entry is checked by URL in Phase D, and the URL is kept in the entry's `note`/`url` field for the audit. No unverified entry is cited as fact.
+  - *Why this matters:* arXiv (since May 2026) and OJAp both sanction hallucinated references.
+- **Pre-registration evidence.**
+  - Appendix A gives 7-character hashes with UTC commit times; full hashes go in the CSV.
+  - The text states that git commit times are set by the committer's machine. They are evidence of order, not independent certification. The GitHub push record and any DOI-stamped archive (e.g. Zenodo) are the external anchors, if John creates one.
+- **Novelty.** Each result carries an R/C/O/M/H class (Tables 3–5, Appendix D). The words "new" and "first" are used only for O/M/H items, backed by the written search in `NOVELTY-AUDIT.md`.
+- **AI disclosure** is given in §4.7 and the Acknowledgements:
+  - which systems did which tasks (analysis code, derivations, drafting);
+  - how humans checked the output;
+  - worded so that it meets the strictest of the policies in Appendix X (tool and version, role, verification).
 
-## 7. Tooling (TeX Live is not installed; pandoc 3.1.3 and matplotlib 3.11 are)
+---
 
-Ubuntu noble packages to request (all are present in the apt candidate list):
+## 8. Build and visual verification workflow
 
-- `texlive-latex-base`, `texlive-latex-recommended`, `texlive-latex-extra`;
-- `texlive-fonts-recommended`;
-- `texlive-publishers`: provides `mnras.cls`/`mnras.bst`, `aastex631.cls`, `revtex4-2.cls`, checked against the package file list;
-- `texlive-science`: `siunitx`;
-- `texlive-bibtex-extra`;
-- `latexmk`.
+These are scripts to be written in Phase C, all inside `article/`:
 
-The LaTeX packages used inside the article:
+1. **`tools/build_ledger.py`** (coordinator): writes `packets/numbers.json` and `tex/numbers.tex`.
+2. **`tools/build.sh`** runs the whole build:
+   - `latexmk -pdf main.tex`;
+   - `pdftoppm -r 110 -png main.pdf build/pages/p` (one PNG per page);
+   - `make4ht -f html5+mathjax main.tex`;
+   - headless Chrome (`google-chrome --headless --screenshot`, present at `/usr/bin/google-chrome`) at 1280 px and 390 px widths, giving `build/web-shots/`.
+3. **`tools/check_draft.py`** checks that:
+   - every number is a macro or on the whitelist;
+   - every `\val` key exists;
+   - there are no undefined references or citations (the LaTeX log is grepped for `undefined`, `Overfull \hbox` > 2 pt, and `Missing`);
+   - every figure has alt text;
+   - every key finding points to its section.
+4. **Visual inspection checklist**, applied to every page image and every web screenshot, by me and then by the coordinator:
+   - [ ] equations: no clipped or overlapping symbols, numbers aligned, subscripts legible;
+   - [ ] HTML maths matches the PDF; no raw `\` text showing;
+   - [ ] figures: legible at page size (fonts ≥ 8 pt), legends not hiding data, colours distinct in greyscale;
+   - [ ] tables: no overflow into the margin, no orphaned header rows, units in headers;
+   - [ ] boxes: not split awkwardly, no box starting at the foot of a page, consistent tints in PDF and HTML;
+   - [ ] no widows or orphans in headings; float placement near the first reference;
+   - [ ] the reference list renders (no "??" anywhere).
 
-- `amsmath`, `amssymb`, `graphicx`, `natbib` (loaded by the class), `hyperref`, `xcolor`;
-- `multirow`, `longtable` (Appendix A), `siunitx`;
-- `newtxtext`/`newtxmath` (as in the MNRAS template).
+   Each issue found is logged in `article/build/VISUAL-CHECK.md` with the page number and fixed before the next section is drafted.
+5. **Section-by-section builds.** Each drafted section is compiled and inspected before the next one starts, so problems do not pile up.
 
-These are not in Ubuntu TeX Live: the A&A class `aa.cls` and OJAp's `openjournal` style are downloads from the journals. Neither is needed if MNRAS is chosen.
+## 9. Tooling status (re-checked 2026-11-22 after the install)
 
-The fallback without LaTeX is a pandoc HTML/PDF draft, which is good enough for content review but not for a journal class.
+The coordinator has confirmed that LaTeX is installed and verified: a test document compiled with latexmk and was rendered with pdftoppm.
+
+**Present:**
+- latexmk; pdfLaTeX, XeLaTeX and LuaLaTeX; biber; pdftoppm;
+- `amsmath`, `amssymb`, `mathtools`, `bm`, `siunitx`, `physics`;
+- `booktabs`, `tabularx`, `longtable`, `multirow`;
+- `hyperref`, `cleveref`, `graphicx`, `xcolor`, `tcolorbox`, `biblatex`;
+- `newtx`, `libertinus`, `stix2`, cm-super, lmodern;
+- pandoc 3.1.3, matplotlib 3.11.2, google-chrome.
+
+**Still missing for the preferred HTML route:**
+- `make4ht` (Ubuntu package `texlive-extra-utils`);
+- `tex4ht.sty` (`texlive-plain-generic`);
+- the `tex4ht` binary package.
+
+`which make4ht` and `kpsewhich tex4ht.sty` both came back empty after the install. **Request:** install these three packages. Until then, the pandoc fallback (§1) is the HTML route. It needs the `\val{}`-expansion preprocessing script and a Lua filter for the boxes; both are small, and both live in `article/tools/`.
+
+**Settings:**
+- **hyperref:** `\usepackage[colorlinks=true, linkcolor=..., citecolor=..., urlcolor=...]{hyperref}` with dark, print-safe colours. There are no boxed links: the default boxes showed up in the coordinator's test render. Use `hidelinks` for a print-only build.
+- **Engine and font:** pdfLaTeX with STIX Two (`stix2`) for text and maths; Libertinus is the alternative. To be chosen after a test page has been inspected. LuaLaTeX is available if Unicode in the source becomes necessary.
+
+---
+
+## Appendix X. Journals that would suit (for later reformatting)
+
+The pages below were checked 2026-11-22. "403" means the site blocked the automated reader, and those statements rest on search extracts [PARTLY UNVERIFIED].
+
+| Journal | Fit | Length | AI policy (short) | Cost | URL checked |
+|---|---|---|---|---|---|
+| **MNRAS** | Most current MOND/RAR/wide-binary papers | No page limit; abstract ≤250 words | AI not an author; disclose in the cover letter and in Methods or Acknowledgements. Data Availability statement mandatory; figure alt text required | APC £2,356 | https://academic.oup.com/mnras/pages/general_instructions |
+| **Open J. Astrophys.** | Any astro-ph topic; arXiv overlay | No limit stated | Allowed; declare in the Acknowledgements; describe how AI-assisted analysis was validated; **hallucinated references mean rejection** | Free | https://astro.theoj.org/for-authors |
+| ApJ (AAS) | Some RAR papers | No limit found | AI not an author; disclosure statement at the end; drafting only "under close human review"; verify every reference. Makes "no recommendation" on AI in analysis or code | Charges | https://journals.aas.org/manuscript-preparation/ ; https://journals.aas.org/author-llm-guidelines |
+| A&A | Brouwer+2021, Li+2018 | **12 main + 8 appendix pages, then €150 per page** | Disclose uses other than language, coding and search [403] | Free within the cap for sponsoring countries | https://www.aanda.org/news/3046-shaping-a-sustainable-future-for-a-a-new-policy-on-paper-length (403); https://www.aanda.org/for-authors/author-information/a-a-statement-on-the-use-of-ai (403) |
+| Phys. Rev. D | Theory-leaning | No limit for regular articles [403] | June 2026 policy: substantive AI use allowed with disclosure of tool, version, role and verification [403] | [UNVERIFIED] | https://journals.aps.org/authors/appropriate-use-ai-tools (403); https://www.aps.org/about/news/2026/06/releases-updated-ai-policy-journals (403) |
+| arXiv astro-ph.GA | Preprint | — | AI not an author; significant use reported. One-year ban for unchecked LLM output such as hallucinated references (May 2026, secondary source). **Endorsement needed**; institutional e-mail alone no longer suffices (21 Jan 2026) | Free | https://info.arxiv.org/help/moderation/index.html ; https://info.arxiv.org/help/endorsement.html ; https://blog.arxiv.org/2026/01/21/ ; https://techcrunch.com/2026/05/16/research-repository-arxiv-will-ban-authors-for-a-year-if-they-let-ai-do-all-the-work |
+
+**If a journal is chosen later:**
+- **MNRAS** fits best: no length cap, it is where the subject is debated, and its AI policy is workable.
+- **OJAp** is the free alternative, but it requires an arXiv posting, and therefore an endorser.
+- **Reformatting** means swapping `article` for the journal class, biblatex for natbib + the journal's `.bst` (biblatex2bibitem or a manual switch), and the boxes for plain sections or supplementary material.
