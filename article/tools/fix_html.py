@@ -28,3 +28,7 @@ for name, alt in alts.items():
     s, k = re.subn(r"<img alt='PIC'([^>]*src='[^']*%s\.png')" % re.escape(name), "<img alt='%s'\\1" % _h.escape(alt, quote=True).replace("\\", ""), s); n3 += k
 open(p, "w", encoding="utf-8").write(s)
 print(f"fix_html: merged {n1} split decimals, spaced {n2} units, alt text for {n3} figures in {p}")
+css = _os.path.splitext(p)[0] + ".css"
+if _os.path.exists(css):
+    c = open(css, encoding="utf-8").read().replace("color:rgb(0,0,255)", "color:rgb(0,128,255)")
+    open(css, "w", encoding="utf-8").write(c)

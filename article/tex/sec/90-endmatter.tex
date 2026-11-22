@@ -1,11 +1,36 @@
-% 90-endmatter.tex -- acknowledgements and data availability (article agent). DRAFT.
+% 90-endmatter.tex -- acknowledgements and data availability (article agent).
+% Acknowledgement texts were taken from the providers' pages on 2026-11-22:
+%   SDSS-IV: https://www.sdss4.org/collaboration/citing-sdss/
+%   Gaia DR3: https://gea.esac.esa.int/archive/documentation/GDR3/Miscellaneous/sec_credit_and_citation_instructions/
+%   KiDS DR4: https://kids.strw.leidenuniv.nl/DR4/acknowledgments.php
+%   DESI: https://data.desi.lbl.gov/doc/acknowledgments/
+%   Planck: https://www.cosmos.esa.int/web/planck/publications
+%   Galaxy Zoo: https://data.galaxyzoo.org/
+%   SPARC: https://astroweb.case.edu/SPARC/
+%   GAMA: https://www.gama-survey.org/pubs/ack.php (asks for a survey description with citations to the survey papers)
+%   LITTLE THINGS: https://science.nrao.edu/science/surveys/littlethings (no user acknowledgement text found)
+%   Not reached or no text found: THINGS (https://www2.mpia-hd.mpg.de/THINGS/Data.html), Cosmicflows-4 (https://edd.ifa.hawaii.edu/),
+%   ATLAS3D (https://www-astro.physics.ox.ac.uk/atlas3d/), El-Badry et al. 2021 (https://zenodo.org/records/4435257),
+%   Baumgardt globular cluster database (https://people.smp.uq.edu.au/HolgerBaumgardt/globular/).
 
 \section*{Acknowledgements}
-We thank Clinton Desveaux for proposing Helix Field Theory and for his statements of it.\pending{Clinton's agreement to the presentation (Phase F)}
-This work used data from SPARC, Gaia, SDSS-IV MaNGA and APOGEE, Galaxy Zoo, ATLAS$^{\rm 3D}$, THINGS, LITTLE THINGS, KiDS and GAMA, Cosmicflows-4, Planck and DESI, and the catalogues cited in \cref{tab:data}.\pending{Phase F: the required acknowledgement text for each dataset}
-\emph{Use of AI.} The analysis code, runs, derivations, reports and repository commits, and the draft of this article, were produced by Claude (Anthropic), used through Claude Code, under the author's direction, as described in \cref{sec:methods:ai}. The author is responsible for the content.\pending{wording per venue; human checks as confirmed by John}
+We thank Clinton Desveaux for proposing Helix Field Theory and for his statements of it. \cdreq{Clinton Desveaux: please confirm you agree with how your theory is presented and credited.}
+
+\hb{\emph{Use of AI.} The data retrieval, analysis code, runs, symbolic derivations, reports and repository commits of this study, and the draft of this article, were produced by an AI system, Claude (Anthropic), used through Claude Code, under the author's direction (\cref{sec:methods:ai}). The draft was reviewed by two independent AI review passes. The author directed the work, reviewed the reports and takes responsibility for the content.}
+
+\hb{\emph{Data.}
+This work uses the SPARC database \parencite{Lelli2016sparc}.
+Funding for the Sloan Digital Sky Survey IV has been provided by the Alfred P. Sloan Foundation, the U.S. Department of Energy Office of Science, and the Participating Institutions. SDSS-IV acknowledges support and resources from the Center for High Performance Computing at the University of Utah. The SDSS website is www.sdss4.org. SDSS-IV is managed by the Astrophysical Research Consortium for the Participating Institutions of the SDSS Collaboration including the Brazilian Participation Group, the Carnegie Institution for Science, Carnegie Mellon University, Center for Astrophysics | Harvard \& Smithsonian, the Chilean Participation Group, the French Participation Group, Instituto de Astrof\'isica de Canarias, The Johns Hopkins University, Kavli Institute for the Physics and Mathematics of the Universe (IPMU) / University of Tokyo, the Korean Participation Group, Lawrence Berkeley National Laboratory, Leibniz Institut f\"ur Astrophysik Potsdam (AIP), Max-Planck-Institut f\"ur Astronomie (MPIA Heidelberg), Max-Planck-Institut f\"ur Astrophysik (MPA Garching), Max-Planck-Institut f\"ur Extraterrestrische Physik (MPE), National Astronomical Observatories of China, New Mexico State University, New York University, University of Notre Dame, Observat\'ario Nacional / MCTI, The Ohio State University, Pennsylvania State University, Shanghai Astronomical Observatory, United Kingdom Participation Group, Universidad Nacional Aut\'onoma de M\'exico, University of Arizona, University of Colorado Boulder, University of Oxford, University of Portsmouth, University of Utah, University of Virginia, University of Washington, University of Wisconsin, Vanderbilt University, and Yale University.
+This work has made use of data from the European Space Agency (ESA) mission {\it Gaia} (\url{https://www.cosmos.esa.int/gaia}), processed by the {\it Gaia} Data Processing and Analysis Consortium (DPAC, \url{https://www.cosmos.esa.int/web/gaia/dpac/consortium}). Funding for the DPAC has been provided by national institutions, in particular the institutions participating in the {\it Gaia} Multilateral Agreement.
+Based on observations made with ESO Telescopes at the La Silla Paranal Observatory under programme IDs 177.A-3016, 177.A-3017, 177.A-3018 and 179.A-2004, and on data products produced by the KiDS consortium.
+This research used data obtained with the Dark Energy Spectroscopic Instrument (DESI). DESI construction and operations is managed by the Lawrence Berkeley National Laboratory. This material is based upon work supported by the U.S. Department of Energy, Office of Science, Office of High-Energy Physics, under Contract No. DE--AC02--05CH11231, and by the National Energy Research Scientific Computing Center, a DOE Office of Science User Facility under the same contract. Additional support for DESI was provided by the U.S. National Science Foundation (NSF), Division of Astronomical Sciences under Contract No. AST-0950945 to the NSF's National Optical-Infrared Astronomy Research Laboratory; the Science and Technology Facilities Council of the United Kingdom; the Gordon and Betty Moore Foundation; the Heising-Simons Foundation; the French Alternative Energies and Atomic Energy Commission (CEA); the National Council of Humanities, Science and Technology of Mexico (CONAHCYT); the Ministry of Science and Innovation of Spain (MICINN), and by the DESI Member Institutions: www.desi.lbl.gov/collaborating-institutions. The DESI collaboration is honored to be permitted to conduct scientific research on I'oligam Du'ag (Kitt Peak), a mountain with particular significance to the Tohono O'odham Nation. Any opinions, findings, and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the U.S. National Science Foundation, the U.S. Department of Energy, or any of the listed funding agencies.
+This work uses results of the Planck mission (ESA/Planck and the Planck Collaboration; \cite{Planck2020VI}).
+This work uses Galaxy Zoo classifications \parencite{Lintott2011}.
+This work uses the GAMA survey, through the weak-lensing measurements of \textcite{Brouwer2021} [UNVERIFIED --- check source: GAMA asks for a survey description with citations to its survey papers].
+This work uses data from THINGS \parencite{Walter2008} and LITTLE THINGS \parencite{Oh2015}, observed with the Very Large Array of the National Radio Astronomy Observatory [UNVERIFIED --- check source].
+This work uses the Cosmicflows-4 catalogue \parencite{Tully2023} [UNVERIFIED --- check source], ATLAS$^{\rm 3D}$ data \parencite{Davis2011,Serra2012} [UNVERIFIED --- check source], the wide-binary catalogue of \textcite{ElBadry2021} [UNVERIFIED --- check source] and the globular-cluster database of H.~Baumgardt [UNVERIFIED --- check source].}
 
 \section*{Data and code availability}
 All data used are public (\cref{tab:data}).
 The analysis code, pre-registration files, results, reports and the build of this article are in the study's repository; \texttt{STUDY-INDEX.md} at its root maps each section and test of this article to its pre-registration and result files, and \texttt{article/packets/test-registry.csv} lists every test with its commits.
-\pending{John: repository URL or archive DOI; the repository is currently private}
+\hb{Repository: \url{https://github.com/RedWing-Duck/Galaxy-Rotation-Study}. Zenodo DOI: to be added on publication.}
