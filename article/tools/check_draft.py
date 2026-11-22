@@ -40,8 +40,10 @@ GREEK = {"χ": "chi", "²": "2", "³": "3", "⁴": "4", "α": "alpha", "β": "be
 
 def norm(t):
     for a, b in GREEK.items(): t = t.replace(a, " " + b + " ")
-    t = t.replace("\\le", " le ").replace("\\ge", " ge ")
-    t = re.sub(r"\\[a-zA-Z]+\*?", " ", t); t = re.sub(r"[{}$\\^_~]", " ", t)
+    names = {"chi": "chi", "alpha": "alpha", "beta": "beta", "epsilon": "epsilon", "varepsilon": "epsilon", "sigma": "sigma", "rho": "rho",
+             "eta": "eta", "nu": "nu", "mu": "mu", "Upsilon": "upsilon", "upsilon": "upsilon", "pi": "pi", "geq": "ge", "leq": "le",
+             "ge": "ge", "le": "le", "times": "times"}
+    t = re.sub(r"\\([a-zA-Z]+)\*?", lambda m: " " + names.get(m.group(1), "") + " ", t); t = re.sub(r"[{}$\\^_~]", " ", t)
     return re.sub(r"[^0-9a-z]+", " ", t.lower()).strip()
 
 

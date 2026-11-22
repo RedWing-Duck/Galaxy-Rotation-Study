@@ -1,1 +1,165 @@
-% 02-theories -- placeholder (Phase C will fill this; no prose yet)
+% 02-theories.tex -- Section 2 (article agent). DRAFT. Sources: packets 01 (HFT, operationalizations), 02 (models as implemented), 02 Addendum A.
+% Equations are typeset exactly as implemented (packet 02 code pointers); the coordinator checks each against the code.
+
+All models were compared on the same data, with the same treatment of the visible matter and of the nuisance parameters.
+Units in the code are kpc, \si{km.s^{-1}} and $M_\odot$, with $G=\val{model.const.g}$\,kpc\,(km\,s$^{-1}$)$^2\,M_\odot^{-1}$.
+\Cref{tab:symbols} lists the symbols and \cref{tab:models} the models.
+
+\subsection{Visible matter}\label{sec:theories:baryons}
+For a disk galaxy with disk, bulge and gas components of circular speeds $v_{\rm disk}$, $v_{\rm bul}$ and $v_{\rm gas}$ \parencite{Lelli2016sparc}, the speed due to visible matter alone is
+\begin{equation}\label{eq:vb}
+v_b^2=\Ups_d\,v_{\mathrm{disk}}|v_{\mathrm{disk}}|+\Ups_b\,v_{\mathrm{bul}}|v_{\mathrm{bul}}|+v_{\mathrm{gas}}|v_{\mathrm{gas}}|,
+\qquad \gN=\frac{v_b^2}{r},
+\end{equation}
+where $\Ups_d$ and $\Ups_b$ are the stellar mass-to-light ratios of disk and bulge (nominally \val{method.ups.disk} and \val{method.ups.bulge} at \SI{3.6}{\micro\metre}) and $\gN$ is the Newtonian acceleration of the visible matter.
+The total visible (baryonic) mass is $M_b=\Ups_d L_{\rm disk}+\Ups_b L_{\rm bul}+\val{model.mb.gasfactor}\,M_{\rm HI}$.
+
+\subsection{Benchmarks: Newtonian, dark-matter halo and MOND}\label{sec:theories:benchmarks}
+The first round of tests used three benchmarks: visible matter only ($v=v_b$, model M0); an NFW dark-matter halo (M4),
+\begin{equation}\label{eq:nfw}
+v^2=v_b^2+V_{200}^2\,\frac{m(cx)}{x\,m(c)},\qquad m(y)=\ln(1+y)-\frac{y}{1+y},\qquad x=\frac{r}{r_{200}},\qquad r_{200}=\frac{V_{200}}{10\,H_0},
+\end{equation}
+with $H_0=\val{model.nfw.h0}$\,\si{km.s^{-1}.Mpc^{-1}}, $V_{200}$ from \valrange{model.nfw.v200_bounds}\,\si{km.s^{-1}} and concentration $c$ from \valrange{model.nfw.c_bounds}, fitted galaxy by galaxy; and MOND in its radial-acceleration-relation form \parencite{McGaugh2016,Lelli2017} (M5),
+\begin{equation}\label{eq:rar}
+g=\frac{\gN}{1-\exp\!\left(-\sqrt{\gN/a_0}\right)},
+\end{equation}
+with one universal acceleration scale $a_0$ \parencite{Milgrom1983a,Famaey2012}.
+In later tests MOND also appears with the ``simple'' interpolation function, $g=\tfrac12\gN\bigl(1+\sqrt{1+4a_0/\gN}\bigr)$ \parencite{FamaeyBinney2005}.\pending{add FamaeyBinney2005 to refs}
+The external-field effect, by which a system's internal dynamics depend on the field of its surroundings, follows in MOND from the nonlinear field equation \parencite{Bekenstein1984,Milgrom2010}; its algebraic version used here takes the environmental field of each SPARC galaxy from \textcite{Chae2020}.
+Moffat's scalar--tensor--vector gravity \parencite{Moffat2006,MoffatRahvar2013} was tried as an exploratory benchmark\expl.
+
+\subsection{Helix Field Theory}\label{sec:theories:hft}
+\pending{Pending review by C.~Desveaux.}
+Helix Field Theory, proposed by C.~Desveaux \parencite{Desveaux2026}, describes space as a structured, rotating medium whose twist (torsion) contributes to gravity; in its author's verbal description, dark matter is a ``gravitational echo'' of a scalar field rather than unseen matter.\pending{verify wording against the live essay before quoting}
+The theory has not been published with equations.
+The forms tested here are translations written by the testers, from the author's description and a later document (C.~Desveaux, private communication, 2026), within a research framework set by the present author (J.~Holder, unpublished research framework, 2026).
+Where a translation required a choice, the choice is stated; a different translation could behave differently.
+
+\paragraph{Constant pitch (H-01).}
+If the extra pull follows the torsion $\tau=\ell/(r^2+\ell^2)$ of a helix of radius $r$ and fixed pitch parameter $\ell$,\footnote{The pitch parameter is written $a$ in the study's code and pre-registration; it is renamed here to avoid confusion with $a_0$.} the rotation law is
+\begin{equation}\label{eq:h01}
+v^2=v_b^2+\frac{\Gamma\,\ell\,r}{r^2+\ell^2},
+\end{equation}
+with a coupling $\Gamma$.
+The excess $E(r)=v^2-v_b^2$ has a single maximum, of height $\Gamma/2$, at $r=\ell$, and every threshold below the peak is exceeded on one interval $(r_-,r_+)$ with $r_-r_+=\ell^2$.
+Both $\ell$ and $\Gamma$ are free for each galaxy, with $\ell$ from \valrange{model.h01.a_bounds}\,kpc and $\Gamma$ from \valrange{model.h01.gamma_bounds}\,(km\,s$^{-1}$)$^2$ (\cref{app:errata}).
+
+\paragraph{Worldline (H-01W).}
+If instead the helix is a star's worldline, a circle in space traced forward in time, the pitch is fixed by the orbit and the extra pull depends on the speed:
+\begin{equation}\label{eq:h01w}
+v^2=v_b^2+h\,v_0\,v
+\quad\Longrightarrow\quad
+v=\frac{h\,v_0}{2}+\sqrt{\frac{v_0^2}{4}+v_b^2},
+\end{equation}
+where $v_0$ is a flow speed of the field and $h=+1$ for material rotating with the field and $-1$ against it.
+Two consequences are built in: a boost of about $v_0/2$ that never switches off, even where visible matter dominates, and a speed gap $v_0$ between two disks rotating in opposite directions at the same radius.
+Model M2 uses one universal $v_0$; model M3 uses the Tully--Fisher scaling
+\begin{equation}\label{eq:m3}
+v_0=\left(G\,M_b\,a_0\right)^{1/4}.
+\end{equation}
+
+\paragraph{The author's Lagrangian terms.}
+The author's term list (private communication) contains a gauge-field term, a handed scalar coupling to curvature, torsion terms that couple to intrinsic spin, a switch-off term with an unspecified weight, and an eight-dimensional potential.
+Only the switch-off term could act on rotation curves, and only once its weight is defined in measurable terms; the handed and topological terms are tested below as handedness (\cref{sec:sig:hand}).
+The Lagrangian arrived after the first round of rules had been fixed, so that round tested only H-01 and H-01W.
+
+\subsection{The switched working law}\label{sec:theories:law}
+After the helix laws failed (\cref{sec:rot:helix}), the study adopted a MOND-type law whose extra pull switches off in strong fields:
+\begin{equation}\label{eq:law}
+g=\gN+k\,W\sqrt{\gN\,a_0},\qquad W=\frac{1}{1+(\gN/\gc)^{n}},\qquad k=1+h\,\epsilon_h .
+\end{equation}
+The switch scale $\gc$ and steepness $n$ are universal constants; $k=1$ except in the handedness tests, where $\epsilon_h$ measures a handed part.
+The constants fitted on SPARC (``published constants'') are $a_0=\valu{law.published.a0}$, $\gc=\valu{law.published.gc}$ and $n=2$; two alternative sets used in some tests are listed in \cref{tab:constants}.
+In weak fields the switch can be written as a function of the teleparallel torsion scalar, $T\propto g^2$, so that $n=2$ is a switch linear in $T$ (\testid{TA-TORSION}; \cref{sec:rot:switched}).
+
+\paragraph{Field-equation (AQUAL) form.}
+As the weak-field limit of a teleparallel action $S=-(1/2\kappa)\int e\,f(T)\,\dd^4x$, with $\kappa=8\pi G/c^4$ \parencite{Bengochea2009,Linder2010,Cai2016,Bahamonde2023}, the law becomes an AQUAL-type equation \parencite{Bekenstein1984},
+\begin{equation}\label{eq:aqual}
+\nabla\cdot\bigl[\mu(|\nabla\Phi|)\,\nabla\Phi\bigr]=4\pi G\rho,
+\end{equation}
+where $\mu=\gN(g)/g$ is obtained by inverting \cref{eq:law}.
+Unlike the point-by-point law, this form implies an external-field effect and, in the Solar System, a Galactic tide (\cref{sec:beyond:solar}).
+
+\paragraph{The whole-field rule.}
+To remove that tide, the surroundings can enter only as one field strength $E_S$ per bound system $S$, a translation of one of the author's later claims (private communication):
+\begin{equation}\label{eq:wholefield}
+\nabla^2\Phi_S=\nabla\cdot\bigl[\nu_{\mathcal{W}}(|\vec g_{N,S}|;E_S)\,\vec g_{N,S}\bigr],\qquad
+\nu_{\mathcal{W}}(g;E)=\nu\!\left(\sqrt{g^2+E^2}\right),
+\end{equation}
+with $\nu(x)=g(x)/x$ from \cref{eq:law}; this has the form of QUMOND \parencite{Milgrom2010}.
+A direction-averaged variant was also run.
+
+\subsection{Other forms}\label{sec:theories:other}
+Several further forms were run and are described where they are tested: the scalar--torsion ``bridge'' as written by the author (\cref{sec:rot:switched}); a direction-free twist, bitorsion (\cref{sec:sig:bitorsion}); a rest-frame switch and a coupling to the trace of the matter tensor, $f(T,\mathcal{T})$ \parencite{Harko2014} (\cref{sec:disc:routes}); and, as exploration only\expl, fifteen interpolation shapes and ``reversed'' Born--Infeld and logarithmic forms \parencite{Ferraro2007} (\cref{app:exploratory}).
+
+\begin{table}[t]
+\centering
+\small
+\caption{Symbols used in the article.}
+\label{tab:symbols}
+\begin{tabularx}{\textwidth}{@{}l X l@{}}
+\toprule
+Symbol & Meaning & Defined in\\
+\midrule
+$v_b$, $\gN$ & circular speed and Newtonian acceleration of the visible matter & \cref{eq:vb}\\
+$\gobs$, $g$ & observed (or model) acceleration, $v^2/r$ & \cref{eq:rar}\\
+$\Ups_d$, $\Ups_b$ & stellar mass-to-light ratios of disk and bulge & \cref{eq:vb}\\
+$M_b$ & total visible (baryonic) mass & \cref{sec:theories:baryons}\\
+$a_0$ & MOND-type acceleration scale & \cref{eq:rar,eq:law}\\
+$\gc$, $n$ & switch-off scale and steepness & \cref{eq:law}\\
+$W$ & switch factor & \cref{eq:law}\\
+$h$, $\epsilon_h$ & handedness sign and strength & \cref{eq:h01w,eq:law}\\
+$\ell$, $\Gamma$ & helix pitch parameter and coupling (H-01) & \cref{eq:h01}\\
+$v_0$ & flow speed of the field (H-01W) & \cref{eq:h01w}\\
+$T$ & teleparallel torsion scalar & \cref{sec:theories:law}\\
+$\mu$, $\nu$ & AQUAL and QUMOND interpolation functions & \cref{eq:aqual,eq:wholefield}\\
+$E_S$ & external field strength of a bound system & \cref{eq:wholefield}\\
+$s$ & acceptance scale, a reduced $\chi^2$ & \cref{eq:scale}\\
+$\eta$ & lensing efficiency of the extra pull & \cref{sec:beyond:lensing}\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[t]
+\centering
+\small
+\caption{Models compared. ``Study ID'' is the identifier in the study's files. Free parameters are per galaxy unless marked universal.}
+\label{tab:models}
+\begin{tabularx}{\textwidth}{@{}l l X l l@{}}
+\toprule
+ID & Study ID & Model & Free parameters & Origin\\
+\midrule
+M0 & M0 & Visible matter only, \cref{eq:vb} & none & benchmark\\
+M1 & M1 & Constant-pitch helix H-01, \cref{eq:h01} & $\ell$, $\Gamma$ & HFT translation\\
+M2 & M2 & Worldline H-01W, \cref{eq:h01w} & $v_0$ (universal) & HFT translation\\
+M3 & M3 & H-01W with \cref{eq:m3} & $a_0$ (universal) & HFT translation\\
+M4 & M4 & NFW halo, \cref{eq:nfw} & $V_{200}$, $c$ & benchmark\\
+M5 & M5 & MOND, RAR form, \cref{eq:rar} & $a_0$ (universal) & MOND\\
+BR & BR & Scalar--torsion bridge (as written) & universal & HFT (author)\\
+SW & SW & Switched working law, \cref{eq:law} & $a_0$, $\gc$ (universal) & study\\
+P0--P2 & L0--L2 & \Cref{eq:law} with $n=2$, $4$ or free & universal & study\\
+P3, P4 & L3, L4 & MOND, RAR and ``simple'' forms & $a_0$ (universal) & MOND\\
+P5 & L5 & \Cref{eq:law} with algebraic external field & universal & study\\
+P6 & L6 & AQUAL field equation, \cref{eq:aqual} & universal & $f(T)$\\
+$\mathcal{W}$ & W & Whole-field rule, \cref{eq:wholefield} & universal & HFT (author's claim)\\
+R1--R3\expl & A1--A3 & Repairs to H-01W & universal & study\\
+MOG\expl & MOG & Scalar--tensor--vector gravity & universal & MOG\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[t]
+\centering
+\small
+\caption{Constant sets of the switched law.}
+\label{tab:constants}
+\begin{tabular}{@{}l l l l@{}}
+\toprule
+Set & $a_0$ & $\gc$ & $n$\\
+\midrule
+Published (SPARC, fixed mass-to-light) & \valu{law.published.a0} & \valu{law.published.gc} & 2\\
+Profiled (nuisance profiled) & \valu{law.profiled.a0} & \valu{law.profiled.gc} & 2\\
+SPARC best & \valu{law.sparcbest.a0} & \valu{law.sparcbest.gc} & \val{law.sparcbest.n}\\
+\bottomrule
+\end{tabular}
+\end{table}

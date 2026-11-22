@@ -3709,5 +3709,15 @@
   "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=wide-binaries&outcome=measurement",
   "kind": "count",
   "test": "TALLY"
+ },
+ "td.br.n": {
+  "kind": "count",
+  "test": "TD-BOUNDED",
+  "src": "bitorsion-tests/BOUNDED-REFIT-REPORT.md#re:\\|\\ Pooled\\ \\|\\ ([\u2212+-]?[0-9][0-9.,]*)\\ \\|\\ \u22120\\.26\\ \\|\\ 0\\.010\\ \\|"
+ },
+ "td.br.nnew": {
+  "kind": "count",
+  "test": "TD-BOUNDED",
+  "src": "bitorsion-tests/BOUNDED-REFIT-REPORT.md#re:\\|\\ \\*\\*New\\ galaxies\\ only\\*\\*\\ \\(the\\ pre\\-registered\\ reading\\)\\ \\|\\ ([\u2212+-]?[0-9][0-9.,]*)\\ \\|"
  }
 }

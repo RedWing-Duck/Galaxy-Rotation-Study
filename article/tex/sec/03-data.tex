@@ -1,1 +1,54 @@
-% 03-data -- placeholder (Phase C will fill this; no prose yet)
+% 03-data.tex -- Section 3 (article agent). DRAFT. Source: packet 03 (datasets, keys) and its Addendum A.
+
+\Cref{tab:data} lists the data.
+All are public; most were used as published, and the exceptions are stated.
+
+\paragraph{Rotation curves.}
+The core sample is SPARC \parencite{Lelli2016sparc}: \val{data.sparc.ntotal} disk galaxies with \SI{3.6}{\micro\metre} photometry and rotation curves.
+Applying the standard quality cuts (dropping quality flag~3 and inclinations below \ang{30}) leaves \val{data.sparc.ngal} galaxies with \val{data.sparc.npts} radial points; no other galaxies or points were removed.
+For the Milky Way we use the Gaia DR3 circular-speed curve of \textcite{Ou2024} (\val{data.mwou.npts} points) with the B2 baryon model tabulated there (\valu{data.mwb2.mass} of visible matter), and the curve of \textcite{Jiao2023} as a cross-check.
+Dwarf galaxies come from the Local Group compilation of \textcite{McConnachie2012} and from LITTLE THINGS \parencite{Oh2015}, with independent stellar masses for the gas-dominated dwarfs; HI maps from THINGS \parencite{Walter2008} were used to rebuild feature heights.
+
+\paragraph{Counter-rotation, gas and handedness.}
+The two-disk galaxies were selected from the MaNGA counter-rotator lists of \textcite{Bevacqua2022} (\val{data.crbev.n1}) and \textcite{Bao2026} (\val{data.crbev.n2}), with the classic cases NGC~4550 and NGC~3593 from \textcite{Coccato2013}.
+Gas--star angles, settled gas and memory indicators come from MaNGA DR17 maps and value-added catalogues, ATLAS$^{\rm 3D}$ \parencite{Davis2011,Serra2012} and polar-ring galaxies \parencite{Yu2026}.
+Spin directions come from the Galaxy Zoo winding classifications \parencite{Lintott2011} (\val{data.gz1.n} galaxies), environments from the galaxy groups of \textcite{Kourkchi2017} (\val{data.kt17.n} galaxies) and the environmental field of each SPARC galaxy from \textcite{Chae2020}.
+
+\paragraph{Beyond rotation curves.}
+Weak lensing uses the KiDS-1000 radial acceleration relation of \textcite{Brouwer2021}; wide binaries, the Gaia eDR3 catalogue of \textcite{ElBadry2021} (\val{data.wb.n} pairs); globular clusters, the dispersions of \textcite{Jordi2009} and \textcite{Frank2012}; clusters, the masses of \textcite{Vikhlinin2006}; the Local Group, the zero-velocity radius of \textcite{Karachentsev2009}; the Solar System, the Cassini quadrupole bound of \textcite{Hees2014}; and cosmology, the Planck 2018 binned temperature spectrum (\val{data.planck.nbins} bins; \cite{Planck2020VI}), DESI DR2 baryon acoustic oscillations \parencite{DESI2025} and the RC100 rotation curves of \val{data.rc100.n} galaxies at high redshift \parencite{NestorShachar2023}.
+The RC100 table was transcribed by hand from the paper and checked by a second reading, by bin counts and by bin medians.
+
+\paragraph{Data not available.}
+The HIFLUGCS cluster sample could not be retrieved, so the \textcite{Vikhlinin2006} masses were used instead; no binary-corrected dispersions for remote globular clusters and no environment catalogue for groups and clusters were available.\pending{Phase F: licences and acknowledgement texts per dataset}
+
+\begin{table}[t]
+\centering
+\small
+\caption{Data used. All are public; $N$ is after the stated cuts.}
+\label{tab:data}
+\begin{tabularx}{\textwidth}{@{}l X l@{}}
+\toprule
+Data & Content and use & Reference\\
+\midrule
+SPARC & \val{data.sparc.ngal} disk galaxies, \val{data.sparc.npts} points; core rotation tests & \textcite{Lelli2016sparc}\\
+Milky Way & Gaia DR3 circular speeds (\val{data.mwou.npts} points) and baryon model & \textcite{Ou2024,Jiao2023}\\
+Dwarfs & Local Group dwarf spheroidals; LITTLE THINGS & \textcite{McConnachie2012,Oh2015}\\
+Two-disk galaxies & MaNGA counter-rotators (\val{data.crbev.n1} and \val{data.crbev.n2}) & \textcite{Bevacqua2022,Bao2026}\\
+MaNGA, ATLAS$^{\rm 3D}$, polar rings & gas--star angles, settled gas & \textcite{Davis2011,Serra2012,Yu2026}\\
+Galaxy Zoo 1 & spiral winding (\val{data.gz1.n}) & \textcite{Lintott2011}\\
+Groups & \val{data.kt17.n} galaxies in groups & \textcite{Kourkchi2017}\\
+Environments & external field per SPARC galaxy & \textcite{Chae2020}\\
+Gaia DR3 & retrograde and prograde stars; RR Lyrae & \textcite{Gaia2023}\\
+LMC wake & distant K giants & \textcite{Conroy2021}\\
+KiDS-1000 & weak-lensing RAR & \textcite{Brouwer2021}\\
+Wide binaries & \val{data.wb.n} Gaia eDR3 pairs & \textcite{ElBadry2021}\\
+Globular clusters & Pal~14, Pal~4 dispersions & \textcite{Jordi2009,Frank2012}\\
+Clusters & X-ray masses & \textcite{Vikhlinin2006}\\
+Local Group & zero-velocity radius & \textcite{Karachentsev2009}\\
+Solar System & Cassini quadrupole bound & \textcite{Hees2014}\\
+CMB & Planck 2018 TT (\val{data.planck.nbins} bins) & \textcite{Planck2020VI}\\
+BAO & DESI DR2 & \textcite{DESI2025}\\
+High redshift & RC100 (\val{data.rc100.n} galaxies) & \textcite{NestorShachar2023}\\
+\bottomrule
+\end{tabularx}
+\end{table}
