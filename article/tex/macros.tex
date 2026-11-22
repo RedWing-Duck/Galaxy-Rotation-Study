@@ -1,0 +1,30 @@
+% macros.tex -- every project macro lives here (article agent).
+% --- symbols (fixed notation; see Table 0) ---
+\newcommand{\gN}{g_{\mathrm{N}}}          % Newtonian acceleration of the visible matter
+\newcommand{\gobs}{g_{\mathrm{obs}}}      % observed acceleration
+\newcommand{\azero}{a_{0}}                % MOND-type acceleration scale
+\newcommand{\gc}{g_{\mathrm{c}}}          % switch-off acceleration
+\newcommand{\Wsw}{W}                      % switch factor
+\newcommand{\Ups}{\Upsilon}               % mass-to-light ratio
+\newcommand{\dd}{\mathrm{d}}              % upright differential
+% --- outcome words (defined once, Sec. 4.4 and Glossary) ---
+\newcommand{\supported}{\textsc{supported}}
+\newcommand{\notsupported}{\textsc{not supported}}
+\newcommand{\notdetected}{\textsc{not detected}}
+\newcommand{\cannottell}{\textsc{cannot tell}}
+\newcommand{\blocked}{\textsc{blocked}}
+\newcommand{\exploratory}{\textsc{exploratory}}
+\newcommand{\expl}{\textsuperscript{\dag}}  % marker for exploratory items
+% --- boxes ---
+\definecolor{boxsum}{HTML}{EAF1F8}\definecolor{boxsumframe}{HTML}{2B5C8A}
+\definecolor{boxnew}{HTML}{F4EFE6}\definecolor{boxnewframe}{HTML}{8A6A2B}
+\newtcolorbox{summarybox}[1][Plain-language summary]{breakable,enhanced,
+  colback=boxsum,colframe=boxsumframe,boxrule=0.6pt,arc=1mm,
+  fonttitle=\bfseries,title={#1},before skip=10pt,after skip=10pt}
+\newtcolorbox{newbox}[1][What is new and what is not]{breakable,enhanced,
+  colback=boxnew,colframe=boxnewframe,boxrule=0.6pt,arc=1mm,
+  fonttitle=\bfseries,title={#1},before skip=10pt,after skip=10pt}
+\newtcolorbox{notebox}[1][Note]{enhanced,colback=white,colframe=gray!60,
+  boxrule=0.4pt,arc=1mm,fonttitle=\bfseries\small,title={#1}}
+% --- review flags (must be gone before release; check_draft.py greps for them) ---
+\newcommand{\pending}[1]{\textcolor{BrickRed}{[#1]}}

@@ -1,0 +1,27 @@
+% smoke.tex -- one-page pipeline test (not part of the article)
+\documentclass[11pt]{article}
+\input{preamble.tex}
+\addbibresource{smoke-refs.bib}
+\title{Smoke test: ledger macros, maths, boxes}
+\author{Pipeline test}\date{\today}
+\begin{document}\maketitle
+\begin{summarybox}
+The working law has published constants $\azero=\valu{law.published.a0}$ and
+$\gc=\valu{law.published.gc}$. Text-mode value: \val{method.accept.s}.
+\end{summarybox}
+The switched law (\cref{eq:law}) is
+\begin{equation}\label{eq:law}
+  g=\gN+\Wsw\sqrt{\gN\,\azero},\qquad \Wsw=\frac{1}{1+(\gN/\gc)^{n}} .
+\end{equation}
+Math-mode $\pm$: $\Omega_m=\valpm{cosmo.desi.omegam}$; boost $\valpm{wb.boost.gammarel}$,
+excluded at \val{wb.boost.zw}$\sigma$. Registry: \val{prereg.docs.before_report} of
+\val{prereg.docs.total}. Outcome words: \supported, \notsupported, \notdetected, \exploratory\expl.
+Citation test: \textcite{McGaugh2016}. Missing key: \val{no.such_key}.
+\begin{newbox}
+\textbf{New:} first quantitative test of HFT. \textbf{Not new:} the RAR \parencite{McGaugh2016}.
+\end{newbox}
+\begin{table}[h]\centering\caption{Table test.}\begin{tabular}{lcc}\toprule
+Quantity & Value & Unit\\\midrule $\azero$ & \val{law.published.a0} & \si{m.s^{-2}}\\
+$s$ & \val{method.accept.s} & --\\\bottomrule\end{tabular}\end{table}
+\printbibliography
+\end{document}

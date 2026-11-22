@@ -1,0 +1,20 @@
+% preamble.tex -- journal-neutral preamble (article agent). Swap the class/biblatex for a journal later.
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{stix2}                 % text + maths (to be confirmed after visual check; alt: libertinus)
+\usepackage[margin=25mm]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath,mathtools,bm}  % amssymb symbols are provided by stix2
+\usepackage[separate-uncertainty=true,multi-part-units=single,
+            per-mode=power,range-phrase={\text{--}},range-units=single]{siunitx}
+\usepackage{graphicx}
+\usepackage{booktabs,tabularx,longtable,multirow}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage[style=authoryear,maxcitenames=2,maxbibnames=8,uniquename=false,
+            uniquelist=false,backend=biber,doi=true,url=false,eprint=true]{biblatex}
+\usepackage[colorlinks=true,linkcolor=MidnightBlue,citecolor=MidnightBlue,
+            urlcolor=MidnightBlue]{hyperref}
+\usepackage[capitalise,noabbrev]{cleveref}
+\input{macros.tex}
+\input{numbers.tex}
