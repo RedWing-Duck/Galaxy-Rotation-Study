@@ -9,6 +9,8 @@ Spec entry fields:
           "path#re:<regex>"               first capture group of a regex in a committed text file
           "csv:<path>:<column>=<value>"   count of rows of a committed CSV matching (value * = all rows)
   "err", "err_lo", "err_hi": same syntax (optional);  "lo", "hi": for ranges (optional)
+  JSON sources may end in "|min", "|max", "|len" or "|sum" (applied to the flattened list at the pointer)
+  "sub", then "div": subtract / divide by another source (e.g. (pred - obs) / se -> sigma), applied before "scale"
   "scale": multiply the value (e.g. unit change), applied to value/errs/range (optional, default 1)
   "unit" (siunitx string), "sig" (significant figures), "format": "int" (print as a plain integer), "kind", "prereg" (bool), "test" (TEST-ID)
 Usage: python3 article/tools/build_ledger.py [--check]   (--check: rebuild and fail if numbers.json would change)"""
@@ -35,10 +37,16 @@ def read(src):
         m = re.search(sel[3:], open(full, encoding="utf-8").read(), re.S)
         if not m: raise KeyError(f"regex not found in {path}: {sel[3:]}")
         return float(m.group(1).replace("−", "-").replace(",", "")), path
+    agg = None
+    if "|" in sel: sel, agg = sel.split("|", 1)
     obj = json.load(open(full))
     for part in [p for p in sel.split("/") if p]:
         part = part.replace("~1", "/").replace("~0", "~")
         obj = obj[int(part)] if isinstance(obj, list) else obj[part]
+    if agg:
+        def flat(o): return [y for x in o for y in flat(x)] if isinstance(o, list) else [float(o)]
+        vals = flat(obj)
+        obj = {"min": min, "max": max, "len": len, "sum": sum}[agg](vals)
     return float(obj), path
 
 
@@ -51,7 +59,10 @@ def build():
     spec = json.load(open(SPEC)); out = {}
     for key, e in spec.items():
         if not re.fullmatch(r"[a-z0-9]+(\.[a-z0-9_]+)+", key): raise ValueError(f"bad key {key}")
-        sc = e.get("scale", 1.0); v, path = read(e["src"]); rec = dict(value=v * sc)
+        sc = e.get("scale", 1.0); v, path = read(e["src"])
+        if "sub" in e: v = v - read(e["sub"])[0]
+        if "div" in e: v = v / read(e["div"])[0]
+        rec = dict(value=v * sc)
         for f in ("err", "err_lo", "err_hi", "lo", "hi"):
             rec[f] = read(e[f])[0] * sc if f in e else None
         rec.update(unit=e.get("unit", ""), sig=e.get("sig", 3), format=e.get("format", ""), kind=e.get("kind", ""), source=e["src"],

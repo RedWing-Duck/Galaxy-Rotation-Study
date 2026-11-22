@@ -144,3 +144,31 @@ none
 - **s was called "mock-calibrated"** in `WHERE-WE-ARE-NOW-FORMAL.md` and `FORMALIZATION-PLAN.md`. It is the reduced χ² at the sweep's best point. Corrected here, and an erratum note is added to the formal report.
 - **The L1 path-dependence of the original profile** was fixed by `robust_profile.py` (disclosed in L1-REPORT).
 - **Paths for D-GZ1, D-KT17, D-GAIA-RETRO and D-CASSINI** are not yet confirmed. Packets 06–07 will give them or mark them [UNVERIFIED].
+
+---
+
+## Addendum A (2026-11-22, the article agent's requests on packet 03)
+
+**1. Ledger keys** (all from committed files):
+
+| Group | Keys |
+|---|---|
+| **Sample sizes** | `data.sparc.ntotal` (175), `data.sparc.ngal` (153), `data.sparc.npts` (3,168), `data.mwou.npts` (37), `data.mwb2.mass` (6.16×10¹⁰ M_⊙), `data.gz1.n`, `data.kt17.n`, `data.crbev.n1` (64), `data.crbev.n2` (147), `data.wb.n` (1,817,594), `data.planck.nbins` (83), `data.rc100.n` (100). **The Gaia retrograde count (4,104) is keyed in packet 06** |
+| **Fitting settings** | `method.ups.disk`, `method.ups.bulge`, `method.ups.prior_dex`, `method.cv.folds`, `method.cv.seed`, `method.profile.a0grid` (13), `method.profile.ups_bound_dex` (0.3), `method.profile.inc_lo` and `method.profile.inc_hi` (10°, 89°), `method.prior.dist_floor` (1%), `method.prior.inc_floor` (1°) |
+| **Thresholds** | `method.check1.pct` (20%), `method.check2.nse` (3), `method.check4.pp` (10). The remaining thresholds are whitelisted conventions: slope 4, 2 standard errors, ≥ 2 adjacent points, the 3σ ε-persistence and the 3σ detection convention |
+| **Acceptance scale** | `method.sweep.chi2min` (16,259) and `data.sparc.npts` (3,168). **The "−3" counts a₀, g_c and n:** a₀ is profiled at each (g_c, n) grid point. So s = 16,259/3,165 = `method.accept.s` |
+| **Phase 12b mocks** | `method.sweep.mock0`, `method.sweep.mock1` and `method.sweep.mock2` (means; true scatter 0, 0.1 and 0.2 dex) |
+| **Bound not keyed** | The "±3σ" nuisance bound is a whitelisted convention |
+
+**Change:** `law.published.a0` and `law.published.gc` now point to **where they were fitted**: `explore/switched_results.json` /sparc/A_disk_SI and /g_c_SI, the switched law's 5-fold fit on SPARC with Υ fixed. Their values are unchanged.
+
+**2. Pal and Cassini values:** keyed in packet 07, as you asked.
+
+**3. RC100 transcription check:** yes (`data/highz/SOURCE.md`):
+- every row was read twice from two different renders;
+- the bin counts (33 / 67) match the paper's text;
+- the bin medians of f_DM (0.38 / 0.27) match the text;
+- the median R_e is 5.6 against the text's 5.5;
+- the V_c error is 19–20% of V_c in every row, as the authors' uniform 20% implies.
+
+**Still state it as a limitation:** the table was transcribed by hand from images.
