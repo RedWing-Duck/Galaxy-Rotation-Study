@@ -174,7 +174,7 @@ ledger keys introduced: about 70 (`ph12.*`, `fs.*`, `dt1.*`, `ph3b.*`, `oo3.*`, 
 - novelty hint: M
 - erratum: none
 
-### OO5-FE: With nuisance profiled, is the full field equation worse than the point-by-point law?
+### OO5-FE: With nuisance profiled, does the full field equation fit held-out galaxies at least as well as the point-by-point law?
 - model(s): L6 against L0
 - chapter: 15
 - scale: disks

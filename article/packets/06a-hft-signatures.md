@@ -111,7 +111,7 @@ ledger keys introduced: about 35 (`p9.t6.*`, `gas.*`, `mem.*`, `lmc.*`, `p11s1.*
 - scale: disks
 - model(s): SW with ε_h ("co" = the brighter disk)
 - data: D-MANGA cubes, `p11s1.ngal` (17) galaxies, 88 annuli
-- prereg: phase11-handedness/STEP1-IMPLEMENTATION-PREREGISTRATION.md (implements SCOPE-AND-PLAN.md, 2026-11-07)
+- prereg: phase11-handedness/SCOPE-AND-PLAN.md (the rules; implementation details in STEP1-IMPLEMENTATION-PREREGISTRATION.md, 2026-11-08)
 - rule (verbatim): "**Detection rule:** as in the scope document." [the scope document requires 3σ from zero, ≥ 2/3 of galaxies sharing the sign, and no galaxy > 3σ opposite (per the report)]
 - result: phase11-handedness/PHASE11-STEP1-STELLAR-DISKS-REPORT.md
 - outcome: not detected

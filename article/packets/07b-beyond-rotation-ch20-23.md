@@ -215,10 +215,10 @@ ledger keys introduced: about 70 (`r8.*`, `w.*`, `l3b.*`, `e4b.*`, `a2.*`, `wb.b
 - prereg: next-phase/A3-A2-PREREGISTRATION.md
 - rule (verbatim): [A3 reading; see A3-A2-PREREGISTRATION.md]
 - result: next-phase/A3-A2-REPORT.md
-- outcome: not supported
+- outcome: measurement
 - key numbers: the changing-rate version is excluded (11.6σ; 3.8σ trend-only: `hz.p1sigma`, `hz.trendonly`). The constant (H_Λ) version is consistent
 - deviations from the rule: none
-- **outcome note:** a re-reading of the same data as HZ-A0. **Do not count it as an independent test.** Consider "measurement", or merging it into HZ-A0. **Tell me which.**
+- **outcome note:** a re-reading of the same data as HZ-A0, so "measurement" (not counted twice).
 - figure data: none
 - novelty hint: C
 - erratum: none
@@ -236,15 +236,15 @@ ledger keys introduced: about 70 (`r8.*`, `w.*`, `l3b.*`, `e4b.*`, `a2.*`, `wb.b
 - novelty hint: M/R (Milgrom's coincidence; this quantifies a look-elsewhere for it)
 - erratum: none
 
-### B3-GC: Do globular clusters show the extra pull (catalogue M/L)?
+### B3-GC: With catalogue dynamical M/L, do globular clusters favour the acceleration switch over a density switch?
 - chapter: 21
 - scale: GCs
 - data: D-GC
 - prereg: next-phase/B3-PREREGISTRATION.md
-- rule (verbatim): [the B3 reading; see B3-PREREGISTRATION.md]
+- rule (verbatim): "| **Acceleration switch favoured** | rms_A < rms_D, with the bootstrap 95% interval of (rms_D − rms_A) above 0 |"
 - result: next-phase/B1-B2-B3-REPORT.md
-- outcome: not supported
-- key numbers: the catalogue M/L favoured Newton (report)
+- outcome: cannot tell
+- key numbers: "not decisive between them". **A secondary finding:** Newton (no extra pull) fitted far better than either. That secondary conclusion was overstated (B3B)
 - deviations from the rule: none
 - figure data: next-phase/ b3 outputs
 - novelty hint: R/C

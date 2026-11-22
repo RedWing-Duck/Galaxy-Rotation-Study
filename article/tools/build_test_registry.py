@@ -54,17 +54,21 @@ def main():
     for r in rows:
         h = H.get(r["test_id"], {})
         r["hypothesis"] = h.get("hypothesis", ""); r["hyp_type"] = h.get("hyp_type", "")
-        if h.get("rule") and (not r["rule"] or r["rule"].startswith("[")):          # verbatim rule extracted from the pre-registration file
+        if h.get("rule"):                                                          # verbatim rule extracted from the pre-registration file overrides the card
             q = h["rule"].strip().strip('"')
             if q not in open(os.path.join(ROOT, r["prereg_file"]), encoding="utf-8").read():
                 raise SystemExit(f"{r['test_id']}: rule text not found verbatim in {r['prereg_file']}")
             r["rule"] = h["rule"]
+    canon = {"solar": "solar-system", "wide": "wide-binaries", "gcs": "globular-clusters", "mw": "milky-way", "lg": "local-group"}
+    for r in rows:                                   # first named scale, normalised (e.g. "disks (cosmic)" -> "disks")
+        first_scale = re.split(r"[ /(]", r["scale"].strip().lower())[0]
+        r["scale_group"] = canon.get(first_scale, first_scale)
     ids = [r["test_id"] for r in rows]
     dup = {i for i in ids if ids.count(i) > 1}
     if dup: raise SystemExit(f"duplicate test IDs: {sorted(dup)}")
     with open(OUT, "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=["test_id", "packet", "chapter", "scale", "question", "outcome", "exploratory", "prereg_file",
-                                           "prereg_commit", "prereg_utc", "result_file", "result_commit", "result_utc", "erratum", "hyp_type", "hypothesis", "rule"])
+                                           "prereg_commit", "prereg_utc", "result_file", "result_commit", "result_utc", "erratum", "hyp_type", "hypothesis", "rule", "scale_group"])
         w.writeheader(); w.writerows(rows)
     print(f"{len(rows)} tests -> {OUT}")
 

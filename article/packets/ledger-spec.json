@@ -3034,5 +3034,680 @@
   "kind": "prediction",
   "test": "L2-GATE",
   "src": "phase2-fT/L2-REPORT.md#re:\\|\\ \\*\\*Curl\\-free\\ part\\ of\\ D2\\*\\*\\ \\|\\ \\*\\*([\u2212+-]?[0-9][0-9.,]*)\u00d710\u207b\u00b2\u2076\\ s\u207b\u00b2\\*\\*\\ \\|"
+ },
+ "tally.cards.total": {
+  "src": "csv:article/packets/test-registry.csv:test_id=*",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prereg.total": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.exploratory.total": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=yes",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.outcome.supported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&outcome=supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.outcome.notsupported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&outcome=not supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.outcome.notdetected": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&outcome=not detected",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.outcome.cannottell": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&outcome=cannot tell",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.outcome.blocked": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&outcome=blocked",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.outcome.measurement": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&outcome=measurement",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.alternative": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=alternative",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.alternative.supported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=alternative&outcome=supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.alternative.notsupported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=alternative&outcome=not supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.alternative.notdetected": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=alternative&outcome=not detected",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.alternative.cannottell": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=alternative&outcome=cannot tell",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.alternative.blocked": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=alternative&outcome=blocked",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.alternative.measurement": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=alternative&outcome=measurement",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.derivation": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=derivation",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.derivation.supported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=derivation&outcome=supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.derivation.notsupported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=derivation&outcome=not supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.derivation.notdetected": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=derivation&outcome=not detected",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.derivation.cannottell": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=derivation&outcome=cannot tell",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.derivation.blocked": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=derivation&outcome=blocked",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.derivation.measurement": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=derivation&outcome=measurement",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.effect": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=effect",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.effect.supported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=effect&outcome=supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.effect.notsupported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=effect&outcome=not supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.effect.notdetected": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=effect&outcome=not detected",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.effect.cannottell": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=effect&outcome=cannot tell",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.effect.blocked": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=effect&outcome=blocked",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.effect.measurement": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=effect&outcome=measurement",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.exploratory": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=exploratory",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.exploratory.supported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=exploratory&outcome=supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.exploratory.notsupported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=exploratory&outcome=not supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.exploratory.notdetected": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=exploratory&outcome=not detected",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.exploratory.cannottell": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=exploratory&outcome=cannot tell",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.exploratory.blocked": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=exploratory&outcome=blocked",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.exploratory.measurement": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=exploratory&outcome=measurement",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.measurement": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=measurement",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.measurement.supported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=measurement&outcome=supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.measurement.notsupported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=measurement&outcome=not supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.measurement.notdetected": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=measurement&outcome=not detected",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.measurement.cannottell": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=measurement&outcome=cannot tell",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.measurement.blocked": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=measurement&outcome=blocked",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.measurement.measurement": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=measurement&outcome=measurement",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.method": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=method",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.method.supported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=method&outcome=supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.method.notsupported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=method&outcome=not supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.method.notdetected": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=method&outcome=not detected",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.method.cannottell": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=method&outcome=cannot tell",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.method.blocked": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=method&outcome=blocked",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.method.measurement": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=method&outcome=measurement",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.modelclaim": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=model-claim",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.modelclaim.supported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=model-claim&outcome=supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.modelclaim.notsupported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=model-claim&outcome=not supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.modelclaim.notdetected": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=model-claim&outcome=not detected",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.modelclaim.cannottell": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=model-claim&outcome=cannot tell",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.modelclaim.blocked": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=model-claim&outcome=blocked",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.type.modelclaim.measurement": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=model-claim&outcome=measurement",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.clusters": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=clusters",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.clusters.supported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=clusters&outcome=supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.clusters.notsupported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=clusters&outcome=not supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.clusters.notdetected": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=clusters&outcome=not detected",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.clusters.cannottell": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=clusters&outcome=cannot tell",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.clusters.blocked": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=clusters&outcome=blocked",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.clusters.measurement": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=clusters&outcome=measurement",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.cosmology": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=cosmology",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.cosmology.supported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=cosmology&outcome=supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.cosmology.notsupported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=cosmology&outcome=not supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.cosmology.notdetected": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=cosmology&outcome=not detected",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.cosmology.cannottell": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=cosmology&outcome=cannot tell",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.cosmology.blocked": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=cosmology&outcome=blocked",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.cosmology.measurement": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=cosmology&outcome=measurement",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.disks": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=disks",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.disks.supported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=disks&outcome=supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.disks.notsupported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=disks&outcome=not supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.disks.notdetected": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=disks&outcome=not detected",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.disks.cannottell": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=disks&outcome=cannot tell",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.disks.blocked": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=disks&outcome=blocked",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.disks.measurement": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=disks&outcome=measurement",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.dwarfs": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=dwarfs",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.dwarfs.supported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=dwarfs&outcome=supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.dwarfs.notsupported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=dwarfs&outcome=not supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.dwarfs.notdetected": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=dwarfs&outcome=not detected",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.dwarfs.cannottell": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=dwarfs&outcome=cannot tell",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.dwarfs.blocked": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=dwarfs&outcome=blocked",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.dwarfs.measurement": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=dwarfs&outcome=measurement",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.globularclusters": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=globular-clusters",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.globularclusters.supported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=globular-clusters&outcome=supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.globularclusters.notsupported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=globular-clusters&outcome=not supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.globularclusters.notdetected": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=globular-clusters&outcome=not detected",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.globularclusters.cannottell": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=globular-clusters&outcome=cannot tell",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.globularclusters.blocked": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=globular-clusters&outcome=blocked",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.globularclusters.measurement": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=globular-clusters&outcome=measurement",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.lensing": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=lensing",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.lensing.supported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=lensing&outcome=supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.lensing.notsupported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=lensing&outcome=not supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.lensing.notdetected": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=lensing&outcome=not detected",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.lensing.cannottell": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=lensing&outcome=cannot tell",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.lensing.blocked": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=lensing&outcome=blocked",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.lensing.measurement": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=lensing&outcome=measurement",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.localgroup": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=local-group",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.localgroup.supported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=local-group&outcome=supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.localgroup.notsupported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=local-group&outcome=not supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.localgroup.notdetected": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=local-group&outcome=not detected",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.localgroup.cannottell": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=local-group&outcome=cannot tell",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.localgroup.blocked": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=local-group&outcome=blocked",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.localgroup.measurement": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=local-group&outcome=measurement",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.method": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=method",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.method.supported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=method&outcome=supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.method.notsupported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=method&outcome=not supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.method.notdetected": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=method&outcome=not detected",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.method.cannottell": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=method&outcome=cannot tell",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.method.blocked": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=method&outcome=blocked",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.method.measurement": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=method&outcome=measurement",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.milkyway": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=milky-way",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.milkyway.supported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=milky-way&outcome=supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.milkyway.notsupported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=milky-way&outcome=not supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.milkyway.notdetected": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=milky-way&outcome=not detected",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.milkyway.cannottell": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=milky-way&outcome=cannot tell",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.milkyway.blocked": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=milky-way&outcome=blocked",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.milkyway.measurement": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=milky-way&outcome=measurement",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.solarsystem": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=solar-system",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.solarsystem.supported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=solar-system&outcome=supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.solarsystem.notsupported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=solar-system&outcome=not supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.solarsystem.notdetected": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=solar-system&outcome=not detected",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.solarsystem.cannottell": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=solar-system&outcome=cannot tell",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.solarsystem.blocked": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=solar-system&outcome=blocked",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.solarsystem.measurement": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=solar-system&outcome=measurement",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.widebinaries": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=wide-binaries",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.widebinaries.supported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=wide-binaries&outcome=supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.widebinaries.notsupported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=wide-binaries&outcome=not supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.widebinaries.notdetected": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=wide-binaries&outcome=not detected",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.widebinaries.cannottell": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=wide-binaries&outcome=cannot tell",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.widebinaries.blocked": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=wide-binaries&outcome=blocked",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.scale.widebinaries.measurement": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=wide-binaries&outcome=measurement",
+  "kind": "count",
+  "test": "TALLY"
  }
 }

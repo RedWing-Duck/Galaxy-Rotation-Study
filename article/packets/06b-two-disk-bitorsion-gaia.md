@@ -307,9 +307,9 @@ ledger keys introduced: about 30 (`td.*`, `hand.*`, `bt.*`, `gaia.*`, `cand2.*`)
 - model(s): SW with ε_h
 - data: 95 galaxies
 - prereg: bitorsion-tests/BOUNDED-REFIT-PREREGISTRATION.md
-- rule (verbatim): [the handedness detection rule as in Phase 11 Step 1; see BOUNDED-REFIT-PREREGISTRATION.md]
+- rule (verbatim): [the bounded-refit pre-registration only says the estimate is reported; it has no detection rule, so the outcome is measurement. Reading: zero lies inside the range, i.e. not detected]
 - result: bitorsion-tests/BOUNDED-REFIT-REPORT.md
-- outcome: not detected
+- outcome: measurement
 - key numbers: ε_h = `hand.clean.epsh` (−0.12 ± 0.13), 95% from `hand.clean.lo` to `hand.clean.hi` (−0.33 to +0.15). **This is the final local handedness result.**
 - deviations from the rule: none
 - figure data: none

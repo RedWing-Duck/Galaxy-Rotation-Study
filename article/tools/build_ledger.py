@@ -7,7 +7,7 @@ Every value is read from a committed file; nothing is typed by hand. A key whose
 Spec entry fields:
   "src":  "path#/json/pointer"            JSON pointer into a committed JSON file
           "path#re:<regex>"               first capture group of a regex in a committed text file
-          "csv:<path>:<column>=<value>"   count of rows of a committed CSV matching (value * = all rows)
+          "csv:<path>:<col>=<val>[&<col>=<val>...]"   count of rows of a committed CSV matching all conditions (val * = any)
   "err", "err_lo", "err_hi": same syntax (optional);  "lo", "hi": for ranges (optional)
   JSON sources may end in "|min", "|max", "|len" or "|sum" (applied to the flattened list at the pointer)
   "sub", then "div": subtract / divide by another source (e.g. (pred - obs) / se -> sigma), applied before "scale"
@@ -28,9 +28,10 @@ def last_commit(path):
 
 def read(src):
     if src.startswith("csv:"):
-        path, cond = src[4:].rsplit(":", 1); col, val = cond.split("=", 1)
+        path, cond = src[4:].rsplit(":", 1)
+        conds = [c.split("=", 1) for c in cond.split("&")]                     # col=val&col2=val2 ; val "*" = any
         rows = list(csv.DictReader(open(os.path.join(ROOT, path))))
-        return float(sum(1 for r in rows if (val == "*" or r[col] == val))), path
+        return float(sum(1 for r in rows if all(v == "*" or r[c] == v for c, v in conds))), path
     path, sel = src.split("#", 1)
     full = os.path.join(ROOT, path)
     if sel.startswith("re:"):

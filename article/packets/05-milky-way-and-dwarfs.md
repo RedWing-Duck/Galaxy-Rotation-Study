@@ -127,6 +127,7 @@ ledger keys introduced: about 45 (`mw.*`, `esc.*`, `type.*`, `env.*`, `ph3a.*`, 
 - result: phase2-fT/dwarfs_efe_results.json
 - outcome: not supported
 - key numbers: median observed/predicted miss: isolated `dsph.isolated` = 3.7, against `dsph.rule` = 9.3 with the external-field rule
+- **outcome note:** the reading that applied is "the external-field rule worsens the dwarfs" (×2.5). The outcome "not supported" refers to the hypothesis that the EFE rule improves (or does not worsen) the dwarfs
 - deviations from the rule: none
 - figure data: phase2-fT/dwarfs_efe_results.json
 - novelty hint: R (the dSph EFE tension in MOND is published: e.g. McGaugh & Milgrom 2013; check in Phase D)
