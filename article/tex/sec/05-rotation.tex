@@ -31,7 +31,7 @@ M3 predicts \valu{p9.t2.m3.pred}, leaving a residual of \valpmu{p9.t2.m3.resid} 
 M2 predicts \valu{p9.t2.m2.pred}, residual \valpmu{p9.t2.m2.resid} ($z=\val{p9.t2.m2.z}$).
 MOND's residual is \valpmu{p9.t2.m5.resid} ($z=\val{p9.t2.m5.z}$).
 The always-on boost is therefore \notsupported\ (\testid{P9-T2}; \cref{fig:innerboost}).
-\begin{figure}[t]
+\begin{figure}[htbp]
 \centering
 \includegraphics[width=0.7\textwidth]{fig_innerboost}
 \caption{The inner-boost test (\testid{P9-T2}). Points: observed excess $v_{\mathrm{obs}}-v_b$ at the baryon-dominated points of SPARC; band: observed median and its standard error; lines: the median excess predicted by the worldline law with the Tully--Fisher scaling (M3) and with one universal flow speed (M2).}\label{fig:innerboost}
@@ -68,7 +68,7 @@ The galaxy-by-galaxy fits M1 (\val{p9.runa.m1.chi2pt}) and M4 (\val{p9.runa.m4.c
 All four conditions of the pre-registered outcome rule fail, and so does the constant-pitch shape: the original helix laws are a failed candidate in the sense defined before the data were read.
 The one ingredient that survives is the Tully--Fisher scaling of the flat speed at the standard acceleration scale, which these laws share with MOND.
 
-\begin{table}[t]
+\begin{table}[htbp]
 \centering
 \caption{Phase~9 rotation-curve benchmark on SPARC (Run~A, fixed mass-to-light ratios). Held-out models (M2, M3, M5) are scored on galaxies not used to fit their universal constants; M1 and M4 are fitted galaxy by galaxy and are shown for context. Windows: share of galaxies with at least one persistent misfit window (T4). BIC wins: number of galaxies where the model has the lowest BIC.}
 \label{tab:benchmark}
@@ -122,7 +122,7 @@ and $n=2$ (``linear in torsion'') is not singled out, since $n=4$ changes the sc
 A grid scan over $(\gc, n)$ with $a_0$ profiled (\cref{fig:switch}) could not pin down $\gc$, whose interval reaches the grid edge (\testid{SWEEP-B-GC}; \cannottell).
 By the rule's wording $n$ was measured (\testid{SWEEP-B-N}; \supported), but its best value lies at the grid edge, $n=\val{sweep.b.n}$; an in-sample preference for a gentler switch did not hold on unseen galaxies, where $n=1.25$ scores \val{gap3.n125.heldout} against \val{gap3.n2.heldout} for $n=2$ and \val{gap3.rar.heldout} for the RAR, a paired difference of \val{gap3.n125.diff} (95\,\% interval from \valrange{gap3.n125.diff}) that is only suggestive (\testid{GAP3-N}; \cannottell).
 Taken with the Milky Way and Solar-System constraints (\cref{sec:beyond}), switch steepnesses between about \val{switch.n.lo} and \val{switch.n.hi} remain allowed.
-\begin{figure}[t]
+\begin{figure}[htbp]
 \centering
 \includegraphics[width=0.62\textwidth]{fig_switch}
 \caption{In-sample $\chi^2$ over the switch scale $\gc$ and steepness $n$ on SPARC, with $a_0$ profiled at each grid point, relative to the best point and in units of the acceptance scale $s$ (\cref{eq:scale}). The contour marks $\Delta\chi^2=5.99\,s$. Re-plotted from the pre-registered grid scan (visualization only); the preference for the edge $n$ was not confirmed on held-out galaxies (\testid{GAP3-N}).}\label{fig:switch}
@@ -145,12 +145,12 @@ Once the nuisance parameters are profiled, the galaxy-to-galaxy spread of $a_0$ 
 The intrinsic spread is \valu{sweep.a.sigma} (95\,\% interval \valrange{sweep.a.sigma}), so the pre-registered condition for a universal $a_0$, \prerule{95\% upper bound on $\sigma_{\mathrm{int}}$ $<$ 0.10 dex}, is not met (\testid{SWEEP-A}; universality \notsupported).
 If the spread were mass-to-light variation it should shrink in gas-dominated galaxies, but it does not: \valu{gap1.gasrich} in the \val{gap1.n_gasrich} gas-rich galaxies (\valrange{gap1.gasrich}) against \valu{gap1.star} in star-dominated ones (\testid{GAP1-A0}; the mass-to-light explanation is \notsupported).
 Either $a_0$ itself varies, or distances and inclinations are less accurate than stated.
-Whether $a_0$ is universal in SPARC has been debated before \parencite{Li2018,Rodrigues2018,McGaugh2018,Kroupa2018,Marra2020}; our number is a profiled measurement under the stated priors, not a resolution of that debate.\pending{Phase D: compare with these papers' values}
+Whether $a_0$ is universal in SPARC has been debated before \parencite{Li2018,Rodrigues2018,McGaugh2018,Kroupa2018,Marra2020}; our number is a profiled measurement under the stated priors, not a resolution of that debate.
 
 \paragraph{Where the law fails, and whether features follow the baryons.}
 The switched law's local failures do not cluster where the switch acts: \val{fs.a.frac_zone}\,\% of the \val{fs.a.nwin} misfit windows lie in the transition zone, against \val{fs.a.frac_chance}\,\% expected by chance ($p=\val{fs.a.p}$; \testid{FS-A}; \notdetected).
 A galaxy's failure class does predict which single adjustment repairs it (permutation test in which no shuffle was as extreme, $p\le1/(N_{\mathrm{shuffle}}+1)$ with $N_{\mathrm{shuffle}}=\val{fs.b.nshuffle}$; \testid{FS-B}; \supported), but one sub-prediction is reversed: galaxies with local misfit windows are the easiest to repair (\val{fs.b.p3.local_none} of \val{fs.b.p3.local_total} unrepaired, against \val{fs.b.p3.others_none} of \val{fs.b.p3.others_total} for the others).
-Bumps and dips predicted from the visible matter appear at the right places in the observed curves: \val{fs.c.matched}\,\% are matched, against \val{fs.c.chance}\,\% by chance ($p=\val{fs.c.p}$; \testid{FS-C-POS}; \supported), as expected from the known correspondence between baryonic and kinematic features.\pending{Phase D: cite Sancisi 2004 (verify)}
+Bumps and dips predicted from the visible matter appear at the right places in the observed curves: \val{fs.c.matched}\,\% are matched, against \val{fs.c.chance}\,\% by chance ($p=\val{fs.c.p}$; \testid{FS-C-POS}; \supported), in line with the long-noted correspondence between features in light and in rotation, although a recent statistical study of SPARC finds many rotation-curve features without baryonic counterparts \parencite{Ko2025}.
 Their heights cannot be decided: \val{fs.c.height.halo_closer} of \val{fs.c.height.n} features are closer to a smooth-halo prediction than to the point-by-point law, with $p=\val{fs.c.height.p}$, just short of the pre-registered threshold (\testid{FS-C-HEIGHT}; \cannottell).
 A refined test with blurring and mass-to-light causes removed finds a feature-strength statistic $S=\val{fs.c2.s}$, below the point-by-point range (\val{fs.c2.pbp_lo}--\val{fs.c2.pbp_hi}) and inside the smooth-halo range (\val{fs.c2.halo_lo}--\val{fs.c2.halo_hi}), but the simulated ranges overlap too much to decide (\testid{FS-HEIGHTS2}; \cannottell).
 The full field equation does not account for the weak features either: \val{ph3b.q2.full.nabsent} of \val{ph3b.q2.full.npred} predicted features are absent, above the simulated maximum of \val{ph3b.q2.full.simhi} (\testid{PH3B-Q2}; \notsupported).
@@ -184,7 +184,7 @@ The median ratio is \val{sw.dwarfs.median}, so the rule is \supported\ (\testid{
 The pass depends on this fitted term: without it the median ratio is \val{sw.dwarfs.median_eps0}.
 The rule read \prerule{Dwarfs (all 34) median observed/predicted between 0.5 and 2 after fixing $\epsilon_h$ on the 20 classical dwarfs.}; the coded selection by stellar mass gives \val{sw.dwarfs.nclassical} classical dwarfs (\cref{app:errata}).
 Adding the AQUAL-type external field of the Milky Way or M31 makes the dwarf spheroidals worse, not better: the median miss rises from \val{dsph.isolated} to \val{dsph.rule}, which meets the pre-registered criterion for ``the external-field rule worsens the dwarfs'', so the external-field rule is \notsupported\ by these systems (\testid{DSPH-EFE}).
-This tension between MOND's external-field effect and some dwarf spheroidals is known \parencite{McGaugh2013a,McGaugh2013b}.\pending{Phase D: confirm these discuss the EFE tension}
+The external-field effect on Local Group dwarf spheroidals has been examined in MOND before \parencite{McGaugh2013a,McGaugh2013b}.
 
 \paragraph{The slow rotating dwarfs.}
 Seven dwarfs in SPARC (the ``slow dwarfs'') rotate more slowly than the law predicts.

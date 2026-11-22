@@ -14,21 +14,23 @@ ledger keys introduced: 39. These are new **snippet keys**: each regex is built 
 
 ## Pre-registered results
 
-### LENS-DISK: Does the working law predict galaxy–galaxy weak lensing (KiDS RAR) with nothing adjusted?
+### LENS-DISK: Does the working law predict galaxy–galaxy weak lensing (KiDS RAR, primary sample) with nothing adjusted?
 - chapter: 17
 - scale: lensing
 - model(s): L0 (published constants), one-parameter a₀ fit to lensing
-- data: D-KIDS isolated lenses, split by Sérsic index
+- data: D-KIDS isolated lenses (primary: all types)
 - prereg: phase12b-sweep/GAP10-PREREGISTRATION.md
-- rule (verbatim): "| **Consistent** | log a₀,lens lies within (0.2 dex + 2σ_stat) of the rotation-curve range 8.35–9.96×10⁻¹¹ m/s², **and** the one-parameter fit is acceptable (p > 0.01) |"
+- rule (verbatim): "| **Inconsistent** | it lies outside (0.2 dex + 3σ_stat), **or** the law's shape is rejected (one-parameter fit p < 0.001) |"
 - result: torsion-tests/GAPS-9-11-REPORT.md
-- outcome: supported
-- key numbers: disk-like lenses: a₀,lens = `lens.disk.a0` (8.4×10⁻¹¹); χ² = `lens.disk.chi2` (5.5) for 7 bins; p = `lens.disk.p` (0.60). **Whole sample:** early types need about `lens.early.factor` (2.2) times more (0.34–0.40 dex, 4.0–4.5σ)
+- outcome: not supported
+- key numbers: primary sample, published constants: χ² = `lens.primary.chi2` (81.4) for 7 bins, rejected. a₀,lens lies 0.18 dex above the rotation-curve range (inside the 0.2 dex systematic), **but the shape is rejected (p < 0.001), so the verdict is "INCONSISTENT (by the pre-registered rule)"**
 - deviations from the rule: none
-- **outcome note:** "supported" is for **disk-like** lenses. The early-type excess is a second finding; present both.
-- figure data: data/lensing/brouwer2021/ (bins and covariances); phase12b-sweep/gap10_results.json
-- novelty hint: R/C (Brouwer et al. 2021 already compared the lensing RAR with MOND; Mistele et al. 2023/2024 extended it — check in Phase D)
-- erratum: none
+- **split by galaxy type** (the pre-registration lists it under "Reported without verdict", so it is **not** a test outcome):
+  - disk-like lenses: a₀,lens = `lens.disk.a0` (8.4×10⁻¹¹), χ² = `lens.disk.chi2` (5.5) for 7 bins, p = `lens.disk.p` (0.60): fits;
+  - early types need about `lens.early.factor` (2.2) times more.
+- erratum: packet 07a first gave this card "supported" from the disk-like split. **That was wrong.** Corrected after the Phase E review (REVIEW-FINDINGS.md, finding 1)
+- figure data: data/lensing/brouwer2021/; phase12b-sweep/gap10_results.json
+- novelty hint: R/C (Brouwer et al. 2021; Mistele et al. 2023/2024)
 
 ### LIGHT-ETA: Does light bend like matter falls (lensing efficiency η of the extra pull)?
 - chapter: 17

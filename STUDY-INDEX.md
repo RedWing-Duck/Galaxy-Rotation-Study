@@ -179,7 +179,7 @@ The study's folders keep their original names and dates, because the number ledg
 
 | Test | Question | Outcome | Type | Pre-registration | Result |
 |---|---|---|---|---|---|
-| LENS-DISK | Does the working law predict galaxy–galaxy weak lensing (KiDS RAR) with nothing adjusted? | supported | model-claim | [`phase12b-sweep/GAP10-PREREGISTRATION.md`](phase12b-sweep/GAP10-PREREGISTRATION.md) | [`torsion-tests/GAPS-9-11-REPORT.md`](torsion-tests/GAPS-9-11-REPORT.md) |
+| LENS-DISK | Does the working law predict galaxy–galaxy weak lensing (KiDS RAR, primary sample) with nothing adjusted? | not supported | model-claim | [`phase12b-sweep/GAP10-PREREGISTRATION.md`](phase12b-sweep/GAP10-PREREGISTRATION.md) | [`torsion-tests/GAPS-9-11-REPORT.md`](torsion-tests/GAPS-9-11-REPORT.md) |
 | LIGHT-ETA | Does light bend like matter falls (lensing efficiency η of the extra pull)? | supported | model-claim | [`phase12b-sweep/LIGHT-PREREGISTRATION.md`](phase12b-sweep/LIGHT-PREREGISTRATION.md) | [`phase12b-sweep/LIGHT-REPORT.md`](phase12b-sweep/LIGHT-REPORT.md) |
 | LIGHT-TYPE | Is the early-type lensing excess also in rotation curves? | supported | effect | [`phase12b-sweep/LIGHT-PREREGISTRATION.md`](phase12b-sweep/LIGHT-PREREGISTRATION.md) | [`phase12b-sweep/LIGHT-REPORT.md`](phase12b-sweep/LIGHT-REPORT.md) |
 | WB-OWNPULL | Do wide binaries follow the law on their own internal pull alone? | not supported | model-claim | [`phase12b-sweep/GAP11-PREREGISTRATION.md`](phase12b-sweep/GAP11-PREREGISTRATION.md) | [`torsion-tests/GAPS-9-11-REPORT.md`](torsion-tests/GAPS-9-11-REPORT.md) |

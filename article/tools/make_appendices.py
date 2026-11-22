@@ -27,6 +27,7 @@ def tex(s):
     s = re.sub(r"`([^`]*)`", r"\1", s)                              # drop code ticks
     out, i = [], 0
     s = s.replace("**", "")
+    s = re.sub(r'"([^"]*)"', r"``\1''", s)
     for a, b in (("\\", r"\textbackslash{}"),):
         s = s.replace(a, b)
     for a, b in (("&", r"\&"), ("%", r"\%"), ("_", r"\_"), ("#", r"\#"), ("$", r"\$"), ("{", r"\{"), ("}", r"\}"),
@@ -40,6 +41,12 @@ def tex(s):
     for a, b in {**GREEK, **SYM}.items():
         s = s.replace(a, "$" + b + "$")
     s = s.replace("$$", "")                                           # join adjacent maths
+    # subscripts written as plain text after a symbol: $\\sigma$\\_R -> $\\sigma_{R}$, M\\_* -> $M_{*}$
+    s = re.sub(r"\$([^$]*)\$\\_([A-Za-z0-9*]+)", r"$\1_{\2}$", s)
+    s = re.sub(r"(?<![A-Za-z\\])([A-Za-z])\\_(\*|[A-Za-z0-9]{1,3})(?![A-Za-z0-9.])", r"$\1_{\2}$", s)
+    s = s.replace(r"$L_{top}$", r"$L_{\mathrm{top}}$").replace("½", r"$\tfrac12$")
+    s = s.replace(r"T\_$\mu$T\^{}$\mu$", r"$T_\mu T^\mu$")
+    s = s.replace("$$", "")
     return s
 
 
@@ -77,7 +84,7 @@ def main():
     md = open(os.path.join(A, "packets", "09-disclosures-and-workflow.md"), encoding="utf-8").read()
     sec = md.split("## (a)", 1)[1].split("## (b)", 1)[0]
     trs = [l for l in sec.splitlines() if re.match(r"\| [ED]\d\d ", l)]
-    L = [r"\begin{small}", r"\begin{longtable}{@{}p{0.05\textwidth}p{0.15\textwidth}p{0.3\textwidth}p{0.09\textwidth}p{0.27\textwidth}@{}}",
+    L = [r"\begin{small}", r"\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.05\textwidth}>{\raggedright\arraybackslash}p{0.15\textwidth}>{\raggedright\arraybackslash}p{0.28\textwidth}>{\raggedright\arraybackslash}p{0.12\textwidth}>{\raggedright\arraybackslash}p{0.26\textwidth}@{}}",
          r"\caption{Errata (E) and deviations (D), each disclosed in its report at the time. ``When'': relative to the reading of the test concerned.}\label{tab:errata}\\",
          r"\toprule \# & Where & What went wrong & When & Effect or fix\\ \midrule\endfirsthead",
          r"\toprule \# & Where & What went wrong & When & Effect or fix\\ \midrule\endhead \bottomrule\endfoot"]

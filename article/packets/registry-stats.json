@@ -1,0 +1,11 @@
+{
+ "n": 138,
+ "median_s": 213.5,
+ "min_s": 28,
+ "max_s": 70696,
+ "n_under_60s": 11,
+ "n_under_120s": 35,
+ "n_under_600s": 91,
+ "n_over_1h": 14,
+ "n_negative": 0
+}

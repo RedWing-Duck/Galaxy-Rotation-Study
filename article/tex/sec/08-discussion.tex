@@ -15,23 +15,23 @@ In weak fields a teleparallel $f(T)$ action reproduces the law in its AQUAL form
 Light bending fixes the invariant: a switch built from the torsion scalar $T$ bends light fully, whereas one built from the vector-torsion invariant bends no extra light, which the lensing excludes (\testid{STEP5-INVARIANT}).
 The AQUAL form then fails Cassini (\cref{sec:beyond:solar}).
 Removing the Galactic tide by a local force law breaks energy conservation: wide binaries are pumped apart, and the curl-free part of such a law brings the tide back ($Q_2=\valu{l2.q2}$; \testid{L2-GATE}).
-The whole-field rule $\mathcal{W}$ conserves energy and has no tide (\testid{W-RULE}; \supported\ as a rule), but it fails the wide-binary amplitude (\testid{S2-B2}), the remote globular clusters (\testid{S2-B5}), the Local Group and lensing (\testid{R8-1-LG,R8-2-LENS}); by the viability rule fixed in advance it is recorded as a phenomenological rule, not a theory.\pending{cite the stage 3 decision file in the data availability statement}
+The whole-field rule $\mathcal{W}$ conserves energy and has no tide (\testid{W-RULE}; \supported\ as a rule), but it fails the wide-binary amplitude (\testid{S2-B2}), the remote globular clusters (\testid{S2-B5}), the Local Group and lensing (\testid{R8-1-LG,R8-2-LENS}); by the viability rule fixed in advance (\cref{app:registry}; the decision is recorded with the study's files) it is recorded as a phenomenological rule, not a theory.
 A switch that ignores the cosmic expansion cannot be built from HFT's quadratic twist invariants while bending light correctly (\testid{S1-BLIND}).
 A rest-frame (projected) switch can (\testid{E1-REST}), would be strongly on at recombination (\testid{E2-RECOMB}), and so might escape the microwave-background exclusion; but written as a covariant action it gives gravitational waves a speed $c_g/c=\val{b4.cg.g12}$, \val{b4.cg.g11} and \val{b4.cg.g10} at local pulls of \valu{b4.pull.g12}, \valu{b4.pull.g11} and \valu{b4.pull.g10}, excluded by GW170817 \parencite{Abbott2017GW,Ezquiaga2017,Creminelli2017} (\testid{B4-ACTION}), and no combination of the six quadratic invariants avoids this (\testid{S2-A1}).
 A reference to the constant part of the expansion rate stays off in the early universe but does not conserve energy inside bound systems (\testid{E3-LAMBDA}).
-Finally, a coupling to the trace of the matter energy--momentum tensor, $f(T,\mathcal{T})$ \parencite{Harko2014}, only relabels Newton's constant for ordinary matter and cannot supply the missing cosmic matter (\testid{S2B-G1}); masking ideas of chameleon type \parencite{Khoury2004} or by local density have no window (\testid{CHAM-MASK,E5-MASK}).
+Finally, a coupling to the trace of the matter energy--momentum tensor, $f(T,\mathcal{T})$ \parencite{Harko2014}, only relabels Newton's constant for ordinary matter and cannot supply the missing cosmic matter (\testid{S2B-G1}), as \textcite{FisherCarlson2019} argued for the analogous $f(R,T)$ theories; masking ideas of chameleon type \parencite{Khoury2004} or by local density have no window (\testid{CHAM-MASK,E5-MASK}).
 The current annotated Lagrangian of HFT is unchanged by these steps: its working part is an $f(T)$ action whose weak-field limit is the AQUAL form of the law, and the handed, topological, eight-dimensional and bitorsion terms remain either undetected, inert or blocked for want of a coupling rule.\pending{Clinton review of this sentence}
 
-\begin{table}[t]
+\begin{table}[htbp]
 \centering
 \small
-\caption{Routes tried from the working law to a theory, in the order of the argument. Each step had a reading fixed before it was run. ``Derivation'' marks a pre-registered calculation without new data.}
+\caption{Routes tried from the working law to a theory, in the order of the argument. Each step had a reading fixed before it was run; most are pre-registered derivations without new data. The outcome refers to each test's hypothesis (\cref{tab:registry}).}
 \label{tab:routes}
 \begin{tabularx}{\textwidth}{@{}l X l@{}}
 \toprule
 Test & Step and result & Outcome\\
 \midrule
-\testid{STEP4C-TETRAD} & Expanding tetrad around a bound mass not allowed; constants are plain constants inside bound systems & derivation\\
+\testid{STEP4C-TETRAD} & Is the expanding tetrad allowed around a bound mass? No: constants are plain constants inside bound systems & \notsupported\\
 \testid{STEP5-INVARIANT} & The switch must use the torsion scalar $T$ (full light bending) & \supported\\
 \testid{Q2-CASSINI} & AQUAL form: Galactic tide $Q_2=\valu{q2.pred}$, $\val{q2.sigma}\sigma$ from Cassini & \notsupported\\
 \testid{L1-LOCAL} & Local force law fails the dwarf and environment requirements & \notsupported\\
@@ -63,7 +63,7 @@ Smaller open items are the two slow dwarfs, the \valu{sweep.a.sigma} spread of $
 \item \emph{One team, AI-assisted.} The analysis code, runs, derivations and reports were produced by an AI system under the direction of the author (\cref{sec:methods:ai}); \pending{John: state what was independently re-computed or checked by a person; do not claim re-computation unless confirmed}.
 \item \emph{Benchmarks.} Dark-matter halo fits (NFW) were part of the first round only; later comparisons are within the MOND-like family.
 \item \emph{Nuisance treatment.} Results depend on the stated priors on distance, inclination and mass-to-light ratio; profiled and fixed-nuisance $\chi^2$ are on different scales.
-\item \emph{Multiple testing.} With \val{tally.prereg.total} pre-registered tests, chance passes and failures are expected at the thresholds used; most decisive results here are far beyond those thresholds, but marginal ones (near $2$--$3\sigma$) should be read with this in mind.\pending{key the expected number of chance outcomes at the thresholds used}
+\item \emph{Multiple testing.} With \val{tally.prereg.total} pre-registered tests, chance passes and failures are expected at the thresholds used; most decisive results here are far beyond those thresholds, but marginal ones (near $2$--$3\sigma$) should be read with this in mind.
 \item \emph{Operationalization.} HFT was tested through translations written by the testers; a different translation could behave differently (\cref{sec:theories:hft}).
 \end{itemize}
 

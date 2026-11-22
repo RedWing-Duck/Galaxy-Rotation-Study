@@ -8,7 +8,7 @@ None of them was detected.
 Because the theory does not fix the size of most of these effects, each null result is given as a bound on the effect's size, not as a refutation.
 Handedness is measured by the strength $\epsilon_h$ of the handed term in \cref{eq:law}, $k=1+h\,\epsilon_h$, with $h=+1$ for material rotating with the field and $-1$ against it; $\epsilon_h=0$ means no handedness.
 
-\begin{table}[t]
+\begin{table}[htbp]
 \centering
 \small
 \caption{Predictions distinctive of HFT and their tests. Bounds are 95\,\%. ``Translation'': the testers' operationalization (\cref{sec:theories:hft}).}
@@ -50,7 +50,7 @@ If the field had one handedness across the sky, galaxies spinning one way about 
 Combining the Galaxy Zoo spiral-winding classifications \parencite{Lintott2011} with MaNGA velocity maps, \val{p11s3.n} outer speeds were measured, \val{p11s3.nspin} of them with a three-dimensional spin direction.
 No axis shows an effect (global $p=\val{p11s3.p}$), and for any axis $|\epsilon_h|<\val{p11s3.bound}$ at 95\,\% (\testid{P11-S3}; \notdetected).
 Restricting the search to growing or decaying galaxies, as Russell-inspired ``balance'' ideas suggested, also finds nothing (lowest chance probability \val{rt4.pmin}; $|\epsilon_h|<\val{rt4.growing.bound}$ in growing galaxies; \testid{RT4-BALANCE}; \notdetected).
-Claims of a preferred spin direction in galaxy surveys \parencite{Longo2011,Shamir2020,Shamir2024,Shamir2025} and their critiques \parencite{Land2008,Hayes2017,Iye2021,Patel2024} concern the counts of spin directions; our bound concerns the rotation speed itself.\pending{Phase D: confirm each paper's claim before this sentence stands}
+Claims of a preferred spin direction in galaxy surveys \parencite{Longo2011,Shamir2020,Shamir2024,Shamir2025} and their critiques \parencite{Land2008,Hayes2017,Iye2021,Patel2024} concern the counts of spin directions; our bound concerns the rotation speed itself.
 
 \paragraph{A vertical push.}
 A handed term aligned with rotation produces no first-order change in speed but a force perpendicular to the motion, which would lift co-rotating and counter-rotating stars to different heights (\testid{TC-GRADROT}; a pre-registered derivation).
@@ -73,7 +73,7 @@ A pre-registered test of whether evenly matched counter-rotating disks cancel fo
 Tested on \val{td.repl.n} new galaxies, the trend replicated strongly ($\rho=\val{td.repl.rho}$, $p=\val{td.repl.p}$; \testid{TD-REPL}).
 A later audit found that \val{td.oo1.bad} of the \val{td.oo1.total} stored disk decompositions held an unphysical component; after removing them the correlation is $\rho=\val{td.oo1.rho}$ ($p=\val{td.oo1.p}$, \val{td.oo1.n} galaxies; \testid{TD-OO1}; measurement), substantially weaker.
 The definitive refit, with physical limits built into the two-component fit, gives $\rho=\val{td.br.new.rho}$ ($p=\val{td.br.new.p}$) in the new galaxies alone, which the pre-registered rule reads as ``partly'' replicated (\testid{TD-BOUNDED}; \cannottell), $\val{td.br.orig.rho}$ in the original \val{p11s1.ngal}, and $\val{td.br.pooled.rho}$ ($p=\val{td.br.pooled.p}$) pooled (\cref{fig:twodisk}).
-\begin{figure}[t]
+\begin{figure}[htbp]
 \centering
 \includegraphics[width=0.62\textwidth]{fig_twodisk}
 \caption{The two-disk effect in the final, bounded refit: per-galaxy speed-difference parameter against the light split between the two counter-rotating disks, for the pooled sample. Several galaxies lie at the limits of the fitted range. Drawn from the committed refit results (\testid{TD-BOUNDED}).}\label{fig:twodisk}
@@ -86,7 +86,7 @@ The decomposition itself does not produce the trend in mock spectra with equal-g
 Whether a dynamically heated host disk (\testid{TD-HEAT}), an age difference (\testid{TD-AGES}; the age measurements failed their validation), thickness or anisotropy (\testid{TD-THICK}), or a drift error indicated by the ionized gas (\testid{TD-GASANCHOR}) could explain it, the tests \cannottell; the cleaned trend is borderline under stricter cleaning (\testid{TD-GAP7}; \cannottell), and the light split is its only driver among the variables tried (\testid{CAND3-DRIVERS}; \supported).
 One ordinary explanation remains fully open: an error of a factor of two in the correction for random motions (asymmetric drift), counted as plausible before the test, can remove the trend (\testid{TD-DRIFT}; \supported).
 The two-disk effect is therefore modest, partly replicated and possibly an artefact of the drift correction; it is reported as an observation, not as evidence for any theory.
-Two-disk galaxies with resolved cold gas, which needs no drift correction, would decide it (\cref{sec:discussion}).\pending{Phase D: literature check (bitorsion-tests/LITERATURE-CHECK-REPORT.md first)}
+Independent decompositions of individual galaxies by other teams also find the brighter disk rotating more slowly where one disk dominates the light \parencite{Coccato2013,Pizzella2018,Bao2024}, but we found no published sample-level correlation (\cref{app:novelty}). Two-disk galaxies with resolved cold gas, which needs no drift correction, would decide it (\cref{sec:discussion}).
 
 \subsection{A direction-free twist (bitorsion)}\label{sec:sig:bitorsion}
 A twist that acts on opposed motion regardless of its direction (bitorsion) was tested as a possible source of the two-disk effect.

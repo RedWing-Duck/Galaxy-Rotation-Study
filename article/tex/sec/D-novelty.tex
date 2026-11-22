@@ -1,2 +1,29 @@
-% D-novelty.tex -- Appendix D (article agent). To be filled from NOVELTY-AUDIT.md (Phase D).
-\pending{Phase D: novelty classes (R/C/O/M/H) with the closest prior work and the literature search behind each claim.}
+% D-novelty.tex -- Appendix D (article agent). Source: article/NOVELTY-AUDIT.md (searches, dates and hits recorded there).
+Each result is classed as a replication or confirmation of published work (R), a new constraint on a known model (C), a pattern not found in the literature searched (O), a methodological point (M) or a first test of HFT (H).
+The searches behind each class, run in the arXiv database and by web search, are recorded in \texttt{article/NOVELTY-AUDIT.md}; the astrophysics data system was not searched, so ``not found'' means not found in those sources.
+
+\begin{small}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.27\textwidth}>{\raggedright\arraybackslash}p{0.08\textwidth}>{\raggedright\arraybackslash}p{0.57\textwidth}@{}}
+\caption{Novelty classes and the closest prior work.}\label{tab:novelty}\\
+\toprule Result & Class & Closest prior work and difference\\ \midrule\endfirsthead
+\toprule Result & Class & Closest prior work and difference\\ \midrule\endhead \bottomrule\endfoot
+Tests of Helix Field Theory (\cref{sec:rot:helix,sec:signatures}) & H & None found; the only public statement is \textcite{Desveaux2026}.\\
+Two-disk effect (\cref{sec:sig:twodisk}) & O (weak) & Individual decompositions show the brighter disk slower \parencite{Coccato2013,Pizzella2018,Bao2024}; no sample-level correlation found; an ordinary drift-correction error can explain it.\\
+Lensing/rotation trend (\cref{sec:beyond:lensing}) & O/C & \textcite{Brouwer2021} find an early/late-type difference; \textcite{Mistele2024a} find the lensing and kinematic RAR consistent. Ours is a trend relative to the switched law.\\
+Wide-binary isotropy (\cref{sec:beyond:wb}) & O & The anisotropy was predicted \parencite{BanikZhao2018}; no direct measurement found.\\
+Wide-binary boost against rule $\mathcal{W}$ & C & Published analyses disagree \parencite{Chae2023,Chae2024,Chae2026,Banik2024,Cookson2026}; our statistic tests $\mathcal{W}$ only.\\
+Switch constants (\cref{sec:rot:switched}) & C & Transition location and sharpness from the SPARC RAR \parencite{Desmond2024,Hees2016}.\\
+Cassini against the AQUAL form (\cref{sec:beyond:solar}) & R & Same conclusion as \textcite{Desmond2024} for AQUAL and QUMOND.\\
+No expansion-blind switch with $c_g=c$ (\cref{sec:disc:routes}) & M/O (narrow) & Plain $f(T)$ keeps $c_g=c$ \parencite{Cai2018}; ours is a no-go within one basis of invariants.\\
+Linear trace coupling relabels $G$ (\cref{sec:disc:routes}) & R & The same point for $f(R,T)$ \parencite{FisherCarlson2019}.\\
+$a_0$ not tracking $H(z)$ (\cref{sec:beyond:cosmo}) & C & In tension with \textcite{Ciocan2026,Alcock2026}; different data and method.\\
+$a_0$--$cH_\Lambda$ closeness not surprising & M (weak) & The coincidence is long noted \parencite{Milgrom2020}; no look-elsewhere estimate found.\\
+Gas counts fully (\cref{sec:rot:source}) & R/C & Gas-rich tests of MOND \parencite{McGaugh2011}; here with independent stellar masses.\\
+Handedness bounds (\cref{sec:sig:hand}) & H/C & Spin-direction counts \parencite{Land2008,Longo2011,Shamir2020,Patel2024}; ours bound a handed term in the dynamics.\\
+Whole-field rule $\mathcal{W}$ & C & One-dimensional external-field approximations \parencite{Chae2020}; QUMOND \parencite{Milgrom2010}.\\
+Pre-registered workflow (\cref{sec:methods:prereg}) & M & A pre-planned wide-binary analysis \parencite{Banik2021,Banik2024}; a pre-registered protocol \parencite{Boufourou2026}; blinding in cosmology \parencite{Muir2020,Asgari2021,Wong2020}.\\
+Point-by-point law over the field equation & C & An AQUAL correction applied to the SPARC RAR \parencite{Desmond2024}.\\
+Feature positions and heights (\cref{sec:rot:switched}) & R/C & \textcite{Ko2025} report many unmatched features in SPARC curves; the statistics differ.\\
+Cluster, expansion, growth, CMB and Local Group failures; dwarf-spheroidal external field; Pal~14; disk lensing; Tully--Fisher; MOND benchmark & R & Known results for MOND-type laws (\cref{sec:beyond,sec:rotation}).\\
+\end{longtable}
+\end{small}

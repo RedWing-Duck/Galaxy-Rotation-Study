@@ -10,7 +10,7 @@ Three caveats apply.
 Commit times are set by the committing machine and are evidence of order, not an independent timestamp; all pre-registration commits are on the branch pushed to the hosting service, whose push record and an archived snapshot \pending{John: archive DOI} provide external anchors.
 All data were public before the study; pre-registration fixed the analysis, not the data, and where summary properties of the data were known in advance this is stated in the pre-registration.
 The commits were made by the AI system that ran the analyses (\cref{sec:methods:ai}).
-\begin{figure}[t]
+\begin{figure}[htbp]
 \centering
 \includegraphics[width=0.9\textwidth]{fig_timeline}
 \caption{Commit times of each pre-registered test's pre-registration (circles) and result (squares), in order of pre-registration. Every result follows its pre-registration. Times are those recorded by git (\cref{sec:methods:prereg}).}\label{fig:timeline}
@@ -26,7 +26,7 @@ Universal constants were estimated by \val{method.cv.folds}-fold cross-validatio
 Models with constants per galaxy (M1, M4) were fitted galaxy by galaxy and compared by the Bayesian information criterion.
 
 \paragraph{Profiled benchmark.}
-From the fifteenth chapter of the study on, each galaxy's nuisance parameters were profiled: a distance factor with a Gaussian prior of the published width (floor \val{method.prior.dist_floor}\,\%), the inclination with a Gaussian prior of the published width (floor \valu{method.prior.inc_floor}), and the logarithms of $\Ups_d$ and $\Ups_b$ with Gaussian priors of width \val{method.ups.prior_dex}\,dex around the nominal values, within bounds of three standard deviations (inclination between \valu{method.profile.inc_lo} and \valu{method.profile.inc_hi}; $\log\Ups$ within $\pm\val{method.profile.ups_bound_dex}$).\pending{chapter numbering: replace ``fifteenth chapter'' by a test reference}
+In the later tests (from \testid{OO5-FE} on, and wherever ``profiled is stated), each galaxy's nuisance parameters were profiled: a distance factor with a Gaussian prior of the published width (floor \val{method.prior.dist_floor}\,\%), the inclination with a Gaussian prior of the published width (floor \valu{method.prior.inc_floor}), and the logarithms of $\Ups_d$ and $\Ups_b$ with Gaussian priors of width \val{method.ups.prior_dex}\,dex around the nominal values, within bounds of three standard deviations (inclination between \valu{method.profile.inc_lo} and \valu{method.profile.inc_hi}; $\log\Ups$ within $\pm\val{method.profile.ups_bound_dex}$).
 Observed speeds and errors are rescaled with the inclination and the model with the distance.
 Each galaxy is minimized from several fixed starting points, and $a_0$ is scanned on a \val{method.profile.a0grid}-point logarithmic grid refined by a parabola.
 An earlier version warm-started each galaxy from the previous solution, which made the totals depend on the evaluation order; it was replaced before the tests that use it (\cref{app:errata}).
@@ -60,7 +60,7 @@ The study ran \val{tally.prereg.total} pre-registered tests and \val{tally.explo
 \Cref{tab:tally} gives the outcomes by the kind of hypothesis tested: a claim of a model (\val{tally.type.modelclaim}), an ordinary or artefact explanation (\val{tally.type.alternative}), the robustness of an empirical effect (\val{tally.type.effect}), a pre-registered derivation (\val{tally.type.derivation}), a method check (\val{tally.type.method}) or a measurement (\val{tally.type.measurement}).
 With this many tests some outcomes near the thresholds will be due to chance; the decisive results of this article are far from their thresholds, and the marginal ones are identified as such where they are reported.
 
-\begin{table}[t]
+\begin{table}[htbp]
 \centering
 \small
 \caption{Outcomes of the pre-registered tests, by the kind of hypothesis tested. Exploratory analyses (\val{tally.exploratory.total}) are not included.}
@@ -80,7 +80,7 @@ All & \val{tally.prereg.total} & \val{tally.outcome.supported} & \val{tally.outc
 \bottomrule
 \end{tabular}
 \end{table}
-\begin{figure}[t]
+\begin{figure}[htbp]
 \centering
 \includegraphics[width=0.95\textwidth]{fig_ladder}
 \caption{Outcomes of the \val{tally.prereg.total} pre-registered tests, by the scale of the system tested. Numbers in the bars are counts; the outcome word refers to each test's stated hypothesis, which may be a model's claim or an ordinary explanation (\cref{tab:tally,app:registry}). Drawn from the registry file.}\label{fig:ladder}

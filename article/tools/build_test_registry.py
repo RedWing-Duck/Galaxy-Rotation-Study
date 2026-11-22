@@ -59,6 +59,24 @@ def main():
             if q not in open(os.path.join(ROOT, r["prereg_file"]), encoding="utf-8").read():
                 raise SystemExit(f"{r['test_id']}: rule text not found verbatim in {r['prereg_file']}")
             r["rule"] = h["rule"]
+    pk = os.path.join(ROOT, "article", "packets", "prior-knowledge.csv")   # what the pre-registration itself says was known or seen
+    PK = {r["test_id"]: r for r in csv.DictReader(open(pk))} if os.path.exists(pk) else {}
+    import datetime, json, statistics
+    for r in rows:
+        q = PK.get(r["test_id"])
+        if q and q["quote"] not in open(os.path.join(ROOT, r["prereg_file"]), encoding="utf-8").read():
+            raise SystemExit(f"{r['test_id']}: prior-knowledge quote not found in {r['prereg_file']}")
+        r["prior_knowledge"] = q["prior_knowledge"] if q else ("none" if r["exploratory"] == "no" else "")
+        if r["prereg_utc"] and r["result_utc"]:
+            t = lambda x: datetime.datetime.strptime(x, "%Y-%m-%dT%H:%M:%SZ")
+            r["gap_s"] = str(int((t(r["result_utc"]) - t(r["prereg_utc"])).total_seconds()))
+        else:
+            r["gap_s"] = ""
+    gaps = [int(r["gap_s"]) for r in rows if r["exploratory"] == "no" and r["gap_s"]]
+    stats = dict(n=len(gaps), median_s=statistics.median(gaps), min_s=min(gaps), max_s=max(gaps),
+                 n_under_60s=sum(g < 60 for g in gaps), n_under_120s=sum(g < 120 for g in gaps), n_under_600s=sum(g < 600 for g in gaps),
+                 n_over_1h=sum(g >= 3600 for g in gaps), n_negative=sum(g < 0 for g in gaps))
+    json.dump(stats, open(os.path.join(ROOT, "article", "packets", "registry-stats.json"), "w"), indent=1)
     canon = {"solar": "solar-system", "wide": "wide-binaries", "gcs": "globular-clusters", "mw": "milky-way", "lg": "local-group"}
     for r in rows:                                   # first named scale, normalised (e.g. "disks (cosmic)" -> "disks")
         first_scale = re.split(r"[ /(]", r["scale"].strip().lower())[0]
@@ -68,7 +86,7 @@ def main():
     if dup: raise SystemExit(f"duplicate test IDs: {sorted(dup)}")
     with open(OUT, "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=["test_id", "packet", "chapter", "scale", "question", "outcome", "exploratory", "prereg_file",
-                                           "prereg_commit", "prereg_utc", "result_file", "result_commit", "result_utc", "erratum", "hyp_type", "hypothesis", "rule", "scale_group"])
+                                           "prereg_commit", "prereg_utc", "result_file", "result_commit", "result_utc", "erratum", "hyp_type", "hypothesis", "rule", "scale_group", "prior_knowledge", "gap_s"])
         w.writeheader(); w.writerows(rows)
     print(f"{len(rows)} tests -> {OUT}")
 

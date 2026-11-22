@@ -3766,5 +3766,228 @@
   "kind": "constant",
   "test": "B4-ACTION",
   "src": "next-phase/b4_theory.py#re:\\ \\ \\ \\ for\\ g\\ in\\ \\(1e\\-12,\\ 1e\\-11,\\ ([\u2212+-]?[0-9][0-9.,]*(?:e[\u2212+-]?[0-9]+)?)\\):"
+ },
+ "lens.primary.chi2": {
+  "src": "torsion-tests/GAPS-9-11-REPORT.md#re:\\| Law with the published constants \\(no free parameter\\) \\| \u03c7\u00b2 = ([0-9.]+) for 7 bins: rejected \\|",
+  "sig": 3,
+  "kind": "fit",
+  "test": "LENS-DISK"
+ },
+ "tally.prior.strict": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=none",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prior.strict.supported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=none&outcome=supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prior.strict.notsupported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=none&outcome=not supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prior.strict.notdetected": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=none&outcome=not detected",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prior.strict.cannottell": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=none&outcome=cannot tell",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prior.strict.blocked": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=none&outcome=blocked",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prior.strict.measurement": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=none&outcome=measurement",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prior.strict.modelclaim.supported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=none&hyp_type=model-claim&outcome=supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prior.labelledexpl": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=labelled exploratory",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prior.labelledexpl.supported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=labelled exploratory&outcome=supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prior.labelledexpl.notsupported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=labelled exploratory&outcome=not supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prior.labelledexpl.notdetected": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=labelled exploratory&outcome=not detected",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prior.labelledexpl.cannottell": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=labelled exploratory&outcome=cannot tell",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prior.labelledexpl.blocked": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=labelled exploratory&outcome=blocked",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prior.labelledexpl.measurement": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=labelled exploratory&outcome=measurement",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prior.labelledexpl.modelclaim.supported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=labelled exploratory&hyp_type=model-claim&outcome=supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prior.partlyseen": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=data partly seen",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prior.partlyseen.supported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=data partly seen&outcome=supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prior.partlyseen.notsupported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=data partly seen&outcome=not supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prior.partlyseen.notdetected": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=data partly seen&outcome=not detected",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prior.partlyseen.cannottell": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=data partly seen&outcome=cannot tell",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prior.partlyseen.blocked": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=data partly seen&outcome=blocked",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prior.partlyseen.measurement": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=data partly seen&outcome=measurement",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prior.partlyseen.modelclaim.supported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=data partly seen&hyp_type=model-claim&outcome=supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prior.priordisclosed": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=prior results disclosed",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prior.priordisclosed.supported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=prior results disclosed&outcome=supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prior.priordisclosed.notsupported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=prior results disclosed&outcome=not supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prior.priordisclosed.notdetected": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=prior results disclosed&outcome=not detected",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prior.priordisclosed.cannottell": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=prior results disclosed&outcome=cannot tell",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prior.priordisclosed.blocked": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=prior results disclosed&outcome=blocked",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prior.priordisclosed.measurement": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=prior results disclosed&outcome=measurement",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "tally.prior.priordisclosed.modelclaim.supported": {
+  "src": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=prior results disclosed&hyp_type=model-claim&outcome=supported",
+  "kind": "count",
+  "test": "TALLY"
+ },
+ "timing.n": {
+  "src": "article/packets/registry-stats.json#/n",
+  "kind": "count",
+  "test": "TIMING"
+ },
+ "timing.medians": {
+  "src": "article/packets/registry-stats.json#/median_s",
+  "kind": "count",
+  "test": "TIMING"
+ },
+ "timing.mins": {
+  "src": "article/packets/registry-stats.json#/min_s",
+  "kind": "count",
+  "test": "TIMING"
+ },
+ "timing.maxs": {
+  "src": "article/packets/registry-stats.json#/max_s",
+  "kind": "count",
+  "test": "TIMING"
+ },
+ "timing.nunder60s": {
+  "src": "article/packets/registry-stats.json#/n_under_60s",
+  "kind": "count",
+  "test": "TIMING"
+ },
+ "timing.nunder120s": {
+  "src": "article/packets/registry-stats.json#/n_under_120s",
+  "kind": "count",
+  "test": "TIMING"
+ },
+ "timing.nunder600s": {
+  "src": "article/packets/registry-stats.json#/n_under_600s",
+  "kind": "count",
+  "test": "TIMING"
+ },
+ "timing.nover1h": {
+  "src": "article/packets/registry-stats.json#/n_over_1h",
+  "kind": "count",
+  "test": "TIMING"
+ },
+ "timing.nnegative": {
+  "src": "article/packets/registry-stats.json#/n_negative",
+  "kind": "count",
+  "test": "TIMING"
+ },
+ "bt.one.kappa": {
+  "sig": 1,
+  "kind": "fit",
+  "test": "BT-ONE",
+  "src": "bitorsion-tests/STEP2-REPORT.md#re:opposed\\ matter\\ must\\ \\*\\*strengthen\\*\\*\\ the\\ pull:\\ \u03ba_b\\ \u2248\\ \\+([\u2212+-]?[0-9][0-9.,]*(?:e[\u2212+-]?[0-9]+)?),\\ or\\ about\\ \\+5\\ on\\ the\\ wider\\ grid\\."
+ },
+ "bt.one.kappawide": {
+  "sig": 1,
+  "kind": "fit",
+  "test": "BT-ONE",
+  "src": "bitorsion-tests/STEP2-REPORT.md#re:opposed\\ matter\\ must\\ \\*\\*strengthen\\*\\*\\ the\\ pull:\\ \u03ba_b\\ \u2248\\ \\+3,\\ or\\ about\\ \\+([\u2212+-]?[0-9][0-9.,]*(?:e[\u2212+-]?[0-9]+)?)\\ on\\ the\\ wider\\ grid\\."
  }
 }

@@ -12,7 +12,7 @@
 | TA-TORSION | §6 | supported | `A-PREREGISTRATION.md` | `A-REPORT.md` |
 | TC-GRADROT | §6 | measurement | `C-PREREGISTRATION.md` | `C-REPORT.md` |
 | X-PIPPITCH | §6 | exploratory † | `B-PREREGISTRATION.md` | `B-REPORT.md` |
-| LENS-DISK | §7 | supported | `phase12b-sweep/GAP10-PREREGISTRATION.md` | `GAPS-9-11-REPORT.md` |
+| LENS-DISK | §7 | not supported | `phase12b-sweep/GAP10-PREREGISTRATION.md` | `GAPS-9-11-REPORT.md` |
 | WB-OWNPULL | §7 | not supported | `phase12b-sweep/GAP11-PREREGISTRATION.md` | `GAPS-9-11-REPORT.md` |
 
 † exploratory. Files in this folder not listed above are code, logs, intermediate results or reports that the listed tests use.

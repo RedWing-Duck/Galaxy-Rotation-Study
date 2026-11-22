@@ -13,7 +13,7 @@
 | CAND2-EFE | §6 | not supported | `CANDIDATES-2-3-4-PREREGISTRATION.md` | `REPORT.md` |
 | CAND3-DRIVERS | §6 | supported | `CANDIDATES-2-3-4-PREREGISTRATION.md` | `REPORT.md` |
 | CAND4-BT | §6 | not detected | `CANDIDATES-2-3-4-PREREGISTRATION.md` | `REPORT.md` |
-| LENS-DISK | §7 | supported | `GAP10-PREREGISTRATION.md` | `torsion-tests/GAPS-9-11-REPORT.md` |
+| LENS-DISK | §7 | not supported | `GAP10-PREREGISTRATION.md` | `torsion-tests/GAPS-9-11-REPORT.md` |
 | LIGHT-ETA | §7 | supported | `LIGHT-PREREGISTRATION.md` | `LIGHT-REPORT.md` |
 | LIGHT-TYPE | §7 | supported | `LIGHT-PREREGISTRATION.md` | `LIGHT-REPORT.md` |
 | WB-OWNPULL | §7 | not supported | `GAP11-PREREGISTRATION.md` | `torsion-tests/GAPS-9-11-REPORT.md` |

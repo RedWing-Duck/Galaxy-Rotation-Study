@@ -6,7 +6,7 @@ Two versions of the law appear.
 As a point-by-point (algebraic) law it describes rotation curves; as the weak-field limit of the teleparallel action (the AQUAL form, \cref{eq:aqual}) it also implies an external-field effect, the dependence of a system's internal dynamics on the field of its surroundings.
 A third, ``rule~$\mathcal{W}$'' (\cref{eq:wholefield}), lets the surroundings enter only as one field strength per bound system; it was constructed to remove the external-field tide that the AQUAL form produces (\cref{sec:disc:routes}).
 
-\begin{table}[t]
+\begin{table}[htbp]
 \centering
 \small
 \caption{The working law beyond rotation curves (published constants unless stated).}
@@ -27,7 +27,7 @@ Local Group turnaround & \valu{lg.pred.lo}--\valu{lg.pred.hi} & \valpmu{lg.obs} 
 Clusters at $r_{500}$ & all mass & \val{r8.cl.q500} times more needed & \notsupported\\
 Expansion, baryons only & DESI matter density & $\val{r8.exp.sigma}\sigma$ off & \notsupported\\
 Microwave background & Planck TT & $\Delta\chi^2=\val{r8.cmb.dchi2}$ & \notsupported\\
-$a_0$ and $H(z)$ & $a_0\propto E(z)$ & excluded at $\val{hz.p1sigma}\sigma$ & \notsupported\\
+$a_0$ and $H(z)$ & $a_0,\gc\propto E(z)^p$, $p=1$ ($E=H/H_0$) & excluded at $\val{hz.p1sigma}\sigma$ & \notsupported\\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -42,7 +42,7 @@ The early-type excess also appears in rotation curves, although the report calls
 Lensing sees more extra pull than rotation at large radii: the ratio is \valpm{lensrot.mean} on average, with a slope of \valpm{lensrot.slope} per dex of pull ($\val{lensrot.slopesig}\sigmaunit$), so no single efficiency reconciles the two (\testid{S2-B3}; \notsupported).
 Correcting for hot gas lowers the trend's significance to $\val{lensrot.hot.slopesig}\sigmaunit$ but does not remove it.
 The extra pull does not switch off at the edge of a galaxy's bound region (\testid{EDGE-LENS}) or at the turnaround radius (\testid{TURN-LENS}): beyond the turnaround radius the observed signal exceeds a sharp switch-off by about $\val{turn.sigma}\sigmaunit$, and the GAMA lenses require any edge to lie beyond \valu{edge.gama.bound}; both switch-off hypotheses are \notsupported.
-Related lensing measurements of the RAR \parencite{Mistele2024a,Mistele2024b} are compared in \cref{sec:discussion}.\pending{Phase D: novelty check of the lensing/rotation trend against Brouwer 2021 and Mistele 2024}
+A re-analysis of the same lensing data with consistent stellar masses and an exact deprojection finds that the lensing RAR continues the kinematic one smoothly, for early and late types alike \parencite{Mistele2024a,Mistele2024b}; our trend is measured relative to the switched law, and whether it survives that treatment is open.
 
 \subsection{Wide binary stars}\label{sec:beyond:wb}
 Wide binaries in the Solar neighbourhood probe internal pulls of order $a_0$ in the Milky Way's external field \parencite{ElBadry2021}.
@@ -86,4 +86,4 @@ Whether the extra mass of bound structures could supply the missing matter was t
 The fitted $a_0$ is \val{cosmo.a0_over_ch0.lo}--\val{cosmo.a0_over_ch0.hi} times $cH_0$, a long-noted coincidence \parencite{Milgrom1983a,Milgrom2020}.
 In \val{data.rc100.n} star-forming galaxies at high redshift (the RC100 sample; \cite{NestorShachar2023}), the constants do not grow with the expansion rate: a dependence $a_0,\gc\propto E(z)^p$, with $E(z)=H(z)/H_0$, gives $p=\val{hz.p}$, and $p=1$ is excluded at $\val{hz.p1sigma}\sigmaunit$ ($\val{hz.trendonly}\sigmaunit$ in a test immune to calibration offsets; \testid{HZ-A0}; \notsupported); a constant reference rate is consistent (\testid{A3-HT}; measurement).
 The closeness of $a_0$ to $cH_\Lambda/2\pi$ (offset \val{a2.offset}\,\%) is not surprising: a random galaxy-scale acceleration matches one of the simple cosmic combinations tried as closely \val{a2.chance}\,\% of the time (\testid{A2-COINC}; \notsupported).
-A recent independent analysis also asks whether the RAR scale tracks the expansion rate \parencite{Alcock2026}.\pending{Phase D: read Alcock 2026 and state agreement or tension}
+This is in tension with recent analyses of the RAR at intermediate redshift, which find $a_0$ increasing with redshift \parencite{Ciocan2026}, consistent with tracking $H(z)$ \parencite{Alcock2026}. The data and estimators differ: our test uses the RC100 rotation curves at higher redshift, transcribed by hand, and the dark-matter fractions quoted there; the difference is not resolved here.

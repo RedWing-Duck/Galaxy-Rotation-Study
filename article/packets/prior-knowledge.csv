@@ -1,0 +1,37 @@
+test_id,prior_knowledge,quote
+DT1-LIGHT,labelled exploratory,**Status:** exploratory
+DT2-POLAR,labelled exploratory,**Status:** exploratory
+RT2-SETTLE,labelled exploratory,**Status:** exploratory
+RT4-BALANCE,labelled exploratory,**Status:** exploratory
+LIGHT-ETA,data partly seen,the questions arose after seeing gap 10's results
+LIGHT-TYPE,data partly seen,the questions arose after seeing gap 10's results
+W-RULE,labelled exploratory,**Theory exploration.**
+R8-5-GROWTH,labelled exploratory,**Theory exploration with sourced data.**
+R8-5B-CMB,labelled exploratory,**Theory exploration with sourced data.**
+E4-BUDGET,labelled exploratory,**Theory exploration with sourced data.**
+E5-MASK,labelled exploratory,**Theory exploration.**
+HEAT-SCREEN,labelled exploratory,**Theory exploration.**
+CHAM-MASK,labelled exploratory,**Theory exploration;**
+L2-GATE,labelled exploratory,**This is theory exploration.**
+S1-BLIND,labelled exploratory,**Theory exploration (sympy).**
+E1-REST,labelled exploratory,**Theory exploration.**
+E2-RECOMB,labelled exploratory,**Theory exploration with CAMB**
+E3-LAMBDA,labelled exploratory,**Theory exploration.**
+B4-ACTION,labelled exploratory,**Theory exploration (sympy).**
+TD-INCL,labelled exploratory,**Exploratory status:**
+TD-HEAT,labelled exploratory,**Exploratory status:**
+TD-LOPSIDED,labelled exploratory,**Exploratory status:**
+FS-A,data partly seen,An exploratory first pass (`classes.py`) had already been run and seen
+FS-B,data partly seen,An exploratory first pass (`classes.py`) had already been run and seen
+FS-C-POS,data partly seen,An exploratory first pass (`classes.py`) had already been run and seen
+FS-C-HEIGHT,data partly seen,An exploratory first pass (`classes.py`) had already been run and seen
+FS-HEIGHTS2,data partly seen,**Already seen (from the first pass
+BT-SHAPE,data partly seen,**Already seen before writing:**
+RT3-CANCEL,data partly seen,the underlying two-disk measurements were already seen
+GAP1-A0,prior results disclosed,**Known when writing:**
+GAP3-N,prior results disclosed,**Known when writing:**
+GAP5-FE,prior results disclosed,**Known when writing:**
+GAIA-HEIGHT,prior results disclosed,**Known when writing:**
+STEPS13-MATTER,prior results disclosed,**Known when writing:**
+STEPS13-SCALE,prior results disclosed,**Known when writing:**
+STEP2-FRAME,prior results disclosed,**Known when writing:**
