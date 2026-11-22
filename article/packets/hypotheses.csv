@@ -34,7 +34,7 @@ GAP1-A0,"The a0 spread is mass-to-light variation, so it shrinks in gas-dominate
 GAP3-N,"A gentler switch (n = 1.25) predicts held-out galaxies better than n = 2 (by more than one per cent, with a paired 95% interval excluding zero).",model-claim,,
 GAP5-FE,"With the gentler switch, the full field equation fits held-out galaxies at least as well as the point-by-point law.",model-claim,,
 B1-SWITCHVAR,"The switch is organized by acceleration: keyed to acceleration it fits better than keyed to any density or potential variable, by more than the pre-registered margin.",model-claim,,
-S2-B1,"The ratio g_c/a0 equals pi, the value suggested by the helix geometry.",model-claim,,
+S2-B1,"The ratio g_c/a0 equals pi, a value noticed in an exploratory analysis of the helix geometry (X-A4).",model-claim,,
 X-SWITCHKEY,,exploratory,,
 X-FT-DERIV,,exploratory,,
 X-REVERSED,,exploratory,,
@@ -63,7 +63,7 @@ P11-S1,Two counter-rotating stellar disks in the same galaxy show a handed speed
    - the same sign of the per-system ε_h in ≥ 2/3 of systems;
    - no system more than 3σ in the opposite direction.",Rule is in phase11-handedness/SCOPE-AND-PLAN.md; please repoint the card's prereg to that file (committed earlier) so the verbatim check passes.
 P11-S2,Settled gas at large angles can measure the handedness strength independently.,method,,
-P11-S3,Galaxies spinning with one cosmic axis rotate faster at their outer edges than those spinning against it (cosmic handedness detected).,model-claim,,
+P11-S3,Galaxies spinning with one cosmic axis rotate faster in their outer parts (near 1.5 effective radii) than those spinning against it (cosmic handedness detected).,model-claim,,
 PH13-SIN,"After the turbulence correction, gas at an angle to its stars rotates more slowly with a sin-shaped angle dependence (watch item).",model-claim,"A shape is **supported (watch item)** only if, in the primary sample, its coefficient meets all of:
 
 1. ≥ 3σ under controls (b), (c) and (d, k = 2);

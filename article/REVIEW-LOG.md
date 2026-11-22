@@ -100,3 +100,42 @@ Files: 00 = `tex/sec/00-frontmatter.tex`, 01 = introduction, 02 = theories, 03 =
 
 **Not changed (with reason):** none disagreed. One reviewer suggestion was deliberately not completed: in #9, the reviewer's draft text began "With ε_h inside the measured range, …". The outcome of that case was never computed, so the text says it was not tested rather than stating a result.
 
+
+
+## R2: second-pass review (REVIEW-FINDINGS-2.md), resolved by the article agent
+
+| # | Status | What was done (files) |
+|---|---|---|
+| N1 | fixed | §8.4 bullet renamed "Archival data and prior knowledge". It now says only what the commit order shows (no claim that no analysis came first), points to §4.1, Appendix A and Table 6, and drops the wrong Appendix C pointer (08) |
+| N2 | fixed | P9-PIPE: "the pre-registered mock criterion was met … committed together, so the record does not show which was read first". The outcome sentence now reads "in the sense defined in the pre-registration" (05) |
+| N3 | fixed | Table 10 caption: "a pre-registered reading, committed before its result" (08) |
+| N4 | fixed | Abstract: "(in a test whose pre-registration calls itself exploratory)" (00) |
+| N5 | fixed | Box "What is not new": "consistent with gas counting fully (in a test labelled exploratory)". The disk-lens agreement is described as a split without verdict, and the full sample rejects the law as it rejects MOND (01) |
+| N6 | fixed | Table 9: the LIGHT-ETA row says "(stat.)" and "supported (data partly seen)"; the isotropy row says "isotropy supported (weakly)" (07) |
+| N7 | fixed | §7.1 adds `lens.profiled.chi2` (also rejected), the MOND rejection by Brouwer et al. 2021 (`lens.mond.chi2red`) and that GAMA is compatible. Table 9, the abstract, key finding 4, the box and conclusion 2 now say "as is MOND's" (00, 01, 07, 09) |
+| N8 | fixed | Rebuilt: Figure 2 shows lensing as 3 supported / 6 not supported, matching the registry |
+| N9 | fixed | Appendix D: the known-results row is narrowed and cited (clusters; baryons-only expansion and CMB; full-sample lensing also for MOND). New rows: growth "partial (lenient)", R/C, citing Dodelson & Liguori 2006 (added to refs.bib) and Skordis 2006; Local Group "C, no earlier test known to us", citing Zhao 2013 (D-novelty) |
+| N10 | fixed | §6 intro: "None was detected; the one that passed at first (the cos-shaped watch item) failed on held-out data, and the whole-field rule passes only as a rule" (06) |
+| N11 | fixed | §8.1: "Half concern the switched working law, six on galaxy scales and one in the Solar System", and the tally counts each test as read at the time (08) |
+| N12 | fixed | Plain-language summary: commit order without the claim that no analysis came first; prior knowledge; lensing (full sample not described, neither by MOND; disks alone yes); a no-dark-matter universe; "none of the routes we tried"; the Milky Way drop "looks unusually steep in a preliminary comparison" (00) |
+| N13 | fixed | Conclusion 2: "(a split reported without a pre-registered verdict)" (09) |
+| N14 | fixed | Key finding 6 and conclusion 5 state each failure precisely: the AQUAL form fails Cassini; the local law does not conserve energy; quadratic-invariant blind switches fail light bending; the rest-frame switch as an action gives c_g < c, excluded by GW170817 (00, 09) |
+| N15 | fixed | `make_appendices.py`: single-backslash `\cref`; Table 11 caption regenerated |
+| N16 | fixed | `hypotheses.csv`: P11-S3 now says "near 1.5 effective radii"; S2-B1 now says "noticed in an exploratory analysis (X-A4)". Registry, ledger, index and appendices rebuilt |
+| N17 | partly | M_⊙ in Appendix C is now maths (`make_appendices.py`). "1.0040 ± 0.0090" persists: the ledger rounds the value to the error's decimal place with the error at 2 significant figures, and changing `sig` does not help. Needs a per-key error-precision option in `build_ledger.py` (requested from the coordinator) |
+| N18 | fixed | Glossary: "unexplained by the tested models, possibly an artefact of the drift correction" (91) |
+| N19 | fixed (flag kept) | Appendix C: "eight of the author's own simulations, made outside this work, were provided to the study; they were not verified and are not used in any result [UNVERIFIED --- derived externally]" (C-errata). John to confirm the wording |
+
+
+## Final state after R2 (coordinator)
+
+- **Ledger:** `err_sig` option added; `l3b.control` now prints 1.004 ± 0.009.
+- **Build:** rebuilt by the coordinator. 56 pages, 0 errors, 0 overfull boxes, no "??" in the PDF text.
+- **check_draft.py:**
+  - ledger current;
+  - 473 keys, 0 missing;
+  - 0 \prerule failures;
+  - 15 literals, all table column widths and the whitelisted 0.
+- **Visual check:** front pages (PDF) and the 390 px web rendering inspected; both render cleanly.
+- **Release copy:** `article/HFT-article-draft-2026-11-22.pdf`.
+- **Remaining:** the 14 [pending] marks, all for John or Clinton (`PHASE-F-CHECKLIST.md`).

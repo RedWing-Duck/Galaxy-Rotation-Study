@@ -11,6 +11,7 @@ Spec entry fields:
   "err", "err_lo", "err_hi": same syntax (optional);  "lo", "hi": for ranges (optional)
   JSON sources may end in "|min", "|max", "|len" or "|sum" (applied to the flattened list at the pointer)
   "sub", then "div": subtract / divide by another source (e.g. (pred - obs) / se -> sigma), applied before "scale"
+  "err_sig": significant figures of the error (default 2); the value is rounded to the same decimal place
   "scale": multiply the value (e.g. unit change), applied to value/errs/range (optional, default 1)
   "unit" (siunitx string), "sig" (significant figures), "format": "int" (print as a plain integer), "kind", "prereg" (bool), "test" (TEST-ID)
 Usage: python3 article/tools/build_ledger.py [--check]   (--check: rebuild and fail if numbers.json would change)"""
@@ -66,7 +67,7 @@ def build():
         rec = dict(value=v * sc)
         for f in ("err", "err_lo", "err_hi", "lo", "hi"):
             rec[f] = read(e[f])[0] * sc if f in e else None
-        rec.update(unit=e.get("unit", ""), sig=e.get("sig", 3), format=e.get("format", "int" if e.get("kind") == "count" else ""), kind=e.get("kind", ""), source=e["src"],
+        rec.update(unit=e.get("unit", ""), sig=e.get("sig", 3), format=e.get("format", "int" if e.get("kind") == "count" else ""), err_sig=e.get("err_sig", 2), kind=e.get("kind", ""), source=e["src"],
                    commit=last_commit(path), prereg=e.get("prereg", True), test=e.get("test", ""))
         out[key] = rec
     return out
@@ -94,11 +95,11 @@ def tex(out):
         expo = ""                                  # common exponent for very small/large values with errors: (m ± e)e-27
         if errs and not isint and not (1e-3 <= abs(r["value"]) < 1e5) and r["value"] != 0:
             E = int(math.floor(math.log10(abs(r["value"])))); sc = 10.0 ** E; expo = f"e{E}"
-            d = max(-int(math.floor(math.log10(min(errs) / sc))) + 1, 0)
+            d = max(-int(math.floor(math.log10(min(errs) / sc))) + r.get("err_sig", 2) - 1, 0)
             fe = lambda x: f"{x / sc:.{d}f}"
             v = fe(r["value"])
         elif errs:                                 # errors to 2 significant figures; value to the same decimal place
-            d = max(-int(math.floor(math.log10(min(errs)))) + 1, 0)
+            d = max(-int(math.floor(math.log10(min(errs)))) + r.get("err_sig", 2) - 1, 0)
             fe = (lambda x: str(int(round(x)))) if isint else (lambda x: f"{x:.{d}f}")
             if not isint and 1e-3 <= abs(r["value"]) < 1e5: v = fe(r["value"])
         u = r["unit"].replace("Msun", "\\Msun")

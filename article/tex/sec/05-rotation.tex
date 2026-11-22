@@ -16,7 +16,7 @@ an NFW dark-matter halo (M4, \cref{eq:nfw}), fitted galaxy by galaxy;
 and MOND in its radial-acceleration-relation form (M5, \cref{eq:rar}).
 The primary run (Run~A) fixes the stellar mass-to-light ratios at $\Ups_d=\val{method.ups.disk}$ and $\Ups_b=\val{method.ups.bulge}$; Run~B lets them vary per galaxy under a shared prior (\cref{sec:methods:fitting}).
 The universal constants of M2, M3 and M5 were estimated by \val{method.cv.folds}-fold cross-validation by galaxy, so every galaxy is scored once with constants it did not help to fit.
-The pre-registration required the pipeline to recover the injected models in mock galaxies before the real-data results were read; all \val{p9.pipeline.mocks} mocks passed (\testid{P9-PIPE}).
+The pre-registration required the pipeline to recover the injected models in mock galaxies; the pre-registered mock criterion was met for all \val{p9.pipeline.mocks} mocks (\testid{P9-PIPE}). The mock validation and the real-data results were committed together, so the record does not show which was read first.
 
 The pre-registered outcome rule for the worldline law was a conjunction of four conditions:
 \prerule{\emph{Observational candidate} if the held-out $\chi^2$/point of M2 or M3 is within 20\,\% of M5 (MOND), T2 passes, T3 slope is consistent with 4 at 2$\sigma$, and T4 persistent-window fraction is not higher than M5's by more than 10 percentage points.}
@@ -65,7 +65,7 @@ The fitted constants are $v_0=\valu{p9.runa.m2.v0}$ for M2 and $a_0=\valu{p9.run
 The galaxy-by-galaxy fits M1 (\val{p9.runa.m1.chi2pt}) and M4 (\val{p9.runa.m4.chi2pt}) fit far better, but they are not predictions: with two free constants per galaxy, the constant-pitch excess acts as a flexible extra mass profile, so its per-galaxy fit quality does not test the helix picture.
 
 \paragraph{Outcome.}
-All four conditions of the pre-registered outcome rule fail, and so does the constant-pitch shape: the original helix laws are a failed candidate in the sense defined before the data were read.
+All four conditions of the pre-registered outcome rule fail, and so does the constant-pitch shape: the original helix laws are a failed candidate in the sense defined in the pre-registration.
 The one ingredient that survives is the Tully--Fisher scaling of the flat speed at the standard acceleration scale, which these laws share with MOND.
 
 \begin{table}[htbp]

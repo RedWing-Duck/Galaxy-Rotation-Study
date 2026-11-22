@@ -11,16 +11,16 @@ A third, ``rule~$\mathcal{W}$'' (\cref{eq:wholefield}), lets the surroundings en
 \small
 \caption{The working law beyond rotation curves (published constants unless stated).}
 \label{tab:beyond}
-\begin{tabularx}{\textwidth}{@{}l X X l@{}}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.2\textwidth} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{0.2\textwidth}@{}}
 \toprule
 System & Prediction & Measurement & Outcome\\
 \midrule
-Lensing, all isolated lenses & law's shape, nothing adjusted & $\chi^2=\val{lens.primary.chi2}$, seven bins & \notsupported\\
+Lensing, all isolated lenses & law's shape, nothing adjusted & $\chi^2=\val{lens.primary.chi2}$, seven bins (MOND also rejected; \cite{Brouwer2021}) & \notsupported\\
 Lensing, disk-like lenses only & (reported without verdict) & $a_0=\valu{lens.disk.a0}$, $p=\val{lens.disk.p}$ & ---\\
-Lensing efficiency & $\eta=1$ & $\eta=\valpm{light.eta}$ & \supported\\
+Lensing efficiency & $\eta=1$ & $\eta=\valpm{light.eta}$ (stat.) & \supported\ (data partly seen)\\
 Lensing/rotation & one efficiency at all radii & slope $\valpm{lensrot.slope}$ per dex & \notsupported\\
 Wide binaries, rule $\mathcal{W}$ & relative boost \val{wb.boost.wpred} & \valpm{wb.boost.gammarel} & \notsupported\\
-Wide-binary isotropy & AQUAL ratio \val{l3b.aqual.lo}--\val{l3b.aqual.hi} & \valpm{l3b.ratio} & isotropy weakly favoured\\
+Wide-binary isotropy & AQUAL ratio \val{l3b.aqual.lo}--\val{l3b.aqual.hi} & \valpm{l3b.ratio} & isotropy \supported\ (weakly)\\
 Pal~14 dispersion & \valu{gc.pal14.u14.law}--\valu{gc.pal14.u25.law} & \valpmu{gc.pal14.obs} & \notsupported\\
 Pal~4 dispersion & \valu{gc.pal4.u14.law}--\valu{gc.pal4.u25.law} & \valpmu{gc.pal4.obs} & \notsupported\\
 Solar System (AQUAL tide) & $Q_2=\valu{q2.pred}$ & Cassini, $\val{q2.sigma}\sigma$ away & \notsupported\\
@@ -36,7 +36,7 @@ $a_0$ and $H(z)$ & $a_0,\gc\propto E(z)^p$, $p=1$ ($E=H/H_0$) & excluded at $\va
 
 \subsection{Weak gravitational lensing}\label{sec:beyond:lensing}
 The weak-lensing radial acceleration relation of isolated KiDS lenses \parencite{Brouwer2021} probes the extra pull far beyond the last rotation-curve point.
-On the pre-registered primary sample of isolated lenses of all types, the law with its published constants gives $\chi^2=\val{lens.primary.chi2}$ for seven bins: its shape is rejected, and by the pre-registered rule the law is inconsistent with the lensing data (\testid{LENS-DISK}; \notsupported).
+On the pre-registered primary sample of isolated lenses of all types, the law with its published constants gives $\chi^2=\val{lens.primary.chi2}$ for seven bins: its shape is rejected, and by the pre-registered rule the law is inconsistent with the lensing data (\testid{LENS-DISK}; \notsupported); with the profiled constants it is also rejected ($\chi^2=\val{lens.profiled.chi2}$). The rejection is not specific to this law: for this primary sample \textcite{Brouwer2021} find the same for MOND (reduced $\chi^2$ about \val{lens.mond.chi2red}), while the smaller GAMA lens sample, with more reliable isolation, is compatible.
 Split by galaxy type, a split that the pre-registration listed as reported without a verdict, disk-like lenses alone are fitted: the acceleration scale they prefer, $a_0=\valu{lens.disk.a0}$, lies within the rotation-curve range, with $\chi^2=\val{lens.disk.chi2}$ for seven bins ($p=\val{lens.disk.p}$), while early-type lenses need about \val{lens.early.factor} times more extra pull.
 Light is deflected as much as matter is pulled: the lensing efficiency of the extra pull is $\eta=\valpm{light.eta}$ (statistical) $\pm\,\val{light.eta.sys}$ (systematic), consistent with one (\testid{LIGHT-ETA}; \supported); a pure modification of inertia ($\eta=0$) is excluded. This test was designed after the disk-like lensing result was known, so $\eta\approx1$ was largely expected.
 The early-type excess also appears in rotation curves, although the report calls the agreement fragile (\testid{LIGHT-TYPE}; \supported).

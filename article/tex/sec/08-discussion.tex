@@ -2,8 +2,8 @@
 
 \subsection{What survives}\label{sec:disc:survives}
 Of the \val{tally.prereg.total} pre-registered tests, \val{tally.type.modelclaim} tested a claim of one of the models; \val{tally.type.modelclaim.supported} of these were \supported, \val{tally.type.modelclaim.notsupported} \notsupported, \val{tally.type.modelclaim.notdetected} \notdetected\ and \val{tally.type.modelclaim.cannottell} could not be decided (\cref{tab:tally}).
-Of the supported model claims, \val{tally.prior.strict.modelclaim.supported} come from pre-registrations without a prior-knowledge flag (\cref{tab:prior}).
-Most concern the switched working law on galaxy scales: it predicts held-out rotation curves as well as MOND, matches the inner speeds, keeps persistent misfits no more common than MOND, is organized by acceleration, can be written as linear in the torsion scalar (a preference that profiling removed), and passes the Solar-System extra-acceleration test as a point-by-point law; the dwarf-spheroidal pass needs a handed term outside the measured range (\cref{sec:rot:dwarfs}).
+Of the supported model claims, \val{tally.prior.strict.modelclaim.supported} come from pre-registrations without a prior-knowledge flag (\cref{tab:prior}); the tally counts each test as read at the time, including readings later superseded.
+Half concern the switched working law, six on galaxy scales and one in the Solar System: it predicts held-out rotation curves as well as MOND, matches the inner speeds, keeps persistent misfits no more common than MOND, is organized by acceleration, can be written as linear in the torsion scalar (a preference that profiling removed), and passes the Solar-System extra-acceleration test as a point-by-point law; the dwarf-spheroidal pass needs a handed term outside the measured range (\cref{sec:rot:dwarfs}).
 The others are the exclusion of a stars-only source and the full bending of light (both flagged: \cref{sec:rot:source,sec:beyond:lensing}); the weakly favoured isotropy of the wide-binary boost; a missing-matter budget on the line, later not upheld; the whole-field rule and a density-to-temperature screen, both from pre-registrations labelled exploratory; and the cos-shaped gas--star angle watch item, the one HFT-distinctive claim that passed and that later failed (\cref{sec:sig:angle}).
 None of the surviving successes is specific to HFT.
 In rotation curves the switched law is, in practice, MOND with a cut-off of the extra pull in strong fields.
@@ -27,7 +27,7 @@ The current annotated Lagrangian of HFT is unchanged by these steps: its working
 \begin{table}[htbp]
 \centering
 \small
-\caption{Routes tried from the working law to a theory, in the order of the argument. Each step had a reading fixed before it was run; most are pre-registered derivations without new data. The outcome refers to each test's hypothesis (\cref{tab:registry}).}
+\caption{Routes tried from the working law to a theory, in the order of the argument. Each step had a pre-registered reading, committed before its result; most are derivations without new data. The outcome refers to each test's hypothesis (\cref{tab:registry}).}
 \label{tab:routes}
 \begin{tabularx}{\textwidth}{@{}l X l@{}}
 \toprule
@@ -59,7 +59,7 @@ Smaller open items are the wide-binary boost relative to the Newtonian mock, whi
 
 \subsection{Limitations}\label{sec:disc:limits}
 \begin{itemize}
-\item \emph{Archival data.} All data were public before the tests. Pre-registration fixed the analysis, the data selection and the reading before each analysis was run, not before the data existed; some summary properties of the data were known in advance, and where that mattered it is stated in the pre-registration (\cref{app:errata}).
+\item \emph{Archival data and prior knowledge.} All data were public before the tests. The record shows that each pre-registration was committed before its result, not that no analysis preceded it (\cref{sec:methods:prereg}); the tests outside the strict set of \val{tally.prior.strict} come from pre-registrations that state prior knowledge of the data or call themselves exploratory, and they are flagged in \cref{app:registry} and tallied separately (\cref{tab:prior}).
 \item \emph{Evidence of order.} Commit times are set by the committing machine; they show the order of pre-registration and result but are not an independent timestamp (\cref{sec:methods:prereg}).
 \item \emph{One team, AI-assisted.} The analysis code, runs, derivations and reports were produced by an AI system under the direction of the author (\cref{sec:methods:ai}); \pending{John: state what was independently re-computed or checked by a person; do not claim re-computation unless confirmed}.
 \item \emph{Benchmarks.} Dark-matter halo fits (NFW) were part of the first round only; later comparisons are within the MOND-like family.

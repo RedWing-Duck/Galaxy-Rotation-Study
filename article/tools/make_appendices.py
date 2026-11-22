@@ -46,6 +46,7 @@ def tex(s):
     s = re.sub(r"(?<![A-Za-z\\])([A-Za-z])\\_(\*|[A-Za-z0-9]{1,3})(?![A-Za-z0-9.])", r"$\1_{\2}$", s)
     s = s.replace(r"$L_{top}$", r"$L_{\mathrm{top}}$").replace("½", r"$\tfrac12$")
     s = s.replace(r"T\_$\mu$T\^{}$\mu$", r"$T_\mu T^\mu$")
+    s = s.replace(r"M\_$\odot$", r"$M_\odot$")
     s = s.replace("$$", "")
     return s
 
@@ -63,7 +64,7 @@ def main():
     rows = list(csv.DictReader(open(os.path.join(A, "packets", "test-registry.csv"), encoding="utf-8")))
     pre = [r for r in rows if r["exploratory"] == "no"]
     L = [r"\begin{small}", r"\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.17\textwidth}>{\raggedright\arraybackslash}p{0.39\textwidth}>{\raggedright\arraybackslash}p{0.13\textwidth}>{\raggedright\arraybackslash}p{0.19\textwidth}@{}}",
-         r"\caption{Pre-registered tests. Hypothesis: the statement the outcome word refers to. Outcome: with the prior-knowledge flag in italics where the pre-registration states one (\\cref{sec:methods:prereg}). Commits: pre-registration / result (first 7 characters; UTC dates). Full hashes, rule texts and files are in \texttt{test-registry.csv}.}\label{tab:registry}\\",
+         r"\caption{Pre-registered tests. Hypothesis: the statement the outcome word refers to. Outcome: with the prior-knowledge flag in italics where the pre-registration states one (\cref{sec:methods:prereg}). Commits: pre-registration / result (first 7 characters; UTC dates). Full hashes, rule texts and files are in \texttt{test-registry.csv}.}\label{tab:registry}\\",
          r"\toprule Test & Hypothesis & Outcome & Commits (UTC)\\ \midrule\endfirsthead",
          r"\toprule Test & Hypothesis & Outcome & Commits (UTC)\\ \midrule\endhead", r"\bottomrule\endfoot"]
     for r in pre:
