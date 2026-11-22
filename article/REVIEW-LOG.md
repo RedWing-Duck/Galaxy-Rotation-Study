@@ -32,6 +32,56 @@
 - **Passing:** ledger current; 403 keys, 0 missing; 0 `\prerule` quotes not verbatim.
 - **Literal numbers:** 5 remain (the mock true spreads and the Pal Υ range). Keys now exist (`method.sweep.true1`/`.true2`, `gc.ups.lo`/`.hi`), so these are open for the agent to apply.
 
-## R: review agent
+## R: review agent (REVIEW-FINDINGS.md), resolved by the article agent
 
-(pending)
+Files: 00 = `tex/sec/00-frontmatter.tex`, 01 = introduction, 02 = theories, 03 = data, 04 = methods, 05 = rotation, 06 = signatures, 07 = beyond, 08 = discussion, 09 = conclusions; `tools/make_appendices.py`; `packets/hypotheses.csv`; `refs.bib`.
+
+| # | Status | What was done (files) |
+|---|---|---|
+| 1 | fixed | LENS-DISK is now reported as the pre-registered primary reading: shape rejected, chi2 = `lens.primary.chi2`, not supported. The disk-like split is "reported without verdict"; early types need about 2.2 times more. Changed in the abstract, key finding 4, §7.1, Table 8 (two rows), §8.1 and conclusion 2 (00, 07, 08, 09). Hypothesis reworded (hypotheses.csv) |
+| 2 | fixed | §4.1 no longer says "never counted as evidence". New paragraph "Prior knowledge of the data" gives the four flags with counts (`tally.prior.*`). New Table 6 tallies by flag, including supported model claims. Appendix A shows the flag under each outcome. DT1-LIGHT (key finding 3, §5.5, conclusion 2), LIGHT-ETA (key finding 4, §7.1) and RT3-CANCEL (§6.3) carry their caveats in the same sentence (00, 04, 05, 06, 07, 09, make_appendices.py) |
+| 3 | fixed | "Committed before it was run" and "could not be bent" are replaced throughout by the commit order git shows. §4.1 "What the record shows" gives `timing.*` (median 214 s, 11 under 1 min, 35 under 2 min, 91 under 10 min, 14 over 1 h, none negative), says the result commit can contain the code, and says an archive DOI fixes only the date of the archive. Fig. 1 caption and P9-PIPE sentence reworded (00, 01, 04, 05) |
+| 4 | fixed | TD-DRIFT caveat added to the abstract, plain-language summary, key finding 7 and conclusion 6 (00, 09) |
+| 5 | fixed | Three everywhere. The wide-binary boost moved to "smaller open items" in §8.3 (08) |
+| 6 | fixed | Growth is "only partly reproduces … lenient comparison" in the abstract, key finding 6, §7.7, §8.1 and conclusion 4 (00, 07, 08, 09) |
+| 7 | fixed | "Fails where MOND fails" removed. Clusters are cited as known (Sanders 2003; Famaey & McGaugh 2012). The CMB failure is attributed to baryons only, with AeST (Skordis & Złośnik 2021) named as addressing it differently and not tested. The Local Group is stated without a "known" claim, with Zhao et al. 2013 as context and "no earlier test known to us" (00, 01 box, 07, 08) |
+| 8 | fixed | The no-go is scoped to "the routes tried within HFT's (six) quadratic teleparallel invariants" in the abstract, key finding 6, §8.2 and conclusion 5 (00, 08, 09) |
+| 9 | fixed | §5.4: ε_h implies a₀ = `sw.dwarfs.a0`, about three times the disk value, and lies outside the HAND-CLEAN range; the same term failed SW-COUNTER. Whether the dwarfs would pass with ε_h inside the range was not tested, so the text claims no answer (05) |
+| 10 | fixed | Now "a stars-only source is excluded; gas weight 1.1 (95% 0.49–2.5) consistent with gas counting fully" (00, 09) |
+| 11 | fixed | §8.1 now lists what the supported model claims are, gives the strict-set count (`tally.prior.strict.modelclaim.supported`), names PH13-COS as the HFT-distinctive pass that later failed, and flags the superseded and screen-only items (08) |
+| 12 | fixed | Table 7 rebuilt with registry outcomes per test (SW-COUNTER not supported; HAND-CLEAN measurement; MW-REBUILD blocked; CAND4-BT not detected; W-RULE supported as a rule; PH14-8D measurement). Table 9: STEP4C-TETRAD not supported. §8.1 now says "not detected or not supported" (06, 08) |
+| 13 | fixed | "The two rotation rules we derived from the helix theory failed" (00) |
+| 14 | fixed | §6 intro and Table 7 now give each claim's origin (A, H, R, A+H). §2.3 and §6 say the ε_h handedness is our phenomenological parametrization, not a consequence of the author's terms (02, 06) |
+| 15 | fixed | LMC-RRL: the wake was not recovered at threshold, so the null is weak; no quantitative HFT wake prediction exists (06) |
+| 16 | fixed | L3B-ISO: the profiled-constants reading (not decisive) and the hidden-triples caveat added; L3-ISO erratum E15 mentioned; Table 8 says "isotropy weakly favoured" (07) |
+| 17 | fixed | E4-BUDGET (not supported) is reported first. E4B is described as on the line, published constants only, late-forming, then not upheld by S2-B4 (07) |
+| 18 | fixed | Pal 4/14 attributed to the law with the Milky Way's field and to W alike, and called "not decisive by design" (07, 09). Removed from the abstract |
+| 19 | fixed | Appendix D and NOVELTY-AUDIT.md now exist with recorded searches. §1 and the box point to them |
+| 20 | fixed | The sentence about the cut-off being required by the Solar System is deleted (08) |
+| 21 | fixed | "Near 1.5 effective radii"; the stellar-mass-only, variant-range and clean-winding caveats added. A pending flag asks for keys for the range numbers (06) |
+| 22 | fixed | The 16.4σ is now attributed to the DESI DR1 value fixed in the R8-3 pre-registration (DESI 2024, arXiv:2404.03002, added to refs.bib). The DR2 sentence names the second release (07) |
+| 23 | partly | Agent and coordinator placeholders resolved. Remaining flags are for John (affiliation, date, DOI/URL, human-check statements, licences, AI wording) and Clinton (§2.3, essay wording), plus Appendix B one-liners, Appendix E figures and the P11-S3 range keys |
+| 24 | fixed | The Milky Way decline is "the published decline, unusually steep in an exploratory comparison†" in the abstract, key findings, box, §8.3 and conclusion 6 |
+| 25 | fixed | §7.1 names the untested ordinary causes (missing baryons, neighbours) and the weaker GAMA trend; §8.3 says ordinary causes have not been excluded (07, 08) |
+| 26 | fixed | §6.3 adds the evidence against the drift explanation (it swamps the gaps; the trend follows light; the gas suggests corrections too large) (06) |
+| 27 | fixed | PH3B-Q1 labelled "without profiling … fixed-nuisance" (05) |
+| 28 | fixed | §5.2 gives TA-TORSION (T² 7.7% worse; free n 1.72) and says profiling removed the preference (05) |
+| 29 | fixed | One-liners added: STEPS13-MATTER, STEP2-FRAME, LAMBDA-REF, LINEUP-O4, CMB-FRAME (§8.2); L1-LOCAL, LOOP-A, LOOP-B (§8.2); CAND2-EFE (§5.4); B3-GC with E18 (§7.3); WB-NONLIN (§7.2); STEPS13-SCALE ID (§7.7) |
+| 30 | fixed | "Of the seven, corrections explain at most three, and two (UGC 7577, CamB) remain far off" (08) |
+| 31 | fixed | "Simulated 95% upper limit" (05) |
+| 32 | fixed | Ou2024 completed from Crossref (MNRAS 528, 693, DOI 10.1093/mnras/stae034). Name fixed to "Nestor Shachar, A." (refs.bib) |
+| 33 | fixed | Fixed by the ledger update (plain bounds); verified on the rebuilt pages |
+| 34 | fixed | ε_h defined in words in the abstract; the key-finding χ² note added; η marked "statistical" (00) |
+| 35 | fixed | "Rotation speeds (local, cosmic) and stellar heights (vertical)" (01 box) |
+| 36 | fixed | §8.2 lists viability conditions (a)–(d) with outcomes; R8-1 and R8-2 are mentioned separately (08) |
+| 37 | fixed | "From committed result files and reports" (04) |
+| 38 | fixed | π is "noticed in an exploratory analysis of the helix geometry†" (05) |
+| 39 | fixed | "Was not confirmed on unseen galaxies" (05) |
+| 40 | fixed | Taper caveat added (07) |
+| 41 | fixed | † added at the §2.4 derivation ("In an exploratory derivation†") (02) |
+| 42 | fixed | Number attributed to DT2-POLAR, with "counts only" (06) |
+| 43 | fixed | Convention dependence and non-independence from the two-disk sample stated (06) |
+| 44 | fixed | "Rare" now points to Appendix D's recorded search. SED masses cited (Zhang et al. 2012, arXiv:1111.3363, verified by title). Sancisi replaced by the verified Ko et al. 2025. The EFE-dSph sentence softened to "has been examined in MOND before". The spin-direction sentence kept to what the titles and abstracts support |
+
+**Not changed (with reason):** none disagreed. One reviewer suggestion was deliberately not completed: in #9, the reviewer's draft text began "With ε_h inside the measured range, …". The outcome of that case was never computed, so the text says it was not tested rather than stating a result.
+

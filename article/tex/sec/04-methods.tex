@@ -97,9 +97,11 @@ All & \val{tally.prereg.total} & \val{tally.outcome.supported} & \val{tally.outc
 \small
 \caption{Outcomes of the pre-registered tests by the prior-knowledge flag stated in their pre-registrations (\cref{sec:methods:prereg}). The last column counts supported claims of a model.}
 \label{tab:prior}
+\setlength{\tabcolsep}{4pt}\footnotesize
 \begin{tabular}{@{}l r r r r r r r r@{}}
 \toprule
-Flag & Tests & Supp. & Not supp. & Not det. & Cannot tell & Blocked & Meas. & Model claims supp.\\
+Flag & Tests & Supp. & Not supp. & Not det. & Cannot tell & Blocked & Meas. & Model claims\\
+ & & & & & & & & supp.\\
 \midrule
 No flag (strict) & \val{tally.prior.strict} & \val{tally.prior.strict.supported} & \val{tally.prior.strict.notsupported} & \val{tally.prior.strict.notdetected} & \val{tally.prior.strict.cannottell} & \val{tally.prior.strict.blocked} & \val{tally.prior.strict.measurement} & \val{tally.prior.strict.modelclaim.supported}\\
 Labelled exploratory & \val{tally.prior.labelledexpl} & \val{tally.prior.labelledexpl.supported} & \val{tally.prior.labelledexpl.notsupported} & \val{tally.prior.labelledexpl.notdetected} & \val{tally.prior.labelledexpl.cannottell} & \val{tally.prior.labelledexpl.blocked} & \val{tally.prior.labelledexpl.measurement} & \val{tally.prior.labelledexpl.modelclaim.supported}\\
