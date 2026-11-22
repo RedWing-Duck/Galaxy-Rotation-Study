@@ -23,16 +23,16 @@ The final local value, from the refit with physical bounds on \val{td.br.n} gala
 If the field had one handedness across the sky, galaxies spinning one way about some axis would rotate faster at their outer edges than those spinning the other way.
 Combining the Galaxy Zoo spiral-winding classifications \parencite{Lintott2011} with MaNGA velocity maps, \val{p11s3.n} outer speeds were measured, \val{p11s3.nspin} of them with a three-dimensional spin direction.
 No axis shows an effect (global $p=\val{p11s3.p}$), and for any axis $|\epsilon_h|<\val{p11s3.bound}$ at 95\,\% (\testid{P11-S3}; \notdetected).
-Restricting the search to galaxies out of equilibrium, which one of the theory's inspirations suggested, also finds nothing (lowest chance probability \val{rt4.pmin}; $|\epsilon_h|<\val{rt4.growing.bound}$ in growing galaxies; \testid{RT4-BALANCE}; \notdetected).
+Restricting the search to growing or decaying galaxies, as Russell-inspired ``balance'' ideas suggested, also finds nothing (lowest chance probability \val{rt4.pmin}; $|\epsilon_h|<\val{rt4.growing.bound}$ in growing galaxies; \testid{RT4-BALANCE}; \notdetected).
 Claims of a preferred spin direction in galaxy surveys \parencite{Longo2011,Shamir2020,Shamir2024,Shamir2025} and their critiques \parencite{Land2008,Hayes2017,Iye2021,Patel2024} concern the counts of spin directions; our bound concerns the rotation speed itself.\pending{Phase D: confirm each paper's claim before this sentence stands}
 
 \paragraph{A vertical push.}
 A handed term aligned with rotation produces no first-order change in speed but a force perpendicular to the motion, which would lift co-rotating and counter-rotating stars to different heights (\testid{TC-GRADROT}; a pre-registered derivation).
-Among \val{gaia.n} retrograde and prograde Gaia DR3 stars the height difference is \valpmu{gaia.dz}, significant in the northern hemisphere only, which bounds the handed vertical push to below \val{gaia.bound}\,$a_0$ (\testid{GAIA-HEIGHT}; \notdetected).
+Among \val{gaia.n} retrograde and prograde Gaia DR3 stars the height difference is \valpmu{gaia.dz}, present in the northern hemisphere only, which bounds the handed vertical push to below \val{gaia.bound}\,$a_0$ (\testid{GAIA-HEIGHT}; \notdetected).
 An APOGEE sample gives a weaker bound (\val{gaia.oo6.bound}\,$a_0$; \testid{GAIA-OO6}).
 
 \subsection{Gas at an angle to its stars}\label{sec:sig:angle}
-In \val{gas.n} MaNGA galaxies, gas that counter-rotates relative to its stars rotates a median \valu{gas.deficit} more slowly than aligned gas.
+In \val{gas.n} MaNGA galaxies, gas that counter-rotates relative to its stars is slower than aligned gas, by a median offset of \valu{gas.deficit} in speed.
 Read naively, this is the handed signal: the fitted $\epsilon_h$ reached its upper bound and the primary rule formally fired.
 But the pre-registered guard overturned it: the deficit is largest near $90^\circ$, not at $180^\circ$, and it tracks the turbulence of the gas, as expected of recently captured, unsettled gas rather than of a handed force (\testid{GAS-HAND-DET}; handedness \notsupported).
 After a pressure-support correction fixed in advance, a sine-shaped angle dependence (peaking at $90^\circ$) is below the detection threshold (\valpm{ph13.sin.coef}, $\val{ph13.sin.sigma}\sigmaunit$; \testid{PH13-SIN}; \notsupported), and its significance depends strongly on the assumed correction.
