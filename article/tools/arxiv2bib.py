@@ -28,7 +28,8 @@ def get(url, tries=6):
 
 
 def tex(s):
-    s = " ".join(s.split())
+    import html
+    s = " ".join(html.unescape(s).split())
     for a, b in (("&", r"\&"), ("%", r"\%"), ("_", r"\_"), ("#", r"\#")):
         s = s.replace(a, b)
     return s
@@ -38,7 +39,7 @@ def name_bib(n):  # "Stacy S. McGaugh" -> "McGaugh, Stacy S."
     parts = n.split()
     if len(parts) == 1:
         return n
-    particles = {"de", "van", "von", "der", "den", "la", "le", "di", "da"}
+    particles = {"de", "del", "van", "von", "der", "den", "la", "le", "di", "da"}
     i = len(parts) - 1
     while i > 1 and parts[i - 1].lower() in particles:
         i -= 1

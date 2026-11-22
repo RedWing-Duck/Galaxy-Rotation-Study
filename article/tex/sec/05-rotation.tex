@@ -82,4 +82,103 @@ SW & Switched working law (\cref{sec:rot:switched}) & \val{sw.chi2pt} & \val{sw.
 \end{table}
 
 \subsection{The switched working law}\label{sec:rot:switched}
-\pending{Drafted after packet 04b: bridge (BR-SPARC), switched law (SW-*), and the Chapter 8--22 SPARC tests.}
+
+\paragraph{From the helix laws to a switched law.}
+The failure of the always-on boost and the success of MOND on the same data indicate that the extra pull must vanish where visible matter dominates.
+Three home-made repairs to H-01W and Moffat's MOG were tried as exploratory benchmarks\expl; none reproduced SPARC as well as MOND (\cref{app:exploratory}; MOG with its published parameters scores $\chi^2$/point $=\val{mog.published.chi2pt}$, and \val{mog.refit.chi2pt} after refitting).
+The first pre-registered attempt to build the switch from the theory's ingredients, the scalar--torsion ``bridge'' (BR in \cref{tab:models}), was \notsupported\ (\testid{BR-SPARC}): its held-out $\chi^2$/point of \val{br.chi2pt} is worse than visible matter alone (\val{p9.runa.m0.chi2pt}), and \val{br.windows}\,\% of galaxies keep persistent misfit windows, although its inner boost passes (\valpmu{br.inner}).
+
+The switched law (SW; \cref{eq:law}) keeps a MOND-like boost $\sqrt{\gN a_0}$ and multiplies it by a switch $W=1/[1+(\gN/\gc)^n]$ that turns it off in strong fields.
+Its constants were fitted on SPARC with fixed mass-to-light ratios and five-fold cross-validation: $a_0=\valu{law.published.a0}$ and $\gc=\valu{law.published.gc}$, with $n=2$.
+These ``published constants'' are used, unchanged, in every later prediction outside SPARC.
+All three of its pre-registered SPARC rules were \supported:
+its held-out $\chi^2$/point is \val{sw.chi2pt}, against \val{p9.runa.m5.chi2pt} for MOND on the same footing (\testid{SW-HELDOUT});
+the median inner residual is \valpmu{sw.inner}, so the inner speeds are matched (\testid{SW-INNER});
+and \val{sw.windows}\,\% of galaxies keep a persistent misfit window, against \val{p9.t4.m5.frac}\,\% for MOND (\testid{SW-WINDOWS}).
+In rotation curves, then, the switched law performs as well as MOND, and no better.
+
+\paragraph{Point by point.}
+In a pre-registered measurement, each law was solved point by point for each of its variables, and every variable was classed as constant or drifting with radius, enclosed mass, acceleration or speed (\testid{PH12-ISOLATION}; outcome: measurement).
+The switched law holds point by point: its implied $a_0$ scatters by \valu{ph12.sw.a0_scatter} from galaxy to galaxy, with no robust drift.
+The original laws drift: the constant-pitch law's solved variables correlate with the radial variables with coefficients from $+\val{ph12.h01.rho_lo}$ to $+\val{ph12.h01.rho_hi}$, and the worldline law shows a systematic outward rise.\pending{coordinator: which variables carry the H-01 $\rho$, and what rises outward for H-01W}
+
+\paragraph{The profiled benchmark.}
+From this point on, comparisons use the nuisance-profiled benchmark (\cref{sec:methods:fitting}): each galaxy's distance, inclination and mass-to-light ratios are fitted within their priors before the universal constants are scored on held-out galaxies.
+Profiling absorbs most of the per-galaxy errors, so the profiled $\chi^2$/point (\val{oo5.prof.l0} for the switched law) is on a different scale from the fixed-nuisance values above (\val{oo5.fixed.l0}) and the two are never compared.
+On this footing, the MOND forms score slightly better than the switched law: relative to it, their held-out $\chi^2$/point changes by \val{oo5.prof.rar.rel}\,\% for the RAR ($\val{oo5.prof.rar.sig}\sigmaunit$) and \val{oo5.prof.simple.rel}\,\% for the ``simple'' interpolation function (negative values are improvements), with \val{oo5.prof.prefer_l0} of \val{data.sparc.ngal} galaxies preferring the switched law; this comparison had no pre-registered rule and is reported only.
+Three distinct claims of the switched law were tested and none was \supported:
+the full field-equation form (L6 in \cref{tab:models}) is worse than the point-by-point law by \val{oo5.prof.fe.rel}\,\% ($\val{oo5.prof.fe.sig}\sigmaunit$; sign test $p=\val{oo5.prof.fe.signp}$; \testid{OO5-FE});
+the algebraic external-field version (L5) is worse by \val{oo5.prof.efe.rel}\,\% (\testid{OO5-EFE}), so the improvement it had shown without profiling (\cref{sec:rot:dwarfs}) does not survive;
+and $n=2$ (``linear in torsion'') is not singled out, since $n=4$ changes the score by \val{oo5.prof.n4.rel}\,\%, an improvement, and a free $n$ settles at \val{oo5.prof.nfree} (\testid{OO5-N}).
+
+\paragraph{The switch: steepness, scale and variable.}
+A grid scan over $(\gc, n)$ with $a_0$ profiled (\cref{fig:switch}) could not pin down $\gc$, whose interval reaches the grid edge (\testid{SWEEP-B-GC}; \cannottell).
+By the rule's wording $n$ was measured (\testid{SWEEP-B-N}; \supported), but its best value lies at the grid edge, $n=\val{sweep.b.n}$; an in-sample preference for a gentler switch did not hold on unseen galaxies, where $n=1.25$ scores \val{gap3.n125.heldout} against \val{gap3.n2.heldout} for $n=2$ and \val{gap3.rar.heldout} for the RAR, a paired difference of \val{gap3.n125.diff} (95\,\% interval from \valrange{gap3.n125.diff}) that is only suggestive (\testid{GAP3-N}; \cannottell).
+Taken with the Milky Way and Solar-System constraints (\cref{sec:beyond}), switch steepnesses between about 1.5 and 3 remain allowed.\pending{key the 1.5--3 range}
+The ratio of the switch scale to $a_0$ is better determined.
+With $n=2$ the best ratio is $\gc/a_0=\val{s2b1.n2.ratio}$ (interval \valrange{s2b1.n2.ratio} at $\Delta\chi^2\le4s$), and with $n=1.5$ it is \val{s2b1.n15.ratio} (\valrange{s2b1.n15.ratio}); a secondary minimum lies at \val{s2b1.n2.second.ratio} ($\Delta\chi^2/s=\val{s2b1.n2.second.dchi2s}$).
+The value $\gc/a_0=\pi$, suggested by the helix geometry, is excluded by the pre-registered rule (\testid{S2-B1}; \notsupported).
+Finally, the switch is organized by acceleration: keying it instead to the mean enclosed density, the local density or the potential raises $\chi^2$ by $\Delta\chi^2/s=\val{b1.x2}$, \val{b1.x3} and \val{b1.x4}, far above the threshold of 5.99 (\testid{B1-SWITCHVAR}; \supported).
+
+\paragraph{Field equation against point-by-point law.}
+A theory behind the switched law would most naturally be an AQUAL-type field equation (\cref{eq:aqual}), which the teleparallel action of \cref{sec:theories} gives in weak fields.
+Solving it for \val{ph3b.q1.n} galaxies gives a held-out $\chi^2$/point of \val{ph3b.q1.full}, against \val{ph3b.q1.pointwise} for the point-by-point law (\val{ph3b.q1.rel}\,\% worse; \testid{PH3B-Q1}; \notsupported).
+The preference for the point-by-point law is not largest where the two differ most; it acts globally, through the fitted $a_0$ (\testid{OO3-STRUCT}; \notsupported\ as a structural preference).
+With $n=1.25$ the field equation does not catch up: it is \val{gap5b.rel}\,\% worse after profiling, with \val{gap5b.prefer} of \val{ph3b.q1.n} galaxies preferring it (\testid{GAP5-FE}; \notsupported).
+
+\paragraph{Is $a_0$ universal?}
+Once the nuisance parameters are profiled, the galaxy-to-galaxy spread of $a_0$ can be measured; the method recovered the true spread in mock samples (\cref{sec:methods:scale}).
+The intrinsic spread is \valu{sweep.a.sigma} (95\,\% interval \valrange{sweep.a.sigma}), so the pre-registered condition for a universal $a_0$, \prerule{95\% upper bound on $\sigma_{\mathrm{int}}$ $<$ 0.10 dex}, is not met (\testid{SWEEP-A}; universality \notsupported).
+If the spread were mass-to-light variation it should shrink in gas-dominated galaxies, but it does not: \valu{gap1.gasrich} in the \val{gap1.n_gasrich} gas-rich galaxies (\valrange{gap1.gasrich}) against \valu{gap1.star} in star-dominated ones (\testid{GAP1-A0}; the mass-to-light explanation is \notsupported).
+Either $a_0$ itself varies, or distances and inclinations are less accurate than stated.
+Whether $a_0$ is universal in SPARC has been debated before \parencite{Li2018,Rodrigues2018,McGaugh2018,Kroupa2018,Marra2020}; our number is a profiled measurement under the stated priors, not a resolution of that debate.\pending{Phase D: compare with these papers' values}
+
+\paragraph{Where the law fails, and whether features follow the baryons.}
+The switched law's local failures do not cluster where the switch acts: \val{fs.a.frac_zone}\,\% of the \val{fs.a.nwin} misfit windows lie in the transition zone, against \val{fs.a.frac_chance}\,\% expected by chance ($p=\val{fs.a.p}$; \testid{FS-A}; \notdetected).
+A galaxy's failure class does predict which single adjustment repairs it (permutation test in which no shuffle was as extreme, $p\le1/(N_{\mathrm{shuffle}}+1)$ with $N_{\mathrm{shuffle}}=\val{fs.b.nshuffle}$; \testid{FS-B}; \supported), but one sub-prediction is reversed: galaxies with local misfit windows are the easiest to repair (\val{fs.b.p3.local_none} of \val{fs.b.p3.local_total} unrepaired, against \val{fs.b.p3.others_none} of \val{fs.b.p3.others_total} for the others).
+Bumps and dips predicted from the visible matter appear at the right places in the observed curves: \val{fs.c.matched}\,\% are matched, against \val{fs.c.chance}\,\% by chance ($p=\val{fs.c.p}$; \testid{FS-C-POS}; \supported), as expected from the known correspondence between baryonic and kinematic features.\pending{Phase D: cite Sancisi 2004 (verify)}
+Their heights cannot be decided: \val{fs.c.height.halo_closer} of \val{fs.c.height.n} features are closer to a smooth-halo prediction than to the point-by-point law, with $p=\val{fs.c.height.p}$, just short of the pre-registered threshold (\testid{FS-C-HEIGHT}; \cannottell).
+A refined test with blurring and mass-to-light causes removed finds a feature-strength statistic $S=\val{fs.c2.s}$, below the point-by-point range (\val{fs.c2.pbp_lo}--\val{fs.c2.pbp_hi}) and inside the smooth-halo range (\val{fs.c2.halo_lo}--\val{fs.c2.halo_hi}), but the simulated ranges overlap too much to decide (\testid{FS-HEIGHTS2}; \cannottell).
+The full field equation does not account for the weak features either: \val{ph3b.q2.full.nabsent} of \val{ph3b.q2.full.npred} predicted features are absent, above the simulated maximum of \val{ph3b.q2.full.simhi} (\testid{PH3B-Q2}; \notsupported).
+The study's reading is that the mass models, rather than the law, are the most likely cause of the weak features.
+
+\subsection{The Milky Way}\label{sec:rot:mw}
+The Milky Way's circular-speed curve from Gaia DR3 \parencite{Ou2024,Jiao2023} is measured to large radii and declines beyond about \SI{19}{kpc}\pending{key or cite the 19--27 kpc decline range}; we use \textcite{Ou2024} with the B2 baryon model as primary and the other combinations as cross-checks.
+
+\paragraph{The Phase~9 models.}
+The pre-registered Phase~9 comparison was report-only (\testid{P9-T5-MW}; outcome: measurement).
+The constant-pitch law fits best ($\chi^2_\nu=\val{mw.p9.m1.chi2nu}$, peak at \valu{mw.p9.m1.a}), followed by the NFW halo (\val{mw.p9.m4.chi2nu}) and MOND refitted to the Milky Way (\val{mw.p9.m5refit.chi2nu}); MOND with the SPARC $a_0$ gives \val{mw.p9.m5sparc.chi2nu}.
+The constant-pitch fit does not single out the helix picture: with its two free constants it is equivalent to a finite extra mass of \valu{mw.p9.m1.halo_mass}.
+The worldline law with its SPARC constants fails ($\chi^2_\nu=\val{mw.p9.m2sparc.chi2nu}$ for M2 and \val{mw.p9.m3sparc.chi2nu} for M3).
+
+\paragraph{The switched law.}
+With the published constants and no refitting, the switched law gives $\chi^2_\nu=\val{sw.mw.oub2.chi2nu}$ on the primary data, \val{sw.mw.oucm.chi2nu} with the alternative baryons and \val{sw.mw.jiaob2.chi2nu} on the \textcite{Jiao2023} curve, missing the pre-registered criterion for a good fit (\testid{SW-MW}; \notsupported).
+A later pre-registered test asked whether this misfit is more than ordinary galaxy-to-galaxy scatter.
+With the mass-to-light ratio profiled, the Milky Way's own $a_0$ is \valu{mwt.a0}, within the SPARC distribution ($z=+\val{mwt.z}$), and the same holds in all four data and baryon combinations: the tension is ordinary scatter (\testid{MW-TENSION}; \supported).
+
+\paragraph{The outer drop\expl.}
+In exploratory analyses\expl, the steep outer decline survives when only data within \SI{22}{kpc}\pending{key 22 kpc} are used: the extra drop beyond $r_\ast=\valu{mw.drop.rstar}$ is \valpm{mw.drop.extra}, steeper than in \val{mw.drop.pct}\,\% of comparable SPARC galaxies (\val{mw.drop.pct_lo}--\val{mw.drop.pct_hi}\,\% across data and baryon variants).\pending{coordinator: exact definition of the ``extra drop'' and of $r_\ast$}
+It is not a universal edge: a drop at $r_\ast$ worsens SPARC ($\chi^2$/point \val{esc.chi2.rstar}, against \val{esc.chi2.none} with no drop, over \val{esc.nbeyond} galaxies with data beyond $r_\ast$), and it is not tied to galaxy type (\val{type.n} galaxies).
+The one pre-registered test of a cause, the galaxy's environment, found none: grouped minus isolated galaxies differ by \valpm{env.grouped.diff} in extra drop and strongly minus weakly tidally perturbed ones by \valpm{env.tidal.diff}, against \val{env.mw.extra} for the Milky Way (\testid{ENV-DROP}; \val{env.n} galaxies; \notdetected).
+The pre-registered match to MaNGA yielded too few galaxies, so the pre-registered substitute group catalogue \parencite{Kourkchi2017} was used.
+The Milky Way's outer drop therefore remains unexplained by type or environment; it is listed among the open observations in \cref{sec:discussion}.
+
+\subsection{Dwarf galaxies}\label{sec:rot:dwarfs}
+\paragraph{Dwarf spheroidals.}
+For the \val{dsph.n} non-rotating dwarfs of the Local Group \parencite{McConnachie2012}, the switched-law pre-registration required the median ratio of observed to predicted mass to lie within a factor of two of unity after the strength $\epsilon_h$ of the handed term had been fixed on the classical dwarfs.
+The median ratio is \val{sw.dwarfs.median}, so the rule is \supported\ (\testid{SW-DWARFS}), with $\epsilon_h=\val{sw.dwarfs.epsh}$ (range \valrange{sw.dwarfs.epsh}).
+The pass depends on this fitted term: without it the median ratio is \val{sw.dwarfs.median_eps0}.
+The rule named 20 classical dwarfs; the coded selection by stellar mass gives \val{sw.dwarfs.nclassical} (\cref{app:errata}).
+Adding the AQUAL-type external field of the Milky Way or M31 makes the dwarf spheroidals worse, not better: the median miss rises from \val{dsph.isolated} to \val{dsph.rule}, which meets the pre-registered criterion for ``the external-field rule worsens the dwarfs'', so the external-field rule is \notsupported\ by these systems (\testid{DSPH-EFE}).
+This tension between MOND's external-field effect and some dwarf spheroidals is known \parencite{McGaugh2013a,McGaugh2013b}.\pending{Phase D: confirm these discuss the EFE tension}
+
+\paragraph{The slow rotating dwarfs.}
+Seven gas-rich dwarfs in SPARC rotate more slowly than the law predicts.
+Their environment's external field, from the catalogue of \textcite{Chae2020}, explains \val{ph3a.n_explained} of them, short of the pre-registered five (\testid{PH3A-EFE}; \notsupported); the control sample improved by \val{ph3a.control.rel}\,\% at the time, but that improvement did not survive profiling (\cref{sec:rot:switched}).
+Corrections for pressure support (asymmetric drift) explain \val{oo4.n_explained} of the seven (\testid{OO4-PRESSURE}; \notsupported), and adding the external field brings at most three\pending{key the 3 of 7}.
+UGC~7577 and CamB remain far from the law; distance, inclination and non-circular motions have not been checked for them.
+
+\subsection{What sources the extra pull}\label{sec:rot:source}
+Does the extra pull follow the stars, or all visible mass including gas?
+In \val{dt1.n} gas-dominated dwarfs (median gas fraction \val{dt1.fgas_median}) whose stellar masses were measured independently of their rotation, from their spectral energy distributions, a field sourced by stars alone fails both pre-registered criteria: its $\chi^2$ per galaxy is \val{dt1.light.chi2gal} against \val{dt1.mass.chi2gal} for all visible mass, and its median ratio of observed to predicted speed is \val{dt1.light.ratio} against \val{dt1.mass.ratio} (\testid{DT1-LIGHT}; \supported).
+Fitting the weight $\alpha$ of the gas gives $\alpha=\val{dt1.alpha}$ (95\,\% interval \valrange{dt1.alpha}), consistent with gas counting fully, as it does in MOND and the RAR.

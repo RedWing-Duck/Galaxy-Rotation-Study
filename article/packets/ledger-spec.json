@@ -2106,5 +2106,176 @@
   "sig": 2,
   "kind": "ratio",
   "test": "RT3-CANCEL"
+ },
+ "td.repl.rho": {
+  "src": "bitorsion-tests/REPLICATION-REPORT.md#re:\\| \\*\\*New, corrected formula \\(primary\\)\\*\\* \\| \\*\\*104\\*\\* \\| [0-9]+ \\| \\*\\*([\u2212-][0-9.]+)\\*\\*",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "TD-REPL"
+ },
+ "td.repl.p": {
+  "src": "bitorsion-tests/REPLICATION-REPORT.md#re:Correlation [\u2212-][0-9.]+, one-sided p = ([0-9.]+)\u00d710\u207b\u2077",
+  "scale": 1e-07,
+  "sig": 2,
+  "kind": "ratio",
+  "test": "TD-REPL"
+ },
+ "td.repl.n": {
+  "src": "bitorsion-tests/REPLICATION-REPORT.md#re:\\| \\*\\*New, corrected formula \\(primary\\)\\*\\* \\| \\*\\*([0-9]+)\\*\\*",
+  "kind": "count",
+  "test": "TD-REPL"
+ },
+ "td.oo1.bad": {
+  "src": "bitorsion-tests/ONCEOVER-1-REPORT.md#re:In \\*\\*([0-9]+) of 647\\*\\*",
+  "kind": "count",
+  "test": "TD-OO1"
+ },
+ "td.oo1.total": {
+  "src": "bitorsion-tests/ONCEOVER-1-REPORT.md#re:In \\*\\*[0-9]+ of ([0-9]+)\\*\\*",
+  "kind": "count",
+  "test": "TD-OO1"
+ },
+ "td.oo1.rho": {
+  "src": "bitorsion-tests/ONCEOVER-1-REPORT.md#re:\u03c1\\(I, \u03b5\\) = \\*\\*([\u2212-][0-9.]+), p = [0-9.]+\\*\\*",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "TD-OO1"
+ },
+ "td.oo1.p": {
+  "src": "bitorsion-tests/ONCEOVER-1-REPORT.md#re:\u03c1\\(I, \u03b5\\) = \\*\\*[\u2212-][0-9.]+, p = ([0-9.]+)\\*\\*",
+  "sig": 1,
+  "kind": "ratio",
+  "test": "TD-OO1"
+ },
+ "td.oo1.n": {
+  "src": "bitorsion-tests/ONCEOVER-1-REPORT.md#re:p = [0-9.]+\\*\\* \\(([0-9]+) galaxies\\)",
+  "kind": "count",
+  "test": "TD-OO1"
+ },
+ "td.br.pooled.rho": {
+  "src": "bitorsion-tests/BOUNDED-REFIT-REPORT.md#re:\\| Pooled \\| [0-9]+ \\| ([\u2212-][0-9.]+) \\|",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "TD-BOUNDED"
+ },
+ "td.br.pooled.p": {
+  "src": "bitorsion-tests/BOUNDED-REFIT-REPORT.md#re:\\| Pooled \\| [0-9]+ \\| [\u2212-][0-9.]+ \\| ([0-9.]+) \\|",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "TD-BOUNDED"
+ },
+ "td.br.orig.rho": {
+  "src": "bitorsion-tests/BOUNDED-REFIT-REPORT.md#re:\\| Original 17 \\| 17 \\| \\*\\*([\u2212-][0-9.]+)\\*\\*",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "TD-BOUNDED"
+ },
+ "td.br.new.rho": {
+  "src": "bitorsion-tests/BOUNDED-REFIT-REPORT.md#re:\\| \\*\\*New galaxies only\\*\\* \\(the pre-registered reading\\) \\| 78 \\| ([\u2212-][0-9.]+) \\|",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "TD-BOUNDED"
+ },
+ "td.br.new.p": {
+  "src": "bitorsion-tests/BOUNDED-REFIT-REPORT.md#re:\\| 78 \\| [\u2212-][0-9.]+ \\| ([0-9.]+) \\(one-sided\\)",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "TD-BOUNDED"
+ },
+ "hand.clean.epsh": {
+  "src": "bitorsion-tests/BOUNDED-REFIT-REPORT.md#re:\\| All 95 galaxies \\(bounded refit\\) \\| ([\u2212-][0-9.]+) \u00b1 [0-9.]+",
+  "err": "bitorsion-tests/BOUNDED-REFIT-REPORT.md#re:\\| All 95 galaxies \\(bounded refit\\) \\| [\u2212-][0-9.]+ \u00b1 ([0-9.]+)",
+  "sig": 2,
+  "kind": "fit",
+  "test": "HAND-CLEAN"
+ },
+ "hand.clean.lo": {
+  "src": "bitorsion-tests/BOUNDED-REFIT-REPORT.md#re:tightens the range to \\*\\*([\u2212-][0-9.]+) to",
+  "sig": 2,
+  "kind": "bound95",
+  "test": "HAND-CLEAN"
+ },
+ "hand.clean.hi": {
+  "src": "bitorsion-tests/BOUNDED-REFIT-REPORT.md#re:tightens the range to \\*\\*[\u2212-][0-9.]+ to \\+([0-9.]+)\\*\\*",
+  "sig": 2,
+  "kind": "bound95",
+  "test": "HAND-CLEAN"
+ },
+ "bt.p4.beta": {
+  "src": "bitorsion-tests/PHASE4-REPORT.md#re:\\*\\*\u03b2 = ([\u2212-][0-9.]+) \u00b1 [0-9.]+\\*\\* \\(95%",
+  "err": "bitorsion-tests/PHASE4-REPORT.md#re:\\*\\*\u03b2 = [\u2212-][0-9.]+ \u00b1 ([0-9.]+)\\*\\* \\(95%",
+  "sig": 2,
+  "kind": "fit",
+  "test": "BT-PHASE4"
+ },
+ "bt.p4.sigma": {
+  "src": "bitorsion-tests/PHASE4-REPORT.md#re:\\*\\*([0-9.]+)\u03c3 below \\+3.0\\*\\*",
+  "sig": 2,
+  "kind": "sigma",
+  "test": "BT-PHASE4"
+ },
+ "bt.oo2.beta": {
+  "src": "bitorsion-tests/ONCEOVER-2-REPORT.md#re:\\*\\*\u03b2 = ([\u2212-][0-9.]+) \u00b1 [0-9.]+\\*\\*",
+  "err": "bitorsion-tests/ONCEOVER-2-REPORT.md#re:\\*\\*\u03b2 = [\u2212-][0-9.]+ \u00b1 ([0-9.]+)\\*\\*",
+  "sig": 2,
+  "kind": "fit",
+  "test": "BT-OO2"
+ },
+ "bt.oo2.sigma": {
+  "src": "bitorsion-tests/ONCEOVER-2-REPORT.md#re:still \\*\\*([0-9.]+)\u03c3 below the \\+3 needed\\*\\*",
+  "sig": 2,
+  "kind": "sigma",
+  "test": "BT-OO2"
+ },
+ "td.age.frac": {
+  "src": "bitorsion-tests/PHASE1D-FINE-REPORT.md#re:([0-9]+) of 87 \\(([0-9]+)%\\) in part 2",
+  "sig": 2,
+  "kind": "count",
+  "test": "TD-AGES"
+ },
+ "td.age.rho": {
+  "src": "bitorsion-tests/PHASE1D-FINE-REPORT.md#re:age difference held fixed \\| \\*\\*([\u2212-][0-9.]+), p = ",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "TD-AGES"
+ },
+ "gaia.dz": {
+  "src": "torsion-tests/GAPS-9-11-REPORT.md#re:\\| \\*\\*Primary: low-inclination orbits\\*\\* \\| \\*\\*([\u2212-][0-9.]+) \u00b1 [0-9]+ pc\\*\\*",
+  "err": "torsion-tests/GAPS-9-11-REPORT.md#re:\\| \\*\\*Primary: low-inclination orbits\\*\\* \\| \\*\\*[\u2212-][0-9.]+ \u00b1 ([0-9]+) pc\\*\\*",
+  "unit": "pc",
+  "sig": 2,
+  "kind": "measurement",
+  "test": "GAIA-HEIGHT"
+ },
+ "gaia.n": {
+  "src": "torsion-tests/GAPS-9-11-REPORT.md#re:\\(2.0\u03c3\\) \\| ([0-9,]+) in 312 sky cells",
+  "kind": "count",
+  "test": "GAIA-HEIGHT"
+ },
+ "gaia.bound": {
+  "src": "WHERE-WE-ARE-NOW.md#re:handed vertical push < ([0-9.]+) a\u2080 \\| Ch. 17",
+  "sig": 2,
+  "kind": "bound95",
+  "test": "GAIA-HEIGHT"
+ },
+ "gaia.oo6.dz": {
+  "src": "torsion-tests/ONCEOVER-6-REPORT.md#re:\\*\\*([\u2212-][0-9.]+) \u00b1 [0-9]+ pc\\*\\* \\(0.7\u03c3\\)",
+  "err": "torsion-tests/ONCEOVER-6-REPORT.md#re:\\*\\*[\u2212-][0-9.]+ \u00b1 ([0-9]+) pc\\*\\* \\(0.7\u03c3\\)",
+  "unit": "pc",
+  "sig": 2,
+  "kind": "measurement",
+  "test": "GAIA-OO6"
+ },
+ "gaia.oo6.bound": {
+  "src": "torsion-tests/ONCEOVER-6-REPORT.md#re:that is about \\*\\*([0-9.]+) a\u2080\\*\\*",
+  "sig": 2,
+  "kind": "bound95",
+  "test": "GAIA-OO6"
+ },
+ "cand2.p": {
+  "src": "WHERE-WE-ARE-NOW.md#re:No correlation with measured environment \\(p = ([0-9.]+)\\)",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "CAND2-EFE"
  }
 }
