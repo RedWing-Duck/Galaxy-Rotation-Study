@@ -24,7 +24,7 @@ We report each condition, and the separate test of the constant-pitch shape, in 
 
 \paragraph{The always-on inner boost (T2).}
 H-01W adds a speed-dependent pull that does not switch off where visible matter dominates: there, \cref{eq:h01w} gives $v\approx v_b+v_0/2$.
-The test used the \val{p9.t2.npts} points (in \val{p9.t2.ngal} galaxies) where the baryonic acceleration exceeds \val{method.t2.factor}~times \valu{method.t2.a0std}, and compared the observed excess $\Delta=v_{\rm obs}-v_b$ with each model's prediction.
+The test used the \val{p9.t2.npts} points (in \val{p9.t2.ngal} galaxies) where the baryonic acceleration exceeds \val{method.t2.factor}~times \valu{method.t2.a0std}, and compared the observed excess $\Delta=v_{\mathrm{obs}}-v_b$ with each model's prediction.
 The rule was \prerule{\emph{H-01W fails T2} if the median (observed $\Delta$ $-$ predicted $\Delta$) is negative by more than 3 standard errors.}
 The observed median excess is \valpmu{p9.t2.obs}, consistent with no boost.
 M3 predicts \valu{p9.t2.m3.pred}, leaving a residual of \valpmu{p9.t2.m3.resid} ($z=\val{p9.t2.m3.z}$);
@@ -41,9 +41,9 @@ The constant-pitch signature is \notsupported\ (\testid{P9-T1}).
 
 \paragraph{The Tully--Fisher relation (T3).}
 M3 requires the baryonic Tully--Fisher slope to be~4.
-An orthogonal fit of $\log M_b$ on $\log V_{\rm flat}$ for the \val{p9.t3.n} galaxies with a measured flat speed gives a slope of \valpm{p9.t3.slope} (bootstrap error), which is not consistent with~4 at $2\sigma$: this condition is \notsupported\ (\testid{P9-T3}).
+An orthogonal fit of $\log M_b$ on $\log V_{\mathrm{flat}}$ for the \val{p9.t3.n} galaxies with a measured flat speed gives a slope of \valpm{p9.t3.slope} (bootstrap error), which is not consistent with~4 at $2\sigma$: this condition is \notsupported\ (\testid{P9-T3}).
 The predicted flat speeds tell a different story.
-At the standard $a_0=\valu{method.t2.a0std}$, the scatter of the observed $V_{\rm flat}$ about the M3 prediction is \valu{p9.t3.rms.m3_at_a0_std}, as small as MOND's (\valu{p9.t3.rms.m5}); at the $a_0$ fitted to the whole curves it is \valu{p9.t3.rms.m3}, and for M2, which has no mass dependence, it is \valu{p9.t3.rms.m2}.
+At the standard $a_0=\valu{method.t2.a0std}$, the scatter of the observed $V_{\mathrm{flat}}$ about the M3 prediction is \valu{p9.t3.rms.m3_at_a0_std}, as small as MOND's (\valu{p9.t3.rms.m5}); at the $a_0$ fitted to the whole curves it is \valu{p9.t3.rms.m3}, and for M2, which has no mass dependence, it is \valu{p9.t3.rms.m2}.
 So the Tully--Fisher scaling built into M3 predicts flat speeds well at the usual acceleration scale, even though the slope fitted to the data departs from~4; the baryonic Tully--Fisher relation itself is well established \parencite{McGaugh2000,Lelli2016btfr}.
 
 \paragraph{Persistent misfits (T4).}

@@ -15,6 +15,7 @@ rm -rf "$B/web-src" "$B/web"; mkdir -p "$B/web-src"; cp -r "$A"/tex/. "$B/web-sr
 [ -d "$A/figures/out" ] && cp -r "$A/figures/out" "$B/web-src/" || true
 ( cd "$B/web-src" && pdflatex -interaction=nonstopmode "$DOC.tex" >/dev/null 2>&1; biber "$DOC" >/dev/null 2>&1 || true
   make4ht -d "$B/web" "$DOC.tex" "mathml,mathjax" > "$B/$DOC.web.log" 2>&1 ) || echo "HTML build reported errors: see $B/$DOC.web.log"
+python3 "$A/tools/fix_html.py" "$B/web/$DOC.html"
 # 4. HTML screenshots at desktop and phone widths
 for W in 1280 390; do
   timeout 90 google-chrome --headless --no-sandbox --disable-gpu --hide-scrollbars \

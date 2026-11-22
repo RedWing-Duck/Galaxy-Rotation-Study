@@ -19,13 +19,14 @@ ledger keys introduced: about 70 (`ph12.*`, `fs.*`, `dt1.*`, `ph3b.*`, `oo3.*`, 
 - prereg: phase12-variable-isolation/PHASE12-PREREGISTRATION.md
 - rule (verbatim): "**drifting:** otherwise, if it has a candidate correlation with r, M_enc, g_N, v_obs, v_b or M_b;" (the candidate threshold |ρ| ≥ 0.3 surviving the pre-registered controls, per the report)
 - result: phase12-variable-isolation/PHASE12-VARIABLE-ISOLATION-REPORT.md
-- outcome: supported
+- outcome: measurement
 - key numbers:
   - `ph12.beta` = 0.509 (16–84%: 0.451–0.562), constant for the pitch-field setup
   - SW galaxy-to-galaxy scatter: `ph12.sw.a0_scatter` = 0.38 dex in a₀ and `ph12.sw.gn_scatter` = 0.19 dex in g_N; no robust drift
-  - the original laws drift (H-01 ρ = +0.71 to +0.94; H-01W outward rise). These ρ are report text; request keys if needed
+  - the original laws drift (H-01 ρ = `ph12.h01.rho_lo` to `ph12.h01.rho_hi`; H-01W rises outward)
 - deviations from the rule: none
-- **reading note:** "supported" means the pre-registered isolation ran and gives a definite classification. The finding is: **SW holds point by point; H-01 and H-01W fail through drift.**
+- **reading note:** the pre-registration defines classes (constant, drifting, varies galaxy to galaxy, unsolvable) and makes **no pass/fail prediction**. So the outcome is "measurement", counted separately from the tally. The classification found: **SW holds point by point; H-01 and H-01W fail through drift.**
+- extra keys: H-01 drift ρ from `ph12.h01.rho_lo` to `ph12.h01.rho_hi` (+0.71 to +0.94)
 - figure data: phase12-variable-isolation/results_S1.json to results_S4.json
 - novelty hint: M (point-by-point inversion of each law's variables)
 - erratum: none
@@ -55,7 +56,7 @@ ledger keys introduced: about 70 (`ph12.*`, `fs.*`, `dt1.*`, `ph3b.*`, `oo3.*`, 
 - result: failure-set-classes/test_b_results.json
 - outcome: supported
 - key numbers:
-  - p = `fs.b.p` (0.0001)
+  - p = `fs.b.p` = 9.999×10⁻⁵ = 1/10,001: **no shuffle out of 10,000 was as extreme** (the +1 convention). Write "p ≤ 1/10,001"
   - **but P3 is reversed:** window galaxies are the easiest to repair. Unrepaired: `fs.b.p3.local_none`/`fs.b.p3.local_total` (3/28) against `fs.b.p3.others_none`/`fs.b.p3.others_total` (32/57)
   - P1 and P2: direction right, too few to tell
 - deviations from the rule: none
@@ -63,23 +64,34 @@ ledger keys introduced: about 70 (`ph12.*`, `fs.*`, `dt1.*`, `ph3b.*`, `oo3.*`, 
 - novelty hint: M
 - erratum: none
 
-### FS-C: Do bumps and dips predicted from the visible matter appear in the observed curves?
+### FS-C-POS: Do bumps and dips predicted from the visible matter appear at the right places in the observed curves?
 - chapter: 9
 - scale: disks
-- model(s): SW (point by point) against a smooth halo
+- model(s): SW (point by point)
 - data: D-SPARC, 45 galaxies with 31 predicted features
 - prereg: failure-set-classes/PREREGISTRATION.md
-- rule (verbatim): "**Mirrored** if the fraction exceeds the null mean with one-sided p < 0.01." and "**Point-by-point supported** if |P_o − P_m| is smaller in more than half the features, with a two-sided sign test p < 0.01."
+- rule (verbatim): "**Mirrored** if the fraction exceeds the null mean with one-sided p < 0.01."
 - result: failure-set-classes/FAILURE-SET-TESTS-REPORT.md
 - outcome: supported
-- key numbers:
-  - position: `fs.c.matched` = 45% matched, against `fs.c.chance` = 12%; p = `fs.c.p` (0.0002), so **mirrored**
-  - height: cannot tell (23 of 31 closer to the smooth halo, p = 0.011, just short of 0.01; report text)
-  - lag: too few
+- key numbers: `fs.c.matched` = 45% matched, against `fs.c.chance` = 12% by chance; p = `fs.c.p` (0.0002)
 - deviations from the rule: none
-- **reading note:** "supported" is for position only. The height result is cannot tell; see FS-HEIGHTS2.
 - figure data: failure-set-classes/test_c_results.json
-- novelty hint: R (features in rotation curves following baryons is a known RAR/"Renzo's rule" observation; cite in Phase D)
+- novelty hint: R (feature tracking: Renzo's rule; cite in Phase D)
+- erratum: none
+
+### FS-C-HEIGHT: Are the observed features as tall as a point-by-point law predicts?
+- chapter: 9
+- scale: disks
+- model(s): SW against a smooth halo
+- data: the `fs.c.height.n` (31) predicted features
+- prereg: failure-set-classes/PREREGISTRATION.md
+- rule (verbatim): "**Point-by-point supported** if |P_o − P_m| is smaller in more than half the features, with a two-sided sign test p < 0.01."
+- result: failure-set-classes/test_c_results.json
+- outcome: cannot tell
+- key numbers: closer to the smooth halo in `fs.c.height.halo_closer` (23) of 31; sign test p = `fs.c.height.p` (0.011), just short of 0.01
+- deviations from the rule: none
+- figure data: failure-set-classes/test_c_results.json /switched bridge/rows
+- novelty hint: O (candidate; see FS-HEIGHTS2)
 - erratum: none
 
 ### FS-HEIGHTS2: With blurring and mass-to-light causes removed, do features have point-by-point height?
@@ -91,7 +103,7 @@ ledger keys introduced: about 70 (`ph12.*`, `fs.*`, `dt1.*`, `ph3b.*`, `oo3.*`, 
 - rule (verbatim): "**Point-by-point supported:** real S inside the point-by-point range and outside the smooth-halo range." / "**Smooth halo supported:** the reverse." (with "cannot tell" if the simulated ranges overlap by more than half the narrower range, per the report)
 - result: failure-set-classes/FEATURE-HEIGHTS-2-REPORT.md
 - outcome: cannot tell
-- key numbers: real S = `fs.c2.s` (0.22); point-by-point 95% range `fs.c2.pbp_lo`–`fs.c2.pbp_hi` (0.27–0.62); smooth-halo range 0.13–0.43 (report text; keys on request)
+- key numbers: real S = `fs.c2.s` (0.22); point-by-point 95% range `fs.c2.pbp_lo`–`fs.c2.pbp_hi` (0.27–0.62); smooth-halo range `fs.c2.halo_lo`–`fs.c2.halo_hi` (0.13–0.43)
 - deviations from the rule: none
 - figure data: failure-set-classes/test_c2_results.json /simulations
 - novelty hint: O (candidate; Phase D must check the literature on feature amplitudes)
@@ -140,7 +152,7 @@ ledger keys introduced: about 70 (`ph12.*`, `fs.*`, `dt1.*`, `ph3b.*`, `oo3.*`, 
 - rule (verbatim): "| Does not account for them | real n_absent (full equation) lies above its simulated range |" (PHASE3B-PREREGISTRATION.md, Question 2 decision table)
 - result: phase3b-solver/phase3b_results.json
 - outcome: not supported
-- key numbers: report verdict only (features become slightly stronger, not weaker)
+- key numbers: features with no observed counterpart: full equation `ph3b.q2.full.nabsent` (20) of `ph3b.q2.full.npred` (35), against its simulated 95% upper limit `ph3b.q2.full.simhi` (6); point-by-point `ph3b.q2.pointwise.nabsent` (16) of `ph3b.q2.pointwise.npred` (32), against limit `ph3b.q2.pointwise.simhi` (6)
 - deviations from the rule: none
 - figure data: none
 - novelty hint: C
@@ -162,26 +174,53 @@ ledger keys introduced: about 70 (`ph12.*`, `fs.*`, `dt1.*`, `ph3b.*`, `oo3.*`, 
 - novelty hint: M
 - erratum: none
 
-### OO5-BENCH: With distance, tilt and M/L profiled per galaxy, how do the law's variants and MOND compare on unseen galaxies?
+### OO5-FE: With nuisance profiled, is the full field equation worse than the point-by-point law?
+- model(s): L6 against L0
 - chapter: 15
 - scale: disks
-- model(s): L0–L6 (packet 02 section C)
-- data: D-SPARC, 153 galaxies (L6: 134)
+- data: D-SPARC, 153 galaxies (L6: 134), held out, nuisance profiled
 - prereg: torsion-tests/ONCEOVER-5-PREREGISTRATION.md
-- rule (verbatim): "| L6 against L0 | Phase 3b's Q1 rule: "worse" if more than 1% higher. Plus the paired sign test. |" and "| L5 against L0 | Phase 3a's control rule: "improves" if more than 1% better. |" and "L0 counts as the switch "linear in torsion" if L1 is worse by more than 1% and L2's steepness is consistent with 2."
 - result: torsion-tests/onceover_5_results.json
-- outcome: not supported
-- key numbers (profiled):
-  - **field equation L6 against L0:** `oo5.prof.fe.rel` = +48% (`oo5.prof.fe.sig` = 2.6σ; sign test p = `oo5.prof.fe.signp` = 0.012). Worse
-  - **external field L5:** `oo5.prof.efe.rel` = +4.7% (1.4σ). Worse; the Phase 3a improvement does not survive
-  - **switch steepness:** n = 4 `oo5.prof.n4.rel` = −4.9%; free n = `oo5.prof.nfree` (3.3). "Linear in torsion" no longer distinguished
-  - **MOND forms:** RAR `oo5.prof.rar.rel` = −7.7% (1.6σ); simple `oo5.prof.simple.rel` = −7.0%. Not decisive; 83 of 153 galaxies prefer L0
-  - **scale:** L0 fixed `oo5.fixed.l0` = 60.1 against profiled `oo5.prof.l0` = 5.26
 - deviations from the rule: none
-- **outcome note:** the card's outcome "not supported" refers to the working law's distinct claims (linear in torsion, EFE improvement, field equation). Consider splitting this into four sub-cards (OO5-FE, OO5-EFE, OO5-N, OO5-MOND) for the tally. **Tell me your preference.**
-- figure data: torsion-tests/onceover_5_results.json /scores, /comparisons
-- novelty hint: C/M
+- figure data: torsion-tests/onceover_5_results.json /scores, /comparisons/profiled
 - erratum: none
+- rule (verbatim): "| L6 against L0 | Phase 3b's Q1 rule: "worse" if more than 1% higher. Plus the paired sign test. |"
+- outcome: not supported
+- key numbers: `oo5.prof.fe.rel` = +48% (`oo5.prof.fe.sig` = 2.6σ; sign test p = `oo5.prof.fe.signp` = 0.012)
+- **outcome note:** "not supported" for the field-equation form, which the rule finds worse
+- novelty hint: C
+
+### OO5-EFE: With nuisance profiled, does the external field improve the fit by more than 1%?
+- model(s): L5 against L0
+- chapter: 15
+- scale: disks
+- data: D-SPARC, 153 galaxies (L6: 134), held out, nuisance profiled
+- prereg: torsion-tests/ONCEOVER-5-PREREGISTRATION.md
+- result: torsion-tests/onceover_5_results.json
+- deviations from the rule: none
+- figure data: torsion-tests/onceover_5_results.json /scores, /comparisons/profiled
+- erratum: none
+- rule (verbatim): "| L5 against L0 | Phase 3a's control rule: "improves" if more than 1% better. |"
+- outcome: not supported
+- key numbers: `oo5.prof.efe.rel` = +4.7% (worse; `oo5.prof.efe.sig` = 1.4σ)
+- novelty hint: C
+
+### OO5-N: With nuisance profiled, is the switch "linear in torsion" (n = 2)?
+- model(s): L0 against L1 (n = 4) and L2 (n free)
+- chapter: 15
+- scale: disks
+- data: D-SPARC, 153 galaxies (L6: 134), held out, nuisance profiled
+- prereg: torsion-tests/ONCEOVER-5-PREREGISTRATION.md
+- result: torsion-tests/onceover_5_results.json
+- deviations from the rule: none
+- figure data: torsion-tests/onceover_5_results.json /scores, /comparisons/profiled
+- erratum: none
+- rule (verbatim): "| L0 against L1 and L2 | Test A's rule. L0 counts as the switch "linear in torsion" if L1 is worse by more than 1% and L2's steepness is consistent with 2. |"
+- outcome: not supported
+- key numbers: L1 `oo5.prof.n4.rel` = −4.9% (better, not worse); free n = `oo5.prof.nfree` (3.3)
+- novelty hint: C
+
+**Not a test (no pre-registered rule; "Reported (no earlier rule)" in ONCEOVER-5-PREREGISTRATION.md):** the MOND comparison in the same benchmark. RAR `oo5.prof.rar.rel` = −7.7% (1.6σ); simple ν `oo5.prof.simple.rel` = −7.0%; `oo5.prof.prefer_l0` (83) of 153 galaxies prefer L0. Fixed L0 `oo5.fixed.l0` = 60.1, profiled `oo5.prof.l0` = 5.26.
 
 ### SWEEP-A: Is a₀ universal across galaxies once nuisance is profiled?
 - chapter: 15
@@ -198,21 +237,36 @@ ledger keys introduced: about 70 (`ph12.*`, `fs.*`, `dt1.*`, `ph3b.*`, `oo3.*`, 
 - novelty hint: R/C (a₀ universality debate: Rodrigues et al. 2018; Li et al. 2018; cite in Phase D)
 - erratum: none
 
-### SWEEP-B: Can g_c and n be measured from SPARC?
+### SWEEP-B-GC: Can g_c be measured from SPARC (95% interval < 0.5 dex, off the grid edge)?
 - chapter: 15
 - scale: disks
 - model(s): L2
-- data: D-SPARC; 9 g_c × 8 n grid (n ≥ 1.5)
+- data: D-SPARC; 9 g_c × 8 n grid (n ≥ 1.5), a₀ profiled
 - prereg: phase12b-sweep/PREREGISTRATION.md
-- rule (verbatim): "| **g_c measured** | the 95% interval in log g_c is narrower than 0.5 dex and does not touch the grid edge |" / "| **n measured** | the 95% interval in n is narrower than 2 |"
+- rule (verbatim): "| **g_c measured** | the 95% interval in log g_c is narrower than 0.5 dex and does not touch the grid edge |"
 - result: phase12b-sweep/sweep_results.json
 - outcome: cannot tell
-- key numbers: best `sweep.b.gc` = 1.9×10⁻¹⁰, n = `sweep.b.n` (1.5, a grid edge), a₀ = `sweep.b.a0`; g_c not measured (touches the edge); n "measured" at the edge. **Superseded** by GAP3-N and later chapters (n ≈ 1.5–3 allowed)
+- key numbers: best `sweep.b.gc` = 1.9×10⁻¹⁰ (with `sweep.b.a0`); the interval touches the grid edge, so g_c is not measured
 - deviations from the rule: none
-- **outcome note:** the card carries two rules. I set "cannot tell", because g_c is not measured and n sits at a grid edge. Split it if you prefer.
-- figure data: phase12b-sweep/sweep_results.json /B (9×8 χ² grid), the basis of your Fig. 5
+- figure data: phase12b-sweep/sweep_results.json /B (the 9×8 χ² grid), the basis of Fig. 5
 - novelty hint: C
-- erratum: the in-sample preference for n ≈ 1.0–1.25 (exploratory extension) did not hold on unseen galaxies (GAP3-N)
+- erratum: none
+
+### SWEEP-B-N: Can n be measured from SPARC (95% interval narrower than 2)?
+- chapter: 15
+- scale: disks
+- model(s): L2
+- data: as SWEEP-B-GC
+- prereg: phase12b-sweep/PREREGISTRATION.md
+- rule (verbatim): "| **n measured** | the 95% interval in n is narrower than 2 |"
+- result: phase12b-sweep/sweep_results.json
+- outcome: supported
+- key numbers: best n = `sweep.b.n` (1.5); 95% interval [1.5, 1.5], at the lower grid edge; n = 2 excluded in-sample
+- deviations from the rule: none
+- **supersession note:** "supported" follows the rule's wording ("measured"). But the best value sits at the grid edge. The exploratory extension below the grid moved it to n ≈ 1.0–1.25, which was **not confirmed on unseen galaxies** (GAP3-N). The Milky Way and the Solar System then allow n ≈ 1.5–3 (Chapter 16). **State this next to the outcome.**
+- figure data: as SWEEP-B-GC
+- novelty hint: C
+- erratum: none
 
 ### GAP1-A0: Is the a₀ spread just mass-to-light (should it shrink in gas-rich galaxies)?
 - chapter: 16
@@ -253,7 +307,7 @@ ledger keys introduced: about 70 (`ph12.*`, `fs.*`, `dt1.*`, `ph3b.*`, `oo3.*`, 
 - rule (verbatim): "**Reading (Phase 3b's rule):** the field equation is "worse" if its held-out χ²/point is more than 1% higher, "better" if more than 1% lower, "equivalent" otherwise."
 - result: phase12b-sweep/GAPS-REPORT.md
 - outcome: not supported
-- key numbers: profiled `gap5b.rel` = +56% worse (44 of 134 prefer it; report text)
+- key numbers: profiled `gap5b.rel` = +56% worse; `gap5b.prefer` (44) of 134 galaxies prefer the field equation
 - deviations from the rule: none
 - figure data: phase3b-solver/gap5_results.json
 - novelty hint: C
@@ -283,7 +337,7 @@ ledger keys introduced: about 70 (`ph12.*`, `fs.*`, `dt1.*`, `ph3b.*`, `oo3.*`, 
 - rule (verbatim): ""**π consistent**" if π lies inside the Δχ² ≤ 4s interval; "**π excluded**" otherwise."
 - result: next-phase/s2_b1_results.json
 - outcome: not supported
-- key numbers: best ratio, n = 2: `s2b1.n2.ratio` = 2.15 (4s interval 2.13–2.41); n = 1.5: `s2b1.n15.ratio` = 2.28 (2.16–2.37). A secondary minimum near 4.0 (report). π excluded
+- key numbers: best ratio, n = 2: `s2b1.n2.ratio` = 2.15 (4s interval 2.13–2.41); n = 1.5: `s2b1.n15.ratio` = 2.28 (2.16–2.37). Secondary minimum at g_c/a₀ = `s2b1.n2.second.ratio` (4.02), Δχ²/s = `s2b1.n2.second.dchi2s` (11). π excluded
 - deviations from the rule: none
 - figure data: next-phase/s2_b1_results.json /n=2.0/rows, /n=1.5/rows (g_c, a₀, ratio, Δχ²/s)
 - novelty hint: H/C
@@ -311,17 +365,18 @@ ledger keys introduced: about 70 (`ph12.*`, `fs.*`, `dt1.*`, `ph3b.*`, `oo3.*`, 
 
 ### X-SWITCHFIX: In-plane key and QUMOND field-equation variants (Chapter 13)
 - outcome: exploratory
-- finding: All 2.7–3.0% worse than point by point
+- finding: QUMOND variants `switchfix.c.rel` = +2.7% and `switchfix.d.rel` = +3.0% worse than point by point
 - result: phase3b-solver/SWITCH-FIX-EXPLORATORY-REPORT.md
 - erratum: none
 
 ### X-SHAPES: 15 interpolation shapes (Chapter 18)
 - outcome: exploratory
-- finding: None beats the current law on SPARC (best: RAR, +12 against a margin of 6). Cassini-passing shapes are 1,500–2,000 worse
+- finding: None beats the current law on SPARC (closest: McGaugh RAR, Δχ²/s = `shapes.rar.dchi2s` (12.2) against the 5.99 margin). Cassini-passing shapes are `shapes.cassini.lo`–`shapes.cassini.hi` (1,500–2,000) units of s worse
 - result: phase2-fT/SHAPES-EXPLORATION-REPORT.md
 - erratum: none
 
 ## Disclosures, deviations and errata
 - **SWEEP-B's in-sample n preference** (n ≈ 1.0–1.25) was superseded on unseen galaxies (GAP3-N) and by the Milky Way and Solar System (Chapter 16): n ≈ 1.5–3 is allowed.
-- **OO5-BENCH and SWEEP-B** each carry several rules in one card. Decide on splitting before the tally is computed.
+- **Split at the article agent's request** (one rule per card): OO5 → FE/EFE/N, with the MOND comparison not a test; SWEEP-B → GC/N; FS-C → POS/HEIGHT.
+- **PH12-ISOLATION** is a "measurement": no pass/fail prediction, counted separately.
 - **Two scales of χ²:** fixed-nuisance χ²/point (about 60) and profiled (about 5) must not be mixed in one comparison.

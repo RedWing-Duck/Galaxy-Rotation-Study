@@ -7,13 +7,14 @@ Card format (one per test, under '## Pre-registered results' or '## Exploratory 
   - scale: <...>
   - prereg: <path>            (exploratory cards: "none")
   - result: <path>
-  - outcome: <supported | not supported | not detected | cannot tell | blocked | exploratory>
+  - outcome: <supported | not supported | not detected | cannot tell | blocked | measurement | exploratory>
+    (measurement = a pre-registered measurement or classification with no pass/fail prediction; counted separately)
   - erratum: <none | text>
 Usage: python3 article/tools/build_test_registry.py"""
 import csv, glob, os, re, subprocess
 ROOT = subprocess.check_output(["git", "rev-parse", "--show-toplevel"], text=True).strip()
 OUT = os.path.join(ROOT, "article", "packets", "test-registry.csv")
-OUTCOMES = {"supported", "not supported", "not detected", "cannot tell", "blocked", "exploratory"}
+OUTCOMES = {"supported", "not supported", "not detected", "cannot tell", "blocked", "measurement", "exploratory"}
 
 
 def first(path):

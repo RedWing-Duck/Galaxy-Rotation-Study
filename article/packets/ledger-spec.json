@@ -660,7 +660,7 @@
  "p9.t2.m3.z": {
   "src": "results/results.json#/T2/M3/resid_median",
   "div": "results/results.json#/T2/M3/resid_se",
-  "sig": 2,
+  "sig": 3,
   "kind": "sigma",
   "test": "P9-T2"
  },
@@ -1397,5 +1397,493 @@
   "sig": 2,
   "kind": "measurement",
   "test": "FS-HEIGHTS2"
+ },
+ "mw.p9.m0.chi2nu": {
+  "src": "results/results.json#/T5/ou_B2/fits/M0/chi2_nu",
+  "sig": 3,
+  "kind": "fit",
+  "test": "P9-T5-MW"
+ },
+ "mw.p9.m0.bic": {
+  "src": "results/results.json#/T5/ou_B2/fits/M0/bic",
+  "sig": 4,
+  "kind": "fit",
+  "test": "P9-T5-MW"
+ },
+ "mw.p9.m1.chi2nu": {
+  "src": "results/results.json#/T5/ou_B2/fits/M1/chi2_nu",
+  "sig": 3,
+  "kind": "fit",
+  "test": "P9-T5-MW"
+ },
+ "mw.p9.m1.bic": {
+  "src": "results/results.json#/T5/ou_B2/fits/M1/bic",
+  "sig": 4,
+  "kind": "fit",
+  "test": "P9-T5-MW"
+ },
+ "mw.p9.m2sparc.chi2nu": {
+  "src": "results/results.json#/T5/ou_B2/fits/M2_sparc/chi2_nu",
+  "sig": 3,
+  "kind": "fit",
+  "test": "P9-T5-MW"
+ },
+ "mw.p9.m2sparc.bic": {
+  "src": "results/results.json#/T5/ou_B2/fits/M2_sparc/bic",
+  "sig": 4,
+  "kind": "fit",
+  "test": "P9-T5-MW"
+ },
+ "mw.p9.m2refit.chi2nu": {
+  "src": "results/results.json#/T5/ou_B2/fits/M2_refit/chi2_nu",
+  "sig": 3,
+  "kind": "fit",
+  "test": "P9-T5-MW"
+ },
+ "mw.p9.m2refit.bic": {
+  "src": "results/results.json#/T5/ou_B2/fits/M2_refit/bic",
+  "sig": 4,
+  "kind": "fit",
+  "test": "P9-T5-MW"
+ },
+ "mw.p9.m3sparc.chi2nu": {
+  "src": "results/results.json#/T5/ou_B2/fits/M3_sparc/chi2_nu",
+  "sig": 3,
+  "kind": "fit",
+  "test": "P9-T5-MW"
+ },
+ "mw.p9.m3sparc.bic": {
+  "src": "results/results.json#/T5/ou_B2/fits/M3_sparc/bic",
+  "sig": 4,
+  "kind": "fit",
+  "test": "P9-T5-MW"
+ },
+ "mw.p9.m3refit.chi2nu": {
+  "src": "results/results.json#/T5/ou_B2/fits/M3_refit/chi2_nu",
+  "sig": 3,
+  "kind": "fit",
+  "test": "P9-T5-MW"
+ },
+ "mw.p9.m3refit.bic": {
+  "src": "results/results.json#/T5/ou_B2/fits/M3_refit/bic",
+  "sig": 4,
+  "kind": "fit",
+  "test": "P9-T5-MW"
+ },
+ "mw.p9.m4.chi2nu": {
+  "src": "results/results.json#/T5/ou_B2/fits/M4/chi2_nu",
+  "sig": 3,
+  "kind": "fit",
+  "test": "P9-T5-MW"
+ },
+ "mw.p9.m4.bic": {
+  "src": "results/results.json#/T5/ou_B2/fits/M4/bic",
+  "sig": 4,
+  "kind": "fit",
+  "test": "P9-T5-MW"
+ },
+ "mw.p9.m5sparc.chi2nu": {
+  "src": "results/results.json#/T5/ou_B2/fits/M5_sparc/chi2_nu",
+  "sig": 3,
+  "kind": "fit",
+  "test": "P9-T5-MW"
+ },
+ "mw.p9.m5sparc.bic": {
+  "src": "results/results.json#/T5/ou_B2/fits/M5_sparc/bic",
+  "sig": 4,
+  "kind": "fit",
+  "test": "P9-T5-MW"
+ },
+ "mw.p9.m5refit.chi2nu": {
+  "src": "results/results.json#/T5/ou_B2/fits/M5_refit/chi2_nu",
+  "sig": 3,
+  "kind": "fit",
+  "test": "P9-T5-MW"
+ },
+ "mw.p9.m5refit.bic": {
+  "src": "results/results.json#/T5/ou_B2/fits/M5_refit/bic",
+  "sig": 4,
+  "kind": "fit",
+  "test": "P9-T5-MW"
+ },
+ "mw.p9.m1.a": {
+  "src": "results/results.json#/T5/ou_B2/fits/M1/p/a",
+  "unit": "kpc",
+  "sig": 3,
+  "kind": "fit",
+  "test": "P9-T5-MW"
+ },
+ "mw.p9.m1.halo_mass": {
+  "src": "WHERE-WE-ARE-NOW.md#re:finite-mass halo of ([0-9.]+)\u00d710\u00b9\u00b9",
+  "scale": 100000000000.0,
+  "unit": "Msun",
+  "sig": 2,
+  "kind": "fit",
+  "test": "P9-T5-MW"
+ },
+ "mw.drop.extra": {
+  "src": "explore/mw_inner22_results.json#/Ou 2024 B2 R<=22/extra",
+  "err": "explore/mw_inner22_results.json#/Ou 2024 B2 R<=22/extra_err",
+  "sig": 2,
+  "kind": "measurement",
+  "test": "X-MWDROP"
+ },
+ "mw.drop.pct": {
+  "src": "explore/mw_inner22_results.json#/Ou 2024 B2 R<=22/sparc_pct",
+  "unit": "\\percent",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "X-MWDROP"
+ },
+ "mw.drop.rstar": {
+  "src": "explore/mw_inner22_results.json#/Ou 2024 B2 R<=22/rstar",
+  "unit": "kpc",
+  "sig": 3,
+  "kind": "fit",
+  "test": "X-ESCAPE"
+ },
+ "mw.drop.pct_lo": {
+  "src": "report/phase9_passfail.md#re:Steepest ([0-9]+)\u2013[0-9]+%",
+  "unit": "\\percent",
+  "sig": 1,
+  "kind": "ratio",
+  "test": "X-MWDROP"
+ },
+ "mw.drop.pct_hi": {
+  "src": "report/phase9_passfail.md#re:Steepest [0-9]+\u2013([0-9]+)%",
+  "unit": "\\percent",
+  "sig": 1,
+  "kind": "ratio",
+  "test": "X-MWDROP"
+ },
+ "esc.nbeyond": {
+  "src": "explore/escape_point_results.json#/n_beyond",
+  "sig": 3,
+  "kind": "count",
+  "test": "X-ESCAPE"
+ },
+ "esc.chi2.rstar": {
+  "src": "WHERE-WE-ARE-NOW.md#re:dropoff at r\\* ([0-9]+);",
+  "sig": 3,
+  "kind": "fit",
+  "test": "X-ESCAPE"
+ },
+ "esc.chi2.mass": {
+  "src": "WHERE-WE-ARE-NOW.md#re:dropoff at 5\u00b7\u221a\\(G\u00b7M_b/a\u2080\\) ([0-9]+);",
+  "sig": 3,
+  "kind": "fit",
+  "test": "X-ESCAPE"
+ },
+ "esc.chi2.none": {
+  "src": "WHERE-WE-ARE-NOW.md#re:no dropoff ([0-9]+)\\.",
+  "sig": 2,
+  "kind": "fit",
+  "test": "X-ESCAPE"
+ },
+ "type.p": {
+  "src": "explore/by_type_results.json#/kruskal/p",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "X-TYPE"
+ },
+ "type.n": {
+  "src": "explore/by_type_results.json#/n",
+  "sig": 3,
+  "kind": "count",
+  "test": "X-TYPE"
+ },
+ "env.grouped.diff": {
+  "src": "phase10-time-data/PHASE10-ENVIRONMENT-REPORT.md#re:vs grouped \\(N_m \u2265 2\\) \\| 46 / 67 \\| -0.048 \\| -0.047 \\| ([+-][0-9.]+) \u00b1",
+  "err": "phase10-time-data/PHASE10-ENVIRONMENT-REPORT.md#re:vs grouped \\(N_m \u2265 2\\) \\| 46 / 67 \\| -0.048 \\| -0.047 \\| [+-][0-9.]+ \u00b1 ([0-9.]+)",
+  "sig": 2,
+  "kind": "measurement",
+  "test": "ENV-DROP"
+ },
+ "env.tidal.diff": {
+  "src": "phase10-time-data/PHASE10-ENVIRONMENT-REPORT.md#re:\\(median 10.23\\) \\| 43 / 42 \\| -0.018 \\| -0.052 \\| ([+-]?-?[0-9.]+) \u00b1",
+  "err": "phase10-time-data/PHASE10-ENVIRONMENT-REPORT.md#re:\\(median 10.23\\) \\| 43 / 42 \\| -0.018 \\| -0.052 \\| -?[0-9.]+ \u00b1 ([0-9.]+)",
+  "sig": 2,
+  "kind": "measurement",
+  "test": "ENV-DROP"
+ },
+ "env.n": {
+  "src": "phase10-time-data/PHASE10-ENVIRONMENT-REPORT.md#re:With an extra-drop value \\(\u2265 3 points beyond r\\*\\) and a group: \\*\\*([0-9]+)\\*\\*",
+  "sig": 3,
+  "kind": "count",
+  "test": "ENV-DROP"
+ },
+ "env.mw.extra": {
+  "src": "phase10-time-data/PHASE10-ENVIRONMENT-REPORT.md#re:its extra drop \\(([\u2212-][0-9.]+)\\)",
+  "sig": 2,
+  "kind": "measurement",
+  "test": "ENV-DROP"
+ },
+ "ph3a.n_explained": {
+  "src": "phase3a-efe/phase3a_results.json#/n_explained",
+  "sig": 1,
+  "kind": "count",
+  "test": "PH3A-EFE"
+ },
+ "ph3a.control.rel": {
+  "src": "phase3a-efe/phase3a_results.json#/control/rel_change",
+  "scale": 100,
+  "unit": "\\percent",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "PH3A-EFE"
+ },
+ "oo4.n_explained": {
+  "src": "phase3a-efe/onceover_4_results.json#/n_explained",
+  "sig": 1,
+  "kind": "count",
+  "test": "OO4-PRESSURE"
+ },
+ "mwt.a0": {
+  "src": "phase2-fT/mw_tension_results.json#/variants/Ou|B2/T1/a0",
+  "unit": "m.s^{-2}",
+  "sig": 3,
+  "kind": "fit",
+  "test": "MW-TENSION"
+ },
+ "mwt.z": {
+  "src": "phase2-fT/MW-TENSION-REPORT.md#re:\\*\\*Ou \\+ B2 \\(primary\\)\\*\\* \\| [^|]+\\| [^|]+\\| [^|]+\\| \\*\\*\\+([0-9.]+)\\*\\*",
+  "sig": 2,
+  "kind": "sigma",
+  "test": "MW-TENSION"
+ },
+ "dsph.n": {
+  "src": "phase2-fT/dwarfs_efe_results.json#/n",
+  "sig": 2,
+  "kind": "count",
+  "test": "DSPH-EFE"
+ },
+ "dsph.isolated": {
+  "src": "phase2-fT/dwarfs_efe_results.json#/median_ratio_isolated_published",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "DSPH-EFE"
+ },
+ "dsph.rule": {
+  "src": "phase2-fT/dwarfs_efe_results.json#/median_ratio_rule",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "DSPH-EFE"
+ },
+ "sw.mw.oucm.chi2nu": {
+  "src": "explore/switched_results.json#/mw/ou_CM/chi2_nu",
+  "sig": 3,
+  "kind": "fit",
+  "test": "SW-MW"
+ },
+ "sw.mw.jiaob2.chi2nu": {
+  "src": "explore/switched_results.json#/mw/jiao_B2/chi2_nu",
+  "sig": 3,
+  "kind": "fit",
+  "test": "SW-MW"
+ },
+ "fs.c.height.halo_closer": {
+  "src": "failure-set-classes/test_c_results.json#/switched bridge/C2/smooth_halo_closer",
+  "kind": "count",
+  "test": "FS-C-HEIGHT"
+ },
+ "fs.c.height.n": {
+  "src": "failure-set-classes/test_c_results.json#/switched bridge/C2/n",
+  "kind": "count",
+  "test": "FS-C-HEIGHT"
+ },
+ "fs.c.height.p": {
+  "src": "failure-set-classes/test_c_results.json#/switched bridge/C2/p_sign",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "FS-C-HEIGHT"
+ },
+ "fs.c2.halo_lo": {
+  "src": "failure-set-classes/test_c2_results.json#/simulations/smooth-halo truth/S/range95/0",
+  "sig": 2,
+  "kind": "prediction",
+  "test": "FS-HEIGHTS2"
+ },
+ "fs.c2.halo_hi": {
+  "src": "failure-set-classes/test_c2_results.json#/simulations/smooth-halo truth/S/range95/1",
+  "sig": 2,
+  "kind": "prediction",
+  "test": "FS-HEIGHTS2"
+ },
+ "ph3b.q2.pointwise.nabsent": {
+  "src": "phase3b-solver/phase3b_results.json#/Q2/real_pointwise/n_absent",
+  "kind": "count",
+  "test": "PH3B-Q2"
+ },
+ "ph3b.q2.pointwise.npred": {
+  "src": "phase3b-solver/phase3b_results.json#/Q2/real_pointwise/n_pred",
+  "kind": "count",
+  "test": "PH3B-Q2"
+ },
+ "ph3b.q2.pointwise.simhi": {
+  "src": "phase3b-solver/phase3b_results.json#/Q2/real_pointwise/sim95/1",
+  "kind": "count",
+  "test": "PH3B-Q2"
+ },
+ "ph3b.q2.full.nabsent": {
+  "src": "phase3b-solver/phase3b_results.json#/Q2/real_full/n_absent",
+  "kind": "count",
+  "test": "PH3B-Q2"
+ },
+ "ph3b.q2.full.npred": {
+  "src": "phase3b-solver/phase3b_results.json#/Q2/real_full/n_pred",
+  "kind": "count",
+  "test": "PH3B-Q2"
+ },
+ "ph3b.q2.full.simhi": {
+  "src": "phase3b-solver/phase3b_results.json#/Q2/real_full/sim95/1",
+  "kind": "count",
+  "test": "PH3B-Q2"
+ },
+ "gap5b.prefer": {
+  "src": "phase12b-sweep/GAPS-REPORT.md#re:\\| Profiled \\| [0-9.]+ \\| [0-9.]+ \\| \\*\\*\\+[0-9]+%\\*\\* [^|]+\\| ([0-9]+) of 134",
+  "kind": "count",
+  "test": "GAP5-FE"
+ },
+ "oo5.prof.prefer_l0": {
+  "src": "torsion-tests/ONCEOVER-5-REPORT.md#re:more galaxies prefer the working law \\(([0-9]+) of 153\\)",
+  "kind": "count",
+  "test": "OO5-BENCH"
+ },
+ "s2b1.n2.second.ratio": {
+  "src": "next-phase/s2_b1_results.json#/n=2.0/rows/6/ratio",
+  "sig": 3,
+  "kind": "fit",
+  "test": "S2-B1"
+ },
+ "s2b1.n2.second.dchi2s": {
+  "src": "next-phase/s2_b1_results.json#/n=2.0/rows/6/dchi2_over_s",
+  "sig": 2,
+  "kind": "fit",
+  "test": "S2-B1"
+ },
+ "ph12.h01.rho_lo": {
+  "src": "phase12-variable-isolation/PHASE12-VARIABLE-ISOLATION-REPORT.md#re:\\(\u03c1 = \\+([0-9.]+) to \\+[0-9.]+; the model",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "PH12-ISOLATION"
+ },
+ "ph12.h01.rho_hi": {
+  "src": "phase12-variable-isolation/PHASE12-VARIABLE-ISOLATION-REPORT.md#re:\\(\u03c1 = \\+[0-9.]+ to \\+([0-9.]+); the model",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "PH12-ISOLATION"
+ },
+ "shapes.rar.dchi2s": {
+  "src": "phase2-fT/SHAPES-EXPLORATION-REPORT.md#re:\\(McGaugh RAR\\) \\| [0-9.]+ \\| \\*\\*([0-9.]+)\\*\\* \\(closest\\)",
+  "sig": 3,
+  "kind": "fit",
+  "prereg": false,
+  "test": "X-SHAPES"
+ },
+ "shapes.cassini.lo": {
+  "src": "phase2-fT/SHAPES-EXPLORATION-REPORT.md#re:They fit SPARC ([0-9,]+)\u2013[0-9,]+ units",
+  "kind": "count",
+  "prereg": false,
+  "test": "X-SHAPES"
+ },
+ "shapes.cassini.hi": {
+  "src": "phase2-fT/SHAPES-EXPLORATION-REPORT.md#re:They fit SPARC [0-9,]+\u2013([0-9,]+) units",
+  "kind": "count",
+  "prereg": false,
+  "test": "X-SHAPES"
+ },
+ "switchfix.c.rel": {
+  "src": "phase3b-solver/SWITCH-FIX-EXPLORATORY-REPORT.md#re:\\| C: QUMOND, switch on the total Newtonian field \\| [0-9.]+ \\| \\+([0-9.]+)%",
+  "unit": "\\percent",
+  "sig": 2,
+  "kind": "ratio",
+  "prereg": false,
+  "test": "X-SWITCHFIX"
+ },
+ "switchfix.d.rel": {
+  "src": "phase3b-solver/SWITCH-FIX-EXPLORATORY-REPORT.md#re:\\| D: QUMOND, switch on the in-plane Newtonian field \\| [0-9.]+ \\| \\+([0-9.]+)%",
+  "unit": "\\percent",
+  "sig": 2,
+  "kind": "ratio",
+  "prereg": false,
+  "test": "X-SWITCHFIX"
+ },
+ "mog.published.chi2pt": {
+  "src": "explore/mog_results.json#/published/chi2_pt",
+  "sig": 3,
+  "kind": "fit",
+  "prereg": false,
+  "test": "X-MOG"
+ },
+ "mog.published.inner": {
+  "src": "explore/mog_results.json#/published/inner_resid",
+  "err": "explore/mog_results.json#/published/inner_se",
+  "unit": "km.s^{-1}",
+  "sig": 2,
+  "kind": "measurement",
+  "prereg": false,
+  "test": "X-MOG"
+ },
+ "mog.published.windows": {
+  "src": "explore/mog_results.json#/published/frac_windows",
+  "scale": 100,
+  "unit": "\\percent",
+  "sig": 2,
+  "kind": "ratio",
+  "prereg": false,
+  "test": "X-MOG"
+ },
+ "mog.refit.chi2pt": {
+  "src": "explore/mog_results.json#/refit/chi2_pt",
+  "sig": 3,
+  "kind": "fit",
+  "prereg": false,
+  "test": "X-MOG"
+ },
+ "mog.refit.inner": {
+  "src": "explore/mog_results.json#/refit/inner_resid",
+  "err": "explore/mog_results.json#/refit/inner_se",
+  "unit": "km.s^{-1}",
+  "sig": 2,
+  "kind": "measurement",
+  "prereg": false,
+  "test": "X-MOG"
+ },
+ "mog.refit.windows": {
+  "src": "explore/mog_results.json#/refit/frac_windows",
+  "scale": 100,
+  "unit": "\\percent",
+  "sig": 2,
+  "kind": "ratio",
+  "prereg": false,
+  "test": "X-MOG"
+ },
+ "mog.published.mw.chi2nu": {
+  "src": "explore/mog_results.json#/published/mw/ou_B2/chi2_nu",
+  "sig": 3,
+  "kind": "fit",
+  "prereg": false,
+  "test": "X-MOG"
+ },
+ "mog.published.mw.slope": {
+  "src": "explore/mog_results.json#/published/mw/ou_B2/outer_slope",
+  "sig": 2,
+  "kind": "fit",
+  "prereg": false,
+  "test": "X-MOG"
+ },
+ "mog.refit.mw.chi2nu": {
+  "src": "explore/mog_results.json#/refit/mw/ou_B2/chi2_nu",
+  "sig": 3,
+  "kind": "fit",
+  "prereg": false,
+  "test": "X-MOG"
+ },
+ "mog.refit.mw.slope": {
+  "src": "explore/mog_results.json#/refit/mw/ou_B2/outer_slope",
+  "sig": 2,
+  "kind": "fit",
+  "prereg": false,
+  "test": "X-MOG"
  }
 }

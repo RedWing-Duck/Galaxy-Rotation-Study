@@ -65,7 +65,7 @@ def build():
         rec = dict(value=v * sc)
         for f in ("err", "err_lo", "err_hi", "lo", "hi"):
             rec[f] = read(e[f])[0] * sc if f in e else None
-        rec.update(unit=e.get("unit", ""), sig=e.get("sig", 3), format=e.get("format", ""), kind=e.get("kind", ""), source=e["src"],
+        rec.update(unit=e.get("unit", ""), sig=e.get("sig", 3), format=e.get("format", "int" if e.get("kind") == "count" else ""), kind=e.get("kind", ""), source=e["src"],
                    commit=last_commit(path), prereg=e.get("prereg", True), test=e.get("test", ""))
         out[key] = rec
     return out

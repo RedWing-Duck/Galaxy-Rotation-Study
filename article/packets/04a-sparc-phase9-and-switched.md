@@ -261,7 +261,12 @@ ledger keys introduced: about 115 (`data.*`, `method.*`, `p9.*`, `br.*`, `sw.*`)
 - prereg: none
 - result: report/phase9_passfail.md
 - outcome: exploratory
-- key numbers: [report verdict: "Partial — passes inner boost and MW decline; fails SPARC overall"; numbers in `explore/mog*` — **request them if Table 3 needs them**]
+- key numbers (published constants / refitted held out):
+  - SPARC χ²/point: `mog.published.chi2pt` = 249 / `mog.refit.chi2pt` = 201 (fails against MOND's 59.6)
+  - inner boost: `mog.published.inner` / `mog.refit.inner` (passes)
+  - windows: `mog.published.windows` / `mog.refit.windows`
+  - Milky Way Ou B2 χ²_ν: `mog.published.mw.chi2nu` = 12.8 / `mog.refit.mw.chi2nu` = 1.90; outer slope `mog.refit.mw.slope` = −2.8 (the decline is reproduced when refitted)
+  - report verdict: "Partial — passes inner boost and MW decline; fails SPARC overall"
 - erratum: none
 
 ## Disclosures, deviations and errata
