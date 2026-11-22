@@ -38,7 +38,7 @@ def read(src):
         if not m: raise KeyError(f"regex not found in {path}: {sel[3:]}")
         return float(m.group(1).replace("−", "-").replace(",", "")), path
     agg = None
-    if "|" in sel: sel, agg = sel.split("|", 1)
+    if sel.rsplit("|", 1)[-1] in ("min", "max", "len", "sum") and "|" in sel: sel, agg = sel.rsplit("|", 1)
     obj = json.load(open(full))
     for part in [p for p in sel.split("/") if p]:
         part = part.replace("~1", "/").replace("~0", "~")

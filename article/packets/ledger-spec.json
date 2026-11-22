@@ -923,5 +923,479 @@
   "sig": 2,
   "kind": "prediction",
   "test": "SW-SOLAR"
+ },
+ "ph12.beta": {
+  "src": "phase12-variable-isolation/PHASE12-VARIABLE-ISOLATION-REPORT.md#re:\\*\\*Value:\\*\\* ([0-9.]+) \\(16",
+  "lo": "phase12-variable-isolation/PHASE12-VARIABLE-ISOLATION-REPORT.md#re:\\(16\u201384%: ([0-9.]+)\u2013",
+  "hi": "phase12-variable-isolation/PHASE12-VARIABLE-ISOLATION-REPORT.md#re:\\(16\u201384%: [0-9.]+\u2013([0-9.]+)\\)",
+  "sig": 3,
+  "kind": "fit",
+  "test": "PH12-ISOLATION"
+ },
+ "ph12.sw.a0_scatter": {
+  "src": "phase12-variable-isolation/PHASE12-VARIABLE-ISOLATION-REPORT.md#re:by ([0-9.]+) dex in a\u2080",
+  "unit": "dex",
+  "sig": 2,
+  "kind": "measurement",
+  "test": "PH12-ISOLATION"
+ },
+ "ph12.sw.gn_scatter": {
+  "src": "phase12-variable-isolation/PHASE12-VARIABLE-ISOLATION-REPORT.md#re:and ([0-9.]+) dex in g_N",
+  "unit": "dex",
+  "sig": 2,
+  "kind": "measurement",
+  "test": "PH12-ISOLATION"
+ },
+ "fs.a.nwin": {
+  "src": "failure-set-classes/test_a_results.json#/switched bridge|tol=9.0/n_windows",
+  "sig": 2,
+  "kind": "count",
+  "test": "FS-A"
+ },
+ "fs.a.frac_zone": {
+  "src": "failure-set-classes/FAILURE-SET-TESTS-REPORT.md#re:([0-9]+)% of 43 window components",
+  "unit": "\\percent",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "FS-A"
+ },
+ "fs.a.frac_chance": {
+  "src": "failure-set-classes/FAILURE-SET-TESTS-REPORT.md#re:against ([0-9]+)% expected by chance",
+  "unit": "\\percent",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "FS-A"
+ },
+ "fs.a.p": {
+  "src": "failure-set-classes/FAILURE-SET-TESTS-REPORT.md#re:expected by chance \\(p = ([0-9.]+)\\)",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "FS-A"
+ },
+ "fs.b.n": {
+  "src": "failure-set-classes/test_b_results.json#/n_classified_non_empty",
+  "sig": 2,
+  "kind": "count",
+  "test": "FS-B"
+ },
+ "fs.b.p": {
+  "src": "failure-set-classes/test_b_results.json#/overall/p_permutation",
+  "sig": 1,
+  "kind": "ratio",
+  "test": "FS-B"
+ },
+ "fs.b.p3.local_none": {
+  "src": "failure-set-classes/test_b_results.json#/P3/local_none",
+  "sig": 1,
+  "kind": "count",
+  "test": "FS-B"
+ },
+ "fs.b.p3.local_total": {
+  "src": "failure-set-classes/test_b_results.json#/P3/local_total",
+  "sig": 2,
+  "kind": "count",
+  "test": "FS-B"
+ },
+ "fs.b.p3.others_none": {
+  "src": "failure-set-classes/test_b_results.json#/P3/others_none",
+  "sig": 2,
+  "kind": "count",
+  "test": "FS-B"
+ },
+ "fs.b.p3.others_total": {
+  "src": "failure-set-classes/test_b_results.json#/P3/others_total",
+  "sig": 2,
+  "kind": "count",
+  "test": "FS-B"
+ },
+ "fs.c.matched": {
+  "src": "failure-set-classes/FAILURE-SET-TESTS-REPORT.md#re:\\*\\*Position: mirrored.\\*\\* .*?appear .*? ([0-9]+)% matched",
+  "unit": "\\percent",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "FS-C"
+ },
+ "fs.c.chance": {
+  "src": "failure-set-classes/FAILURE-SET-TESTS-REPORT.md#re:matched against ([0-9]+)% \\(p",
+  "unit": "\\percent",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "FS-C"
+ },
+ "fs.c.p": {
+  "src": "failure-set-classes/FAILURE-SET-TESTS-REPORT.md#re:matched against [0-9]+% \\(p = ([0-9.]+)\\)",
+  "sig": 1,
+  "kind": "ratio",
+  "test": "FS-C"
+ },
+ "fs.c2.pbp_lo": {
+  "src": "failure-set-classes/test_c2_results.json#/simulations/point-by-point truth/S/range95/0",
+  "sig": 2,
+  "kind": "prediction",
+  "test": "FS-HEIGHTS2"
+ },
+ "fs.c2.pbp_hi": {
+  "src": "failure-set-classes/test_c2_results.json#/simulations/point-by-point truth/S/range95/1",
+  "sig": 2,
+  "kind": "prediction",
+  "test": "FS-HEIGHTS2"
+ },
+ "dt1.n": {
+  "src": "decisive-tests/test1_results.json#/primary_all_SED/n",
+  "sig": 2,
+  "kind": "count",
+  "test": "DT1-LIGHT"
+ },
+ "dt1.mass.chi2gal": {
+  "src": "decisive-tests/test1_results.json#/primary_all_SED/rows/mass/chi2_gal",
+  "sig": 3,
+  "kind": "fit",
+  "test": "DT1-LIGHT"
+ },
+ "dt1.light.chi2gal": {
+  "src": "decisive-tests/test1_results.json#/primary_all_SED/rows/light/chi2_gal",
+  "sig": 3,
+  "kind": "fit",
+  "test": "DT1-LIGHT"
+ },
+ "dt1.mass.ratio": {
+  "src": "decisive-tests/test1_results.json#/primary_all_SED/rows/mass/median_ratio",
+  "sig": 3,
+  "kind": "ratio",
+  "test": "DT1-LIGHT"
+ },
+ "dt1.light.ratio": {
+  "src": "decisive-tests/test1_results.json#/primary_all_SED/rows/light/median_ratio",
+  "sig": 3,
+  "kind": "ratio",
+  "test": "DT1-LIGHT"
+ },
+ "dt1.alpha": {
+  "src": "decisive-tests/test1_results.json#/primary_all_SED/alpha_both_consts/alpha",
+  "lo": "decisive-tests/test1_results.json#/primary_all_SED/alpha_both_consts/ci95/0",
+  "hi": "decisive-tests/test1_results.json#/primary_all_SED/alpha_both_consts/ci95/1",
+  "sig": 2,
+  "kind": "fit",
+  "test": "DT1-LIGHT"
+ },
+ "dt1.fgas_median": {
+  "src": "decisive-tests/test1_results.json#/gas_fraction_median",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "DT1-LIGHT"
+ },
+ "ph3b.q1.n": {
+  "src": "phase3b-solver/phase3b_results.json#/Q1/n_galaxies",
+  "sig": 3,
+  "kind": "count",
+  "test": "PH3B-Q1"
+ },
+ "ph3b.q1.full": {
+  "src": "phase3b-solver/phase3b_results.json#/Q1/heldout_full",
+  "sig": 3,
+  "kind": "fit",
+  "test": "PH3B-Q1"
+ },
+ "ph3b.q1.pointwise": {
+  "src": "phase3b-solver/phase3b_results.json#/Q1/heldout_pointwise_same_subset",
+  "sig": 3,
+  "kind": "fit",
+  "test": "PH3B-Q1"
+ },
+ "ph3b.q1.rel": {
+  "src": "phase3b-solver/phase3b_results.json#/Q1/rel_change",
+  "scale": 100,
+  "unit": "\\percent",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "PH3B-Q1"
+ },
+ "ph3b.q2.n": {
+  "src": "phase3b-solver/phase3b_results.json#/Q2/n_galaxies",
+  "sig": 2,
+  "kind": "count",
+  "test": "PH3B-Q2"
+ },
+ "oo3.p_min": {
+  "src": "phase3b-solver/ONCEOVER-3-REPORT.md#re:p \u2265 ([0-9.]+)\\.",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "OO3-STRUCT"
+ },
+ "oo5.prof.fe.rel": {
+  "src": "torsion-tests/onceover_5_results.json#/comparisons/profiled/L6_vs_L0v1/rel",
+  "scale": 100,
+  "unit": "\\percent",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "OO5-BENCH"
+ },
+ "oo5.prof.fe.sig": {
+  "src": "torsion-tests/onceover_5_results.json#/comparisons/profiled/L6_vs_L0v1/sig",
+  "sig": 2,
+  "kind": "sigma",
+  "test": "OO5-BENCH"
+ },
+ "oo5.prof.efe.rel": {
+  "src": "torsion-tests/onceover_5_results.json#/comparisons/profiled/L5_vs_L0/rel",
+  "scale": 100,
+  "unit": "\\percent",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "OO5-BENCH"
+ },
+ "oo5.prof.efe.sig": {
+  "src": "torsion-tests/onceover_5_results.json#/comparisons/profiled/L5_vs_L0/sig",
+  "sig": 2,
+  "kind": "sigma",
+  "test": "OO5-BENCH"
+ },
+ "oo5.prof.rar.rel": {
+  "src": "torsion-tests/onceover_5_results.json#/comparisons/profiled/L3_vs_L0/rel",
+  "scale": 100,
+  "unit": "\\percent",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "OO5-BENCH"
+ },
+ "oo5.prof.rar.sig": {
+  "src": "torsion-tests/onceover_5_results.json#/comparisons/profiled/L3_vs_L0/sig",
+  "sig": 2,
+  "kind": "sigma",
+  "test": "OO5-BENCH"
+ },
+ "oo5.prof.simple.rel": {
+  "src": "torsion-tests/onceover_5_results.json#/comparisons/profiled/L4_vs_L0/rel",
+  "scale": 100,
+  "unit": "\\percent",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "OO5-BENCH"
+ },
+ "oo5.prof.simple.sig": {
+  "src": "torsion-tests/onceover_5_results.json#/comparisons/profiled/L4_vs_L0/sig",
+  "sig": 2,
+  "kind": "sigma",
+  "test": "OO5-BENCH"
+ },
+ "oo5.prof.n4.rel": {
+  "src": "torsion-tests/onceover_5_results.json#/comparisons/profiled/L1_vs_L0/rel",
+  "scale": 100,
+  "unit": "\\percent",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "OO5-BENCH"
+ },
+ "oo5.prof.n4.sig": {
+  "src": "torsion-tests/onceover_5_results.json#/comparisons/profiled/L1_vs_L0/sig",
+  "sig": 2,
+  "kind": "sigma",
+  "test": "OO5-BENCH"
+ },
+ "oo5.prof.nfree.rel": {
+  "src": "torsion-tests/onceover_5_results.json#/comparisons/profiled/L2_vs_L0/rel",
+  "scale": 100,
+  "unit": "\\percent",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "OO5-BENCH"
+ },
+ "oo5.prof.nfree.sig": {
+  "src": "torsion-tests/onceover_5_results.json#/comparisons/profiled/L2_vs_L0/sig",
+  "sig": 2,
+  "kind": "sigma",
+  "test": "OO5-BENCH"
+ },
+ "oo5.prof.fe.signp": {
+  "src": "torsion-tests/onceover_5_results.json#/comparisons/profiled/L6_vs_L0v1/sign_p",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "OO5-BENCH"
+ },
+ "oo5.prof.nfree": {
+  "src": "torsion-tests/onceover_5_results.json#/comparisons/profiled/readings/L2_steepness",
+  "sig": 2,
+  "kind": "fit",
+  "test": "OO5-BENCH"
+ },
+ "oo5.fixed.l0": {
+  "src": "torsion-tests/onceover_5_results.json#/scores/L0|fixed/heldout_chi2_pt",
+  "sig": 3,
+  "kind": "fit",
+  "test": "OO5-BENCH"
+ },
+ "oo5.prof.l0": {
+  "src": "torsion-tests/onceover_5_results.json#/scores/L0|profiled/heldout_chi2_pt",
+  "sig": 3,
+  "kind": "fit",
+  "test": "OO5-BENCH"
+ },
+ "oo5.prof.l3": {
+  "src": "torsion-tests/onceover_5_results.json#/scores/L3|profiled/heldout_chi2_pt",
+  "sig": 3,
+  "kind": "fit",
+  "test": "OO5-BENCH"
+ },
+ "sweep.a.sigma": {
+  "src": "phase12b-sweep/sweep_results.json#/A_profiled/sigma_int",
+  "lo": "phase12b-sweep/sweep_results.json#/A_profiled/ci95/0",
+  "hi": "phase12b-sweep/sweep_results.json#/A_profiled/ci95/1",
+  "unit": "dex",
+  "sig": 2,
+  "kind": "fit",
+  "test": "SWEEP-A"
+ },
+ "sweep.a.a0": {
+  "src": "phase12b-sweep/sweep_results.json#/A_profiled/a0_SI",
+  "unit": "m.s^{-2}",
+  "sig": 3,
+  "kind": "fit",
+  "test": "SWEEP-A"
+ },
+ "sweep.b.gc": {
+  "src": "phase12b-sweep/sweep_results.json#/B/best_gc_SI",
+  "unit": "m.s^{-2}",
+  "sig": 2,
+  "kind": "fit",
+  "test": "SWEEP-B"
+ },
+ "sweep.b.n": {
+  "src": "phase12b-sweep/sweep_results.json#/B/best_n",
+  "sig": 2,
+  "kind": "fit",
+  "test": "SWEEP-B"
+ },
+ "sweep.b.a0": {
+  "src": "phase12b-sweep/sweep_results.json#/B/best_a0_SI",
+  "unit": "m.s^{-2}",
+  "sig": 3,
+  "kind": "fit",
+  "test": "SWEEP-B"
+ },
+ "gap1.full": {
+  "src": "phase12b-sweep/gaps_1_2_results.json#/real/full",
+  "unit": "dex",
+  "sig": 2,
+  "kind": "fit",
+  "test": "GAP1-A0"
+ },
+ "gap1.gasrich": {
+  "src": "phase12b-sweep/gaps_1_2_results.json#/real/gas_rich",
+  "lo": "phase12b-sweep/gaps_1_2_results.json#/real/gas_rich_ci95/0",
+  "hi": "phase12b-sweep/gaps_1_2_results.json#/real/gas_rich_ci95/1",
+  "unit": "dex",
+  "sig": 2,
+  "kind": "fit",
+  "test": "GAP1-A0"
+ },
+ "gap1.star": {
+  "src": "phase12b-sweep/gaps_1_2_results.json#/real/star_dominated",
+  "lo": "phase12b-sweep/gaps_1_2_results.json#/real/star_ci95/0",
+  "hi": "phase12b-sweep/gaps_1_2_results.json#/real/star_ci95/1",
+  "unit": "dex",
+  "sig": 2,
+  "kind": "fit",
+  "test": "GAP1-A0"
+ },
+ "gap1.n_gasrich": {
+  "src": "phase12b-sweep/gaps_1_2_results.json#/real/n_gas_rich",
+  "sig": 2,
+  "kind": "count",
+  "test": "GAP1-A0"
+ },
+ "gap3.n125.rel": {
+  "src": "phase12b-sweep/gaps_3_4_results.json#/n1.25_vs_n2/rel",
+  "scale": 100,
+  "unit": "\\percent",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "GAP3-N"
+ },
+ "gap3.n125.diff": {
+  "src": "phase12b-sweep/gaps_3_4_results.json#/n1.25_vs_n2/diff",
+  "lo": "phase12b-sweep/gaps_3_4_results.json#/n1.25_vs_n2/ci95/0",
+  "hi": "phase12b-sweep/gaps_3_4_results.json#/n1.25_vs_n2/ci95/1",
+  "sig": 2,
+  "kind": "fit",
+  "test": "GAP3-N"
+ },
+ "gap3.n2.heldout": {
+  "src": "phase12b-sweep/gaps_3_4_results.json#/2.0/heldout",
+  "sig": 3,
+  "kind": "fit",
+  "test": "GAP3-N"
+ },
+ "gap3.n125.heldout": {
+  "src": "phase12b-sweep/gaps_3_4_results.json#/1.25/heldout",
+  "sig": 3,
+  "kind": "fit",
+  "test": "GAP3-N"
+ },
+ "gap3.rar.heldout": {
+  "src": "phase12b-sweep/gaps_3_4_results.json#/RAR/heldout",
+  "sig": 3,
+  "kind": "fit",
+  "test": "GAP3-N"
+ },
+ "gap5b.rel": {
+  "src": "phase12b-sweep/GAPS-REPORT.md#re:\\| Profiled \\| [0-9.]+ \\| [0-9.]+ \\| \\*\\*\\+([0-9]+)%\\*\\*",
+  "unit": "\\percent",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "GAP5-FE"
+ },
+ "b1.x2": {
+  "src": "next-phase/b1_results.json#/dchi2_over_s_vs_X1/X2 mean enclosed density",
+  "sig": 3,
+  "kind": "sigma",
+  "test": "B1-SWITCHVAR"
+ },
+ "b1.x3": {
+  "src": "next-phase/b1_results.json#/dchi2_over_s_vs_X1/X3 local shell density",
+  "sig": 3,
+  "kind": "sigma",
+  "test": "B1-SWITCHVAR"
+ },
+ "b1.x4": {
+  "src": "next-phase/b1_results.json#/dchi2_over_s_vs_X1/X4 potential depth",
+  "sig": 3,
+  "kind": "sigma",
+  "test": "B1-SWITCHVAR"
+ },
+ "s2b1.n2.ratio": {
+  "src": "next-phase/s2_b1_results.json#/n=2.0/rows/1/ratio",
+  "lo": "next-phase/s2_b1_results.json#/n=2.0/ratio_interval_4s/0",
+  "hi": "next-phase/s2_b1_results.json#/n=2.0/ratio_interval_4s/1",
+  "sig": 3,
+  "kind": "fit",
+  "test": "S2-B1"
+ },
+ "s2b1.n15.ratio": {
+  "src": "next-phase/s2_b1_results.json#/n=1.5/rows/2/ratio",
+  "lo": "next-phase/s2_b1_results.json#/n=1.5/ratio_interval_4s/0",
+  "hi": "next-phase/s2_b1_results.json#/n=1.5/ratio_interval_4s/1",
+  "sig": 3,
+  "kind": "fit",
+  "test": "S2-B1"
+ },
+ "s2b1.n2.best_a0": {
+  "src": "next-phase/s2_b1_results.json#/n=2.0/rows/1/a0",
+  "unit": "m.s^{-2}",
+  "sig": 2,
+  "kind": "fit",
+  "test": "S2-B1"
+ },
+ "s2b1.n2.best_gc": {
+  "src": "next-phase/s2_b1_results.json#/n=2.0/rows/1/gc",
+  "unit": "m.s^{-2}",
+  "sig": 3,
+  "kind": "fit",
+  "test": "S2-B1"
+ },
+ "fs.c2.s": {
+  "src": "failure-set-classes/test_c2_results.json#/real_b2/S",
+  "sig": 2,
+  "kind": "measurement",
+  "test": "FS-HEIGHTS2"
  }
 }

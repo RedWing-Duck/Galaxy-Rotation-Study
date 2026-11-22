@@ -29,3 +29,10 @@
   boxrule=0.4pt,arc=1mm,fonttitle=\bfseries\small,title={#1}}
 % --- review flags (must be gone before release; check_draft.py greps for them) ---
 \newcommand{\pending}[1]{\textcolor{BrickRed}{[#1]}}
+% --- test IDs and verbatim pre-registered rules ---
+% \testid{P9-T2}: study test ID (resolves to Appendix A row). \prerule{..}: a rule quoted VERBATIM from its
+% pre-registration file; numbers inside are exempt from the ledger check but check_draft.py must find the
+% quoted text (modulo LaTeX markup) in the named pre-registration file.
+\newcommand{\testid}[1]{\textsf{\small #1}}
+\newcommand{\prerule}[1]{\textit{``#1''}}
+\newcommand{\sigmaunit}{\,\sigma}

@@ -1,1 +1,85 @@
-% 05-rotation -- placeholder (Phase C will fill this; no prose yet)
+% 05-rotation.tex -- Section 5 (article agent). DRAFT. Sources: packet 04a (cards P9-*, BR-*, SW-*).
+% Every number is a ledger macro; quoted rules are verbatim from PREREGISTRATION.md (\prerule).
+% Sec. 5.2-5.5 follow after packet 04b.
+
+This section reports the tests on disk-galaxy rotation curves, in the order in which they were run: first the original helix laws (\cref{sec:rot:helix}), then the switched working law that replaced them (\cref{sec:rot:switched}). Throughout, $v_b$ is the circular speed produced by the visible matter alone (stars and gas, \cref{eq:vb}), and $\gN = v_b^2/r$ is the corresponding Newtonian acceleration.
+
+\subsection{The original helix laws}\label{sec:rot:helix}
+
+\paragraph{Set-up.}
+The first round of tests (``Phase~9'') compared six models on the same \val{data.sparc.ngal} SPARC galaxies (\val{data.sparc.npts} radial points), with the same baryons and errors for all (\cref{tab:benchmark}):
+visible matter only (M0);
+the constant-pitch helix law H-01 (M1, \cref{eq:h01}), fitted galaxy by galaxy;
+the worldline law H-01W with one universal flow speed $v_0$ (M2, \cref{eq:h01w});
+H-01W with the Tully--Fisher scaling $v_0=(G M_b a_0)^{1/4}$ (M3, \cref{eq:m3});
+an NFW dark-matter halo (M4, \cref{eq:nfw}), fitted galaxy by galaxy;
+and MOND in its radial-acceleration-relation form (M5, \cref{eq:rar}).
+The primary run (Run~A) fixes the stellar mass-to-light ratios at $\Ups_d=\val{method.ups.disk}$ and $\Ups_b=\val{method.ups.bulge}$; Run~B lets them vary per galaxy under a shared prior (\cref{sec:methods:fitting}).
+The universal constants of M2, M3 and M5 were estimated by \val{method.cv.folds}-fold cross-validation by galaxy, so every galaxy is scored once with constants it did not help to fit.
+Before any real data were read, the pipeline was required to recover the injected models in mock galaxies; all \val{p9.pipeline.mocks} mocks passed (\testid{P9-PIPE}).
+
+The pre-registered outcome rule for the worldline law was a conjunction of four conditions:
+\prerule{\emph{Observational candidate} if the held-out $\chi^2$/point of M2 or M3 is within 20\,\% of M5 (MOND), T2 passes, T3 slope is consistent with 4 at 2$\sigma$, and T4 persistent-window fraction is not higher than M5's by more than 10 percentage points.}
+We report each condition, and the separate test of the constant-pitch shape, in turn.
+
+\paragraph{The always-on inner boost (T2).}
+H-01W adds a speed-dependent pull that does not switch off where visible matter dominates: there, \cref{eq:h01w} gives $v\approx v_b+v_0/2$.
+The test used the \val{p9.t2.npts} points (in \val{p9.t2.ngal} galaxies) where the baryonic acceleration exceeds \val{method.t2.factor}~times \valu{method.t2.a0std}, and compared the observed excess $\Delta=v_{\rm obs}-v_b$ with each model's prediction.
+The rule was \prerule{\emph{H-01W fails T2} if the median (observed $\Delta$ $-$ predicted $\Delta$) is negative by more than 3 standard errors.}
+The observed median excess is \valpmu{p9.t2.obs}, consistent with no boost.
+M3 predicts \valu{p9.t2.m3.pred}, leaving a residual of \valpmu{p9.t2.m3.resid} ($z=\val{p9.t2.m3.z}$);
+M2 predicts \valu{p9.t2.m2.pred}, residual \valpmu{p9.t2.m2.resid} ($z=\val{p9.t2.m2.z}$).
+MOND's residual is \valpmu{p9.t2.m5.resid} ($z=\val{p9.t2.m5.z}$).
+The always-on boost is therefore \notsupported\ (\testid{P9-T2}; \cref{fig:innerboost}).
+
+\paragraph{The constant-pitch peak (T1).}
+H-01 predicts that the excess $E(r)=v^2-v_b^2$ (\cref{eq:h01}) rises to a single peak at $r=\ell$ and then falls, so that every threshold below the peak is crossed on one interval $(r_-,r_+)$ with $r_-r_+=\ell^2$.
+The rule was \prerule{\emph{Signature present} if $\geq$ 50\,\% of galaxies show a single closed peak with $r_-r_+$ constant to 30\,\% over $\geq$ 3 thresholds \textbf{and} the median outer slope $< -0.3$.}
+The fraction of galaxies with the signature is \val{p9.t1.frac_signature}.
+The median outer logarithmic slope of $E$ is $+\val{p9.t1.median_outer_slope}$ over the \val{p9.t1.n_slope} galaxies where it can be measured, so $E$ is still rising, not falling, in the outer parts. A fraction \val{p9.t1.frac_single_all} of galaxies show a single window at every threshold, but no galaxy shows a closed peak whose product $r_-r_+$ stays constant to the required precision over three or more thresholds.
+The constant-pitch signature is \notsupported\ (\testid{P9-T1}).
+
+\paragraph{The Tully--Fisher relation (T3).}
+M3 requires the baryonic Tully--Fisher slope to be~4.
+An orthogonal fit of $\log M_b$ on $\log V_{\rm flat}$ for the \val{p9.t3.n} galaxies with a measured flat speed gives a slope of \valpm{p9.t3.slope} (bootstrap error), which is not consistent with~4 at $2\sigma$: this condition is \notsupported\ (\testid{P9-T3}).
+The predicted flat speeds tell a different story.
+At the standard $a_0=\valu{method.t2.a0std}$, the scatter of the observed $V_{\rm flat}$ about the M3 prediction is \valu{p9.t3.rms.m3_at_a0_std}, as small as MOND's (\valu{p9.t3.rms.m5}); at the $a_0$ fitted to the whole curves it is \valu{p9.t3.rms.m3}, and for M2, which has no mass dependence, it is \valu{p9.t3.rms.m2}.
+So the Tully--Fisher scaling built into M3 predicts flat speeds well at the usual acceleration scale, even though the slope fitted to the data departs from~4; the baryonic Tully--Fisher relation itself is well established \parencite{McGaugh2000,Lelli2016btfr}.
+
+\paragraph{Persistent misfits (T4).}
+A persistent window is a run of at least two adjacent points that the model misses at every tolerance up to $3\sigma$.
+The share of galaxies with at least one such window is \val{p9.t4.m3.frac}\,\% for M3 and \val{p9.t4.m2.frac}\,\% for M2, against \val{p9.t4.m5.frac}\,\% for MOND, so the condition (no more than \val{method.check4.pp} percentage points above MOND) is \notsupported\ (\testid{P9-T4}).
+For context, the per-galaxy fits M1 and M4 leave persistent windows in \val{p9.t4.m1.frac}\,\% and \val{p9.t4.m4.frac}\,\% of galaxies, and visible matter alone in \val{p9.t4.m0.frac}\,\%.
+
+\paragraph{Prediction of unseen galaxies.}
+On held-out galaxies the worldline laws score $\chi^2$/point $=\val{p9.runa.m3.chi2pt}$ (M3) and \val{p9.runa.m2.chi2pt} (M2), against \val{p9.runa.m5.chi2pt} for MOND (\cref{tab:benchmark}); the condition (within \val{method.check1.pct}\,\% of MOND) is \notsupported\ (\testid{P9-HELDOUT}).
+Run~B, with free mass-to-light ratios, keeps the same order (M3 \val{p9.runb.m3.chi2pt}, MOND \val{p9.runb.m5.chi2pt}).
+The fitted constants are $v_0=\valu{p9.runa.m2.v0}$ for M2 and $a_0=\valu{p9.runa.m3.a0}$ for M3, the latter well below MOND's fitted $a_0=\valu{p9.runa.m5.a0}$.
+The galaxy-by-galaxy fits M1 (\val{p9.runa.m1.chi2pt}) and M4 (\val{p9.runa.m4.chi2pt}) fit far better, but they are not predictions: with two free constants per galaxy, the constant-pitch excess acts as a flexible extra mass profile, so its per-galaxy fit quality does not test the helix picture.
+
+\paragraph{Outcome.}
+All four conditions of the pre-registered outcome rule fail, and so does the constant-pitch shape: the original helix laws are a failed candidate in the sense defined before the data were read.
+The one ingredient that survives is the Tully--Fisher scaling of the flat speed at the standard acceleration scale, which these laws share with MOND.
+
+\begin{table}[t]
+\centering
+\caption{Phase~9 rotation-curve benchmark on SPARC (Run~A, fixed mass-to-light ratios). Held-out models (M2, M3, M5) are scored on galaxies not used to fit their universal constants; M1 and M4 are fitted galaxy by galaxy and are shown for context. Windows: share of galaxies with at least one persistent misfit window (T4). BIC wins: number of galaxies where the model has the lowest BIC.}
+\label{tab:benchmark}
+\begin{tabular}{llrrrr}
+\toprule
+ID & Model & $\chi^2$/point & median $\chi^2_\nu$ & windows (\%) & BIC wins\\
+\midrule
+M0 & Visible matter only & \val{p9.runa.m0.chi2pt} & \val{p9.runa.m0.medchi2nu} & \val{p9.t4.m0.frac} & \val{p9.runa.m0.bicwins}\\
+M1 & Constant pitch H-01 (per galaxy) & \val{p9.runa.m1.chi2pt} & \val{p9.runa.m1.medchi2nu} & \val{p9.t4.m1.frac} & \val{p9.runa.m1.bicwins}\\
+M2 & Worldline H-01W, universal $v_0$ & \val{p9.runa.m2.chi2pt} & \val{p9.runa.m2.medchi2nu} & \val{p9.t4.m2.frac} & \val{p9.runa.m2.bicwins}\\
+M3 & H-01W with $v_0=(GM_ba_0)^{1/4}$ & \val{p9.runa.m3.chi2pt} & \val{p9.runa.m3.medchi2nu} & \val{p9.t4.m3.frac} & \val{p9.runa.m3.bicwins}\\
+M4 & NFW halo (per galaxy) & \val{p9.runa.m4.chi2pt} & \val{p9.runa.m4.medchi2nu} & \val{p9.t4.m4.frac} & \val{p9.runa.m4.bicwins}\\
+M5 & MOND (RAR form) & \val{p9.runa.m5.chi2pt} & \val{p9.runa.m5.medchi2nu} & \val{p9.t4.m5.frac} & \val{p9.runa.m5.bicwins}\\
+\midrule
+SW & Switched working law (\cref{sec:rot:switched}) & \val{sw.chi2pt} & \val{sw.medchi2nu} & \val{sw.windows} & ---\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{The switched working law}\label{sec:rot:switched}
+\pending{Drafted after packet 04b: bridge (BR-SPARC), switched law (SW-*), and the Chapter 8--22 SPARC tests.}
