@@ -88,8 +88,8 @@ RT2-SETTLE,Disk central pulls pile up at the switch-off scale g_c (Russell's bal
 RT3-CANCEL,"In counter-rotating disks the effect is proportional to the imbalance, so evenly matched disks cancel.",model-claim,,
 RT4-BALANCE,Handedness appears in growing or decaying (out-of-balance) galaxies.,model-claim,,
 TA-TORSION,"The switch written as linear in teleparallel torsion (equivalent to n = 2) fits held-out galaxies at least as well as the alternatives tested (the T-squared form, free n, total-field torsion).",model-claim,,Please confirm what 'M0' is in A-PREREGISTRATION.md and that 'supported' refers to this hypothesis. Not distinguished once nuisance is profiled (OO5-N).
-TC-GRADROT,Pre-registered derivation of what a gradient-aligned-with-rotation handed term does to orbits.,measurement,,
-PH14-8D,Pre-registered derivation of whether John's 8D motor-model planes change the rotating plane's speed.,measurement,,The prediction stated in advance was exactly zero change.
+TC-GRADROT,Pre-registered derivation of what a gradient-aligned-with-rotation handed term does to orbits.,derivation,,
+PH14-8D,Pre-registered derivation of whether John's 8D motor-model planes change the rotating plane's speed.,derivation,,The prediction stated in advance was exactly zero change.
 TIMED-SIGNAL,,exploratory,,
 X-BOTT,,exploratory,,
 X-PIPPITCH,,exploratory,,
@@ -124,11 +124,11 @@ LENS-DISK,The working law predicts galaxy-galaxy lensing around disk-like lenses
 LIGHT-ETA,Light bends like matter falls for the extra pull (lensing efficiency consistent with one and well above zero).,model-claim,,
 LIGHT-TYPE,The early-type lensing excess also appears in rotation curves (the same type dependence in both).,effect,,The report calls this fragile.
 WB-OWNPULL,Wide binaries follow the law on their own internal pull alone (compatible with the published results).,model-claim,**Compatible** with a quantitative published value if the prediction lies within 2σ of it (statistical and systematic errors in quadrature; asymmetric errors on the relevant side).,
-STEPS13-MATTER,A helix field acting on matter only can produce the observed lensing.,model-claim,,
+STEPS13-MATTER,A helix field acting on matter only can produce the observed lensing.,derivation,,
 STEPS13-SCALE,Reported ratios of a0 and g_c to the cosmic acceleration scale cH0 (no pass/fail).,measurement,"**Status:** these are reported numbers, not tests. The constants were fitted today, so a match is a coincidence until step 4.",
-STEP2-FRAME,The cosmic background can serve as the f(T) reference frame through the vector-torsion invariant (gate passes).,model-claim,,"Later superseded: bound systems need no reference (step 4c), and the switch must use T (packet 08)."
+STEP2-FRAME,The cosmic background can serve as the f(T) reference frame through the vector-torsion invariant (gate passes).,derivation,,"Later superseded: bound systems need no reference (step 4c), and the switch must use T (packet 08)."
 HZ-A0,The constants a0 and g_c grow with the expansion rate H(z).,model-claim,,
-LAMBDA-REF,The cosmic reference can be the time-independent Lambda part of the expansion rate (gate passes).,model-claim,,
+LAMBDA-REF,The cosmic reference can be the time-independent Lambda part of the expansion rate (gate passes).,derivation,,
 LINEUP-O4,"Ordered motion or rotation ('lining up', options O2/O3) sets the strength of the extra pull.",model-claim,**Survivors of step 6:** options not excluded on any item.,"Option O4 survives conditionally; report as a note, not a card."
 CMB-FRAME,Motion relative to the cosmic microwave background affects a0.,model-claim,"| **An effect** | either p < 0.005 (two tests, Bonferroni-corrected 0.01) |",
 EDGE-LENS,The extra pull switches off at a galaxy's bound-region edge.,model-claim,,
@@ -141,3 +141,43 @@ STEEP-CASSINI,A steeper or shifted switch rescues the AQUAL form: it passes Cass
 L1-LOCAL,"A local force law (the system version D2) satisfies all requirements: Solar System, dwarfs and galaxies in outside fields.",model-claim,"| **D2 survives L1** | passes R3 and R4, and is not worse on R6 and R9. R5 reported per camp |",
 LOOP-A,Loophole (a): the galaxies-in-outside-fields requirement passes if Chae's environment field is the full outside pull.,alternative,,
 LOOP-B,"Loophole (b): the dwarf failure comes from systems out of equilibrium, so equilibrium-safe dwarfs pass the dwarf requirement.",alternative,| **Loophole (b) holds** | factor ≤ 1.5 on the clean subset. The R6 failure then comes from systems likely out of equilibrium |,The report notes the cut is partly circular.
+W-RULE,"The whole-field rule W meets the measured local requirements (conservation, Cassini, planets, SPARC in environments; dwarfs not worse on the clean subset).",model-claim,"| **W survives the measured requirements** | P1, P2, P3 and P6 (W-Q) pass, and P5 is not worse on the clean subset. P4 reported per camp |",Survives as a rule; later fails S2-B2 and S2-B5 (stage 3 decision).
+R8-1-LG,Rule W explains the Local Group's turnaround radius.,model-claim,,
+R8-2-LENS,Rule W is consistent with weak lensing around isolated galaxies.,model-claim,,
+R8-3-EXP,The candidate f(T) can stand in for dark matter in the cosmic expansion.,model-claim,,
+R8-4-CLUSTERS,The law predicts galaxy-cluster masses without missing mass.,model-claim,,
+R8-5-GROWTH,The candidate f(T) grows structure without dark matter (at least half of the dark-matter growth).,model-claim,,
+R8-5B-CMB,The candidate f(T) without dark matter fits the Planck temperature spectrum (not excluded relative to Lambda-CDM).,model-claim,**excluded** if Δχ² (baryons only − ΛCDM) > 100;,
+L3-ISO,"The weak-pull wide-binary boost is isotropic (rule W or Newton favoured over the direction-dependent AQUAL boost), first sample.",model-claim,| **Not decisive** | both ≤ 2 |,Errata disclosure on the card (data step before mocks).
+L3B-ISO,"The weak-pull wide-binary boost is isotropic (rule W or Newton favoured over the direction-dependent AQUAL boost), larger sample.",model-claim,"isotropic favoured, AQUAL favoured, not decisive, or neither, as defined in `L3-PREREGISTRATION.md`.",Weakly; with profiled constants not decisive. Hidden triples not modelled.
+E4-BUDGET,The extra mass of bound structures (galaxies only) can supply the missing cosmic matter.,model-claim,,
+E4B-BUDGET,"With the baryon census, the extra mass of bound structures can supply the missing cosmic matter.",model-claim,,"On the line; refined by S2-B4, which does not hold."
+E5-MASK,There is a density window in which a twist-made cosmic repulsion can be masked (place-based masking).,model-claim,"""**window exists**"" if the lowest attraction density exceeds the cosmic mean by at least a factor of 3 (room for a threshold between them);
+- ""**no window**"" if any attraction region is at or below about 3× the cosmic mean.",
+HEAT-SCREEN,A density-to-temperature ratio separates the regions that must stay ordinary from those that need extra attraction (the idea passes the screen).,model-claim,"| **Separation** | **""ρ/T separates O from A""** | every O value is above every A value, or every O value is below every A value. The gap is reported in decades |",A screen only: 'supported' means not excluded; B1-SWITCHVAR later chose acceleration.
+CHAM-MASK,Chameleon-type masking (by body or ambient density) has a window that can help.,model-claim,,
+A3-HT,Re-reading of the H(z) test: is a0 tied to today's changing expansion rate or to the constant Lambda rate?,measurement,"**Reading rule (fixed now):** a version is ""excluded"" if step 4 excludes its p at more than 3σ in *both* the primary test and the trend-only test (the one immune to any constant calibration error); ""consistent"" if within 2σ in both.",Recommend outcome 'measurement' (not independent of HZ-A0).
+A2-COINC,The closeness of a0 to c H_Lambda / 2 pi is surprising (chance probability below the pre-registered threshold).,model-claim,"""**not surprising**"" if the chance probability of a ±3% match is above 0.10;
+- ""**mildly surprising**"" for 0.01–0.10;
+- ""**surprising**"" below 0.01.",
+B3-GC,"With catalogue mass-to-light ratios, globular clusters favour the acceleration switch of the working law over a density switch.",model-claim,"| **Acceleration switch favoured** | rms_A < rms_D, with the bootstrap 95% interval of (rms_D − rms_A) above 0 |","Please confirm the hypothesis; the card's key result is 'catalogue M/L favoured Newton', and the conclusion is marked overstated (B3b)."
+B3B-GC,Direct fits to the diffuse globular clusters' measured spreads discriminate between the law and Newton.,model-claim,,
+S2-B2,The wide-binary relative boost at low pull is as large as rule W predicts.,model-claim,,
+S2-B3,A single lensing efficiency of the extra pull reconciles lensing and rotation at all radii.,model-claim,,
+S2-B4,The refined missing-matter budget holds when groups and clusters sit in stronger surroundings (doubled environment field).,model-claim,,
+S2-B5,The law's predicted velocity dispersions for Pal 4 and Pal 14 are not above the measured values by more than two standard deviations.,model-claim,**Reported:** whether the law's prediction is above each value by more than 2σ.,"Not decisive by design in the pre-registration, but used in the stage 3 decision."
+S2B-G2,"The matter density required by DESI DR2 BAO alone, and the implied trace-coupling factor.",measurement,,
+S2B-G3,A density-dependent trace coupling can boost diffuse gas sixfold without breaking rotation curves.,model-claim,,
+X-A4,,exploratory,,
+STEP4C-TETRAD,The f(T) field equations allow the expanding (cosmic-reference) tetrad around a bound mass.,derivation,"| **Expanding not allowed, static allowed** | Check 1 fails and check 2 passes. The field equations then do not select the expanding tetrad around a bound mass. The consequences for step 4b's reference (check 3) are stated: if the allowed tetrad has no background term, the cosmic reference is not needed inside bound systems at all, and the constants are plain constants. |",Consequence: constants are plain constants inside bound systems.
+STEP5-INVARIANT,"The switch must be built from the torsion scalar T (full light bending, no slip); a switch built from the vector-torsion invariant bends no extra light.",derivation,"**Required:** η = 1 within the measurement (0.96 ± 0.10, disks).",
+L2-GATE,"The local force law can come from a consistent theory class: energy-conserving, with no Galactic tide (Cassini satisfied).",derivation,,
+S1-BLIND,A switch built from HFT's quadratic twist invariants can ignore the cosmic expansion while bending light correctly.,derivation,,Carries the index-bug erratum.
+E1-REST,"A rest-frame (projected) switch ignores the expansion, keeps full light bending, and has a negligible frame effect for moving masses.",derivation,"**Rule for (d):** ""frame effect negligible"" if, for v ≤ 1,000 km/s (a generous bound on galaxy and Solar System speeds relative to the background), the fractional change in the switch reading is below 10⁻³, well below the few-percent precision of the galaxy data.",Report header says 'theory exploration' but readings were pre-registered. Its action form later fails (B4-ACTION).
+E2-RECOMB,The rest-frame switch is strongly on at recombination.,derivation,,Means R8-5B's CMB exclusion need not apply to that switch; the switch itself fails as a theory (B4-ACTION).
+E3-LAMBDA,A Lambda-referenced switch stays off in the early universe.,derivation,"""the Λ reference turns the extra pull on where it matters"" if G_eff/G ≥ 1.1 at any z between 10 and 1,100 (the early universe);
+- otherwise ""stays off early"".",Non-conservative inside bound systems.
+B4-ACTION,The rest-frame switch can be written as a covariant action with gravitational waves at the speed of light.,derivation,,
+S2-A1,"Some switch in HFT's six quadratic invariants reproduces galaxies, ignores the expansion and leaves gravitational waves unchanged.",derivation,"""**a tensor-preserving blind switch exists**"" if (i)–(iii) have a non-trivial solution. Then also reported:",
+S2B-G1,A linear matter-trace coupling adds cosmic matter (rather than only relabelling G).,derivation,,
+X-E5B,,exploratory,,
