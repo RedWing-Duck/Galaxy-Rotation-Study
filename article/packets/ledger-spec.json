@@ -58,5 +58,83 @@
   "format": "int",
   "kind": "fit",
   "test": "S2B-G3"
+ },
+ "model.const.g": {
+  "src": "hft9/core.py#re:G = ([0-9.e-]+)",
+  "unit": "kpc.km^2.s^{-2}.Msun^{-1}",
+  "sig": 6,
+  "kind": "constant",
+  "test": "MODELS"
+ },
+ "model.mb.gasfactor": {
+  "src": "hft9/core.py#re:ub \\* self.Lbul \\+ ([0-9.]+) \\* self.MHI",
+  "sig": 3,
+  "kind": "constant",
+  "test": "MODELS"
+ },
+ "model.h01.a_bounds": {
+  "src": "hft9/fit.py#re:bnds = \\[\\(np.log\\(([0-9.]+)\\)",
+  "lo": "hft9/fit.py#re:bnds = \\[\\(np.log\\(([0-9.]+)\\)",
+  "hi": "hft9/fit.py#re:bnds = \\[\\(np.log\\([0-9.]+\\), np.log\\(([0-9.]+)\\)\\)",
+  "unit": "kpc",
+  "sig": 3,
+  "kind": "constant",
+  "test": "MODELS"
+ },
+ "model.h01.gamma_bounds": {
+  "src": "hft9/fit.py#re:\\(np.log\\(1e-3\\), np.log\\(([0-9.e]+)\\)\\)",
+  "lo": "hft9/fit.py#re:\\(np.log\\(([0-9.e-]+)\\), np.log\\(1e6\\)\\)",
+  "hi": "hft9/fit.py#re:\\(np.log\\(1e-3\\), np.log\\(([0-9.e]+)\\)\\)",
+  "unit": "km^2.s^{-2}",
+  "sig": 3,
+  "kind": "constant",
+  "test": "MODELS"
+ },
+ "method.t2.a0std": {
+  "src": "hft9/core.py#re:A0_SI = ([0-9.e-]+)",
+  "unit": "m.s^{-2}",
+  "sig": 2,
+  "kind": "constant",
+  "test": "T2"
+ },
+ "method.t2.factor": {
+  "src": "PREREGISTRATION.md#re:= ([0-9]+) \u00d7 1.2\u00d710\u207b\u00b9\u2070",
+  "sig": 2,
+  "kind": "constant",
+  "test": "T2"
+ },
+ "law.profiled.a0": {
+  "src": "r8-large-scales/r8_1_lg_turnaround_w.py#re:\"profiled\": \\(([0-9.e-]+),",
+  "unit": "m.s^{-2}",
+  "sig": 4,
+  "kind": "fit",
+  "test": "MODEL-LAW"
+ },
+ "law.profiled.gc": {
+  "src": "r8-large-scales/r8_1_lg_turnaround_w.py#re:\"profiled\": \\([0-9.e-]+, ([0-9.e-]+),",
+  "unit": "m.s^{-2}",
+  "sig": 5,
+  "kind": "fit",
+  "test": "MODEL-LAW"
+ },
+ "law.sparcbest.a0": {
+  "src": "phase2-fT/l1_local_force_law.py#re:\"sparc_best\": \\(([0-9.e-]+),",
+  "unit": "m.s^{-2}",
+  "sig": 4,
+  "kind": "fit",
+  "test": "MODEL-LAW"
+ },
+ "law.sparcbest.gc": {
+  "src": "phase2-fT/l1_local_force_law.py#re:\"sparc_best\": \\([0-9.e-]+, ([0-9.e-]+),",
+  "unit": "m.s^{-2}",
+  "sig": 4,
+  "kind": "fit",
+  "test": "MODEL-LAW"
+ },
+ "law.sparcbest.n": {
+  "src": "phase2-fT/l1_local_force_law.py#re:\"sparc_best\": \\([0-9.e-]+, [0-9.e-]+, ([0-9.]+)\\)",
+  "sig": 2,
+  "kind": "fit",
+  "test": "MODEL-LAW"
  }
 }
