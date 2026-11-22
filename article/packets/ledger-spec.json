@@ -2975,5 +2975,64 @@
   "sig": 2,
   "kind": "ratio",
   "test": "S2-B4"
+ },
+ "b4.cg.g12": {
+  "sig": 2,
+  "kind": "prediction",
+  "test": "B4-ACTION",
+  "src": "next-phase/B4-REPORT.md#re:\\|\\ 10\u207b\u00b9\u00b2\\ m/s\u00b2\\ \\|\\ 0\\.012\\ \\|\\ \\*\\*([\u2212+-]?[0-9][0-9.,]*)\\*\\*\\ \\|"
+ },
+ "b4.cg.g11": {
+  "sig": 2,
+  "kind": "prediction",
+  "test": "B4-ACTION",
+  "src": "next-phase/B4-REPORT.md#re:\\|\\ 10\u207b\u00b9\u00b9\\ m/s\u00b2\\ \\|\\ 0\\.098\\ \\|\\ \\*\\*([\u2212+-]?[0-9][0-9.,]*)\\*\\*\\ \\|"
+ },
+ "b4.cg.g10": {
+  "sig": 2,
+  "kind": "prediction",
+  "test": "B4-ACTION",
+  "src": "next-phase/B4-REPORT.md#re:\\|\\ 10\u207b\u00b9\u2070\\ m/s\u00b2\\ \\|\\ 0\\.42\\ \\|\\ \\*\\*([\u2212+-]?[0-9][0-9.,]*)\\*\\*\\ \\|"
+ },
+ "e1.frame": {
+  "scale": -1e-05,
+  "sig": 2,
+  "kind": "prediction",
+  "test": "E1-REST",
+  "src": "clinton-field/E1-E3-E5B-REPORT.md#re:\\*\\*\u2212([\u2212+-]?[0-9][0-9.,]*)\u00d710\u207b\u2075\\ at\\ 1,000\\ km/s\\*\\*\\ \\(limit\\ 10\u207b\u00b3\\)"
+ },
+ "e2.gband": {
+  "sig": 3,
+  "kind": "prediction",
+  "test": "E2-RECOMB",
+  "src": "clinton-field/E2-REPORT.md#re:\\*\\*g_band\\ =\\ 8\\.5\u00d710\u207b\u00b9\u00b9\\ m/s\u00b2\\ =\\ ([\u2212+-]?[0-9][0-9.,]*)\\ a\u2080\\*\\*"
+ },
+ "e2.nu": {
+  "sig": 2,
+  "kind": "prediction",
+  "test": "E2-RECOMB",
+  "src": "clinton-field/E2-REPORT.md#re:\\-\\ the\\ boost\\ at\\ that\\ pull\\ is\\ \\*\\*\u03bd\\ =\\ ([\u2212+-]?[0-9][0-9.,]*)\\.\\*\\*"
+ },
+ "e5b.lo": {
+  "sig": 2,
+  "kind": "prediction",
+  "prereg": false,
+  "test": "X-E5B",
+  "src": "clinton-field/E1-E3-E5B-REPORT.md#re:The\\ rotation\\-curve\\ a\u2080\\ values\\ predict\\ \u03a9_\u039b\\ =\\ ([\u2212+-]?[0-9][0-9.,]*)\u20130\\.91;"
+ },
+ "e5b.hi": {
+  "sig": 2,
+  "kind": "prediction",
+  "prereg": false,
+  "test": "X-E5B",
+  "src": "clinton-field/E1-E3-E5B-REPORT.md#re:The\\ rotation\\-curve\\ a\u2080\\ values\\ predict\\ \u03a9_\u039b\\ =\\ 0\\.61\u2013([\u2212+-]?[0-9][0-9.,]*);"
+ },
+ "l2.q2": {
+  "scale": 1e-26,
+  "unit": "s^{-2}",
+  "sig": 2,
+  "kind": "prediction",
+  "test": "L2-GATE",
+  "src": "phase2-fT/L2-REPORT.md#re:\\|\\ \\*\\*Curl\\-free\\ part\\ of\\ D2\\*\\*\\ \\|\\ \\*\\*([\u2212+-]?[0-9][0-9.,]*)\u00d710\u207b\u00b2\u2076\\ s\u207b\u00b2\\*\\*\\ \\|"
  }
 }
