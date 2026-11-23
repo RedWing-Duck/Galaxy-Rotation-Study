@@ -89,7 +89,7 @@ def main():
     sec = md.split("## (a)", 1)[1].split("## (b)", 1)[0]
     trs = [l for l in sec.splitlines() if re.match(r"\| [ED]\d\d ", l)]
     L = [r"\begin{small}", r"\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.05\textwidth}>{\raggedright\arraybackslash}p{0.15\textwidth}>{\raggedright\arraybackslash}p{0.28\textwidth}>{\raggedright\arraybackslash}p{0.12\textwidth}>{\raggedright\arraybackslash}p{0.26\textwidth}@{}}",
-         r"\caption{Errata (E) and deviations (D), each disclosed in its report at the time. ``When'': relative to the reading of the test concerned.}\label{tab:errata}\\",
+         r"\caption{Errata (E) and deviations (D). E01--E24 and D01--D07 were disclosed in their reports at the time; E25--E32 were found in the reviews of the first full draft. ``When'': relative to the reading of the test concerned.}\label{tab:errata}\\",
          r"\toprule \# & Where & What went wrong & When & Effect or fix\\ \midrule\endfirsthead",
          r"\toprule \# & Where & What went wrong & When & Effect or fix\\ \midrule\endhead \bottomrule\endfoot"]
     for l in trs:
