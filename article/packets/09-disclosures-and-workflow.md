@@ -42,7 +42,7 @@ ledger keys introduced: 0
 | E28 | §2.4, §5.2 (TA-TORSION, OO5-N) | "Linear in torsion": the switch uses the visible-matter pull, so it is linear in T_N ∝ g_N², not in the physical T ∝ g² | after (simulated review) | wording corrected; registered hypotheses keep their original text | torsion-tests/A-REPORT.md |
 | E29 | §7.7 (R8-5B-CMB) | The article gave the baryons-only χ² (72,845) as a Δχ²; the difference from ΛCDM is 72,766 | after (internal check) | label corrected; outcome unchanged | r8-large-scales/R8-5B-REPORT.md |
 | E30 | §2.4, whole-field rule | The equation was written with the Newtonian acceleration vector, which gives the wrong Poisson sign for ν = 1 | after (simulated review) | written with the gradient of the Newtonian potential | article only |
-| E31 | §1, §2.3, App. D | The article said HFT had not been published with equations; the author's public essays display an unfinished Lagrangian | after (simulated review) | corrected and cited | article only |
+| E31 | §1, §2.3, App. D | The article said HFT had not been published with equations; the author's public essays present a Lagrangian described by its author as work in progress | after (simulated review) | corrected and cited | article only |
 | E32 | Post-review check RC-C3 | The script attached the rule's sentence to samples whose frozen model is not rejected | before (fixed before reporting) | label corrected; no number changed | revision-checks/RESULTS.md |
 | D01 | SW-DWARFS | The rule says 20 classical dwarfs; the coded cut M_* ≥ 10⁵ M_⊙ gives 19 | after | disclosed | packet 04a |
 | D02 | Phase 9 | Γ lower bound: 0 in the pre-registration, 10⁻³ in the log-space code | after | negligible; disclosed | packet 02 |

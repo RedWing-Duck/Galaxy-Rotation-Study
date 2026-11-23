@@ -106,7 +106,7 @@ ledger keys introduced: about 70 (`r8.*`, `w.*`, `l3b.*`, `e4b.*`, `a2.*`, `wb.b
 - rule (verbatim): [the R8-5B rule as in R8-5-PREREGISTRATION.md; report heading "Reading (pre-registered rule): EXCLUDED"]
 - result: r8-large-scales/R8-5B-REPORT.md
 - outcome: not supported
-- key numbers: Δχ² = `r8.cmb.dchi2` (72,845); the first peak at ℓ = `r8.cmb.peak` (294) against 220. Only the amplitude was fitted
+- key numbers: χ² = `r8.cmb.dchi2` (72,845; ΛCDM `r8.cmb.chi2lcdm`, 78.8; Δχ² = `r8.cmb.dchi2diff`, 72,766); the first peak at ℓ = `r8.cmb.peak` (294) against 220. Only the amplitude was fitted
 - deviations from the rule: none
 - figure data: r8-large-scales/data/planck_TT_binned.txt; CAMB outputs (CAMB installed with John's approval)
 - novelty hint: R (baryon-only CMB spectra are known to fail)

@@ -4358,5 +4358,11 @@
   "sig": 3,
   "kind": "fit",
   "test": "S2B-G2"
+ },
+ "lg.age": {
+  "src": "phase2-fT/FOUR-TESTS-REPORT.md#re:law plus Λ, age ([0-9.]+) Gyr",
+  "sig": 3,
+  "kind": "fit",
+  "test": "LG-TURN"
  }
 }

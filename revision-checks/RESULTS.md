@@ -73,3 +73,7 @@ Rules: `PREREGISTRATION.md` (commit 3a8b5f8, written before any code). Post-revi
   - U95 is **not calibrated** at every ε: coverage is 92.5 % at ε = 0.15 and 90.5 % at 0.20;
   - the scan is **not sensitive at the quoted limit**: detection is 38.5 % at ε = 0.073.
 - **What the article should say.** U95 = 0.073 is an operational bound, with coverage ≥ 98 % for ε ≤ 0.10. A signal of ε ≳ 0.15 would have been detected every time; one of 0.073 about 40 % of the time.
+
+## Correction after the results commit
+
+In the results commit (4d693cf) the C1 line read "observed: +0.27". The observed median outer slope is +0.30 (`results/results.json` → T1 median_outer_slope = 0.302); +0.27 is the mock median. Corrected in 0fcf202 and noted here.

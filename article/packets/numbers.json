@@ -8053,7 +8053,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:test_id=*",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8070,7 +8070,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8087,7 +8087,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=yes",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8104,7 +8104,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&outcome=supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8121,7 +8121,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&outcome=not supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8138,7 +8138,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&outcome=not detected",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8155,7 +8155,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&outcome=cannot tell",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8172,7 +8172,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&outcome=blocked",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8189,7 +8189,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&outcome=measurement",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8206,7 +8206,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=alternative",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8223,7 +8223,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=alternative&outcome=supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8240,7 +8240,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=alternative&outcome=not supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8257,7 +8257,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=alternative&outcome=not detected",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8274,7 +8274,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=alternative&outcome=cannot tell",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8291,7 +8291,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=alternative&outcome=blocked",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8308,7 +8308,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=alternative&outcome=measurement",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8325,7 +8325,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=derivation",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8342,7 +8342,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=derivation&outcome=supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8359,7 +8359,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=derivation&outcome=not supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8376,7 +8376,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=derivation&outcome=not detected",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8393,7 +8393,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=derivation&outcome=cannot tell",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8410,7 +8410,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=derivation&outcome=blocked",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8427,7 +8427,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=derivation&outcome=measurement",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8444,7 +8444,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=effect",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8461,7 +8461,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=effect&outcome=supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8478,7 +8478,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=effect&outcome=not supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8495,7 +8495,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=effect&outcome=not detected",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8512,7 +8512,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=effect&outcome=cannot tell",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8529,7 +8529,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=effect&outcome=blocked",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8546,7 +8546,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=effect&outcome=measurement",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8563,7 +8563,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=exploratory",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8580,7 +8580,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=exploratory&outcome=supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8597,7 +8597,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=exploratory&outcome=not supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8614,7 +8614,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=exploratory&outcome=not detected",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8631,7 +8631,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=exploratory&outcome=cannot tell",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8648,7 +8648,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=exploratory&outcome=blocked",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8665,7 +8665,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=exploratory&outcome=measurement",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8682,7 +8682,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=measurement",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8699,7 +8699,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=measurement&outcome=supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8716,7 +8716,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=measurement&outcome=not supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8733,7 +8733,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=measurement&outcome=not detected",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8750,7 +8750,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=measurement&outcome=cannot tell",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8767,7 +8767,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=measurement&outcome=blocked",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8784,7 +8784,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=measurement&outcome=measurement",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8801,7 +8801,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=method",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8818,7 +8818,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=method&outcome=supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8835,7 +8835,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=method&outcome=not supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8852,7 +8852,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=method&outcome=not detected",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8869,7 +8869,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=method&outcome=cannot tell",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8886,7 +8886,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=method&outcome=blocked",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8903,7 +8903,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=method&outcome=measurement",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8920,7 +8920,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=model-claim",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8937,7 +8937,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=model-claim&outcome=supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8954,7 +8954,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=model-claim&outcome=not supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8971,7 +8971,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=model-claim&outcome=not detected",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -8988,7 +8988,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=model-claim&outcome=cannot tell",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9005,7 +9005,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=model-claim&outcome=blocked",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9022,7 +9022,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=model-claim&outcome=measurement",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9039,7 +9039,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=clusters",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9056,7 +9056,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=clusters&outcome=supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9073,7 +9073,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=clusters&outcome=not supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9090,7 +9090,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=clusters&outcome=not detected",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9107,7 +9107,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=clusters&outcome=cannot tell",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9124,7 +9124,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=clusters&outcome=blocked",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9141,7 +9141,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=clusters&outcome=measurement",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9158,7 +9158,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=cosmology",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9175,7 +9175,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=cosmology&outcome=supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9192,7 +9192,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=cosmology&outcome=not supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9209,7 +9209,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=cosmology&outcome=not detected",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9226,7 +9226,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=cosmology&outcome=cannot tell",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9243,7 +9243,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=cosmology&outcome=blocked",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9260,7 +9260,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=cosmology&outcome=measurement",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9277,7 +9277,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=disks",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9294,7 +9294,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=disks&outcome=supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9311,7 +9311,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=disks&outcome=not supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9328,7 +9328,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=disks&outcome=not detected",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9345,7 +9345,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=disks&outcome=cannot tell",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9362,7 +9362,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=disks&outcome=blocked",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9379,7 +9379,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=disks&outcome=measurement",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9396,7 +9396,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=dwarfs",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9413,7 +9413,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=dwarfs&outcome=supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9430,7 +9430,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=dwarfs&outcome=not supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9447,7 +9447,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=dwarfs&outcome=not detected",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9464,7 +9464,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=dwarfs&outcome=cannot tell",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9481,7 +9481,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=dwarfs&outcome=blocked",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9498,7 +9498,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=dwarfs&outcome=measurement",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9515,7 +9515,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=globular-clusters",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9532,7 +9532,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=globular-clusters&outcome=supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9549,7 +9549,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=globular-clusters&outcome=not supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9566,7 +9566,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=globular-clusters&outcome=not detected",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9583,7 +9583,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=globular-clusters&outcome=cannot tell",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9600,7 +9600,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=globular-clusters&outcome=blocked",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9617,7 +9617,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=globular-clusters&outcome=measurement",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9634,7 +9634,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=lensing",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9651,7 +9651,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=lensing&outcome=supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9668,7 +9668,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=lensing&outcome=not supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9685,7 +9685,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=lensing&outcome=not detected",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9702,7 +9702,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=lensing&outcome=cannot tell",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9719,7 +9719,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=lensing&outcome=blocked",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9736,7 +9736,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=lensing&outcome=measurement",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9753,7 +9753,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=local-group",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9770,7 +9770,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=local-group&outcome=supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9787,7 +9787,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=local-group&outcome=not supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9804,7 +9804,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=local-group&outcome=not detected",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9821,7 +9821,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=local-group&outcome=cannot tell",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9838,7 +9838,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=local-group&outcome=blocked",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9855,7 +9855,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=local-group&outcome=measurement",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9872,7 +9872,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=method",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9889,7 +9889,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=method&outcome=supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9906,7 +9906,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=method&outcome=not supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9923,7 +9923,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=method&outcome=not detected",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9940,7 +9940,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=method&outcome=cannot tell",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9957,7 +9957,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=method&outcome=blocked",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9974,7 +9974,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=method&outcome=measurement",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -9991,7 +9991,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=milky-way",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10008,7 +10008,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=milky-way&outcome=supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10025,7 +10025,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=milky-way&outcome=not supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10042,7 +10042,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=milky-way&outcome=not detected",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10059,7 +10059,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=milky-way&outcome=cannot tell",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10076,7 +10076,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=milky-way&outcome=blocked",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10093,7 +10093,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=milky-way&outcome=measurement",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10110,7 +10110,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=solar-system",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10127,7 +10127,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=solar-system&outcome=supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10144,7 +10144,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=solar-system&outcome=not supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10161,7 +10161,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=solar-system&outcome=not detected",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10178,7 +10178,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=solar-system&outcome=cannot tell",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10195,7 +10195,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=solar-system&outcome=blocked",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10212,7 +10212,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=solar-system&outcome=measurement",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10229,7 +10229,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=wide-binaries",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10246,7 +10246,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=wide-binaries&outcome=supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10263,7 +10263,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=wide-binaries&outcome=not supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10280,7 +10280,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=wide-binaries&outcome=not detected",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10297,7 +10297,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=wide-binaries&outcome=cannot tell",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10314,7 +10314,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=wide-binaries&outcome=blocked",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10331,7 +10331,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&scale_group=wide-binaries&outcome=measurement",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10518,7 +10518,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=none",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10535,7 +10535,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=none&outcome=supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10552,7 +10552,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=none&outcome=not supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10569,7 +10569,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=none&outcome=not detected",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10586,7 +10586,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=none&outcome=cannot tell",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10603,7 +10603,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=none&outcome=blocked",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10620,7 +10620,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=none&outcome=measurement",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10637,7 +10637,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=none&hyp_type=model-claim&outcome=supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10654,7 +10654,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=labelled exploratory",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10671,7 +10671,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=labelled exploratory&outcome=supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10688,7 +10688,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=labelled exploratory&outcome=not supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10705,7 +10705,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=labelled exploratory&outcome=not detected",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10722,7 +10722,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=labelled exploratory&outcome=cannot tell",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10739,7 +10739,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=labelled exploratory&outcome=blocked",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10756,7 +10756,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=labelled exploratory&outcome=measurement",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10773,7 +10773,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=labelled exploratory&hyp_type=model-claim&outcome=supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10790,7 +10790,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=data partly seen",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10807,7 +10807,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=data partly seen&outcome=supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10824,7 +10824,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=data partly seen&outcome=not supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10841,7 +10841,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=data partly seen&outcome=not detected",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10858,7 +10858,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=data partly seen&outcome=cannot tell",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10875,7 +10875,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=data partly seen&outcome=blocked",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10892,7 +10892,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=data partly seen&outcome=measurement",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10909,7 +10909,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=data partly seen&hyp_type=model-claim&outcome=supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10926,7 +10926,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=prior results disclosed",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10943,7 +10943,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=prior results disclosed&outcome=supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10960,7 +10960,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=prior results disclosed&outcome=not supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10977,7 +10977,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=prior results disclosed&outcome=not detected",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -10994,7 +10994,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=prior results disclosed&outcome=cannot tell",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -11011,7 +11011,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=prior results disclosed&outcome=blocked",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -11028,7 +11028,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=prior results disclosed&outcome=measurement",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -11045,7 +11045,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "csv:article/packets/test-registry.csv:exploratory=no&prior_knowledge=prior results disclosed&hyp_type=model-claim&outcome=supported",
-  "commit": "db553310ddec5fa4de0a08670fa1817b8a5e64bd",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TALLY"
  },
@@ -11062,7 +11062,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "article/packets/registry-stats.json#/n",
-  "commit": "222525603236e7ee49378016b9a2a59bdd95ad76",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TIMING"
  },
@@ -11079,7 +11079,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "article/packets/registry-stats.json#/median_s",
-  "commit": "222525603236e7ee49378016b9a2a59bdd95ad76",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TIMING"
  },
@@ -11096,7 +11096,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "article/packets/registry-stats.json#/min_s",
-  "commit": "222525603236e7ee49378016b9a2a59bdd95ad76",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TIMING"
  },
@@ -11113,7 +11113,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "article/packets/registry-stats.json#/max_s",
-  "commit": "222525603236e7ee49378016b9a2a59bdd95ad76",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TIMING"
  },
@@ -11130,7 +11130,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "article/packets/registry-stats.json#/n_under_60s",
-  "commit": "222525603236e7ee49378016b9a2a59bdd95ad76",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TIMING"
  },
@@ -11147,7 +11147,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "article/packets/registry-stats.json#/n_under_120s",
-  "commit": "222525603236e7ee49378016b9a2a59bdd95ad76",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TIMING"
  },
@@ -11164,7 +11164,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "article/packets/registry-stats.json#/n_under_600s",
-  "commit": "222525603236e7ee49378016b9a2a59bdd95ad76",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TIMING"
  },
@@ -11181,7 +11181,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "article/packets/registry-stats.json#/n_over_1h",
-  "commit": "222525603236e7ee49378016b9a2a59bdd95ad76",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TIMING"
  },
@@ -11198,7 +11198,7 @@
   "err_sig": 2,
   "kind": "count",
   "source": "article/packets/registry-stats.json#/n_negative",
-  "commit": "222525603236e7ee49378016b9a2a59bdd95ad76",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
   "test": "TIMING"
  },
@@ -12136,5 +12136,22 @@
   "commit": "3364da2bf0c9dfc935a596dac90f8280fccc8e4a",
   "prereg": true,
   "test": "S2B-G2"
+ },
+ "lg.age": {
+  "value": 13.8,
+  "err": null,
+  "err_lo": null,
+  "err_hi": null,
+  "lo": null,
+  "hi": null,
+  "unit": "",
+  "sig": 3,
+  "format": "",
+  "err_sig": 2,
+  "kind": "fit",
+  "source": "phase2-fT/FOUR-TESTS-REPORT.md#re:law plus \u039b, age ([0-9.]+) Gyr",
+  "commit": "69aece032567fba519deed706a3098c52119fd54",
+  "prereg": true,
+  "test": "LG-TURN"
  }
 }
