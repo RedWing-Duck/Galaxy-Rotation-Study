@@ -1,0 +1,69 @@
+{
+ "n": 1959,
+ "Z_threshold": 7.225263418945201,
+ "U95_observed": 0.07340536030999881,
+ "by_eps": {
+  "0.025": {
+   "detection_rate": 0.0,
+   "axis_recovery_rate": 0.275,
+   "coverage": 1.0,
+   "eps_recovered_median": 0.025773226881684225,
+   "eps_recovered_p16_p84": [
+    0.0004911388524088524,
+    0.0495583724362691
+   ]
+  },
+  "0.05": {
+   "detection_rate": 0.0,
+   "axis_recovery_rate": 0.565,
+   "coverage": 1.0,
+   "eps_recovered_median": 0.047798519213663536,
+   "eps_recovered_p16_p84": [
+    0.027097953083015307,
+    0.07409027879085128
+   ]
+  },
+  "0.073": {
+   "detection_rate": 0.385,
+   "axis_recovery_rate": 0.685,
+   "coverage": 0.995,
+   "eps_recovered_median": 0.07302274278095977,
+   "eps_recovered_p16_p84": [
+    0.04900387310221281,
+    0.10067579518051609
+   ]
+  },
+  "0.1": {
+   "detection_rate": 0.65,
+   "axis_recovery_rate": 0.875,
+   "coverage": 0.98,
+   "eps_recovered_median": 0.09810585750662407,
+   "eps_recovered_p16_p84": [
+    0.07571586025038674,
+    0.1225215548833478
+   ]
+  },
+  "0.15": {
+   "detection_rate": 1.0,
+   "axis_recovery_rate": 0.995,
+   "coverage": 0.925,
+   "eps_recovered_median": 0.14868682122615476,
+   "eps_recovered_p16_p84": [
+    0.1294107520715464,
+    0.17515150818618938
+   ]
+  },
+  "0.2": {
+   "detection_rate": 1.0,
+   "axis_recovery_rate": 1.0,
+   "coverage": 0.905,
+   "eps_recovered_median": 0.20037238474088007,
+   "eps_recovered_p16_p84": [
+    0.17779357653322697,
+    0.21934585970297008
+   ]
+  }
+ },
+ "calibrated": false,
+ "sensitive_at_limit": false
+}

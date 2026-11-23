@@ -1,0 +1,52 @@
+{
+ "coverage": {
+  "below": 0,
+  "inside": 69,
+  "beyond": 84,
+  "at_bound": 25
+ },
+ "n_gal": 153,
+ "c1b": {
+  "realisations": 200,
+  "expected_detections": 0.9450000000000001,
+  "mean_frac_signature": 0.0061764705882352946,
+  "max_frac_signature": 0.032679738562091505,
+  "median_outer_slope_mocks": 0.2735280698814636,
+  "frac_realisations_zero_detections": 0.4,
+  "frac_realisations_rule_passes": 0.0,
+  "n_can_discriminate": 0,
+  "can_discriminate": [],
+  "n_can_discriminate_inside": 0
+ },
+ "c1c_efficiency_vs_ell_over_rmax": {
+  "0.2": {
+   "mean_p": 0.03627450980392157,
+   "n_p_ge_half": 1
+  },
+  "0.35": {
+   "mean_p": 0.03986928104575163,
+   "n_p_ge_half": 0
+  },
+  "0.5": {
+   "mean_p": 0.016339869281045753,
+   "n_p_ge_half": 0
+  },
+  "0.7": {
+   "mean_p": 0.008496732026143792,
+   "n_p_ge_half": 0
+  },
+  "1.0": {
+   "mean_p": 0.007516339869281045,
+   "n_p_ge_half": 0
+  },
+  "1.5": {
+   "mean_p": 0.008169934640522876,
+   "n_p_ge_half": 0
+  },
+  "2.0": {
+   "mean_p": 0.0058823529411764705,
+   "n_p_ge_half": 0
+  }
+ },
+ "reading": "T1 lacked power at the fitted parameters: narrow to not detected"
+}

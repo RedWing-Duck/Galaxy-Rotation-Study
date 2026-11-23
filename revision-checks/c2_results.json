@@ -1,0 +1,63 @@
+{
+ "gate": {
+  "switched": 60.13353775317093,
+  "mond": 59.600115224947864,
+  "switched_stored": 60.133537753170934,
+  "mond_stored": 59.600115224947864,
+  "passed": true
+ },
+ "n_gal": 153,
+ "n_pts": 3168,
+ "ratio": 1.0089500251167263,
+ "boot_ci95": [
+  0.8993172514817583,
+  1.1147538152335126
+ ],
+ "boot_median": 1.0032474574613186,
+ "frac_le_1p2": 0.9999,
+ "frac_le_1": 0.4794,
+ "loo_min": 0.9528908495831503,
+ "loo_min_gal": "NGC5055",
+ "loo_max": 1.0275237889648174,
+ "loo_max_gal": "UGC06787",
+ "loo_flips_ordering": [
+  "NGC5055"
+ ],
+ "loo_flip_ratio": {
+  "NGC5055": 0.9528908495831503
+ },
+ "top_share": [
+  {
+   "name": "NGC5055",
+   "share_switched": 0.19740492492043862,
+   "share_mond": 0.15018774551741332,
+   "n": 28
+  },
+  {
+   "name": "UGC02953",
+   "share_switched": 0.16204567835884953,
+   "share_mond": 0.15843697777656124,
+   "n": 115
+  },
+  {
+   "name": "UGC06787",
+   "share_switched": 0.07211253907498133,
+   "share_mond": 0.08888525301301,
+   "n": 71
+  },
+  {
+   "name": "NGC2403",
+   "share_switched": 0.04638338348543277,
+   "share_mond": 0.04747031836239017,
+   "n": 73
+  },
+  {
+   "name": "UGC06786",
+   "share_switched": 0.044497623044587965,
+   "share_mond": 0.04806544874766574,
+   "n": 45
+  }
+ ],
+ "robust": true,
+ "reading": "robust to galaxy resampling"
+}

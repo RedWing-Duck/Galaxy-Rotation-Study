@@ -1,0 +1,30 @@
+{
+ "at_fitted_params": {
+  "frac": 0.0,
+  "median_slope": 0.2729876297635711,
+  "n_ok": 0,
+  "n_not_single_window_at_every_threshold": 0,
+  "n_single_but_product_varies": 153
+ },
+ "ell_0.2_rmax": {
+  "frac": 0.5359477124183006,
+  "median_slope": -0.8226265149506728,
+  "n_ok": 82,
+  "n_not_single_window_at_every_threshold": 0,
+  "n_single_but_product_varies": 71
+ },
+ "ell_0.35_rmax": {
+  "frac": 0.0,
+  "median_slope": -0.6036500905249648,
+  "n_ok": 0,
+  "n_not_single_window_at_every_threshold": 0,
+  "n_single_but_product_varies": 153
+ },
+ "ell_0.5_rmax": {
+  "frac": 0.0,
+  "median_slope": -0.3608812262415608,
+  "n_ok": 0,
+  "n_not_single_window_at_every_threshold": 0,
+  "n_single_but_product_varies": 153
+ }
+}

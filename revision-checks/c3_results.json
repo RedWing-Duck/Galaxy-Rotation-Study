@@ -1,0 +1,90 @@
+{
+ "kids_isolated_primary": {
+  "law_frozen": {
+   "chi2": 81.44030109875558,
+   "dof": 7,
+   "p": 7.002015094623752e-15
+  },
+  "law_amp": {
+   "chi2": 35.943336296609715,
+   "dof": 6,
+   "p": 2.8274158628398962e-06,
+   "A": 1.3020161496629512,
+   "A_err": 0.04477534636552081
+  },
+  "mond_frozen": {
+   "chi2": 43.04649973033993,
+   "dof": 7,
+   "p": 3.2673684472749427e-07
+  },
+  "mond_amp": {
+   "chi2": 26.92921320643641,
+   "dof": 6,
+   "p": 0.0001492965234678062,
+   "A": 1.159192035457014,
+   "A_err": 0.039652938133341614
+  },
+  "n_bins": 7,
+  "sentence_law": "shape rejected even with a free amplitude",
+  "sentence_mond": "shape rejected even with a free amplitude"
+ },
+ "kids_isolated_low_sersic": {
+  "law_frozen": {
+   "chi2": 5.455606597739943,
+   "dof": 7,
+   "p": 0.6045438182633756
+  },
+  "law_amp": {
+   "chi2": 5.451077897357617,
+   "dof": 6,
+   "p": 0.4873892163478627,
+   "A": 0.9948147285280903,
+   "A_err": 0.07705213983881364
+  },
+  "mond_frozen": {
+   "chi2": 6.7346399275139985,
+   "dof": 7,
+   "p": 0.4570221192403606
+  },
+  "mond_amp": {
+   "chi2": 3.8987205367265023,
+   "dof": 6,
+   "p": 0.6903801348570278,
+   "A": 0.8850885541108554,
+   "A_err": 0.06823643799566544
+  },
+  "n_bins": 7,
+  "sentence_law": "frozen model not rejected (p > 0.01)",
+  "sentence_mond": "frozen model not rejected (p > 0.01)"
+ },
+ "gama_isolated": {
+  "law_frozen": {
+   "chi2": 17.35173675201537,
+   "dof": 7,
+   "p": 0.015263613411564058
+  },
+  "law_amp": {
+   "chi2": 12.933349434747365,
+   "dof": 6,
+   "p": 0.044106657496961674,
+   "A": 1.408257714348969,
+   "A_err": 0.19422382734921734
+  },
+  "mond_frozen": {
+   "chi2": 14.232600070320503,
+   "dof": 7,
+   "p": 0.047195649524477495
+  },
+  "mond_amp": {
+   "chi2": 11.996111267868502,
+   "dof": 6,
+   "p": 0.06205561349345877,
+   "A": 1.2569767894212944,
+   "A_err": 0.1718345677741806
+  },
+  "n_bins": 7,
+  "sentence_law": "frozen model not rejected (p > 0.01)",
+  "sentence_mond": "frozen model not rejected (p > 0.01)"
+ },
+ "disk_split_dof_note": "low-Sersic sample: published constants, nothing fitted -> 7 dof; with a0 fitted -> 6 dof"
+}
