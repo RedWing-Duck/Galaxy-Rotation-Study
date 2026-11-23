@@ -64,11 +64,12 @@ def main():
     rows = list(csv.DictReader(open(os.path.join(A, "packets", "test-registry.csv"), encoding="utf-8")))
     pre = [r for r in rows if r["exploratory"] == "no"]
     L = [r"\begin{small}", r"\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.17\textwidth}>{\raggedright\arraybackslash}p{0.39\textwidth}>{\raggedright\arraybackslash}p{0.13\textwidth}>{\raggedright\arraybackslash}p{0.19\textwidth}@{}}",
-         r"\caption{Pre-registered tests. Hypothesis: the statement the outcome word refers to. Outcome: with the prior-knowledge flag in italics where the pre-registration states one (\cref{sec:methods:prereg}). Commits: pre-registration / result (first 7 characters; UTC dates). Full hashes, rule texts and files are in \texttt{test-registry.csv}.}\label{tab:registry}\\",
+         r"\caption{Pre-registered tests. Hypothesis: the statement the outcome word refers to. Outcome: with the prior-knowledge flag in italics where the pre-registration states one (\cref{sec:methods:prereg}). Commits: pre-registration / result (first 7 characters of the hash, then the commit time in UTC to the second, from which every gap in \cref{sec:methods:prereg} can be recomputed). Full 40-character hashes, rule texts and files are in \texttt{test-registry.csv}.}\label{tab:registry}\\",
          r"\toprule Test & Hypothesis & Outcome & Commits (UTC)\\ \midrule\endfirsthead",
          r"\toprule Test & Hypothesis & Outcome & Commits (UTC)\\ \midrule\endhead", r"\bottomrule\endfoot"]
     for r in pre:
-        c = f"{short(r['prereg_commit'])} {r['prereg_utc'][:10]}\\newline {short(r['result_commit'])} {r['result_utc'][:10]}"
+        ts = lambda u: u[:10] + " " + u[11:19]
+        c = f"{short(r['prereg_commit'])} {{\\scriptsize {ts(r['prereg_utc'])}}}\\newline {short(r['result_commit'])} {{\\scriptsize {ts(r['result_utc'])}}}"
         flag = r.get('prior_knowledge', 'none') or 'none'
         oc = tex(r['outcome']) + ("" if flag == "none" else "\\newline {\\footnotesize\\itshape " + tex(flag) + "}")
         L.append(f"\\textsf{{\\footnotesize {tex(r['test_id'])}}} & {tex(r['hypothesis']) or tex(r['question'])} [{tex(r['hyp_type'])}] & {oc} & {c}\\\\")

@@ -44,7 +44,13 @@ H-01 predicts that the excess $E(r)=v^2-v_b^2$ (\cref{eq:h01}) rises to a single
 The rule was \prerule{\emph{Signature present} if $\geq$ 50\,\% of galaxies show a single closed peak with $r_-r_+$ constant to 30\,\% over $\geq$ 3 thresholds \textbf{and} the median outer slope $< -0.3$.}
 The fraction of galaxies with the signature is \val{p9.t1.frac_signature}.
 The median outer logarithmic slope of $E$ is $+\val{p9.t1.median_outer_slope}$ over the \val{p9.t1.n_slope} galaxies where it can be measured, so $E$ is still rising, not falling, in the outer parts. A fraction \val{p9.t1.frac_single_all} of galaxies show a single window at every threshold, but no galaxy shows a closed peak whose product $r_-r_+$ stays constant to the required precision over three or more thresholds.
-The constant-pitch signature is \notsupported\ (\testid{P9-T1}).
+By the pre-registered rule the constant-pitch signature is \notsupported\ (\testid{P9-T1}).
+A post-review check (\cref{app:postreview}) asked whether this rule could have seen the signature at all.
+Of the \val{data.sparc.ngal} fitted peaks, \val{rc.c1.inside} lie inside the measured radii and \val{rc.c1.beyond} beyond the last one (\val{rc.c1.atbound} at the upper bound of $\ell$).
+In \val{rc.c1.real} mock samples built from each galaxy's own H-01 fit, at its observed radii and errors, the same detector found on average \val{rc.c1.expdet} galaxies with the signature, the population rule passed in \val{rc.c1.passes} samples, and the mock median outer slope ($+\val{rc.c1.mockslope}$) was close to the observed $+\val{p9.t1.median_outer_slope}$.
+With the peak placed at $0.2\,r_{\max}$ a galaxy is detected only \val{rc.c1.eff02}\,\% of the time, and at $r_{\max}$ \val{rc.c1.eff10}\,\%.
+In an exploratory check on noiseless curves\expl, the detector finds \val{rc.c1.noiseless.n02} of \val{data.sparc.ngal} galaxies with the peak at $0.2\,r_{\max}$ but \val{rc.c1.noiseless.n035} at $0.35\,r_{\max}$: it needs three closed threshold windows, which requires the excess to have fallen below about 0.6 of its peak by the last radius.
+The test therefore had essentially no power: the rule as written could not have detected H-01 in SPARC even if H-01 were exact. This is a flaw in the design of our test, not evidence against the law; by the rule fixed for the check, the H-01 conclusion is narrowed to \emph{signature not detected}, and SPARC neither supports nor excludes the constant-pitch law (\cref{app:errata}).
 
 \paragraph{The Tully--Fisher relation (T3).}
 M3 requires the baryonic Tully--Fisher slope to be~4.
@@ -65,7 +71,9 @@ The fitted constants are $v_0=\valu{p9.runa.m2.v0}$ for M2 and $a_0=\valu{p9.run
 The galaxy-by-galaxy fits M1 (\val{p9.runa.m1.chi2pt}) and M4 (\val{p9.runa.m4.chi2pt}) fit far better, but they are not predictions: with two free constants per galaxy, the constant-pitch excess acts as a flexible extra mass profile, so its per-galaxy fit quality does not test the helix picture.
 
 \paragraph{Outcome.}
-All four conditions of the pre-registered outcome rule fail, and so does the constant-pitch shape: the original helix laws are a failed candidate in the sense defined in the pre-registration.
+The two helix laws have separate verdicts.
+For the worldline law H-01W (M2, M3), all four conditions of the pre-registered outcome rule fail: it is a failed candidate in the sense defined in the pre-registration, because it predicts an excess at radii that are observed, and the excess is not there.
+For the constant-pitch law H-01 (M1), the registered shape test failed, but it had no power to succeed (above); its per-galaxy fits are good (\val{p9.runa.m1.bicwins} BIC wins) but, with two free constants per galaxy, uninformative. H-01 is untested by these data rather than excluded.
 The one ingredient that survives is the Tully--Fisher scaling of the flat speed at the standard acceleration scale, which these laws share with MOND.
 
 \begin{table}[htbp]
@@ -95,6 +103,7 @@ The failure of the always-on boost and the success of MOND on the same data indi
 Three home-made repairs to H-01W and Moffat's MOG were tried as exploratory benchmarks\expl; none reproduced SPARC as well as MOND (\cref{app:exploratory}; MOG with its published parameters scores $\chi^2$/point $=\val{mog.published.chi2pt}$, and \val{mog.refit.chi2pt} after refitting).
 The first pre-registered attempt to build the switch from the theory's ingredients, the scalar--torsion ``bridge'' (BR in \cref{tab:models}), was \notsupported\ (\testid{BR-SPARC}): its held-out $\chi^2$/point of \val{br.chi2pt} is worse than visible matter alone (\val{p9.runa.m0.chi2pt}), and \val{br.windows}\,\% of galaxies keep persistent misfit windows, although its inner boost passes (\valpmu{br.inner}).
 
+The switched law was developed after the SPARC data had been examined, so its SPARC tests show that it can describe these galaxies, not that it predicted them.
 The switched law (SW; \cref{eq:law}) keeps a MOND-like boost $\sqrt{\gN a_0}$ and multiplies it by a switch $W=1/[1+(\gN/\gc)^n]$ that turns it off in strong fields.
 Its constants were fitted on SPARC with fixed mass-to-light ratios and five-fold cross-validation: $a_0=\valu{law.published.a0}$ and $\gc=\valu{law.published.gc}$, with $n=2$.
 These ``published constants'' are used, unchanged, in every later prediction outside SPARC.
@@ -102,7 +111,9 @@ All three of its pre-registered SPARC rules were \supported:
 its held-out $\chi^2$/point is \val{sw.chi2pt}, against \val{p9.runa.m5.chi2pt} for MOND on the same footing (\testid{SW-HELDOUT});
 the median inner residual is \valpmu{sw.inner}, so the inner speeds are matched (\testid{SW-INNER});
 and \val{sw.windows}\,\% of galaxies keep a persistent misfit window, against \val{p9.t4.m5.frac}\,\% for MOND (\testid{SW-WINDOWS}).
-In rotation curves, then, the switched law performs as well as MOND, and no better.
+The switched law therefore met our 20\,\% relative-score criterion on SPARC.
+A post-review paired bootstrap over galaxies, with the predictions held fixed (\cref{app:postreview}), gives a switched/MOND score ratio of \val{rc.c2.ratio} with a 95\,\% interval from \val{rc.c2.cilo} to \val{rc.c2.cihi}: the criterion is robust to which galaxies are sampled, but the order of the two is not, since the ratio falls below one in \val{rc.c2.le1}\,\% of resamples, and removing NGC~5055 alone, which supplies \val{rc.c2.share.sw}\,\% of the switched score and \val{rc.c2.share.mond}\,\% of MOND's, reverses it (leave-one-out range \val{rc.c2.loo.min}--\val{rc.c2.loo.max}).
+In rotation curves, then, the switched law performs about as well as MOND; this is not a demonstration of equivalence, for which neither an equivalence margin nor independent data were set.
 
 \paragraph{Point by point.}
 In a pre-registered measurement, each law was solved point by point for each of its variables, and every variable was classed as constant or drifting with radius, enclosed mass, acceleration or speed (\testid{PH12-ISOLATION}; outcome: measurement).
@@ -116,12 +127,12 @@ On this footing, the MOND forms score slightly better than the switched law: rel
 Three distinct claims of the switched law were tested and none was \supported:
 the full field-equation form (L6 in \cref{tab:models}) is worse than the point-by-point law by \val{oo5.prof.fe.rel}\,\% ($\val{oo5.prof.fe.sig}\sigmaunit$; sign test $p=\val{oo5.prof.fe.signp}$; \testid{OO5-FE});
 the algebraic external-field version (L5) is worse by \val{oo5.prof.efe.rel}\,\% (\testid{OO5-EFE}), so the improvement it had shown without profiling (\cref{sec:rot:dwarfs}) does not survive;
-and $n=2$ (``linear in torsion'') is not singled out, since $n=4$ changes the score by \val{oo5.prof.n4.rel}\,\%, an improvement, and a free $n$ settles at \val{oo5.prof.nfree} (\testid{OO5-N}).
+and $n=2$ (linear in the visible-matter torsion $T_N$, \cref{sec:theories:law}) is not singled out, since $n=4$ changes the score by \val{oo5.prof.n4.rel}\,\%, an improvement, and a free $n$ settles at \val{oo5.prof.nfree} (\testid{OO5-N}).
 
 \paragraph{The switch: steepness, scale and variable.}
 A grid scan over $(\gc, n)$ with $a_0$ profiled (\cref{fig:switch}) could not pin down $\gc$, whose interval reaches the grid edge (\testid{SWEEP-B-GC}; \cannottell).
 By the rule's wording $n$ was measured (\testid{SWEEP-B-N}; \supported), but its best value lies at the grid edge, $n=\val{sweep.b.n}$; an in-sample preference for a gentler switch was not confirmed on unseen galaxies, where $n=1.25$ scores \val{gap3.n125.heldout} against \val{gap3.n2.heldout} for $n=2$ and \val{gap3.rar.heldout} for the RAR, a paired difference of \val{gap3.n125.diff} (95\,\% interval from \valrange{gap3.n125.diff}) that is only suggestive (\testid{GAP3-N}; \cannottell).
-Taken with the Milky Way and Solar-System constraints (\cref{sec:beyond}), switch steepnesses between about \val{switch.n.lo} and \val{switch.n.hi} remain allowed. Written in terms of the torsion scalar, $n=2$ is a switch linear in $T$; without profiling, the $T^2$ form ($n=4$) was \val{ta.n4.rel}\,\% worse on held-out galaxies and a free $n$ settled at \val{ta.nfree} (\testid{TA-TORSION}; \supported), but with the nuisance parameters profiled this preference disappears (\testid{OO5-N}, above).
+Taken with the Milky Way and Solar-System constraints (\cref{sec:beyond}), switch steepnesses between about \val{switch.n.lo} and \val{switch.n.hi} remain allowed. Written in terms of the visible-matter torsion scalar $T_N$, $n=2$ is a switch linear in $T_N$; without profiling, the $T^2$ form ($n=4$) was \val{ta.n4.rel}\,\% worse on held-out galaxies and a free $n$ settled at \val{ta.nfree} (\testid{TA-TORSION}; \supported), but with the nuisance parameters profiled this preference disappears (\testid{OO5-N}, above).
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.62\textwidth]{fig_switch}
@@ -194,5 +205,5 @@ UGC~7577 and CamB remain far from the law; distance, inclination and non-circula
 
 \subsection{What sources the extra pull}\label{sec:rot:source}
 Does the extra pull follow the stars, or all visible mass including gas?
-In \val{dt1.n} gas-dominated dwarfs (median gas fraction \val{dt1.fgas_median}) whose stellar masses were measured independently of their rotation, from their spectral energy distributions, a field sourced by stars alone fails both pre-registered criteria (the pre-registration labels itself exploratory): its $\chi^2$ per galaxy is \val{dt1.light.chi2gal} against \val{dt1.mass.chi2gal} for all visible mass, and its median ratio of observed to predicted speed is \val{dt1.light.ratio} against \val{dt1.mass.ratio} (\testid{DT1-LIGHT}; \supported).
+In \val{dt1.n} gas-dominated dwarfs (median gas fraction \val{dt1.fgas_median}) whose stellar masses were measured independently of their rotation, from their spectral energy distributions, a field sourced by stars alone fails both pre-registered criteria (the pre-registration labels itself exploratory): its $\chi^2$ per galaxy is \val{dt1.light.chi2gal} against \val{dt1.mass.chi2gal} for all visible mass, and its median ratio of predicted to observed speed is \val{dt1.light.ratio} against \val{dt1.mass.ratio}, so stars alone predict speeds about a third too low (\testid{DT1-LIGHT}; \supported).
 Fitting the weight $\alpha$ of the gas gives $\alpha=\val{dt1.alpha}$ (95\,\% interval \valrange{dt1.alpha}), consistent with gas counting fully, as it does in MOND and the RAR.

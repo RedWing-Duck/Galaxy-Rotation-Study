@@ -36,6 +36,14 @@ ledger keys introduced: 0
 | E22 | Formal report and plan | s called "mock-calibrated"; it is the reduced χ² at the best point | after (Phase B) | erratum appended | packet 03; WHERE-WE-ARE-NOW-FORMAL.md |
 | E23 | Formalization plan | Claimed that no halo fits were done; NFW was benchmarked in Phase 9 | after (Phase A) | plan §7 corrected | FORMALIZATION-PLAN.md |
 | E24 | Test B (8D) | The correlation rule lacked its sign | before interpreting | applied as \|corr\| < 0.99 (amendment recorded) | torsion-tests/B-REPORT.md |
+| E25 | §5.1 (P9-T1) | The pre-registered peak detector could not have seen the H-01 signature: it needs the peak inside about 0.3 r_max, and noise removes most of what remains | after (post-review check RC-C1) | H-01 conclusion narrowed to "signature not detected; the test had no power"; the P9-T1 outcome is kept | revision-checks/RESULTS.md |
+| E26 | §5.5 (DT1-LIGHT) | The article called the speed ratio "observed to predicted"; the pre-registration and code use predicted/observed | after (simulated review) | label corrected; outcome unchanged | decisive-tests/PREREGISTRATION.md |
+| E27 | Registry (P9-PIPE) | The result commit pointed to the later pass/fail summary (9f5a253) instead of the mock validation, results/validation.json (8c58270) | after (simulated review) | registry corrected | results/validation.json |
+| E28 | §2.4, §5.2 (TA-TORSION, OO5-N) | "Linear in torsion": the switch uses the visible-matter pull, so it is linear in T_N ∝ g_N², not in the physical T ∝ g² | after (simulated review) | wording corrected; registered hypotheses keep their original text | torsion-tests/A-REPORT.md |
+| E29 | §7.7 (R8-5B-CMB) | The article gave the baryons-only χ² (72,845) as a Δχ²; the difference from ΛCDM is 72,766 | after (internal check) | label corrected; outcome unchanged | r8-large-scales/R8-5B-REPORT.md |
+| E30 | §2.4, whole-field rule | The equation was written with the Newtonian acceleration vector, which gives the wrong Poisson sign for ν = 1 | after (simulated review) | written with the gradient of the Newtonian potential | article only |
+| E31 | §1, §2.3, App. D | The article said HFT had not been published with equations; the author's public essays display an unfinished Lagrangian | after (simulated review) | corrected and cited | article only |
+| E32 | Post-review check RC-C3 | The script attached the rule's sentence to samples whose frozen model is not rejected | before (fixed before reporting) | label corrected; no number changed | revision-checks/RESULTS.md |
 | D01 | SW-DWARFS | The rule says 20 classical dwarfs; the coded cut M_* ≥ 10⁵ M_⊙ gives 19 | after | disclosed | packet 04a |
 | D02 | Phase 9 | Γ lower bound: 0 in the pre-registration, 10⁻³ in the log-space code | after | negligible; disclosed | packet 02 |
 | D03 | Stage 2b | The plan was narrowed before running (MGCAMB cannot represent a trace coupling) | before | gate first; MGCAMB not run | STAGE2B-REPORT.md |

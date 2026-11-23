@@ -5,9 +5,9 @@ The discrepancy is not random: at every radius of every rotationally supported g
 Modified Newtonian dynamics (MOND) predicted both relations with one acceleration scale $a_0$ \parencite{Milgrom1983a,Milgrom1983b,Famaey2012,McGaugh2020}; in the standard cosmological model they must emerge from galaxy formation in dark-matter haloes \parencite{Keller2017,Ludlow2017,Navarro2017}.
 Whether $a_0$ is universal \parencite{Li2018,Rodrigues2018,McGaugh2018,Kroupa2018,Marra2020,Stiskalek2023}, what form the relation takes \parencite{Desmond2023}, and how a MOND-type law could arise from a relativistic theory \parencite{Bekenstein2004,Skordis2021,Moffat2006,FinchSaid2018} remain open questions; and beyond galaxies MOND-type laws face long-standing difficulties in clusters, the Solar System and cosmology \parencite{Famaey2012,BanikZhao2022}.
 
-This article reports a set of pre-registered tests of such laws against public data, motivated by one proposal in particular. \hb{The author undertook the study to give that proposal a fair test by rules fixed in advance, and to report the outcome whichever way it fell.}
+This article reports a set of pre-registered tests of such laws against public data, motivated by one proposal in particular. \hb{My methodology is not meant to prove or disprove any particular theory. It is to see what each formula predicts, where it fails, and why, to fix the formula with known effects where I can, and to see if there is a measurable explanation for ``dark'' physics.}
 Helix Field Theory (HFT; \cite{Desveaux2026}) holds that space carries a rotating, twisting structure whose torsion contributes to gravity.
-It has not been published with equations or tested before, as far as we could find (\cref{app:novelty}).
+Its author's public essays describe it in words and display an unfinished Lagrangian \parencite{DesveauxMedium2026}; the essays we could read give no rotation law, and we found no earlier quantitative test (\cref{app:novelty}).
 We translated it into rotation laws (the translations are ours), tested those against galaxy rotation curves alongside MOND, a dark-matter halo and other models, and, when the helix laws failed, followed the MOND-like working law that replaced them to see where it succeeds and where it fails, from the Solar System to the microwave background.
 For every test, a pre-registration file stating the data, statistic and reading was committed before the commit holding the result, and every outcome is reported, whether or not it supports the model concerned; some pre-registrations were written after part of the data had been seen, and these are identified (\cref{sec:methods:prereg}). In astronomy such pre-registration is rare, as far as we could find (\cref{app:novelty}), though blind analyses are well established \parencite{KleinRoodman2005,Muir2020,Asgari2021,Wong2020}, and a pre-planned analysis of wide binaries is a close precedent \parencite{Banik2021,Banik2024}.
 
@@ -17,7 +17,7 @@ The working theories are defined in \cref{sec:theories}, the data in \cref{sec:d
 \begin{novelbox}
 \textbf{What is new.}
 \begin{itemize}
-\item The first quantitative tests of Helix Field Theory, to our knowledge: the two rotation laws we derived from it fail, and none of the distinctive predictions we derived is detected; each null result is given as a bound.
+\item The first quantitative tests of Helix Field Theory, to our knowledge: the worldline law we derived from it fails, the constant-pitch law's signature is not detected by a test that, as a later mock check showed, had little power, and none of the distinctive predictions we derived is detected; each null result is given as a bound, with its measured reach where it was checked.
 \item A set of \val{tally.prereg.total} tests, each with a committed pre-registration preceding its result, reported with every outcome and with any prior knowledge of the data flagged.
 \item A MOND-type law with a strong-field cut-off, tested from the Solar System to cosmology, with its constants fixed on rotation curves.
 \item Bounds on galaxy handedness from rotation speeds (local; cosmic, $|\epsilon_h|<\val{p11s3.bound}$) and from stellar heights (vertical).
@@ -25,7 +25,7 @@ The working theories are defined in \cref{sec:theories}, the data in \cref{sec:d
 \end{itemize}
 \textbf{What is not new.}
 \begin{itemize}
-\item That a MOND-type law fits rotation curves and is consistent with gas counting fully (in a test labelled exploratory): this confirms published results. Lensing around disk galaxies alone also follows it, in a split without a pre-registered verdict, while the full lens sample rejects it, as it rejects MOND.
+\item That a MOND-type law fits rotation curves about as well as MOND and is consistent with gas counting fully (in a test labelled exploratory): this confirms published results; our switched law was developed after examining the same SPARC galaxies. Lensing around disk galaxies alone also follows it, in a split without a pre-registered verdict, while the full lens sample rejects it, as it rejects MOND.
 \item That such laws lack mass in clusters, that without dark matter a baryons-only universe fails the microwave background (relativistic MOND theories such as AeST address this differently; \cite{Skordis2021}), and that the AQUAL form conflicts with the Solar-System quadrupole: these are known difficulties of MOND-type laws \parencite{Famaey2012,Desmond2024}.
 \item The two-disk effect may be ordinary: a plausible error in the correction for random motions can explain it (\cref{sec:sig:twodisk}).
 \end{itemize}

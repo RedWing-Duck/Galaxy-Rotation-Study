@@ -19,7 +19,7 @@ ledger keys introduced: about 115 (`data.*`, `method.*`, `p9.*`, `br.*`, `sw.*`)
 - data: mocks built on D-SPARC galaxies, N = `p9.pipeline.mocks` (18)
 - prereg: PREREGISTRATION.md
 - rule (verbatim): "The pipeline must (a) recover the injected universal parameter within 5 %, and (b) select the injected model by held-out χ² in ≥ 80 % of mocks, before real-data results are read." (PREREGISTRATION.md, lines 106–108)
-- result: report/phase9_passfail.md
+- result: results/validation.json
 - outcome: supported
 - key numbers: `p9.pipeline.mocks` = 18 (all passed; "constants within 0.3%" is report text, so quote it as such)
 - deviations from the rule: none

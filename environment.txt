@@ -1,0 +1,10 @@
+# Software environment used for the analyses and for building the article (recorded 2026-11-23)
+python==3.13.18
+numpy==2.5.3
+scipy==1.18.1
+astropy==8.0.2
+pandas==3.0.5
+sympy==1.14.0
+camb==2.0.5        # R8-5B only; installed in the container, not in the repository
+# Article build: pdfTeX 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian), biber, make4ht
+# Exact versions at the time of earlier phases were not recorded separately; these are the versions present when the post-review checks were run.

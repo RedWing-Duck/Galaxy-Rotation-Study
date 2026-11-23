@@ -30,8 +30,8 @@ Moffat's scalar--tensor--vector gravity \parencite{Moffat2006,MoffatRahvar2013} 
 
 \subsection{Helix Field Theory}\label{sec:theories:hft}
 Helix Field Theory, proposed by C.~Desveaux \parencite{Desveaux2026}, describes space as a structured, rotating medium whose twist (torsion) contributes to gravity; in its author's verbal description, dark matter is a ``gravitational echo'' of a scalar field rather than unseen matter. \cdreq{Clinton Desveaux: please describe Helix Field Theory here in your own words, and confirm or correct the summary above.}
-The theory has not been published with equations.
-The forms tested here are translations written by the testers, from the author's description and a later document (C.~Desveaux, private communication, 2026), within a research framework set by the present author (\hb{J.~Holder, unpublished research framework, 2026}).
+The theory's public statements are verbal: the essays we could read describe it in words and display an unfinished Lagrangian \parencite{DesveauxMedium2026}, and an earlier essay dated 29 April is reported to show a schematic Lagrangian [UNVERIFIED --- check source]; none gives a rotation law, a pitch parameter, a flow speed or a handedness rule.
+The idea of a twisting, rotating space is the author's; the quantitative forms tested here (\cref{eq:h01,eq:h01w,eq:m3} and the handedness parametrization) are translations written by the testers, from the author's description and a later document (C.~Desveaux, private communication, 2026), within a research framework set by the present author (\hb{J.~Holder, unpublished research framework, 2026}).
 Where a translation required a choice, the choice is stated; a different translation could behave differently.
 
 \paragraph{Constant pitch (H-01).}
@@ -63,20 +63,20 @@ Only the switch-off term could act on rotation curves, and only once its weight 
 The Lagrangian arrived after the first round of rules had been fixed, so that round tested only H-01 and H-01W.
 
 \subsection{The switched working law}\label{sec:theories:law}
-After the helix laws failed (\cref{sec:rot:helix}), the study adopted a MOND-type law whose extra pull switches off in strong fields:
+After the helix laws failed their pre-registered tests (\cref{sec:rot:helix}; the constant-pitch test was later found to lack power), the study adopted a MOND-type law whose extra pull switches off in strong fields:
 \begin{equation}\label{eq:law}
 g=\gN+k\,W\sqrt{\gN\,a_0},\qquad W=\frac{1}{1+(\gN/\gc)^{n}},\qquad k=1+h\,\epsilon_h .
 \end{equation}
 The switch scale $\gc$ and steepness $n$ are universal constants; $k=1$ except in the handedness tests, where $\epsilon_h$ measures a handed part.
 The constants fitted on SPARC (``published constants'') are $a_0=\valu{law.published.a0}$, $\gc=\valu{law.published.gc}$ and $n=2$; two alternative sets used in some tests are listed in \cref{tab:constants}.
-In weak fields the switch can be written as a function of the teleparallel torsion scalar, $T\propto g^2$, so that $n=2$ is a switch linear in $T$ (\testid{TA-TORSION}; \cref{sec:rot:switched}).
+The switch uses the Newtonian pull of the visible matter, $\gN$, so with $n=2$ it is linear in $T_N\propto\gN^2$, the weak-field torsion scalar of the visible matter's own field. The physical torsion scalar involves the total pull, $T\propto g^2$; in the deep regime $g\approx\sqrt{\gN a_0}$, so there the same switch is quadratic in $T$. Written with the total pull instead, the switch scored the same on held-out galaxies (\testid{TA-TORSION}; \cref{sec:rot:switched}). Earlier reports of the study, and the wording of some registered hypotheses, call $n=2$ ``linear in torsion''; that means linear in $T_N$ (\cref{app:errata}).
 
 \paragraph{Field-equation (AQUAL) form.}
 In an exploratory derivation\expl, the law can be read as the weak-field limit of a teleparallel action \parencite{Bengochea2009,Linder2010,Cai2016,Bahamonde2023},
 \begin{equation}\label{eq:action}
 S=-\frac{1}{2\kappa}\int e\,f(T)\,\dd^4x,\qquad \kappa=\frac{8\pi G}{c^4},
 \end{equation}
-where $e$ is the determinant of the tetrad. In that limit it becomes an AQUAL-type equation \parencite{Bekenstein1984},
+where $e$ is the determinant of the tetrad. The weak-field calculations assume a static metric $\dd s^2=-(1+2\Phi/c^2)c^2\dd t^2+(1-2\Psi/c^2)\dd\vec x^{\,2}$, a diagonal tetrad and the Weitzenb\"ock gauge (zero spin connection), for which $T=-[(\nabla\Phi)^2-4\nabla\Phi\cdot\nabla\Psi+2(\nabla\Psi)^2]/c^4$ to second order; a different tetrad or a covariant formulation with a spin connection could change these results. In that limit it becomes an AQUAL-type equation \parencite{Bekenstein1984},
 \begin{equation}\label{eq:aqual}
 \nabla\cdot\bigl[\mu(|\nabla\Phi|)\,\nabla\Phi\bigr]=4\pi G\rho,
 \end{equation}
@@ -86,10 +86,10 @@ Unlike the point-by-point law, this form implies an external-field effect and, i
 \paragraph{The whole-field rule.}
 To remove that tide, the surroundings can enter only as one field strength $E_S$ per bound system $S$, a translation of one of the author's later claims (private communication):
 \begin{equation}\label{eq:wholefield}
-\nabla^2\Phi_S=\nabla\cdot\bigl[\nu_{\mathcal{W}}(|\vec g_{N,S}|;E_S)\,\vec g_{N,S}\bigr],\qquad
+\nabla^2\Phi_S=\nabla\cdot\bigl[\nu_{\mathcal{W}}(|\nabla\Phi_{N,S}|;E_S)\,\nabla\Phi_{N,S}\bigr],\qquad
 \nu_{\mathcal{W}}(g;E)=\nu\!\left(\sqrt{g^2+E^2}\right),
 \end{equation}
-with $\nu(x)=g(x)/x$ from \cref{eq:law}; this has the form of QUMOND \parencite{Milgrom2010}.
+where $\Phi_{N,S}$ is the Newtonian potential of system $S$ ($\nabla^2\Phi_{N,S}=4\pi G\rho_S$, so that $\nu=1$ recovers Newtonian gravity), and $\nu(x)=g(x)/x$ from \cref{eq:law}; this has the form of QUMOND \parencite{Milgrom2010}.
 A direction-averaged variant was also run.
 
 \subsection{Other forms}\label{sec:theories:other}

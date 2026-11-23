@@ -10,7 +10,7 @@ Rules: `PREREGISTRATION.md` (commit 3a8b5f8, written before any code). Post-revi
 - **Detection efficiency at the fitted parameters** (200 mock samples with noise):
   - expected detections 0.95 galaxies per sample;
   - mean signature fraction 0.6 % (maximum 3.3 %);
-  - mock median outer slope +0.27 (observed: +0.27);
+  - mock median outer slope +0.27 (observed: +0.30);
   - zero detections in 40 % of samples;
   - the population rule passed in **0 of 200** samples;
   - no galaxy has a detection probability ≥ 0.5.

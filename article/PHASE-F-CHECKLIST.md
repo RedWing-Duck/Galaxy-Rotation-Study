@@ -1,8 +1,8 @@
 # Before the Published Version: open items
 
-**Document:** `article/Final-Draft.pdf` (58 pages). It builds with 0 errors; every number comes from the ledger (`check_draft.py`); two independent review passes are complete (`REVIEW-FINDINGS.md`, `REVIEW-FINDINGS-2.md`, `REVIEW-LOG.md`).
+**Document:** `article/Final-Draft-2.pdf` (65 pages), revised from `article/Final-Draft.pdf` after the ChatGPT and Gemini reviews; post-review checks C1–C4 in `revision-checks/`. It builds with 0 errors; every number comes from the ledger (`check_draft.py`); two independent review passes are complete (`REVIEW-FINDINGS.md`, `REVIEW-FINDINGS-2.md`, `REVIEW-LOG.md`).
 
-**Next step:** the Final-Draft will be independently reviewed by ChatGPT, Gemini and John Holder. The changes from those reviews will produce the Published Version.
+**Next step:** John's own review and approval of the sections still marked for him; Clinton's words; then the Published Version.
 
 **Nothing has been sent, posted or submitted. The repository is private.**
 
@@ -12,7 +12,9 @@
 |---|---|---|
 | J1 | Wording throughout, and maths checks | whole document |
 | J2 | Repository and archive line (Zenodo DOI added on publication) | §4.1; Data and code availability |
-| J3 | Who reviewed what, and what was re-checked by a person | §4.7, §8.4 |
+| J3 | Approve your methodology wording now in §4.7, the factual disclosure paragraph after it, and the short §8.4 bullet | §4.7, §8.4 |
+| J3b | Approve the new abstract (its first sentence is from your §1 wording) and your §1 sentence | Abstract, §1 |
+| J3c | Clinton's earlier essay dated 29 April (reported to show a schematic Lagrangian): confirm date and content, or remove the clause; marked [UNVERIFIED — check source]. The Medium pages refuse automated fetches; the October essay was checked from your saved copy | §2.3 |
 | J4 | AI-use wording in the Acknowledgements | Acknowledgements |
 | J5 | Dataset acknowledgements still marked [UNVERIFIED — check source] (GAMA, THINGS, LITTLE THINGS, Cosmicflows-4, ATLAS³D, El-Badry et al. 2021, Baumgardt GC database) | Acknowledgements |
 | J6 | H-01 framework citation | §2.3 |

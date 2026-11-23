@@ -1,8 +1,9 @@
 # Galaxy Rotation Study: pre-registered tests of helix-field, MOND-type and related laws
 
-**Status: Final-Draft (22 November 2026).** This paper and its information will be independently reviewed by ChatGPT, Gemini and the author, John Holder. The changes from those reviews will produce the Published Version.
+**Status: Final-Draft-2 (23 November 2026).** Revised after independent reviews of the Final-Draft by ChatGPT and Gemini. The author's own review and approval of the remaining sections will produce the Published Version.
 
-- **Article (Final-Draft):** [`article/Final-Draft.pdf`](article/Final-Draft.pdf)
+- **Article (Final-Draft-2):** [`article/Final-Draft-2.pdf`](article/Final-Draft-2.pdf) (previous version: [`article/Final-Draft.pdf`](article/Final-Draft.pdf))
+- **Post-review checks:** [`revision-checks/`](revision-checks/) · **Audit map:** [`article/AUDIT-RELEASE.md`](article/AUDIT-RELEASE.md)
 - **Archived version (Zenodo):** *DOI to be added on publication.*
 - **How to cite:** [`CITATION.cff`](CITATION.cff)
 - **Author:** John Holder, independent researcher. **Theory tested:** Helix Field Theory, by Clinton Desveaux.
