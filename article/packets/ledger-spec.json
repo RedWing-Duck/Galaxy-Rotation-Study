@@ -4571,5 +4571,111 @@
   "prereg": true,
   "test": "RC-G3",
   "kind": "count"
+ },
+ "rc.g6.rstar": {
+  "src": "revision-checks/g6_results.json#/variants/Ou 2024 B2 R<=22/rstar",
+  "sig": 3,
+  "kind": "fit",
+  "test": "RC-G6",
+  "prereg": true
+ },
+ "rc.g6.nout": {
+  "src": "revision-checks/g6_results.json#/variants/Ou 2024 B2 R<=22/n_out",
+  "kind": "count",
+  "test": "RC-G6",
+  "prereg": true
+ },
+ "rc.g6.all.extra": {
+  "src": "revision-checks/g6_results.json#/variants/Ou 2024 B2 R<=all/extra",
+  "err": "revision-checks/g6_results.json#/variants/Ou 2024 B2 R<=all/extra_err",
+  "sig": 2,
+  "kind": "fit",
+  "test": "RC-G6",
+  "prereg": true
+ },
+ "rc.g6.all.pct": {
+  "src": "revision-checks/g6_results.json#/variants/Ou 2024 B2 R<=all/sparc_pct",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "RC-G6",
+  "prereg": true
+ },
+ "rc.g6.jiaocm.pct": {
+  "src": "revision-checks/g6_results.json#/variants/Jiao 2023 CM R<=all/sparc_pct",
+  "sig": 1,
+  "kind": "ratio",
+  "test": "RC-G6",
+  "prereg": true
+ },
+ "rc.g6.oucm.pct": {
+  "src": "revision-checks/g6_results.json#/variants/Ou 2024 CM R<=all/sparc_pct",
+  "sig": 1,
+  "kind": "ratio",
+  "test": "RC-G6",
+  "prereg": true
+ },
+ "rc.g5.l0": {
+  "src": "revision-checks/g5_logdet.json#/L0/heldout_chi2_pt",
+  "sig": 3,
+  "kind": "fit",
+  "test": "RC-G5",
+  "prereg": true
+ },
+ "rc.g5.l3": {
+  "src": "revision-checks/g5_logdet.json#/L3/heldout_chi2_pt",
+  "sig": 3,
+  "kind": "fit",
+  "test": "RC-G5",
+  "prereg": true
+ },
+ "rc.g5.rel": {
+  "src": "revision-checks/g5_logdet.json#/rel_L3_vs_L0_pct",
+  "sig": 3,
+  "kind": "ratio",
+  "test": "RC-G5",
+  "prereg": true
+ },
+ "rc.g5.dinc.orig": {
+  "src": "revision-checks/g5_original.json#/L0/median_dinc",
+  "sig": 2,
+  "kind": "fit",
+  "test": "RC-G5",
+  "prereg": true
+ },
+ "rc.g5.dinc.new": {
+  "src": "revision-checks/g5_logdet.json#/L0/median_dinc",
+  "sig": 2,
+  "kind": "fit",
+  "test": "RC-G5",
+  "prereg": true
+ },
+ "rc.g3b.d": {
+  "src": "revision-checks/g3b_results.json#/improvement_M2_vs_M0",
+  "sig": 2,
+  "kind": "fit",
+  "test": "RC-G3B",
+  "prereg": true
+ },
+ "rc.g3b.d1": {
+  "src": "revision-checks/g3b_results.json#/improvement_M1_vs_M0",
+  "sig": 2,
+  "kind": "fit",
+  "test": "RC-G3B",
+  "prereg": true
+ },
+ "rc.g3b.p5": {
+  "src": "revision-checks/g3b_results.json#/boot_improvement_M2_p5",
+  "sig": 1,
+  "kind": "fit",
+  "test": "RC-G3B",
+  "prereg": true
+ },
+ "rc.g3b.sigma": {
+  "src": "revision-checks/g3b_results.json#/fits/M0/sigma",
+  "sig": 2,
+  "kind": "fit",
+  "unit": "km.s^{-1}",
+  "test": "RC-G3B",
+  "prereg": true
  }
 }

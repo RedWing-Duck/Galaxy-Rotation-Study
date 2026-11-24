@@ -1,10 +1,10 @@
 % F-postreview.tex -- Appendix F: checks requested by the simulated reviews of the Final-Draft. Rules: revision-checks/PREREGISTRATION.md.
-The simulated reviews of the first full draft (\cref{sec:methods:ai}) asked for four checks of existing results (RC-C1 to RC-C4), and the review of the second draft for four more (RC-G1 to RC-G4). Their rules were written and committed before any code for them existed (\nolinkurl{revision-checks/PREREGISTRATION.md}, \nolinkurl{PREREGISTRATION-2.md} and \nolinkurl{PREREGISTRATION-3.md}); results, code and data exports are in \texttt{revision-checks/}. They are \emph{post-review}: the data had been analysed before, and the reviewers had already reported some of the numbers (the \val{rc.c1.beyond} fitted peaks beyond the data, the bootstrap interval and the role of NGC~5055); the lensing amplitude fits (RC-C3) and the injection trials (RC-C4) were computed for the first time here. They check the power and robustness of earlier results; they are not new tests of any model, and they are not counted in \cref{tab:registry}. Where they change a conclusion, the change is listed in \cref{app:errata}.
+The simulated reviews of the first full draft (\cref{sec:methods:ai}) asked for four checks of existing results (RC-C1 to RC-C4), and the review of the second draft for seven more (RC-G1 to RC-G6 and RC-G3b). Their rules were written and committed before any code for them existed (\nolinkurl{revision-checks/PREREGISTRATION.md}, \nolinkurl{PREREGISTRATION-2.md} to \nolinkurl{PREREGISTRATION-4.md}); results, code and data exports are in \texttt{revision-checks/}. They are \emph{post-review}: the data had been analysed before, and the reviewers had already reported some of the numbers (the \val{rc.c1.beyond} fitted peaks beyond the data, the bootstrap interval and the role of NGC~5055); the lensing amplitude fits (RC-C3) and the injection trials (RC-C4) were computed for the first time here. They check the power and robustness of earlier results; they are not new tests of any model, and they are not counted in \cref{tab:registry}. Where they change a conclusion, the change is listed in \cref{app:errata}.
 
 \begin{table}[htbp]
 \centering
 \small
-\caption{Post-review checks. Each rule was fixed in the pre-registration before the code was written.}\label{tab:postreview}
+\caption{Post-review checks requested by the reviews of the first full draft. Each rule was fixed in the pre-registration before the code was written.}\label{tab:postreview}
 \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.17\textwidth} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{0.3\textwidth}@{}}
 \toprule
 Check & Result & Reading under the rule\\
@@ -13,11 +13,25 @@ RC-C1: H-01 peak coverage and detection efficiency (\cref{sec:rot:helix}) & fitt
 RC-C2: switched law against MOND, paired bootstrap and leave-one-out (\cref{sec:rot:switched}) & ratio \val{rc.c2.ratio}; 95\,\% interval \val{rc.c2.cilo}--\val{rc.c2.cihi} (\val{rc.c2.nboot} resamples); leave-one-out \val{rc.c2.loo.min}--\val{rc.c2.loo.max} & 20\,\% criterion robust to resampling; ordering not robust\\
 RC-C3: lensing, frozen against amplitude-fitted (\cref{sec:beyond:lensing}) & primary sample, law $\chi^2=\val{lens.primary.chi2}\to\val{rc.c3.law.amp.chi2}$; MOND $\val{rc.c3.mond.frozen.chi2}\to\val{rc.c3.mond.amp.chi2}$ (7 and 6 degrees of freedom) & shape rejected for both even with a free amplitude\\
 RC-C4: handedness, injection and recovery (\cref{sec:sig:hand}) & detection \val{rc.c4.det073}\,\% at $\epsilon_h=\val{p11s3.bound}$, \val{rc.c4.det015}\,\% at 0.15; coverage \val{rc.c4.cov020}\,\% at 0.20 & bound over-covers up to $\epsilon_h=0.10$ (at least \val{rc.c4.cov010}\,\%) and under-covers above (\val{rc.c4.cov020}\,\% at 0.20); not sensitive at the quoted limit: an operational limit\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Post-review checks requested by the review of the second draft. Each rule was fixed in the pre-registration before the code was written.}\label{tab:postreview2}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.2\textwidth} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{0.28\textwidth}@{}}
+\toprule
+Check & Result & Reading under the rule\\
 \midrule
 RC-G1: dwarf spheroidals with $\epsilon_h$ in the local range (\cref{sec:rot:dwarfs}) & median \val{rc.g1.m033} at $\epsilon_h=-0.33$ (all \val{dsph.n}); \val{rc.g1.faint} for the \val{rc.g1.nfaint} ultra-faint dwarfs at the fitted value & dwarfs pass inside the measured range; the fit does not carry over to the ultra-faints\\
 RC-G2: two-disk trend and local $\epsilon_h$ away from the fit limits (\cref{sec:sig:hand,sec:sig:twodisk}) & \val{rc.g2.nint} galaxies: $\rho=\val{rc.g2.rho}$ (one-sided $p=\val{rc.g2.p1}$); $\epsilon_h=\valpm{rc.g2.eps}$ & trend robust to the limits; $\epsilon_h$ interval excludes zero (selection on the outcome; not a detection)\\
 RC-G3: local handedness with the field's sense free in each galaxy (\cref{sec:sig:hand}) & \val{rc.g3.n} galaxies, errors inflated \val{rc.g3.s}-fold: best $\epsilon_h=\val{rc.g3.epshat}$; zero excluded & ``indicated'' by the rule, an indication only: any excess scatter of the gaps has the same effect\\
+RC-G3b: free-sense handedness against ``no handedness plus extra scatter'' (\cref{sec:sig:hand}) & improvement of $-2\ln L$: \val{rc.g3b.d} (fixed sense: \val{rc.g3b.d1}); bootstrap 5th percentile \val{rc.g3b.p5} & inconclusive: the RC-G3 indication does not survive\\
 RC-G4: switched law against MOND on LITTLE THINGS dwarfs outside SPARC, constants frozen (\cref{sec:rot:switched}) & $\chi^2$/point \val{rc.g4.sw} against \val{rc.g4.mond}; ratio \val{rc.g4.ratio} (\val{rc.g4.cilo}--\val{rc.g4.cihi}) & 20\,\% criterion met out of sample, robustly\\
+RC-G5: profiled benchmark with the inclination log-determinant term (\cref{sec:methods:fitting}) & switched law \val{rc.g5.l0}, RAR \val{rc.g5.l3}; RAR relative to the switched law: \val{rc.g5.rel}\,\% (was \val{oo5.prof.rar.rel}\,\%) & conclusion unchanged\\
+RC-G6: Milky Way outer drop with $r_\ast$ from the switched law's $a_0$ (\cref{sec:rot:mw}) & \val{rc.g6.nout} points beyond $r_\ast$ within 22\,kpc; all radii: \val{rc.g6.all.pct}th percentile (primary), \val{rc.g6.jiaocm.pct}rd--\val{rc.g6.oucm.pct}th (other variants) & primary variant not measurable; outlier status depends on $r_\ast$\\
 \bottomrule
 \end{tabularx}
 \end{table}

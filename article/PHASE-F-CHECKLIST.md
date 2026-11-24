@@ -46,7 +46,7 @@ Optional new checks. Each would be pre-registered first and labelled post-review
 | G2 (done: RC-G2) | Two-disk trend and local ε_h on the 64 galaxies not at the ±0.95 fit limits (or a censored fit) | 31 of 95 sit at the limits |
 | G3 (done: RC-G3, "indicated" by its rule; see G3b) | Handedness bound with the field's sense free in each galaxy (from the scatter of the gaps) | The joint fit assumes the sense follows the brighter disk |
 | G4 (done: RC-G4) | Switched law against MOND on LITTLE THINGS galaxies not in SPARC, constants frozen | The only out-of-sample rotation-curve check available |
-| G5 | Inclination profiling with the log-determinant term, to see whether the profiled scores move | Errors are rescaled with inclination and nothing compensates |
-| G6 | Milky Way outer drop with r* from the switched law's a₀ (≈ 20 kpc) instead of MOND's | Leaves fewer points; would show whether the outlier survives |
+| G5 (done: RC-G5, conclusion unchanged) | Inclination profiling with the log-determinant term, to see whether the profiled scores move | Errors are rescaled with inclination and nothing compensates |
+| G6 (done: RC-G6) | Milky Way outer drop with r* from the switched law's a₀ (≈ 20 kpc) instead of MOND's | Leaves fewer points; would show whether the outlier survives |
 | G7 (done) | Plot the switched law on the six example galaxies (Figure 6), and add NGC 5055, UGC 7577 and CamB | A figure change only; no new numbers |
-| G3b | Compare the free-sense fit with "no handedness plus extra random scatter" | G3 cannot tell a randomly oriented handed force from ordinary excess scatter of the gaps |
+| G3b (done: inconclusive) | Compare the free-sense fit with "no handedness plus extra random scatter" | G3 cannot tell a randomly oriented handed force from ordinary excess scatter of the gaps |
