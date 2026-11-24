@@ -1,0 +1,45 @@
+{
+ "a_rstar_code_units": 2577.8106646359024,
+ "n_sparc": 128,
+ "variants": {
+  "Ou 2024 B2 R<=all": {
+   "rstar": 20.270759342677223,
+   "n_out": 8,
+   "extra": -0.18915956013501212,
+   "extra_err": 0.22033782906886645,
+   "sparc_pct": 18.75
+  },
+  "Ou 2024 B2 R<=22": {
+   "rstar": 20.270759342677223,
+   "n_out": 3,
+   "extra": 0.7427927831230383,
+   "extra_err": 0.9607708225201746,
+   "sparc_pct": 100.0
+  },
+  "Ou 2024 CM R<=all": {
+   "rstar": 20.726556837632636,
+   "n_out": 7,
+   "extra": -0.33163465562431205,
+   "extra_err": 0.25910538263110855,
+   "sparc_pct": 4.6875
+  },
+  "Ou 2024 CM R<=22": "cannot measure (fewer than 3 points beyond r*)",
+  "Jiao 2023 B2 R<=all": {
+   "rstar": 20.270759342677223,
+   "n_out": 7,
+   "extra": -0.33259798594309226,
+   "extra_err": 0.20681659362780513,
+   "sparc_pct": 4.6875
+  },
+  "Jiao 2023 B2 R<=22": "cannot measure (fewer than 3 points beyond r*)",
+  "Jiao 2023 CM R<=all": {
+   "rstar": 20.726556837632636,
+   "n_out": 6,
+   "extra": -0.3542019029956754,
+   "extra_err": 0.2974257060496301,
+   "sparc_pct": 3.125
+  },
+  "Jiao 2023 CM R<=22": "cannot measure (fewer than 3 points beyond r*)"
+ },
+ "reading": "not an outlier with the switched law's r*"
+}
