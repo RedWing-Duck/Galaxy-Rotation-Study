@@ -76,7 +76,7 @@ In an exploratory derivation\expl, the law can be read as the weak-field limit o
 \begin{equation}\label{eq:action}
 S=-\frac{1}{2\kappa}\int e\,f(T)\,\dd^4x,\qquad \kappa=\frac{8\pi G}{c^4},
 \end{equation}
-where $e$ is the determinant of the tetrad. The weak-field calculations assume a static metric $\dd s^2=-(1+2\Phi/c^2)c^2\dd t^2+(1-2\Psi/c^2)\dd\vec x^{\,2}$, a diagonal tetrad and the Weitzenb\"ock gauge (zero spin connection), for which $T=-[(\nabla\Phi)^2-4\nabla\Phi\cdot\nabla\Psi+2(\nabla\Psi)^2]/c^4$ to second order; a different tetrad or a covariant formulation with a spin connection could change these results. In that limit it becomes an AQUAL-type equation \parencite{Bekenstein1984},
+where $e$ is the determinant of the tetrad. The weak-field calculations assume a static metric $\dd s^2=-(1+2\Phi/c^2)c^2\dd t^2+(1-2\Psi/c^2)\dd\vec x^{\,2}$, a diagonal tetrad and the Weitzenb\"ock gauge (zero spin connection), for which $T=2\,[2\nabla\Phi\cdot\nabla\Psi-(\nabla\Psi)^2]/c^4$ to second order, so that $T=2g^2/c^4$ without gravitational slip ($\Psi=\Phi$; \cref{app:errata}, E02). The reduction of the action to a single scalar equation below assumes $\Psi=\Phi$ and was derived in spherical symmetry; in non-spherical systems the antisymmetric part of the $f(T)$ field equations can constrain a diagonal tetrad further. A different tetrad, or a covariant formulation with a spin connection, could change these results. In that limit it becomes an AQUAL-type equation \parencite{Bekenstein1984},
 \begin{equation}\label{eq:aqual}
 \nabla\cdot\bigl[\mu(|\nabla\Phi|)\,\nabla\Phi\bigr]=4\pi G\rho,
 \end{equation}
@@ -106,6 +106,8 @@ Symbol & Meaning & Defined in\\
 \midrule
 $v_b$, $\gN$ & circular speed and Newtonian acceleration of the visible matter & \cref{eq:vb}\\
 $\gobs$, $g$ & observed (or model) acceleration, $v^2/r$ & \cref{eq:rar}\\
+$v_{\rm disk}$, $v_{\rm bul}$, $v_{\rm gas}$ & circular speeds of the visible components & \cref{sec:theories:baryons}\\
+$L_{\rm disk}$, $L_{\rm bul}$, $M_{\rm HI}$ & disk and bulge luminosities, neutral hydrogen mass & \cref{sec:theories:baryons}\\
 $\Ups_d$, $\Ups_b$ & stellar mass-to-light ratios of disk and bulge & \cref{eq:vb}\\
 $M_b$ & total visible (baryonic) mass & \cref{sec:theories:baryons}\\
 $a_0$ & MOND-type acceleration scale & \cref{eq:rar,eq:law}\\
@@ -115,6 +117,8 @@ $h$, $\epsilon_h$ & handedness sign and strength & \cref{eq:h01w,eq:law}\\
 $\ell$, $\Gamma$ & helix pitch parameter and coupling (H-01) & \cref{eq:h01}\\
 $v_0$ & flow speed of the field (H-01W) & \cref{eq:h01w}\\
 $T$ & teleparallel torsion scalar & \cref{sec:theories:law}\\
+$\Phi$, $\Psi$ & metric potentials of a weak static field & \cref{sec:theories:law}\\
+$\Phi_{N,S}$, $E_S$ & Newtonian potential and external field strength of bound system $S$ & \cref{eq:wholefield}\\
 $\mu$, $\nu$ & AQUAL and QUMOND interpolation functions & \cref{eq:aqual,eq:wholefield}\\
 $E_S$ & external field strength of a bound system & \cref{eq:wholefield}\\
 $s$ & acceptance scale, a reduced $\chi^2$ & \cref{eq:scale}\\
@@ -140,12 +144,12 @@ M4 & M4 & NFW halo, \cref{eq:nfw} & $V_{200}$, $c$ & benchmark\\
 M5 & M5 & MOND, RAR form, \cref{eq:rar} & $a_0$ (universal) & MOND\\
 BR & BR & Scalar--torsion bridge (as written) & universal & HFT (author)\\
 SW & SW & Switched working law, \cref{eq:law} & $a_0$, $\gc$ (universal) & study\\
-P0--P2 & L0--L2 & \Cref{eq:law} with $n=2$, $4$ or free & universal & study\\
-P3, P4 & L3, L4 & MOND, RAR and ``simple'' forms & $a_0$ (universal) & MOND\\
-P5 & L5 & \Cref{eq:law} with algebraic external field & universal & study\\
-P6 & L6 & AQUAL field equation, \cref{eq:aqual} & universal & $f(T)$\\
+L0--L2 & L0--L2 & \Cref{eq:law} with $n=2$, $4$ or free & universal & study\\
+L3, L4 & L3, L4 & MOND, RAR and ``simple'' forms & $a_0$ (universal) & MOND\\
+L5 & L5 & \Cref{eq:law} with algebraic external field & universal & study\\
+L6 & L6 & AQUAL field equation, \cref{eq:aqual} & universal & $f(T)$\\
 $\mathcal{W}$ & W & Whole-field rule, \cref{eq:wholefield} & universal & HFT (author's claim)\\
-R1--R3\expl & A1--A3 & Repairs to H-01W & universal & study\\
+A1--A3\expl & A1--A3 & Repairs to H-01W & universal & study\\
 MOG\expl & MOG & Scalar--tensor--vector gravity & universal & MOG\\
 \bottomrule
 \end{tabularx}

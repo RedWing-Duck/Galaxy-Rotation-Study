@@ -28,7 +28,7 @@ ledger keys introduced: 0
 | E14 | E2 | CAMB interpolator zmax error | during | the arrays were used directly | E2-REPORT.md |
 | E15 | L3 | The data step ran before the mocks had completed | after (disclosed) | L3b was run strictly in order | L3-REPORT.md |
 | E16 | L3 | Mamajek mass-table column index | before any data run | fixed | commit "L3: mock and data code …" |
-| E17 | Whole field | Lambda pickling; rounding in the direction average | during | the average was computed on ν − 1 | WHOLE-FIELD-REPORT.md |
+| E17 | Whole field | Python lambda-function pickling (not the cosmological constant); rounding in the direction average | during | the average was computed on ν − 1 | WHOLE-FIELD-REPORT.md |
 | E18 | B3 | The conclusion (catalogue M/L favours Newton) was overstated | after | B3b: both laws excluded; the catalogue M/L does not reproduce the measured σ | B3B-REPORT.md |
 | E19 | B2/B3 | Italic parsing of M/L: entries without ± are luminosity-based masses | during | already excluded | B1-B2-B3-REPORT.md |
 | E20 | Stage 2 | A docs-update anchor mismatch ("torsion" vs "twist") | during | fixed | (docs only) |
@@ -44,6 +44,8 @@ ledger keys introduced: 0
 | E30 | §2.4, whole-field rule | The equation was written with the Newtonian acceleration vector, which gives the wrong Poisson sign for ν = 1 | after (simulated review) | written with the gradient of the Newtonian potential | article only |
 | E31 | §1, §2.3, App. D | The article said HFT had not been published with equations; the author's public essays present a Lagrangian described by its author as work in progress | after (simulated review) | corrected and cited | article only |
 | E32 | Post-review check RC-C3 | The script attached the rule's sentence to samples whose frozen model is not rejected | before (fixed before reporting) | label corrected; no number changed | revision-checks/RESULTS.md |
+| E33 | §2.4 (article) | The article printed the weak-field torsion scalar that erratum E02 had already corrected (−[(∇Φ)² − 4∇Φ·∇Ψ + 2(∇Ψ)²]/c⁴) | after (simulated review) | corrected to 2[2∇Φ·∇Ψ − (∇Ψ)²]/c⁴, i.e. 2g²/c⁴ without slip | torsion-tests/ERRATUM-SCALAR-T.md |
+| E34 | Registry (S2-B2) | The prior-knowledge flag was missing, although the pre-registration discloses that the L3b medians were known | after (simulated review) | flagged "prior results disclosed"; the strict set falls by one | next-phase/STAGE2-AC-PREREGISTRATION.md |
 | D01 | SW-DWARFS | The rule says 20 classical dwarfs; the coded cut M_* ≥ 10⁵ M_⊙ gives 19 | after | disclosed | packet 04a |
 | D02 | Phase 9 | Γ lower bound: 0 in the pre-registration, 10⁻³ in the log-space code | after | negligible; disclosed | packet 02 |
 | D03 | Stage 2b | The plan was narrowed before running (MGCAMB cannot represent a trace coupling) | before | gate first; MGCAMB not run | STAGE2B-REPORT.md |

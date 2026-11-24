@@ -76,6 +76,11 @@ def main():
     stats = dict(n=len(gaps), median_s=statistics.median(gaps), min_s=min(gaps), max_s=max(gaps),
                  n_under_60s=sum(g < 60 for g in gaps), n_under_120s=sum(g < 120 for g in gaps), n_under_600s=sum(g < 600 for g in gaps),
                  n_over_1h=sum(g >= 3600 for g in gaps), n_negative=sum(g < 0 for g in gaps))
+    pre = [r for r in rows if r["exploratory"] == "no" and r["gap_s"]]
+    pairs = {(r["prereg_commit"], r["result_commit"]) for r in pre}
+    pairgaps = sorted({(a, b): int(r["gap_s"]) for r in pre for a, b in [(r["prereg_commit"], r["result_commit"])]}.values())
+    stats.update(n_commit_pairs=len(pairs), n_prereg_commits=len({r["prereg_commit"] for r in pre}),
+                 median_s_by_pair=statistics.median(pairgaps))
     json.dump(stats, open(os.path.join(ROOT, "article", "packets", "registry-stats.json"), "w"), indent=1)
     canon = {"solar": "solar-system", "wide": "wide-binaries", "gcs": "globular-clusters", "mw": "milky-way", "lg": "local-group"}
     for r in rows:                                   # first named scale, normalised (e.g. "disks (cosmic)" -> "disks")

@@ -26,7 +26,7 @@ We report each condition, and the separate test of the constant-pitch shape, in 
 H-01W adds a speed-dependent pull that does not switch off where visible matter dominates: there, \cref{eq:h01w} gives $v\approx v_b+v_0/2$.
 The test used the \val{p9.t2.npts} points (in \val{p9.t2.ngal} galaxies) where the baryonic acceleration exceeds \val{method.t2.factor}~times \valu{method.t2.a0std}, and compared the observed excess $\Delta=v_{\mathrm{obs}}-v_b$ with each model's prediction.
 The rule was \prerule{\emph{H-01W fails T2} if the median (observed $\Delta$ $-$ predicted $\Delta$) is negative by more than 3 standard errors.}
-The observed median excess is \valpmu{p9.t2.obs}, consistent with no boost.
+The observed median excess is \valpmu{p9.t2.obs}, consistent with no boost. The residuals below are medians of the point-by-point differences (observed minus predicted excess), not differences of medians; each model uses the constants of the fold in which the galaxy was held out, and standard errors come from a bootstrap over galaxies.
 M3 predicts \valu{p9.t2.m3.pred}, leaving a residual of \valpmu{p9.t2.m3.resid} ($z=\val{p9.t2.m3.z}$);
 M2 predicts \valu{p9.t2.m2.pred}, residual \valpmu{p9.t2.m2.resid} ($z=\val{p9.t2.m2.z}$).
 MOND's residual is \valpmu{p9.t2.m5.resid} ($z=\val{p9.t2.m5.z}$).
@@ -42,7 +42,7 @@ The always-on boost is therefore \notsupported\ (\testid{P9-T2}; \cref{fig:inner
 \paragraph{The constant-pitch peak (T1).}
 H-01 predicts that the excess $E(r)=v^2-v_b^2$ (\cref{eq:h01}) rises to a single peak at $r=\ell$ and then falls, so that every threshold below the peak is crossed on one interval $(r_-,r_+)$ with $r_-r_+=\ell^2$.
 The rule was \prerule{\emph{Signature present} if $\geq$ 50\,\% of galaxies show a single closed peak with $r_-r_+$ constant to 30\,\% over $\geq$ 3 thresholds \textbf{and} the median outer slope $< -0.3$.}
-The fraction of galaxies with the signature is \val{p9.t1.frac_signature}.
+The fraction of galaxies with the signature is \val{p9.t1.frac_signature}. Points where the observed excess is zero or negative simply lie below every threshold, so they end a window; the outer slope is fitted only to points with an excess above three times its error, in the outer half of those points.
 The median outer logarithmic slope of $E$ is $+\val{p9.t1.median_outer_slope}$ over the \val{p9.t1.n_slope} galaxies where it can be measured, so $E$ is still rising, not falling, in the outer parts. A fraction \val{p9.t1.frac_single_all} of galaxies show a single window at every threshold, but no galaxy shows a closed peak whose product $r_-r_+$ stays constant to the required precision over three or more thresholds.
 By the pre-registered rule the constant-pitch signature is \notsupported\ (\testid{P9-T1}).
 A post-review check (\cref{app:postreview}) asked whether this rule could have seen the signature at all.
@@ -78,7 +78,7 @@ The one ingredient that survives is the Tully--Fisher scaling of the flat speed 
 
 \begin{table}[htbp]
 \centering
-\caption{Phase~9 rotation-curve benchmark on SPARC (Run~A, fixed mass-to-light ratios). Held-out models (M2, M3, M5) are scored on galaxies not used to fit their universal constants; M1 and M4 are fitted galaxy by galaxy and are shown for context. Windows: share of galaxies with at least one persistent misfit window (T4). BIC wins: number of galaxies where the model has the lowest BIC.}
+\caption{Phase~9 rotation-curve benchmark on SPARC (Run~A, fixed mass-to-light ratios). Held-out models (M2, M3, M5) are scored on galaxies not used to fit their universal constants; M1 and M4 are fitted galaxy by galaxy and are shown for context. Windows: share of galaxies with at least one persistent misfit window (T4). BIC wins: number of galaxies where the model has the lowest BIC among M0--M5. The switched law (SW) was scored in a later run, with the same held-out procedure, and did not enter the BIC count.}
 \label{tab:benchmark}
 \begin{tabular}{llrrrr}
 \toprule
@@ -192,9 +192,9 @@ The Milky Way's outer drop therefore remains unexplained by type or environment;
 \paragraph{Dwarf spheroidals.}
 For the \val{dsph.n} non-rotating dwarfs of the Local Group \parencite{McConnachie2012}, the switched-law pre-registration required the median ratio of observed to predicted mass to lie within a factor of two of unity after the strength $\epsilon_h$ of the handed term had been fixed on the classical dwarfs.
 The median ratio is \val{sw.dwarfs.median}, so the rule is \supported\ (\testid{SW-DWARFS}), with $\epsilon_h=\val{sw.dwarfs.epsh}$ (range \valrange{sw.dwarfs.epsh}).
-The pass depends on this fitted term: without it the median ratio is \val{sw.dwarfs.median_eps0}, outside the band. The fitted $\epsilon_h$ effectively gives the dwarfs $a_0=\valu{sw.dwarfs.a0}$, about three times the disk value, and it lies outside the study's own final range for local handedness (\val{hand.clean.lo} to $+\val{hand.clean.hi}$; \cref{sec:sig:hand}); the same handed term failed the counter-rotating disks (\testid{SW-COUNTER}). Whether the dwarfs would pass with $\epsilon_h$ inside the measured range was not tested.
+In the pre-registered model, disks are taken to rotate with the field ($h=+1$), so the constant fitted on SPARC is $a_0(1+\epsilon_h)^2$, while the handed part averages out in non-rotating dwarfs, which feel the bare $a_0$, the SPARC constant divided by $(1+\epsilon_h)^2$. The fit uses the \val{sw.dwarfs.nclassical} classical dwarfs, and the median is then taken over all \val{dsph.n}, so the test is largely in-sample. The pass depends on this fitted term: without it the median ratio is \val{sw.dwarfs.median_eps0}, outside the band. The fitted $\epsilon_h$ effectively gives the dwarfs $a_0=\valu{sw.dwarfs.a0}$, about three times the disk value, and it lies outside the study's own final range for local handedness (\val{hand.clean.lo} to $+\val{hand.clean.hi}$; \cref{sec:sig:hand}); the same handed term failed the counter-rotating disks (\testid{SW-COUNTER}). Whether the dwarfs would pass with $\epsilon_h$ inside the measured range was not tested.
 The rule read \prerule{Dwarfs (all 34) median observed/predicted between 0.5 and 2 after fixing $\epsilon_h$ on the 20 classical dwarfs.}; the coded selection by stellar mass gives \val{sw.dwarfs.nclassical} classical dwarfs (\cref{app:errata}).
-Adding the AQUAL-type external field of the Milky Way or M31 makes the dwarf spheroidals worse, not better: the median miss rises from \val{dsph.isolated} to \val{dsph.rule}, which meets the pre-registered criterion for ``the external-field rule worsens the dwarfs'', so the external-field rule is \notsupported\ by these systems (\testid{DSPH-EFE}).
+Adding the AQUAL-type external field of the Milky Way or M31 makes the dwarf spheroidals worse, not better: the median ratio of observed to predicted mass, computed with the published constants and no handed term using that test's estimator (the deep-regime estimator where the dwarf's own pull dominates), rises from \val{dsph.isolated} to \val{dsph.rule}, which meets the pre-registered criterion for ``the external-field rule worsens the dwarfs'', so the external-field rule is \notsupported\ by these systems (\testid{DSPH-EFE}).
 The external-field effect on Local Group dwarf spheroidals has been examined in MOND before \parencite{McGaugh2013a,McGaugh2013b}.
 
 \paragraph{The slow rotating dwarfs.}

@@ -2,7 +2,7 @@
 % Every number is a ledger macro. Outcome words name their hypothesis (packets/hypotheses.csv).
 
 This section reports the tests of predictions that would distinguish HFT from MOND-type laws (\cref{tab:claims}). They are predictions that we derived: some come from the theory's author, and others from extensions by the present author (a motor-model analogy for the gas--star angle and an eight-dimensional extension), from ideas inspired by W.~Russell, and from a direction-free twist proposed by both; the origin of each is given in \cref{tab:claims}.
-The first two, the always-on inner boost and the constant-pitch peak, were reported in \cref{sec:rot:helix} and are \notsupported.
+The first two were reported in \cref{sec:rot:helix}: the always-on inner boost is \notsupported; the constant-pitch peak was recorded as \notsupported, but a post-review check showed that the detector had essentially no power to see it, so the conclusion is narrowed to ``not detected'' (\cref{app:postreview}).
 The rest concern handedness, the angle between gas and stars, a direction-free twist (``bitorsion''), field memory and the wake of the Large Magellanic Cloud.
 None was detected; the one that passed at first (the cos-shaped watch item) failed on held-out data, and the whole-field rule passes only as a rule (\cref{sec:disc:routes}).
 Because the theory does not fix the size of most of these effects, each null result is given as a bound on the effect's size, not as a refutation.
@@ -11,21 +11,21 @@ Handedness is measured by the strength $\epsilon_h$ of the handed term in \cref{
 \begin{table}[htbp]
 \centering
 \small
-\caption{Predictions derived from HFT and its extensions, and their tests. Bounds are 95\,\%. Origin: A, the theory's author (as translated by us); H, the present author's extensions; R, ideas inspired by W.~Russell; A+H, both. The outcome words are those of the registry (\cref{app:registry}).}
+\caption{Predictions derived from HFT and its extensions, and their tests. Bounds are 95\,\%, except the cosmic handedness bound, an operational limit (\cref{sec:sig:hand}). Origin: A, the theory's author (as translated by us); H, the present author's extensions; R, ideas inspired by W.~Russell; where two letters are given, both contributed, the first being the main source. The outcome words are those of the registry (\cref{app:registry}).}
 \label{tab:claims}
 \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.2\textwidth} l >{\raggedright\arraybackslash}p{0.22\textwidth} X >{\raggedright\arraybackslash}p{0.16\textwidth}@{}}
 \toprule
 Claim & Origin & Tests & Result & Outcome\\
 \midrule
 Always-on inner boost & A & \testid{P9-T2} & residual $z=\val{p9.t2.m3.z}$ (M3) & \notsupported\\
-Constant-pitch peak & A, H & \testid{P9-T1} & no galaxy shows it & \notsupported\\
+Constant-pitch peak & A, H & \testid{P9-T1}, RC-C1 & no galaxy shows it; the detector had essentially no power & \notsupported\ as registered; narrowed to not detected\\
 Local handedness & A & \testid{P11-S1}, \testid{HAND-CLEAN}, \testid{SW-COUNTER} & $\epsilon_h$ from \val{hand.clean.lo} to $+\val{hand.clean.hi}$ & \notdetected; measurement; \notsupported\\
-Cosmic handedness & A, R & \testid{P11-S3}, \testid{RT4-BALANCE} & $|\epsilon_h|<\val{p11s3.bound}$ & \notdetected\\
+Cosmic handedness & A, R & \testid{P11-S3}, \testid{RT4-BALANCE}, RC-C4 & $|\epsilon_h|<\val{p11s3.bound}$ (operational; a signal of this size detected in \val{rc.c4.det073}\,\% of trials, of 0.15 always) & \notdetected\\
 Vertical handed push & A & \testid{GAIA-HEIGHT}, \testid{GAIA-OO6} & below \val{gaia.bound}\,$a_0$ & \notdetected\\
 Gas--star angle effect & H, A & \testid{GAS-HAND-DET}, \testid{PH13-SIN}, \testid{PH13-COS}, \testid{PH14-COS}, \testid{DT2-POLAR} & no shape survives; polar deficit below \valu{dt2.d95} & \notsupported; cos watch item later \notsupported; polar \notdetected\\
 Field memory & A & \testid{MEMORY} & below \val{mem.limit_lo}--\val{mem.limit_hi}\,\% in speed & \notdetected\\
 Corkscrew LMC wake & A & \testid{LMC-KG}, \testid{LMC-RRL}, \testid{MW-REBUILD} & no winding or handed asymmetry & \notdetected; rebuild \blocked\\
-Bitorsion & A+H & \testid{BT-ONE}, \testid{BT-SHAPE}, \testid{BT-PHASE4}, \testid{CAND4-BT} & no consistent strength & \notsupported; cleaned: \notdetected\\
+Bitorsion & A, H & \testid{BT-ONE}, \testid{BT-SHAPE}, \testid{BT-PHASE4}, \testid{CAND4-BT} & no consistent strength & \notsupported; cleaned: \notdetected\\
 Balance ideas & R & \testid{RT2-SETTLE}, \testid{RT3-CANCEL} & no pile-up at $\gc$; no cancellation & \notsupported; \cannottell\\
 Eight discrete classes & A & exploratory\expl & no preference found & ---\\
 Eight-dimensional planes & H & \testid{PH14-8D} & no effect without a coupling rule & measurement\\

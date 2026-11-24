@@ -7,5 +7,8 @@
  "n_under_120s": 35,
  "n_under_600s": 91,
  "n_over_1h": 13,
- "n_negative": 0
+ "n_negative": 0,
+ "n_commit_pairs": 92,
+ "n_prereg_commits": 87,
+ "median_s_by_pair": 213.5
 }

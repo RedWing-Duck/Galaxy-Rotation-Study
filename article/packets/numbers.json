@@ -8191,7 +8191,7 @@
   "source": "csv:article/packets/test-registry.csv:exploratory=no&outcome=measurement",
   "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
-  "test": "TALLY"
+  "test": ""
  },
  "tally.type.alternative": {
   "value": 15.0,
@@ -8429,7 +8429,7 @@
   "source": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=derivation&outcome=measurement",
   "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
   "prereg": true,
-  "test": "TALLY"
+  "test": ""
  },
  "tally.type.effect": {
   "value": 6.0,
@@ -10506,7 +10506,7 @@
   "test": "LENS-DISK"
  },
  "tally.prior.strict": {
-  "value": 102.0,
+  "value": 101.0,
   "err": null,
   "err_lo": null,
   "err_hi": null,
@@ -10540,7 +10540,7 @@
   "test": "TALLY"
  },
  "tally.prior.strict.notsupported": {
-  "value": 50.0,
+  "value": 49.0,
   "err": null,
   "err_lo": null,
   "err_hi": null,
@@ -10914,7 +10914,7 @@
   "test": "TALLY"
  },
  "tally.prior.priordisclosed": {
-  "value": 7.0,
+  "value": 8.0,
   "err": null,
   "err_lo": null,
   "err_hi": null,
@@ -10948,7 +10948,7 @@
   "test": "TALLY"
  },
  "tally.prior.priordisclosed.notsupported": {
-  "value": 3.0,
+  "value": 4.0,
   "err": null,
   "err_lo": null,
   "err_hi": null,
@@ -12153,5 +12153,56 @@
   "commit": "69aece032567fba519deed706a3098c52119fd54",
   "prereg": true,
   "test": "LG-TURN"
+ },
+ "timing.npairs": {
+  "value": 92.0,
+  "err": null,
+  "err_lo": null,
+  "err_hi": null,
+  "lo": null,
+  "hi": null,
+  "unit": "",
+  "sig": 4,
+  "format": "int",
+  "err_sig": 2,
+  "kind": "count",
+  "source": "article/packets/registry-stats.json#/n_commit_pairs",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
+  "prereg": true,
+  "test": ""
+ },
+ "timing.nprecommits": {
+  "value": 87.0,
+  "err": null,
+  "err_lo": null,
+  "err_hi": null,
+  "lo": null,
+  "hi": null,
+  "unit": "",
+  "sig": 4,
+  "format": "int",
+  "err_sig": 2,
+  "kind": "count",
+  "source": "article/packets/registry-stats.json#/n_prereg_commits",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
+  "prereg": true,
+  "test": ""
+ },
+ "timing.medians.pair": {
+  "value": 213.5,
+  "err": null,
+  "err_lo": null,
+  "err_hi": null,
+  "lo": null,
+  "hi": null,
+  "unit": "",
+  "sig": 4,
+  "format": "",
+  "err_sig": 2,
+  "kind": "fit",
+  "source": "article/packets/registry-stats.json#/median_s_by_pair",
+  "commit": "0fcf2020db4b095adab7c6160b8bd3e8d903a2e9",
+  "prereg": true,
+  "test": ""
  }
 }

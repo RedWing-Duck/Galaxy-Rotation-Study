@@ -3078,8 +3078,7 @@
  },
  "tally.outcome.measurement": {
   "src": "csv:article/packets/test-registry.csv:exploratory=no&outcome=measurement",
-  "kind": "count",
-  "test": "TALLY"
+  "kind": "count"
  },
  "tally.type.alternative": {
   "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=alternative",
@@ -3148,8 +3147,7 @@
  },
  "tally.type.derivation.measurement": {
   "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=derivation&outcome=measurement",
-  "kind": "count",
-  "test": "TALLY"
+  "kind": "count"
  },
  "tally.type.effect": {
   "src": "csv:article/packets/test-registry.csv:exploratory=no&hyp_type=effect",
@@ -4364,5 +4362,20 @@
   "sig": 3,
   "kind": "fit",
   "test": "LG-TURN"
+ },
+ "timing.npairs": {
+  "src": "article/packets/registry-stats.json#/n_commit_pairs",
+  "kind": "count",
+  "sig": 4
+ },
+ "timing.nprecommits": {
+  "src": "article/packets/registry-stats.json#/n_prereg_commits",
+  "kind": "count",
+  "sig": 4
+ },
+ "timing.medians.pair": {
+  "src": "article/packets/registry-stats.json#/median_s_by_pair",
+  "kind": "fit",
+  "sig": 4
  }
 }

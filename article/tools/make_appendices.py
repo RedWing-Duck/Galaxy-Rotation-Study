@@ -64,7 +64,7 @@ def main():
     rows = list(csv.DictReader(open(os.path.join(A, "packets", "test-registry.csv"), encoding="utf-8")))
     pre = [r for r in rows if r["exploratory"] == "no"]
     L = [r"\begin{small}", r"\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.17\textwidth}>{\raggedright\arraybackslash}p{0.39\textwidth}>{\raggedright\arraybackslash}p{0.13\textwidth}>{\raggedright\arraybackslash}p{0.19\textwidth}@{}}",
-         r"\caption{Pre-registered tests. Hypothesis: the statement the outcome word refers to. Outcome: with the prior-knowledge flag in italics where the pre-registration states one (\cref{sec:methods:prereg}). Commits: pre-registration / result (first 7 characters of the hash, then the commit time in UTC to the second, from which every gap in \cref{sec:methods:prereg} can be recomputed). Full 40-character hashes, rule texts and files are in \texttt{test-registry.csv}.}\label{tab:registry}\\",
+         r"\caption{Pre-registered tests. Hypothesis: the statement the outcome word refers to. Outcome: with the prior-knowledge flag in italics where the pre-registration states one (\cref{sec:methods:prereg}). Commits: pre-registration / result (first 7 characters of the hash, then the commit time in UTC to the second, from which every gap in \cref{sec:methods:prereg} can be recomputed). Several tests were pre-registered in one document and share their commits: the \val{timing.n} tests use \val{timing.npairs} distinct pairs of pre-registration and result commits. Full 40-character hashes, rule texts and files are in \texttt{test-registry.csv}.}\label{tab:registry}\\",
          r"\toprule Test & Hypothesis & Outcome & Commits (UTC)\\ \midrule\endfirsthead",
          r"\toprule Test & Hypothesis & Outcome & Commits (UTC)\\ \midrule\endhead", r"\bottomrule\endfoot"]
     for r in pre:
@@ -72,6 +72,9 @@ def main():
         c = f"{short(r['prereg_commit'])} {{\\scriptsize {ts(r['prereg_utc'])}}}\\newline {short(r['result_commit'])} {{\\scriptsize {ts(r['result_utc'])}}}"
         flag = r.get('prior_knowledge', 'none') or 'none'
         oc = tex(r['outcome']) + ("" if flag == "none" else "\\newline {\\footnotesize\\itshape " + tex(flag) + "}")
+        POST = {"P9-T1": "detector without power: narrowed to not detected (RC-C1, App.~\\ref{app:postreview})",
+                "P11-S3": "operational limit (RC-C4, App.~\\ref{app:postreview})"}
+        if r['test_id'] in POST: oc += "\\newline {\\footnotesize " + POST[r['test_id']] + "}"
         L.append(f"\\textsf{{\\footnotesize {tex(r['test_id'])}}} & {tex(r['hypothesis']) or tex(r['question'])} [{tex(r['hyp_type'])}] & {oc} & {c}\\\\")
     L += [r"\end{longtable}", r"\end{small}"]
     write("A-registry-table.tex", "\n".join(L) + "\n")
@@ -89,7 +92,7 @@ def main():
     sec = md.split("## (a)", 1)[1].split("## (b)", 1)[0]
     trs = [l for l in sec.splitlines() if re.match(r"\| [ED]\d\d ", l)]
     L = [r"\begin{small}", r"\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.05\textwidth}>{\raggedright\arraybackslash}p{0.15\textwidth}>{\raggedright\arraybackslash}p{0.28\textwidth}>{\raggedright\arraybackslash}p{0.12\textwidth}>{\raggedright\arraybackslash}p{0.26\textwidth}@{}}",
-         r"\caption{Errata (E) and deviations (D). E01--E24 and D01--D07 were disclosed in their reports at the time; E25--E32 were found in the reviews of the first full draft. ``When'': relative to the reading of the test concerned.}\label{tab:errata}\\",
+         r"\caption{Errata (E) and deviations (D). E01--E24 and D01--D07 were disclosed in their reports at the time; E25 onward were found in the reviews of the drafts. ``When'': relative to the reading of the test concerned.}\label{tab:errata}\\",
          r"\toprule \# & Where & What went wrong & When & Effect or fix\\ \midrule\endfirsthead",
          r"\toprule \# & Where & What went wrong & When & Effect or fix\\ \midrule\endhead \bottomrule\endfoot"]
     for l in trs:
