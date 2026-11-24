@@ -1,0 +1,15 @@
+{
+ "n_all": 34,
+ "n_faint": 15,
+ "n_classical": 19,
+ "eps_fit": -0.426133484185828,
+ "check_classical_at_fit": 1.000000000000016,
+ "check_all_at_fit": 1.3781130594363071,
+ "heldout_faint_at_fit": 5.533548277195118,
+ "all_at": {
+  "-0.33": 1.6059213302801323,
+  "0.0": 2.381396529529474,
+  "0.15": 2.7305813912041668
+ },
+ "reading": "dwarfs pass with eps_h inside the measured range"
+}

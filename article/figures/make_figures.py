@@ -137,36 +137,54 @@ def fig_twodisk():
 
 def fig_examples():
     """Appendix E (visualization only): the six example galaxies fixed in run_phase9.py (EXAMPLES) before the Phase 9 run,
-    with their committed Run A model curves, plus the Milky Way (Ou + B2) with committed Phase 9 fits and the switched-law curve."""
+    with their committed Run A model curves and the switched-law curve (published constants, Run A mass-to-light ratios);
+    three further SPARC galaxies discussed in the text (NGC 5055, UGC 7577, CamB) with visible matter, MOND (full-sample a0)
+    and the switched law; and the Milky Way (Ou + B2) with committed Phase 9 fits and the switched-law curve. No fitting."""
+    import sys; sys.path.insert(0, ROOT)
+    from hft9.core import load_sparc, v_mond
+    gals = {g.name: g for g in load_sparc()}
     d = json.load(open(os.path.join(ROOT, "results", "results.json")))
-    sw = json.load(open(os.path.join(ROOT, "explore", "switched_results.json")))["mw"]["ou_B2"]
+    swp = json.load(open(os.path.join(ROOT, "explore", "switched_results.json")))
+    sw = swp["mw"]["ou_B2"]; A, GC = swp["sparc"]["A_disk"], swp["sparc"]["g_c"]; A0M = d["runA"]["M5"]["param"]
+    def vsw(g):
+        gN = np.clip(g.vb2(), 0, None) / g.r; W = 1 / (1 + (gN / GC) ** 2); return np.sqrt((gN + W * np.sqrt(gN * A)) * g.r)
     names = list(d["curves"].keys())
-    fig, axs = plt.subplots(2, 4, figsize=(7.0, 3.9))
+    fig, axs = plt.subplots(3, 4, figsize=(7.0, 5.6))
     axs = axs.ravel()
+    SWC = OUTC[5][1]
     models = [("M0", "visible matter", INK2, ":"), ("M1", "H-01 (per galaxy)", OUTC[3][1], "-"), ("M3", "H-01W, M3", OUTC[1][1], "-"),
               ("M4", "NFW (per galaxy)", OUTC[2][1], "--"), ("M5", "MOND (RAR)", OUTC[0][1], "-")]
+    def style(ax, title):
+        ax.set_title(title, fontsize=8); ax.tick_params(labelsize=7)
+        for sp in ("top", "right"): ax.spines[sp].set_visible(False)
     for ax, n in zip(axs, names):
         c = d["curves"][n]
         ax.errorbar(c["r"], c["vobs"], yerr=c["err"], fmt="o", ms=2.2, color=INK, elinewidth=0.6, capsize=0, zorder=5)
         for k, lab, col, ls in models:
             ax.plot(c["r"], c[k], ls, color=col, lw=1.1, label=lab)
-        ax.set_title(n, fontsize=8); ax.tick_params(labelsize=7)
-        for sp in ("top", "right"): ax.spines[sp].set_visible(False)
-    t5 = d["T5"]["ou_B2"]; ax = axs[len(names)]
+        ax.plot(gals[n].r, vsw(gals[n]), "-", color=SWC, lw=1.4, label="switched law (published constants)")
+        style(ax, n)
+    k = len(names)
+    for n in ("NGC5055", "UGC07577", "CamB"):
+        g = gals[n]; ax = axs[k]; k += 1
+        ax.errorbar(g.r, g.vobs, yerr=g.err, fmt="o", ms=2.2, color=INK, elinewidth=0.6, capsize=0, zorder=5)
+        ax.plot(g.r, np.sqrt(np.clip(g.vb2(), 0, None)), ":", color=INK2, lw=1.1)
+        ax.plot(g.r, v_mond(g.r, g.vb2(), A0M), "-", color=OUTC[0][1], lw=1.1)
+        ax.plot(g.r, vsw(g), "-", color=SWC, lw=1.4)
+        style(ax, n)
+    t5 = d["T5"]["ou_B2"]; ax = axs[k]
     ax.errorbar(t5["data"]["R"], t5["data"]["v"], yerr=t5["data"]["err"], fmt="o", ms=2.2, color=INK, elinewidth=0.6, capsize=0, zorder=5)
     ax.plot(t5["data"]["R"], t5["baryons"]["vb"], ":", color=INK2, lw=1.1)
-    for k, col, ls in (("M1", OUTC[3][1], "-"), ("M4", OUTC[2][1], "--"), ("M5_refit", OUTC[0][1], "-")):
-        ax.plot(t5["data"]["R"], t5["fits"][k]["v"], ls, color=col, lw=1.1)
-    ax.plot(sw["R"], sw["v"], "-", color=OUTC[5][1], lw=1.4, label="switched law (published constants)")
-    ax.set_title("Milky Way (Ou + B2)", fontsize=8); ax.tick_params(labelsize=7)
-    for sp in ("top", "right"): ax.spines[sp].set_visible(False)
-    axs[-1].axis("off")
-    h, l = axs[0].get_legend_handles_labels(); h2, l2 = ax.get_legend_handles_labels()
-    axs[-1].legend(h + h2, l + l2, fontsize=6.5, frameon=False, loc="center")
+    for key, col, ls in (("M1", OUTC[3][1], "-"), ("M4", OUTC[2][1], "--"), ("M5_refit", OUTC[0][1], "-")):
+        ax.plot(t5["data"]["R"], t5["fits"][key]["v"], ls, color=col, lw=1.1)
+    ax.plot(sw["R"], sw["v"], "-", color=SWC, lw=1.4)
+    style(ax, "Milky Way (Ou + B2)")
+    for a in axs[k + 1:]: a.axis("off")
+    h, l = axs[0].get_legend_handles_labels()
+    axs[-1].legend(h, l, fontsize=6.5, frameon=False, loc="center")
     fig.supxlabel("radius (kpc)", fontsize=8); fig.supylabel("circular speed (km s$^{-1}$)", fontsize=8)
     fig.tight_layout()
     save(fig, "fig_examples")
-
 
 if __name__ == "__main__":
     for f in (fig_ladder, fig_timeline, fig_innerboost, fig_switch, fig_twodisk, fig_examples):

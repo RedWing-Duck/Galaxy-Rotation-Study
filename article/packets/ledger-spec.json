@@ -4379,5 +4379,163 @@
   "src": "article/packets/registry-stats.json#/median_s_by_pair",
   "kind": "fit",
   "sig": 4
+ },
+ "rc.g1.faint": {
+  "src": "revision-checks/g1_results.json#/heldout_faint_at_fit",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "RC-G1",
+  "prereg": true
+ },
+ "rc.g1.nfaint": {
+  "src": "revision-checks/g1_results.json#/n_faint",
+  "kind": "count",
+  "test": "RC-G1",
+  "prereg": true
+ },
+ "rc.g1.m033": {
+  "src": "revision-checks/g1_results.json#/all_at/-0.33",
+  "sig": 3,
+  "kind": "ratio",
+  "test": "RC-G1",
+  "prereg": true
+ },
+ "rc.g1.p015": {
+  "src": "revision-checks/g1_results.json#/all_at/0.15",
+  "sig": 3,
+  "kind": "ratio",
+  "test": "RC-G1",
+  "prereg": true
+ },
+ "rc.g2.nint": {
+  "src": "revision-checks/g2_results.json#/n_interior",
+  "kind": "count",
+  "test": "RC-G2",
+  "prereg": true
+ },
+ "rc.g2.rho": {
+  "src": "revision-checks/g2_results.json#/pooled_interior/rho",
+  "sig": 2,
+  "kind": "fit",
+  "test": "RC-G2",
+  "prereg": true
+ },
+ "rc.g2.p1": {
+  "src": "revision-checks/g2_results.json#/pooled_interior/p_one_sided",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "RC-G2",
+  "prereg": true
+ },
+ "rc.g2.new.n": {
+  "src": "revision-checks/g2_results.json#/new_interior/n",
+  "kind": "count",
+  "test": "RC-G2",
+  "prereg": true
+ },
+ "rc.g2.new.rho": {
+  "src": "revision-checks/g2_results.json#/new_interior/rho",
+  "sig": 2,
+  "kind": "fit",
+  "test": "RC-G2",
+  "prereg": true
+ },
+ "rc.g2.new.p1": {
+  "src": "revision-checks/g2_results.json#/new_interior/p_one_sided",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "RC-G2",
+  "prereg": true
+ },
+ "rc.g2.eps": {
+  "src": "revision-checks/g2_results.json#/eps_h_interior/eps_h",
+  "err": "revision-checks/g2_results.json#/eps_h_interior/err",
+  "sig": 2,
+  "kind": "fit",
+  "test": "RC-G2",
+  "prereg": true
+ },
+ "rc.g2.eps.lo": {
+  "src": "revision-checks/g2_results.json#/eps_h_interior/ci95/0",
+  "sig": 2,
+  "kind": "fit",
+  "test": "RC-G2",
+  "prereg": true
+ },
+ "rc.g2.eps.hi": {
+  "src": "revision-checks/g2_results.json#/eps_h_interior/ci95/1",
+  "sig": 2,
+  "kind": "fit",
+  "test": "RC-G2",
+  "prereg": true
+ },
+ "rc.g4.n": {
+  "src": "revision-checks/g4_results.json#/n_gal",
+  "kind": "count",
+  "test": "RC-G4",
+  "prereg": true
+ },
+ "rc.g4.npts": {
+  "src": "revision-checks/g4_results.json#/n_pts",
+  "kind": "count",
+  "test": "RC-G4",
+  "prereg": true
+ },
+ "rc.g4.sw": {
+  "src": "revision-checks/g4_results.json#/chi2pt_switched",
+  "sig": 3,
+  "kind": "fit",
+  "test": "RC-G4",
+  "prereg": true
+ },
+ "rc.g4.mond": {
+  "src": "revision-checks/g4_results.json#/chi2pt_mond",
+  "sig": 3,
+  "kind": "fit",
+  "test": "RC-G4",
+  "prereg": true
+ },
+ "rc.g4.ratio": {
+  "src": "revision-checks/g4_results.json#/ratio",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "RC-G4",
+  "prereg": true
+ },
+ "rc.g4.cilo": {
+  "src": "revision-checks/g4_results.json#/boot_ci95/0",
+  "sig": 2,
+  "kind": "ratio",
+  "test": "RC-G4",
+  "prereg": true
+ },
+ "rc.g4.cihi": {
+  "src": "revision-checks/g4_results.json#/boot_ci95/1",
+  "sig": 3,
+  "kind": "ratio",
+  "test": "RC-G4",
+  "prereg": true
+ },
+ "rc.g4.le1": {
+  "src": "revision-checks/g4_results.json#/frac_le_1",
+  "scale": 100,
+  "sig": 2,
+  "kind": "ratio",
+  "test": "RC-G4",
+  "prereg": true
+ },
+ "rc.g4.loo.lo": {
+  "src": "revision-checks/g4_results.json#/exploratory_leave_one_out/0",
+  "sig": 2,
+  "kind": "ratio",
+  "prereg": false,
+  "test": "RC-G4"
+ },
+ "rc.g4.loo.hi": {
+  "src": "revision-checks/g4_results.json#/exploratory_leave_one_out/1",
+  "sig": 2,
+  "kind": "ratio",
+  "prereg": false,
+  "test": "RC-G4"
  }
 }

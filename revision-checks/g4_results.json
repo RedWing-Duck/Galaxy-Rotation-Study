@@ -1,0 +1,151 @@
+{
+ "n_gal": 17,
+ "n_pts": 577,
+ "excluded": {
+  "DDO_154": "in SPARC",
+  "DDO_168": "in SPARC",
+  "DDO_46": "inclination < 30",
+  "DDO_47": "no curve",
+  "DDO_53": "inclination < 30",
+  "F564-V3": "no curve",
+  "HARO_29": "no curve",
+  "NGC_2366": "in SPARC",
+  "NGC_3738": "inclination < 30"
+ },
+ "chi2pt_switched": 23.879224050192338,
+ "chi2pt_mond": 26.614883830300823,
+ "ratio": 0.8972131609684518,
+ "boot_ci95": [
+  0.8551738227599256,
+  1.031552501299984
+ ],
+ "frac_le_1": 0.9401,
+ "exploratory_leave_one_out": [
+  0.8774527891575572,
+  0.9290233929034327
+ ],
+ "met_20pct": true,
+ "robust": true,
+ "per_galaxy": [
+  {
+   "name": "CVnIdwA",
+   "n": 14,
+   "chi2_switched": 227.75307812484726,
+   "chi2_mond": 291.03782338844553,
+   "n_vbar2_nonpositive": 0
+  },
+  {
+   "name": "DDO_101",
+   "n": 8,
+   "chi2_switched": 1692.6761331420098,
+   "chi2_mond": 1583.2422099494106,
+   "n_vbar2_nonpositive": 1
+  },
+  {
+   "name": "DDO_126",
+   "n": 29,
+   "chi2_switched": 136.34253977283322,
+   "chi2_mond": 220.16127367814798,
+   "n_vbar2_nonpositive": 0
+  },
+  {
+   "name": "DDO_133",
+   "n": 19,
+   "chi2_switched": 88.10276330616685,
+   "chi2_mond": 48.89392632174229,
+   "n_vbar2_nonpositive": 0
+  },
+  {
+   "name": "DDO_210",
+   "n": 8,
+   "chi2_switched": 64.39086978491324,
+   "chi2_mond": 93.42465075675662,
+   "n_vbar2_nonpositive": 1
+  },
+  {
+   "name": "DDO_216",
+   "n": 11,
+   "chi2_switched": 45.69460035478377,
+   "chi2_mond": 60.665609914782515,
+   "n_vbar2_nonpositive": 0
+  },
+  {
+   "name": "DDO_43",
+   "n": 9,
+   "chi2_switched": 50.30113710672147,
+   "chi2_mond": 76.73670847445281,
+   "n_vbar2_nonpositive": 0
+  },
+  {
+   "name": "DDO_50",
+   "n": 83,
+   "chi2_switched": 4885.895015637174,
+   "chi2_mond": 5575.262336390358,
+   "n_vbar2_nonpositive": 6
+  },
+  {
+   "name": "DDO_52",
+   "n": 16,
+   "chi2_switched": 82.11915150878139,
+   "chi2_mond": 53.538037419297666,
+   "n_vbar2_nonpositive": 0
+  },
+  {
+   "name": "DDO_70",
+   "n": 23,
+   "chi2_switched": 762.1499937273246,
+   "chi2_mond": 766.3751879280225,
+   "n_vbar2_nonpositive": 9
+  },
+  {
+   "name": "DDO_87",
+   "n": 31,
+   "chi2_switched": 35.290216582010146,
+   "chi2_mond": 13.361826322747238,
+   "n_vbar2_nonpositive": 0
+  },
+  {
+   "name": "HARO_36",
+   "n": 9,
+   "chi2_switched": 6.058722139213951,
+   "chi2_mond": 7.067433456338753,
+   "n_vbar2_nonpositive": 0
+  },
+  {
+   "name": "IC_10",
+   "n": 20,
+   "chi2_switched": 18.013752111476784,
+   "chi2_mond": 14.035870907212589,
+   "n_vbar2_nonpositive": 0
+  },
+  {
+   "name": "IC_1613",
+   "n": 109,
+   "chi2_switched": 4802.304047073585,
+   "chi2_mond": 5695.020248783145,
+   "n_vbar2_nonpositive": 12
+  },
+  {
+   "name": "NGC_1569",
+   "n": 23,
+   "chi2_switched": 104.45350285911137,
+   "chi2_mond": 102.17172342887676,
+   "n_vbar2_nonpositive": 0
+  },
+  {
+   "name": "UGC_8508",
+   "n": 25,
+   "chi2_switched": 457.8280216248307,
+   "chi2_mond": 381.04520615521835,
+   "n_vbar2_nonpositive": 1
+  },
+  {
+   "name": "WLM",
+   "n": 140,
+   "chi2_switched": 318.9387321051966,
+   "chi2_mond": 374.7478968086195,
+   "n_vbar2_nonpositive": 8
+  }
+ ],
+ "reading": "met the 20% criterion out of sample, robust"
+}

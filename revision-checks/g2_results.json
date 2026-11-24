@@ -1,0 +1,33 @@
+{
+ "gate": {
+  "n": 95,
+  "rho": -0.26356162471325606,
+  "stored_rho": -0.26356162471325606
+ },
+ "n_at_limits": 31,
+ "n_interior": 64,
+ "pooled_interior": {
+  "n": 64,
+  "rho": -0.22251734767085876,
+  "p_two_sided": 0.07718070184306147,
+  "p_one_sided": 0.038590350921530736
+ },
+ "new_interior": {
+  "n": 51,
+  "rho": -0.1691141542670395,
+  "p_two_sided": 0.2354865316820267,
+  "p_one_sided": 0.11774326584101336
+ },
+ "eps_h_interior": {
+  "eps_h": -0.28,
+  "err": 0.10233535041103832,
+  "ci95": [
+   -0.465,
+   -0.065
+  ],
+  "n_systems": 64,
+  "n_points": 215
+ },
+ "reading": "robust to the fit limits",
+ "zero_inside_eps_h_ci": false
+}
