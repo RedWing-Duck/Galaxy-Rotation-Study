@@ -38,8 +38,8 @@ Models with constants per galaxy (M1, M4) were fitted galaxy by galaxy and compa
 
 \paragraph{Profiled benchmark.}
 In the later tests (from \testid{OO5-FE} on, and wherever ``profiled'' is stated), each galaxy's nuisance parameters were profiled: a distance factor with a Gaussian prior of the published width (floor \val{method.prior.dist_floor}\,\%), the inclination with a Gaussian prior of the published width (floor \valu{method.prior.inc_floor}), and the logarithms of $\Ups_d$ and $\Ups_b$ with Gaussian priors of width \val{method.ups.prior_dex}\,dex around the nominal values, within bounds of three standard deviations (inclination between \valu{method.profile.inc_lo} and \valu{method.profile.inc_hi}; $\log\Ups$ within $\pm\val{method.profile.ups_bound_dex}$).
-Observed speeds and errors are rescaled with the inclination and the model with the distance.
-Each galaxy is minimized from several fixed starting points, and $a_0$ is scanned on a \val{method.profile.a0grid}-point logarithmic grid refined by a parabola.
+Observed speeds and errors are both rescaled by $\sin i_{\rm cat}/\sin i$ with the inclination, and the model with the distance; the objective has no compensating log-determinant term, so a change of inclination also changes the error bars, which could bias the profiled inclinations (not checked). The minimized objective is the data $\chi^2$ plus the Gaussian prior penalties; the held-out scores quoted below are the data $\chi^2$ alone, and in cross-validation each held-out galaxy's nuisance parameters are re-profiled under the constants of its fold.
+Each galaxy is minimized from several fixed starting points, and $a_0$ is scanned on a \val{method.profile.a0grid}-point logarithmic grid from $5\times10^{-11}$ to $1.6\times10^{-10}$\,m\,s$^{-2}$, refined by a parabola.
 An earlier version warm-started each galaxy from the previous solution, which made the totals depend on the evaluation order; it was replaced before the tests that use it (\cref{app:errata}).
 Profiling absorbs much of the per-galaxy error, so profiled $\chi^2$ values are far below fixed-nuisance ones; models are compared only on the same footing.
 
@@ -49,7 +49,7 @@ Differences in $\chi^2$ are therefore judged against the scale
 \begin{equation}\label{eq:scale}
 s=\frac{\chi^2_{\min}}{N_{\mathrm{pts}}-3}=\frac{\val{method.sweep.chi2min}}{\val{data.sparc.npts}-3}=\val{method.accept.s},
 \end{equation}
-the reduced $\chi^2$ at the best point of a pre-registered grid over $(\gc, n)$, with $a_0$ profiled at each point (the three fitted constants).
+the reduced $\chi^2$ at the best point of a pre-registered grid over $(\gc, n)$, with $a_0$ profiled at each point (the three fitted constants). Here $\chi^2_{\min}$ is the profiled total including the prior penalties, and the denominator does not count the profiled nuisance parameters (three per galaxy, four with a bulge: 490 in all, though each is held by its prior), which would raise $s$.
 A difference is ``consistent'' if $\Delta\chi^2\le5.99\,s$, the 95\,\% point for two parameters inflated by the excess scatter; several tests quote $\Delta\chi^2/s$.
 The scale is not calibrated on mocks. It is a variance-inflation factor: it treats the excess scatter as if it were spread evenly over all points and independent between them, whereas a few galaxies with very small errors carry much of it and points within a galaxy are correlated, and profiled nuisance parameters are not counted. Tolerances drawn with it (for example the contour in \cref{fig:switch}) are therefore operational, not intervals with calibrated 95\,\% coverage.
 Mocks were used to validate the measurement of the intrinsic spread of $a_0$: true spreads of 0, \val{method.sweep.true1} and \val{method.sweep.true2}\,dex were recovered as \val{method.sweep.mock0}, \val{method.sweep.mock1} and \val{method.sweep.mock2}\,dex.

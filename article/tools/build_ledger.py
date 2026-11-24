@@ -67,7 +67,7 @@ def build():
         rec = dict(value=v * sc)
         for f in ("err", "err_lo", "err_hi", "lo", "hi"):
             rec[f] = read(e[f])[0] * sc if f in e else None
-        rec.update(unit=e.get("unit", ""), sig=e.get("sig", 3), format=e.get("format", "int" if e.get("kind") == "count" else ""), err_sig=e.get("err_sig", 2), kind=e.get("kind", ""), source=e["src"],
+        rec.update(pad=e.get("pad", False), unit=e.get("unit", ""), sig=e.get("sig", 3), format=e.get("format", "int" if e.get("kind") == "count" else ""), err_sig=e.get("err_sig", 2), kind=e.get("kind", ""), source=e["src"],
                    commit=last_commit(path), prereg=e.get("prereg", True), test=e.get("test", ""))
         out[key] = rec
     return out
@@ -116,7 +116,7 @@ def tex(out):
         if r["lo"] is not None:
             def f2(x):                             # bounds printed as given (shortest form), integers as integers
                 if isint or float(x).is_integer() and abs(x) < 1e5: return str(int(round(x)))
-                g = f"{x:.{max(s, 2)}g}"
+                g = (f"{x:#.{max(s, 2)}g}".rstrip(".") if r.get("pad") else f"{x:.{max(s, 2)}g}")
                 return g.replace("e+0", "e").replace("e-0", "e-").replace("e+", "e")
             L.append(rf"\expandafter\def\csname ledger@lo@{k}\endcsname{{{f2(r['lo'])}}}")
             L.append(rf"\expandafter\def\csname ledger@hi@{k}\endcsname{{{f2(r['hi'])}}}")

@@ -1,0 +1,39 @@
+% G-definitions.tex -- Appendix G: model and estimator definitions, transcribed from the pre-registrations and code named in each paragraph.
+{\sloppy
+This appendix states the forms and estimators that the main text uses by name. Each is transcribed from the pre-registration or code named, where the full details are kept; constants are those of \cref{eq:law} unless stated.
+
+\paragraph{Scalar--torsion bridge (BR; \nolinkurl{explore/BRIDGE_PREREGISTRATION.md}).}
+$g=\gN/(1-K\,W\psi)$, solved self-consistently with $1-KW\psi$ floored at 0.05, where
+$\psi(r)=r^{-1}\!\int_0^r W g^2 s^2\,\dd s+\int_r^\infty W g^2 s\,\dd s$ and $W=1/[1+(\gN/\gc)^2]$; $K$ and $\gc$ are universal constants.
+
+\paragraph{Total-field switch (\testid{TA-TORSION}; \nolinkurl{torsion-tests/A-PREREGISTRATION.md}).}
+The switch acts on the total pull: $g=\gN+W(g)\sqrt{\gN a_0}$, solved at each radius by bisection, with $g=v^2/r$ taken algebraically rather than from a field solution.
+
+\paragraph{Gas weight (\testid{DT1-LIGHT}; \nolinkurl{decisive-tests/PREREGISTRATION.md}).}
+Each dwarf is treated at its last radius $R$: $g=\gN+\sqrt{x\,a_0}/[1+(x/\gc)^2]$ with source $x=g_\star+\alpha\,g_{\rm gas}$, $g_{\rm gas}=GM_{\rm gas}/R^2$ and $M_{\rm gas}=1.4\,M_{\rm HI}$; $\alpha$ weights the gas only in the source of the extra pull, while $\gN$ keeps all the gas. Stellar and gas masses, distance and inclination are fixed; their errors enter through $\sigma_{\ln V}=\sqrt{0.05^2+(e_i/\tan i)^2+0.10^2}$.
+
+\paragraph{Gas--star angle (\testid{PH13-SIN}, \testid{PH13-COS}; \nolinkurl{phase13-reafference-angle/PHASE13-PREREGISTRATION.md}).}
+With $\theta$ the angle between the gas and stellar rotation, the speed offset is fitted as $\Delta=c-k_h(1-\cos\theta)/2$ (handed) or $\Delta=c-k_s\sin\theta$ (orthogonal), by least squares with 2,000 bootstraps. In \testid{DT2-POLAR}, groups of fewer than 20 galaxies are reported as counts and per-galaxy values only (``from counts only''); the ATLAS$^{\rm 3D}$ sample has 16 galaxies and the polar-ring sample 15 with masses.
+
+\paragraph{Bitorsion (\testid{BT-ONE}, \testid{BT-PHASE4}, \testid{CAND4-BT}; \nolinkurl{bitorsion-tests/}).}
+For component $i$, $g_i=\gN+(1+\kappa_b s_i)\,W\sqrt{\gN a_0}$, with $s_i$ the share of the visible mass rotating opposite to it. The first estimate, $\kappa_b=+3.0\pm0.7$, predicted the stars-only coefficient $\beta$ of the later test; the measured $\beta$ was $-2.6\pm1.2$.
+
+\paragraph{Two-disk speed difference (\cref{sec:sig:hand,sec:sig:twodisk}; \nolinkurl{phase11-handedness/step1_analyse.py}, \nolinkurl{bitorsion-tests/}).}
+$v(R,h)=\sqrt{R\,[\gN+(1+h\epsilon)\,W\sqrt{\gN a_0/(1+\epsilon)^2}\,]}$; the predicted gap is $v(+1)-v(-1)$ and the measured gap is the difference of the two disks' circular speeds. Circular speeds come from the asymmetric-drift relation $v_c^2=v_\phi^2+(\sigma_R^2/f)\,[-\dd\ln\nu/\dd\ln R-\dd\ln\sigma_R^2/\dd\ln R-1]$, with $f=\tfrac12\sin^2 i+(1-\beta_\sigma)\cos^2 i$; the first analyses used $+\tfrac12$ in place of $-1$ (\cref{app:errata}, E03).
+
+\paragraph{Whole-field rule (\cref{eq:wholefield}; \nolinkurl{clinton-field/WHOLE-FIELD-PREREGISTRATION.md}).}
+$E_S$ is the Newtonian external field at the centre of system $S$. The primary variant combines the fields in quadrature, $\nu_{\mathcal W}=\nu(\sqrt{g^2+E^2})$; the direction-averaged variant is $\nu_{\mathcal W}(g;E)=(2gE)^{-1}\int_{|g-E|}^{g+E}\nu(x)\,x\,\dd x$. $E_S$ was set per system: from the environment catalogue of \textcite{Chae2020}, converted to its Newtonian part, for SPARC galaxies and the Local Group; $1.165\times10^{-10}$\,m\,s$^{-2}$ for the Solar System; $GM_{\rm host}/D^2$ for dwarf satellites; and the Newtonian part of $(230\,{\rm km\,s^{-1}})^2/R_{\rm GC}$ for globular clusters. An operational definition of a ``system'' was listed in advance as an unmet requirement of the rule.
+
+\paragraph{Local force laws (\testid{L1-LOCAL}, \testid{L2-GATE}; \nolinkurl{phase2-fT/}).}
+In the primary version a bound system falls as a whole under $\nu(g_{N,e})\,g_{N,e}$, and internally $a_{\rm int}=\nu(|g_{N,\rm int}+g_{N,e}|)\,g_{N,\rm int}$. The gate takes the curl-free part of the anomalous field $(\nu-1)\,g_{N,\rm int}$, solving $\nabla^2\varphi=-\nabla\cdot a_{\rm anom}$, and reads the Solar-System quadrupole from its $l=2$ term.
+
+\paragraph{High-redshift test (\testid{HZ-A0}; \nolinkurl{phase2-fT/step4_highz.py}).}
+For each RC100 galaxy, $g_{\rm obs}=V_c^2/R_e$ and $g_{\rm bar}=(1-f_{\rm DM})\,g_{\rm obs}$ at the effective radius, from the tabulated $V_c$, $R_e$ and $f_{\rm DM}$; the law predicts $f_{\rm pred}=1-g_{\rm bar}/g(g_{\rm bar})$ with $a_0,\gc\propto E(z)^p$, and $p$ is fitted on a grid by $\chi^2=\sum(f_{\rm obs}-f_{\rm pred})^2/(\sigma_f^2+\sigma_{\rm pred}^2)$. The trend-only version multiplies both constants by a free factor as well, so that only the change with redshift is tested.
+
+\paragraph{Cosmology (\testid{R8-3-EXP}, \testid{R8-5-GROWTH}; \nolinkurl{r8-large-scales/}).}
+$f(T)=T+F(T)$ with $F'=\mu-1$, $F(0)=0$ and $g=c^2\sqrt{|T|/2}$, where $\mu$ is the AQUAL function of \cref{eq:aqual}. The expansion obeys $H^2=\kappa\rho/3-c^2(2TF_T-F)/6$ (in the code's units) with the background value $T=6H^2/c^2$, and linear growth obeys $\ddot\delta+2H\dot\delta=4\pi G_{\rm eff}\rho_m\delta$ with $G_{\rm eff}=G/\mu(\sqrt3\,cH)$, from $z=1100$.
+
+\paragraph{Invariants and the rest-frame action (\testid{S1-BLIND}, \testid{S2-A1}, \testid{B4-ACTION}; \nolinkurl{clinton-field/}, \nolinkurl{next-phase/}).}
+The three quadratic invariants of a tetrad's torsion are $I_1=T_{\rho\mu\nu}T^{\rho\mu\nu}$, $I_2=T_{\rho\mu\nu}T^{\nu\mu\rho}$ and $I_{\rm v}=T_\mu T^\mu$ (\testid{S1-BLIND} searched $\alpha I_1+\beta I_2+\gamma I_{\rm v}$); \testid{S2-A1} adds the same three for the torsion projected onto a rest frame $u^\mu$. The rest-frame action is $S=-(2\kappa)^{-1}\!\int e\,[T+F(X)]\,\dd^4x+S_m$, with $X=I_1/4+I_2/2-I_{\rm v}$ evaluated on the torsion minus its rest-frame part; its quadratic action for tensor modes is $(-\dot h^2+\mu\,h'^2)/2$, so that $c_g^2=\mu\,c^2$, below $c^2$ wherever the extra pull is on.
+
+}

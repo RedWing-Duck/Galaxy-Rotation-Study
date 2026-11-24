@@ -129,7 +129,7 @@ def fig_twodisk():
     ax.scatter(I, e, s=14, color=OUTC[0][1], alpha=0.8, linewidths=0)
     ax.axhline(0, color=GRID, linewidth=0.8)
     ax.set_xlabel("light split $I$ between the two disks"); ax.set_ylabel("speed-difference parameter $\\epsilon$ (per galaxy)")
-    ax.text(0.98, 0.95, f"{len(e)} galaxies; pooled $\\rho$ = {v('td.br.pooled.rho'):.2f}", transform=ax.transAxes, ha="right",
+    ax.text(0.98, 0.95, f"{len(e)} galaxies; pooled $\\rho$ = " + f"{v('td.br.pooled.rho'):.2f}".replace('-', '\u2212'), transform=ax.transAxes, ha="right",
             va="top", fontsize=8, color=INK2)
     for s in ("top", "right"): ax.spines[s].set_visible(False)
     save(fig, "fig_twodisk")

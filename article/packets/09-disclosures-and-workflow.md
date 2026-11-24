@@ -53,6 +53,7 @@ ledger keys introduced: 0
 | D05 | ENV-DROP | The MaNGA match gave 4 galaxies; the pre-registered substitute catalogue was used | before | stated | PHASE10-ENVIRONMENT-REPORT.md |
 | D06 | S2-B2 | The two medians were known from L3b | before | stated in the pre-registration | STAGE2-AC-PREREGISTRATION.md |
 | D07 | GAS-HAND-DET | The primary rule fired; the pre-registered guard made it "not robust" | at the reading | both reported | WHERE Ch. 5 |
+| D08 | S2-B5 in rule W viability | Condition (c) was planned with binary-corrected dispersions, which do not exist; the test was downgraded to not decisive but still scored as a failure of the rule | at the reading (found in simulated review) | disclosed; rule W fails conditions (a) and (b) independently | next-phase/STAGE2-AC-REPORT.md |
 
 **Phase E check:** cross-check this list against `git log`. Every commit whose subject contains "fix", "erratum", "correct" or "disclos" should map to a row.
 

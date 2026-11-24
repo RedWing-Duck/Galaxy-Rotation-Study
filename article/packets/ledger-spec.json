@@ -1286,7 +1286,8 @@
   "unit": "dex",
   "sig": 2,
   "kind": "fit",
-  "test": "GAP1-A0"
+  "test": "GAP1-A0",
+  "pad": true
  },
  "gap1.star": {
   "src": "phase12b-sweep/gaps_1_2_results.json#/real/star_dominated",
@@ -1295,7 +1296,8 @@
   "unit": "dex",
   "sig": 2,
   "kind": "fit",
-  "test": "GAP1-A0"
+  "test": "GAP1-A0",
+  "pad": true
  },
  "gap1.n_gasrich": {
   "src": "phase12b-sweep/gaps_1_2_results.json#/real/n_gas_rich",
