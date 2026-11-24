@@ -1,0 +1,28 @@
+{
+ "n_systems": 95,
+ "n_points": 323,
+ "chi2_min": 1970.9063178595488,
+ "inflation_s": 6.120827074097978,
+ "inflated": {
+  "eps_hat": -0.385,
+  "range95": [
+   -0.445,
+   0.95
+  ],
+  "B95": 0.95,
+  "zero_inside": false,
+  "contiguous": false
+ },
+ "raw": {
+  "eps_hat": -0.425,
+  "range95": [
+   -0.445,
+   -0.405
+  ],
+  "B95": 0.445,
+  "zero_inside": false,
+  "contiguous": true
+ },
+ "boot_abs_eps_p95": 0.495,
+ "reading": "free-sense handedness indicated"
+}
