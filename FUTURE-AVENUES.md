@@ -72,6 +72,61 @@ Three versions, from weakest to strongest change:
 
 ---
 
+## Avenue 2: gravity as a brake rather than a pull
+
+### The idea, in John's words (26 November 2026)
+
+> Have we tried looking at gravity as a break instead of an affect? Gravity is a break keeping matter from moving at light speed.. gravity is stronger and stronger into the center of the galaxy.. similar to, putting the breaks on an airplane, there's air friction (speed of light (speed of sound)) and then there's the tires scraping against the brake, and then locking into the surface and full breaking..
+
+### One way to state it so it can be tested
+
+Read gravity as a resistance with **three regimes**, like an aircraft stopping:
+1. **Air drag:** weak and gradual. This is the outskirts of a galaxy, where the pull is weak.
+2. **Tyres scraping:** a transition, where the resistance rises quickly.
+3. **Locked:** full braking. This is the dense centre, where the pull is strong.
+
+The brake's strength is set by some quantity that grows toward the centre. Candidates:
+- the pull g;
+- the depth of the potential, Φ/c² (how close the matter is to the "light-speed limit" in the sense of gravitational time dilation);
+- the orbital speed v/c;
+- the density.
+
+### How this lines up with what the study already found
+
+- **The three regimes already exist in the working law, keyed to acceleration.**
+  - Deep-MOND, weak field: the extra pull dominates (√(g_N a₀)), the gentle "air" regime.
+  - The transition, around a₀ to g_c.
+  - The Newtonian, strong field: the extra pull is switched off by W.
+  - The steepness n controls how sharp the "tyres biting" stage is. Values of n from about 1.5 to 3 are allowed (§5.2).
+  - One reading of the idea is therefore a **physical interpretation** of the switch W rather than a new law. That reading would still need its own measurable prediction.
+- **Keying the switch to potential depth or density was tested and is strongly disfavoured** (B1-SWITCHVAR). Relative to keying by acceleration, the χ² rose by:
+  - Δχ²/s ≈ 100 for the mean enclosed density;
+  - Δχ²/s ≈ 110 for the local density;
+  - Δχ²/s ≈ 160 for the potential.
+
+  A brake set by "how deep in the well" (Φ/c²) is therefore already against the SPARC data, at least in that simple form.
+- **A speed-dependent extra pull was the worldline law H-01W, and it failed badly.**
+  - Its boost, v² = v_b² + v₀·v, never switches off (inner-boost residual z = −13.6).
+  - Held-out χ²/point was 328, against 60 for MOND.
+  - A brake that depends on v/c must avoid that always-on inner boost.
+- **Friction in the literal sense removes energy.** Orbits would decay, and the study's tests of energy conservation (W-RULE, L1/L2) and the Solar-System limits (Cassini; the extra pull at Saturn ~10⁻¹⁸ m s⁻²) leave no room for a dissipative force at planetary scales.
+  - So "brake" has to mean a **conservative** effect, one that bends orbits without draining them, or a dissipative effect too small to see in the Solar System.
+
+### Questions for the symbolic gate
+
+1. **What is the brake's variable?** Acceleration, potential depth, speed or density? Acceleration is the only one the data have favoured so far; the others need a reason to escape B1-SWITCHVAR.
+2. **Is it dissipative or conservative?** If dissipative, what limits it at Solar-System and binary-pulsar precision? If conservative, what is the force law, and how does it differ from the switch already fitted?
+3. **What does the "locked" regime predict that Newtonian gravity does not?** If nothing, the strong-field end is not testable in galaxies, and the test has to come from the transition or the weak end.
+4. **Does "keeping matter from moving at light speed" add anything beyond special and general relativity**, which already forbid massive bodies from reaching c? If it does, it should show up near compact objects (pulsars, black holes), not only in galaxies.
+
+### Data that could test it (none opened yet)
+
+- **SPARC and LITTLE THINGS**, already in the study: the shape of the transition (the "tyres" stage) through n and g_c, and any extra dependence on v/c or Φ/c² at fixed acceleration.
+- **Binary pulsars and planetary ephemerides:** limits on any dissipative component [UNVERIFIED — check source for the current bounds].
+- **Galaxies with the same acceleration but different potential depths** (compact against extended): a direct test of whether the brake follows g or Φ.
+
+---
+
 ## Other avenues carried over from Final-Draft-2
 
 - **The constant-pitch law (H-01) was never fairly tested** (post-review check C1). A detector that can see a peak beyond the last measured radius, or galaxies with data well beyond the fitted peak, would give it a real test.
