@@ -4,7 +4,7 @@
 - This file's commit, and the push of that commit to the hosting service before the release, is the evidence of order.
 - Any change made after the release is recorded as a deviation, with its date and reason.
 
-**Status: approved as written by John on 2026-12-01 20:55 UTC, before the DR4 release.** No change was made between the draft (commit 4873ea4) and this approval, other than this status line.
+**Status: approved as written by John on 2026-12-01 20:55 UTC, before the DR4 release.** No change was made between the draft (commit 4873ea4) and this approval, other than this status line and the word "approved" in the title.
 - From here on, any change is a deviation, recorded with its date and reason.
 
 **Why this matters.** Every earlier test of the study used data that were public before the test. DR4 is the first chance to fix a reading before the data exist, which answers the main limitation stated in §8.4 of the article.
