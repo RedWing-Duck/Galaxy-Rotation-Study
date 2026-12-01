@@ -1,12 +1,11 @@
-# Gaia DR4: pre-registration (DRAFT for John's approval)
+# Gaia DR4: pre-registration (approved)
 
 **Written and committed on 1 December 2026, before Gaia DR4 is released (2 December 2026, ~12:00 CET).** No DR4 data exist publicly at the time of writing.
 - This file's commit, and the push of that commit to the hosting service before the release, is the evidence of order.
 - Any change made after the release is recorded as a deviation, with its date and reason.
 
-**Status: draft.** John approves, amends or drops each test **before any DR4 data are opened for it**.
-- A test dropped is simply not run.
-- A test amended after the release loses its blind status, and is labelled so.
+**Status: approved as written by John on 2026-12-01 20:55 UTC, before the DR4 release.** No change was made between the draft (commit 4873ea4) and this approval, other than this status line.
+- From here on, any change is a deviation, recorded with its date and reason.
 
 **Why this matters.** Every earlier test of the study used data that were public before the test. DR4 is the first chance to fix a reading before the data exist, which answers the main limitation stated in §8.4 of the article.
 
