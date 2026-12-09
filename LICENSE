@@ -1,0 +1,56 @@
+Licensing for this repository
+=============================
+
+This repository holds both a paper and the code and data behind it.
+The two are licensed differently.
+
+1. The article and documentation — Creative Commons Attribution 4.0
+---------------------------------------------------------------------
+The article "Galaxy Rotation Curves and Their Extensions: Tests of
+Helix-Field, MOND-Type and Related Laws" (article/, including the PDF
+and its LaTeX sources) and the documentation in this repository are
+licensed under the Creative Commons Attribution 4.0 International
+License (CC BY 4.0), matching the paper's Zenodo record
+(doi:10.5281/zenodo.25019350).
+
+You are free to share and adapt the material for any purpose, even
+commercially, under the following terms: you must give appropriate
+credit, provide a link to the license, and indicate if changes were
+made. You may do so in any reasonable manner, but not in any way that
+suggests the licensor endorses you or your use.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+2. The code — MIT License
+-------------------------
+The software code in this repository (analysis scripts, test code, and
+build tooling) is licensed under the MIT License:
+
+Copyright (c) 2026 John Holder
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+3. Data
+-------
+The data in this repository derive from public sources (SPARC, MaNGA,
+Gaia, KiDS, DESI, Planck, and others named in the article's
+acknowledgements). Those data remain under their original providers'
+terms.
