@@ -1,5 +1,12 @@
 # Externally derived simulations — NOT VERIFIED IN THIS REPO
 
+> **Status update, 2026-12-09: VERIFIED IN THIS REPO.** Tests 1–8 were
+> reproduced here from the hand-off documentation; see `VERIFICATION.md`
+> (3 reproduced in full, 5 in part, 0 blocked; one sub-result of Test 7
+> differs and is flagged there). The original note below is kept as the
+> record of how the folder arrived.
+
+
 > **Status: derived externally, saved as provided, to be verified later.**
 > None of the numbers in this folder were computed or checked in this repository.
 > Do not cite them as results of this repo until they have been reproduced here.
