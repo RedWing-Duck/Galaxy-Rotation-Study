@@ -1,0 +1,85 @@
+{
+ "baseline_held_chi2_pt": 64.73791388767337,
+ "baseline_median_ratio": 1.0036496353435433,
+ "baseline_median_abs_pct": 10.86235679223376,
+ "pooled_gamma_tertiles": {
+  "0": 152415.1139395315,
+  "1": 155499.52789836607,
+  "2": 164430.33899003768
+ },
+ "per_galaxy_gamma": {
+  "log_medians": [
+   5.197486404300591,
+   5.171733785240197,
+   5.155208113047377
+  ],
+  "outer_minus_inner_median_dex": -0.02916353612031397,
+  "dip_p": 0.7249811423029647,
+  "n_galaxies": 147
+ },
+ "stepped": {
+  "gamma": {
+   "held_chi2_pt": 67.5871637186342,
+   "median_ratio": 1.0061302380719104,
+   "median_abs_pct": 11.026427229835454
+  },
+  "beta": {
+   "held_chi2_pt": 63.47776948763366,
+   "median_ratio": 1.0044789545822277,
+   "median_abs_pct": 10.697917676274415
+  },
+  "gc": {
+   "held_chi2_pt": 64.55118098203383,
+   "median_ratio": 1.0029686222652372,
+   "median_abs_pct": 10.796321987867378
+  },
+  "n": {
+   "held_chi2_pt": 63.8700127284138,
+   "median_ratio": 1.0044661423255081,
+   "median_abs_pct": 10.732353236152434
+  },
+  "all": {
+   "held_chi2_pt": 57.730637907539446,
+   "median_ratio": 1.0046726364481182,
+   "median_abs_pct": 10.540521420238164
+  }
+ },
+ "within_galaxy_stepped_gamma": {
+  "0": {
+   "single_chi2_pt": 12.028875168724104,
+   "stepped_chi2_pt": 5.712410520602617
+  },
+  "1": {
+   "single_chi2_pt": 12.028875168724104,
+   "stepped_chi2_pt": 5.712410520602617
+  },
+  "2": {
+   "single_chi2_pt": 12.028875168724104,
+   "stepped_chi2_pt": 5.712410520602617
+  }
+ },
+ "lips": {
+  "lip_pitch": {
+   "held_chi2_pt": 64.01056832231264,
+   "median_ratio": 1.00207658499146,
+   "median_abs_pct": 11.018967781654496
+  },
+  "lip_gamma": {
+   "held_chi2_pt": 62.44156023890867,
+   "median_ratio": 0.9996712156294669,
+   "median_abs_pct": 11.006852244398804
+  },
+  "lip_gravity": {
+   "held_chi2_pt": 63.16013156952703,
+   "median_ratio": 1.0053206149105671,
+   "median_abs_pct": 10.695421211149208
+  },
+  "lip_radius": {
+   "held_chi2_pt": 65.88127912669927,
+   "median_ratio": 1.0023775051779549,
+   "median_abs_pct": 10.892212983247749
+  }
+ },
+ "lip_pitch_insample_chi2_pt": 46.8113266806457,
+ "smooth_insample_chi2_pt": 47.8075685765395
+}
