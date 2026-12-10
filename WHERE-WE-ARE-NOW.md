@@ -1,5 +1,7 @@
 # Where We Are Right Now: Testing Helix Field Theory Against the Sky
 
+*Update, 9 December 2026: the study is published — "Galaxy Rotation Curves and Their Extensions: Tests of Helix-Field, MOND-Type and Related Laws", Zenodo, DOI 10.5281/zenodo.25019350 (CC BY 4.0), with an article version at https://redwing-duck.github.io/Galaxy-Rotation-Study/article/. The record below stands as written on 21 November 2026.*
+
 *Status as of 21 November 2026 (Chapters 18–23 added 18–21 November), including Chapter 18 steps 1–3, Phases 3a, 1d, 3b and 4, the once-over checks, the Chapter 16 gap checks and the Chapter 17 new-territory tests (first edition 8 November; Chapters 8–11 added 12 November; Chapters 12–14 added 13 November; replication and updated Lagrangian 14 November). Prepared for John Holder. Theory by Clinton Desveaux.*
 
 ## The short version
