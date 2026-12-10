@@ -1,8 +1,9 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite the archived version of the article (Zenodo DOI to be added on publication)."
-title: "Pre-registered tests of helix-field, MOND-type and related laws against galaxy rotation curves and their extensions"
-version: "Final-Draft"
-date-released: 2026-11-22
+message: "If you use this work, please cite the archived version of the article (Zenodo, DOI 10.5281/zenodo.25019350)."
+title: "Galaxy Rotation Curves and Their Extensions: Tests of Helix-Field, MOND-Type and Related Laws"
+version: "1.0"
+date-released: 2026-12-09
+doi: "10.5281/zenodo.25019350"
 authors:
   - family-names: Holder
     given-names: John
