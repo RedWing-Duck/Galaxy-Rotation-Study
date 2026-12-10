@@ -1,10 +1,11 @@
-# Galaxy Rotation Study: pre-registered tests of helix-field, MOND-type and related laws
+# Galaxy Rotation Curves and Their Extensions: Tests of Helix-Field, MOND-Type and Related Laws
 
-**Status: Final-Draft-3 (24 November 2026).** Revised after independent reviews of the Final-Draft by ChatGPT and Gemini and of Final-Draft-2 by a Google deep review. The author's own review and approval of the remaining sections will produce the Published Version.
+**Status: Published (9 December 2026).** Published on Zenodo, DOI [10.5281/zenodo.25019350](https://doi.org/10.5281/zenodo.25019350), CC BY 4.0. The drafts leading here (Final-Draft, Final-Draft-2, Final-Draft-3) were revised after independent reviews by ChatGPT and Gemini and a Google deep review; the published version followed the author's own review and approval.
 
-- **Article (Final-Draft-3):** [`article/Final-Draft-3.pdf`](article/Final-Draft-3.pdf) (earlier versions: [`Final-Draft-2.pdf`](article/Final-Draft-2.pdf), [`Final-Draft.pdf`](article/Final-Draft.pdf))
+- **Article (published):** [`article/Holder_2026_Galaxy_Rotation_Study.pdf`](article/Holder_2026_Galaxy_Rotation_Study.pdf) (earlier drafts: [`Final-Draft-3.pdf`](article/Final-Draft-3.pdf), [`Final-Draft-2.pdf`](article/Final-Draft-2.pdf), [`Final-Draft.pdf`](article/Final-Draft.pdf))
+- **Article webpage:** [redwing-duck.github.io/Galaxy-Rotation-Study/article/](https://redwing-duck.github.io/Galaxy-Rotation-Study/article/) — the published study as a readable web article, with the scorecard and full references.
 - **Post-review checks:** [`revision-checks/`](revision-checks/) · **Audit map:** [`article/AUDIT-RELEASE.md`](article/AUDIT-RELEASE.md)
-- **Archived version (Zenodo):** *DOI to be added on publication.*
+- **Archived version (Zenodo):** [doi.org/10.5281/zenodo.25019350](https://doi.org/10.5281/zenodo.25019350)
 - **How to cite:** [`CITATION.cff`](CITATION.cff)
 - **Author:** John Holder, independent researcher. **Theory tested:** Helix Field Theory, by Clinton Desveaux.
 
@@ -12,7 +13,7 @@
 - **[`STUDY-INDEX.md`](STUDY-INDEX.md):** the whole repository organised by the article's sections (§2 models, §3 data, §4 methods, §5–§8 results). Each test is listed with its pre-registration and result file. Each study folder also has an `INDEX.md` saying where its tests appear in the article.
 - **[`WHERE-WE-ARE-NOW-FORMAL.md`](WHERE-WE-ARE-NOW-FORMAL.md):** the formal consolidated status.
 - **[`WHERE-WE-ARE-NOW.md`](WHERE-WE-ARE-NOW.md):** the full chapter-by-chapter record.
-- **[`article/`](article/):** the article in preparation (plan, information packets, numbers ledger, test registry, LaTeX source).
+- **[`article/`](article/):** the published article (PDF and webpage), its plan, information packets, numbers ledger, test registry, and LaTeX source.
 
 **Why the folders keep their original names:** the study's folders are named by phase and date. They are not renamed, because the number ledger, the test cards, the reports and the article draft cite those paths. `STUDY-INDEX.md` is regenerated from the test registry by `python3 article/tools/build_index.py`.
 
