@@ -4,8 +4,7 @@
 
 - **Article (published):** [`article/Holder_2026_Galaxy_Rotation_Study.pdf`](article/Holder_2026_Galaxy_Rotation_Study.pdf) (earlier drafts: [`Final-Draft-3.pdf`](article/Final-Draft-3.pdf), [`Final-Draft-2.pdf`](article/Final-Draft-2.pdf), [`Final-Draft.pdf`](article/Final-Draft.pdf))
 - **Article webpage:** [redwing-duck.github.io/Galaxy-Rotation-Study/article/](https://redwing-duck.github.io/Galaxy-Rotation-Study/article/) — the published study as a readable web article, with the scorecard and full references.
-- **Post-review checks:** [`revision-checks/`](https://github.com/RedWing-Duck/Galaxy-Rotation-Study/tree/ccr-3b511ebb-gimnvy/revision-checks) · **Audit map:** [`article/AUDIT-RELEASE.md`](article/AUDIT-RELEASE.md)
-- **Archived version (Zenodo):** [doi.org/10.5281/zenodo.25019350](https://doi.org/10.5281/zenodo.25019350)
+- **Post-review checks:** [`revision-checks/`](https://github.com/RedWing-Duck/Galaxy-Rotation-Study/tree/main/revision-checks) · **Audit map:** [`article/AUDIT-RELEASE.md`](article/AUDIT-RELEASE.md)
 - **How to cite:** [`CITATION.cff`](CITATION.cff)
 - **Author:** John Holder, independent researcher. **Theory tested:** Helix Field Theory, by Clinton Desveaux.
 
